@@ -1,11 +1,11 @@
+import '../features/domain/app_settings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../core/design/app_theme.dart';
 import '../core/widgets/skin_widgets.dart';
-import '../features/domain/models.dart';
-import 'providers.dart';
+import 'user_state_providers.dart';
 
 class AppShell extends ConsumerWidget {
   const AppShell({required this.navigationShell, super.key});

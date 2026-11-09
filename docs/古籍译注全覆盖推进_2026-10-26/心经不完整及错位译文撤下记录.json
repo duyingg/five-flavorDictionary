@@ -1,0 +1,25 @@
+{
+  "beforeSha256": "ee015d40cf7a3edd29b096c8374cbe1f79071f1b61f266ce737e1710ab98dccc",
+  "afterSha256": "ded701810df34016192fec0203c9e8ec3ce22abe2e7e343c3e9eda070dad70f3",
+  "backup": "D:\\ChatGPT\\wuwei_dictionary\\output\\culture_translation_alignment_20261026\\before_heart_quarantine.zip",
+  "removed": [
+    {
+      "id": "classic-xinjing",
+      "passage": 3,
+      "original": "「舍利子！是諸法空相，不生不滅，不垢不淨，不增不減。",
+      "removedTranslation": "舍利子呀！",
+      "previousPassage": 1,
+      "reason": "译文只有称呼，缺失该段诸法空相、不生不灭等主要句义"
+    },
+    {
+      "id": "classic-xinjing",
+      "passage": 6,
+      "original": "三世諸佛，依般若波羅蜜多故，得阿耨多羅三藐三菩提。",
+      "removedTranslation": "能真实而不虚妄地将全部苦难化解清除，所以要牢记 般若波罗蜜多 这句真言。既然如此，便号召众生：去吧，去吧，大家都过去吧，到达智慧解脱的彼岸。",
+      "previousPassage": 3,
+      "reason": "译文实际讲能除一切苦及后段真言，与本段三世诸佛得无上菩提错位"
+    }
+  ],
+  "sourceEvidence": "Aatime/Classical-Modern-data/双语数据/心经/心经/bitext.txt",
+  "replacement": "No generated replacement; await verified human translation"
+}

@@ -1,4 +1,5 @@
-import 'models.dart';
+import 'script.dart';
+import 'dictionary_entry.dart';
 
 extension ChineseEntryVisibility on ChineseEntry {
   bool isVisibleFor({

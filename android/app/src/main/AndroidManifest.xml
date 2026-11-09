@@ -2,10 +2,24 @@
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
     <application
         android:label="五味字典"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
+        <service android:name=".CrossAppTextService"
+            android:label="@string/cross_app_text_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/cross_app_text_accessibility" />
+        </service>
+        <service android:name=".ScreenOcrService" android:exported="false"
+            android:foregroundServiceType="mediaProjection" />
+        <activity android:name=".ScreenOcrPermissionActivity" android:exported="false"
+            android:excludeFromRecents="true" android:theme="@style/ScreenOcrPermissionTheme" />
         <service
             android:name=".FloatingSearchService"
             android:exported="false"

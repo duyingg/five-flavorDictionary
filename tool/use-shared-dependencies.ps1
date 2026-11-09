@@ -28,6 +28,7 @@ $layout = @(
     @{ Source = 'Aatime\rime-wubi\wubi86.dict.yaml'; Target = 'corpora\rime-wubi\wubi86.dict.yaml'; Kind = 'HardLink' },
     @{ Source = 'tool\source_cache'; Target = 'cache\web\chinese-literature'; Kind = 'Junction' },
     @{ Source = '.dart_tool\flutter_build'; Target = 'cache\projects\wuwei_dictionary\flutter_build'; Kind = 'Junction' },
+    @{ Source = 'build'; Target = 'cache\projects\wuwei_dictionary\build'; Kind = 'Junction' },
     @{ Source = 'android\.gradle'; Target = 'cache\projects\wuwei_dictionary\gradle'; Kind = 'Junction' }
 )
 

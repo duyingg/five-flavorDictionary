@@ -1,10 +1,12 @@
+import 'package:wuwei_dictionary/features/domain/daily_content.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/data/preferences_store.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/app/daily_content_providers.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
+import 'package:wuwei_dictionary/features/data/han_script_converter.dart';
 import 'package:wuwei_dictionary/features/home/home_page.dart';
 
 void main() {
@@ -17,6 +19,8 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          hanScriptConverterProvider
+              .overrideWith((_) async => const HanScriptConverter.empty()),
           dailyContentProvider.overrideWith(
             (ref) async => const DailyContent(
               id: 'verse-test',

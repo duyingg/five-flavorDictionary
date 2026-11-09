@@ -1,10 +1,10 @@
+import 'package:wuwei_dictionary/features/domain/appearance.dart';
 import 'dart:convert';
 
 import 'package:archive/archive.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wuwei_dictionary/core/design/app_theme.dart';
-import 'package:wuwei_dictionary/core/design/skin_package_loader.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/settings/skin_package_loader.dart';
 
 void main() {
   test('ZIP 皮肤包可解析背景和资源图标', () {

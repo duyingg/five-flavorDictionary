@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "books": [
+    {
+      "book": "平水韵",
+      "sections": 106,
+      "blocks": 659,
+      "terms": 10699
+    },
+    {
+      "book": "词林正韵",
+      "sections": 19,
+      "blocks": 859,
+      "terms": 13015
+    },
+    {
+      "book": "中原音韵",
+      "sections": 24,
+      "blocks": 548,
+      "terms": 5861
+    },
+    {
+      "book": "佩文诗韵释要",
+      "sections": 106,
+      "blocks": 10490,
+      "terms": 10306
+    },
+    {
+      "book": "御定佩文韵府",
+      "sections": 889,
+      "blocks": 831802,
+      "terms": 461533
+    },
+    {
+      "book": "中华通韵",
+      "sections": 19,
+      "blocks": 553,
+      "terms": 8598
+    }
+  ],
+  "assets": 1164,
+  "bytes": 91120304,
+  "all_assets_text": true,
+  "all_hashes_verified": true,
+  "tongyun_unique_characters": 7730,
+  "tongyun_note_count": 41,
+  "scope": "结构与字头检查；不等于全书逐字校勘。"
+}

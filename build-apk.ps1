@@ -31,6 +31,9 @@ param(
     [string]$VersionIncrement = 'build',
     [switch]$RequireReleaseSigning,
     [switch]$ValidateOnly,
+    # Local iterations can retain the version and reuse the Dart AOT cache.
+    [switch]$KeepVersion,
+    [switch]$RefreshDependencies,
     # Kept for compatibility with the first script revision; no longer needed.
     [switch]$AllowDebugSigning,
     [string]$OutputDirectory = 'release\apk'
@@ -58,6 +61,14 @@ $originalLocation = Get-Location
 $originalPubspecContent = $null
 $versionChanged = $false
 $buildCompleted = $false
+$buildTimer = [System.Diagnostics.Stopwatch]::StartNew()
+$phaseTimer = [System.Diagnostics.Stopwatch]::StartNew()
+$phaseTimings = [ordered]@{}
+
+function Complete-Phase([string]$Name) {
+    $phaseTimings[$Name] = [math]::Round($phaseTimer.Elapsed.TotalSeconds, 3)
+    $phaseTimer.Restart()
+}
 
 function Write-Step([string]$Message) {
     Write-Host "`n==> $Message" -ForegroundColor Cyan
@@ -160,9 +171,28 @@ function Assert-NoMergeConflicts {
     $extensions = @('.dart', '.yaml', '.yml', '.gradle', '.kts', '.xml', '.properties',
         '.java', '.kt', '.swift', '.m', '.h', '.ps1', '.cmd')
     $markers = '^(' + ('<' * 7) + '|' + ('=' * 7) + '|' + ('>' * 7) + ')( .*)?$'
-    $conflicts = Get-ChildItem -LiteralPath $sourceRoots -File -Recurse -ErrorAction Stop |
-        Where-Object { $extensions -contains $_.Extension } |
-        Select-String -Pattern $markers
+    # Prune generated trees before traversal, including dependency junctions.
+    # Filtering after Get-ChildItem -Recurse still walks these large trees.
+    $pending = [System.Collections.Generic.Stack[string]]::new()
+    foreach ($root in $sourceRoots) { $pending.Push($root) }
+    $sourceFiles = [System.Collections.Generic.List[string]]::new()
+    $excluded = @('build', '.gradle', '.dart_tool', '.git', 'node_modules',
+        '.pub-cache', 'source_cache', 'Pods', '.symlinks', 'ephemeral')
+    while ($pending.Count -gt 0) {
+        foreach ($entry in Get-ChildItem -LiteralPath $pending.Pop() -Force -ErrorAction Stop) {
+            if ($entry.PSIsContainer) {
+                if ($entry.Name -notin $excluded -and
+                    -not ($entry.Attributes -band [System.IO.FileAttributes]::ReparsePoint)) {
+                    $pending.Push($entry.FullName)
+                }
+            } elseif ($entry.Extension -in $extensions) {
+                $sourceFiles.Add($entry.FullName)
+            }
+        }
+    }
+    $conflicts = if ($sourceFiles.Count) {
+        Select-String -LiteralPath $sourceFiles.ToArray() -Pattern $markers
+    }
     if ($conflicts) {
         $detail = ($conflicts | Select-Object -First 10 |
             ForEach-Object { "$($_.Path):$($_.LineNumber)" }) -join "`n"
@@ -257,6 +287,60 @@ function Set-PackageVersion([string]$Version) {
     )
 }
 
+function Get-DependencyFingerprint([string]$Flutter) {
+    $sdkRoot = Split-Path -Parent (Split-Path -Parent $Flutter)
+    # A version bump alone does not change dependency resolution.
+    $declaration = [regex]::Replace([IO.File]::ReadAllText($pubspecPath), '(?m)^version:[^\r\n]*', '')
+    $parts = @($declaration, [IO.File]::ReadAllText($lockPath), $sdkRoot, $env:PUB_CACHE, $env:PUB_HOSTED_URL)
+    foreach ($file in @('bin/cache/flutter.version.json', 'bin/cache/dart-sdk/version', 'version')) {
+        $path = Join-Path $sdkRoot $file
+        if (Test-Path -LiteralPath $path -PathType Leaf) { $parts += [IO.File]::ReadAllText($path) }
+    }
+    foreach ($file in @('pubspec_overrides.yaml', '.dart_tool/package_config.json', '.flutter-plugins-dependencies')) {
+        $path = Join-Path $projectRoot $file
+        if (Test-Path -LiteralPath $path -PathType Leaf) { $parts += [IO.File]::ReadAllText($path) }
+    }
+    # Local path dependencies can change their own requirements without changing
+    # this project's pubspec. Include resolved manifests so that forces resolution.
+    $configPath = Join-Path $projectRoot '.dart_tool/package_config.json'
+    if (Test-Path -LiteralPath $configPath) {
+        $resolvedPackages = @()
+        try {
+            $config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
+            $resolvedPackages = $config.packages
+        } catch {
+            # Test-ResolvedPackages will request a fresh resolution.
+        }
+        foreach ($package in $resolvedPackages) {
+            if ($package.name -eq 'wuwei_dictionary') { continue }
+            $uri = [Uri]::new([Uri]::new($configPath), [string]$package.rootUri)
+            if ($uri.IsFile) {
+                $manifest = Join-Path $uri.LocalPath 'pubspec.yaml'
+                if (Test-Path -LiteralPath $manifest -PathType Leaf) { $parts += [IO.File]::ReadAllText($manifest) }
+            }
+        }
+    }
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try {
+        return [BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes(($parts -join "`n")))).Replace('-', '')
+    } finally { $sha.Dispose() }
+}
+
+function Test-ResolvedPackages {
+    $configPath = Join-Path $projectRoot '.dart_tool/package_config.json'
+    if (-not (Test-Path -LiteralPath $configPath) -or
+        -not (Test-Path -LiteralPath (Join-Path $projectRoot '.flutter-plugins-dependencies'))) { return $false }
+    try {
+        $config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
+        $baseUri = [Uri]::new($configPath)
+        foreach ($package in $config.packages) {
+            $uri = [Uri]::new($baseUri, [string]$package.rootUri)
+            if (-not $uri.IsFile -or -not (Test-Path -LiteralPath (Join-Path $uri.LocalPath 'pubspec.yaml'))) { return $false }
+        }
+        return $true
+    } catch { return $false }
+}
+
 try {
     Assert-ProjectLayout
     $mutex = New-Object System.Threading.Mutex($false, 'Local\WuweiDictionaryApkReleaseBuild')
@@ -278,10 +362,14 @@ try {
     Write-Step 'Checking source and repository safety'
     Assert-NoMergeConflicts
     Assert-NoTrackedSecrets
+    Complete-Phase 'sourceChecks'
 
     if ($ValidateOnly) {
         $null = Find-Flutter
         $null = Use-CompatibleJava
+        Write-Step 'Checking Android Gradle configuration and verified OCR assets'
+        Invoke-Checked -FilePath (Join-Path $projectRoot 'android\gradlew.bat') `
+            -Arguments @('-p', (Join-Path $projectRoot 'android'), '--console=plain', ':app:prepareOcrAssets')
         $currentVersion = Get-PackageVersion
         Write-Host "Validation passed for $($currentVersion.Major).$($currentVersion.Minor).$($currentVersion.Patch)+$($currentVersion.Build). No APK was built." -ForegroundColor Green
         return
@@ -319,23 +407,45 @@ try {
 
     $flutter = Find-Flutter
     $compatibleJavaHome = Use-CompatibleJava
-    Write-Step "Configuring Flutter to use JDK $compatibleJavaHome"
-    Invoke-Checked -FilePath $flutter config --jdk-dir $compatibleJavaHome
+    $flutterSettings = Join-Path $env:APPDATA '.flutter_settings'
+    $configuredJdk = $null
+    if (Test-Path -LiteralPath $flutterSettings) {
+        $settings = Get-Content -LiteralPath $flutterSettings -Raw | ConvertFrom-Json
+        if ($settings.PSObject.Properties['jdk-dir']) { $configuredJdk = $settings.'jdk-dir' }
+    }
+    if ($configuredJdk -ne $compatibleJavaHome) {
+        Write-Step "Configuring Flutter to use JDK $compatibleJavaHome"
+        Invoke-Checked -FilePath $flutter config --jdk-dir $compatibleJavaHome
+    }
     $shortRoot = Get-ShortProjectRoot
     Set-Location $shortRoot
 
     Write-Step 'Checking locked dependencies'
-    Invoke-Checked -FilePath $flutter pub get --enforce-lockfile
+    $dependencyStamp = Join-Path $projectRoot '.dart_tool/apk-dependencies.sha256'
+    $fingerprint = Get-DependencyFingerprint $flutter
+    if (-not $RefreshDependencies -and (Test-Path -LiteralPath $dependencyStamp) -and
+        ([IO.File]::ReadAllText($dependencyStamp).Trim() -eq $fingerprint) -and (Test-ResolvedPackages)) {
+        Write-Host 'Reusing verified package resolution (use -RefreshDependencies to resolve again).'
+    } else {
+        Invoke-Checked -FilePath $flutter pub get --enforce-lockfile
+        [IO.File]::WriteAllText($dependencyStamp, (Get-DependencyFingerprint $flutter))
+    }
+    Complete-Phase 'environmentAndDependencies'
 
     $originalPubspecContent = [System.IO.File]::ReadAllText(
         $pubspecPath,
         [System.Text.Encoding]::UTF8
     )
     $currentVersion = Get-PackageVersion
-    $nextVersion = Get-NextPackageVersion $currentVersion $VersionIncrement
-    Write-Step "Incrementing package version to $($nextVersion.Full)"
-    Set-PackageVersion $nextVersion.Full
-    $versionChanged = $true
+    if ($KeepVersion) {
+        $name = "$($currentVersion.Major).$($currentVersion.Minor).$($currentVersion.Patch)"
+        $nextVersion = [pscustomobject]@{ Name = $name; Build = $currentVersion.Build; Full = "$name+$($currentVersion.Build)" }
+    } else {
+        $nextVersion = Get-NextPackageVersion $currentVersion $VersionIncrement
+        Write-Step "Incrementing package version to $($nextVersion.Full)"
+        Set-PackageVersion $nextVersion.Full
+        $versionChanged = $true
+    }
 
     Write-Step 'Building Android release APK'
     $buildArguments = @(
@@ -346,6 +456,7 @@ try {
     )
     if ($Mode -eq 'split') { $buildArguments += '--split-per-abi' }
     Invoke-Checked -FilePath $flutter @buildArguments
+    Complete-Phase 'flutterBuild'
 
     $apkRoot = Join-Path $shortRoot 'build\app\outputs\flutter-apk'
     $apkFiles = @(
@@ -402,6 +513,7 @@ try {
         if ($revisionExitCode -eq 0) { $revision = $revisionValue.Trim() }
         $workingTree = if (& $git.Source @gitOptions status --porcelain) { 'dirty' } else { 'clean' }
     }
+    Complete-Phase 'packageAndHash'
     $manifest = [ordered]@{
         package = 'wuwei_dictionary'
         version = $version
@@ -411,6 +523,8 @@ try {
         gitRevision = $revision
         workingTree = $workingTree
         artifacts = $manifestEntries
+        phaseSeconds = $phaseTimings
+        totalSeconds = [math]::Round($buildTimer.Elapsed.TotalSeconds, 3)
     }
     $manifestPath = Join-Path $outputRoot "five-flavor-dictionary-$version-$timestamp.build.json"
     $manifest | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $manifestPath -Encoding UTF8
@@ -420,6 +534,7 @@ try {
         Write-Host "  $($entry.file)  SHA256 $($entry.sha256)"
     }
     Write-Host "  Manifest: $(Split-Path -Leaf $manifestPath)"
+    Write-Host "  Total: $([math]::Round($buildTimer.Elapsed.TotalSeconds, 1)) seconds"
     $buildCompleted = $true
 } finally {
     Set-Location $originalLocation

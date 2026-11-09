@@ -1,6 +1,6 @@
+import 'package:wuwei_dictionary/features/domain/script.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/han_script_converter.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

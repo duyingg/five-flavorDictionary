@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-yizhuan",
+  "title": "易传",
+  "passages": 745,
+  "annotatedPassages": 745,
+  "headwords": 647,
+  "selectedSenses": 695,
+  "references": 1215,
+  "originalTranslationAndPinyinAssetSha256": "b9fef2f998e4bcc29bcdaa1d6812a0ddb90a826c0bbb3e9b70529d3eeb7f463d",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

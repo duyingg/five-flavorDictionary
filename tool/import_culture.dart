@@ -4,6 +4,12 @@ import 'dart:io';
 import 'package:wuwei_dictionary/features/culture/school_books.dart';
 
 void main() {
+  if (File('docs/古籍原文替换_2026-10-26/sources.json').existsSync()) {
+    stderr.writeln('古籍已切换为固定修订的维基文库原文；旧导入器不能覆盖新底本。'
+        '请使用 tool/replace_classics_from_wikisource.py 管理原文更新。');
+    exitCode = 64;
+    return;
+  }
   final passageDirectory = Directory('assets/data/culture_passages');
   if (passageDirectory.existsSync()) {
     passageDirectory.deleteSync(recursive: true);
@@ -185,13 +191,6 @@ List<Map<String, dynamic>> _classicalItems(Directory outputDirectory) {
       title: '老子',
       subtitle: '又称《道德经》',
       summary: '收录《老子》原文与逐段白话翻译。'
-    ),
-    (
-      directory: '菜根谭',
-      id: 'caigentan',
-      title: '菜根谭',
-      subtitle: '处世修养格言集',
-      summary: '收录《菜根谭》原文与逐段白话翻译。'
     ),
     (
       directory: '鬼谷子',
@@ -425,7 +424,6 @@ String _sectionSortKey(Directory root, String book, File file) {
     '庄子' => const ['内篇', '外篇', '杂篇'],
     '天工开物' => const ['上篇', '中篇', '下篇'],
     '鬼谷子' => const ['鬼谷子', '本经阴符七术', '持枢', '中经'],
-    '菜根谭' => const ['修身', '应酬', '评议', '闲适', '概论'],
     '孙子兵法' => const [
         '始计篇',
         '作战篇',

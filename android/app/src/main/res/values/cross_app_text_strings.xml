@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cross_app_text_label">五味字典跨 APP 点字查询</string>
+    <string name="cross_app_text_description">启用提取文字查询后，将悬浮球拖到屏幕中央松手读取当前页面的可访问文字。若同时开启 OCR，仅在检测到纯黑屏幕后切换文字提取。点击汉字查询释义，不读取密码字段，不保存或上传页面文字；退出后停止读取。部分 APP 未提供文字或逐字位置时，此功能会受限。</string>
+</resources>

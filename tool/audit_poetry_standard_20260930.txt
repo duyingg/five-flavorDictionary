@@ -1,0 +1,3 @@
+context-phrases	accepted=47040	rejected=73
+poetry_items.wvp	poems=54659	175952/5776357	3.05%
+poetry_items.wvp+context_phrases	poems=54659	1026297/5776357	17.77%

@@ -14,8 +14,10 @@ Future<List<Path>> _loadStrokePaths(String assetPath) {
   late final Future<List<Path>> future;
   future = () async {
     try {
-      final source = await rootBundle.loadString(assetPath);
-      return parseStrokePaths(source);
+      final source = await rootBundle.loadString(assetPath, cache: false);
+      final paths = parseStrokePaths(source);
+      if (paths.isEmpty) throw const FormatException('No stroke paths');
+      return paths;
     } catch (_) {
       if (identical(_strokePathCache[assetPath], future)) {
         _strokePathCache.remove(assetPath);
@@ -93,6 +95,11 @@ class _StrokeOrderViewState extends State<StrokeOrderView>
 
   Future<void> _load() async {
     final revision = ++_loadRevision;
+    _controller.stop();
+    setState(() {
+      _error = null;
+      _strokes = null;
+    });
     try {
       final paths = await _loadStrokePaths(widget.assetPath);
       if (!mounted || revision != _loadRevision) return;
@@ -141,7 +148,12 @@ class _StrokeOrderViewState extends State<StrokeOrderView>
   @override
   Widget build(BuildContext context) {
     if (_error != null) {
-      return const Center(child: Text('笔顺资源暂时无法显示'));
+      return Center(
+        child: TextButton(
+          onPressed: _load,
+          child: const Text('笔顺资源暂时无法显示，点击重试'),
+        ),
+      );
     }
     final strokes = _strokes;
     if (strokes == null || strokes.isEmpty) {

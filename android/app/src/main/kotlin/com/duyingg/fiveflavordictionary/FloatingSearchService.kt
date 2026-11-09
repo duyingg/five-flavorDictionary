@@ -58,7 +58,7 @@ class FloatingSearchService : Service() {
                 configurationVersion++
             }
         }
-        private fun configurationPayload(): Map<String, Any> = mapOf(
+        internal fun configurationPayload(): Map<String, Any> = mapOf(
             "version" to configurationVersion, "configuration" to configuration)
 
     }
@@ -76,6 +76,13 @@ class FloatingSearchService : Service() {
     private val windows by lazy { overlayContext.getSystemService(WINDOW_SERVICE) as WindowManager }
     private var ball: View? = null
     private var panel: FloatingDictionaryPanel? = null
+    private val lookups = LookupSessions.current
+    private var lookupIdle: AutoCloseable? = null
+    private val lookupActive get() = lookups.snapshot != null
+    private var dragOrigin: BallPlacement? = null
+    private var cancelBallDrag: ((Boolean) -> Unit)? = null
+    private var ballTouchActive = false
+    private var stopping = false
     private var ballParams: WindowManager.LayoutParams? = null
     private var panelParams: WindowManager.LayoutParams? = null
     private var moveStartX = 0
@@ -89,11 +96,10 @@ class FloatingSearchService : Service() {
     private val clipboardCheckFocused = Runnable { finishBallClipboardCheck(read = true) }
 
     private fun ballClicked() {
-        if (checkingBallClipboard) return
-        if (!ballSleeping) {
-            showPanel()
-        } else if (!appearance().optBoolean("clipboardSearchEnabled", false)) {
-            wakeBall()
+        if (checkingBallClipboard || lookupActive) return
+        if (panel != null) { collapse(); return }
+        if (!appearance().optBoolean("clipboardSearchEnabled", false)) {
+            if (ballSleeping) wakeBall() else showPanel()
         } else {
             // Android clipboard access requires a focused window. This brief
             // focus is requested only by a tap, never by background polling.
@@ -134,9 +140,14 @@ class FloatingSearchService : Service() {
         } else null
         val valid = query != null && isClipboardQuery(query)
         val changed = valid && query != lastQueriedClipboard
+        val openPanel = changed || !ballSleeping
         if (query != null && !valid) lastQueriedClipboard = null
         cancelBallClipboardCheck()
-        if (changed) showPanel() else wakeBall()
+        if (openPanel) {
+            // Hand off the focused read; the new Flutter window must not read it again.
+            showPanel(initialQuery = query?.takeIf { valid }, clipboardChecked = read)
+            if (valid && panel != null) lastQueriedClipboard = query
+        } else wakeBall()
     }
 
     // Same unified/compatibility Han ranges and variation selectors as the
@@ -241,7 +252,8 @@ class FloatingSearchService : Service() {
 
     private fun scheduleBallIdle() {
         idleHandler.removeCallbacks(tuckBall)
-        if (ball != null && !ballSleeping && !checkingBallClipboard) idleHandler.postDelayed(tuckBall, 5000L)
+        if (ball != null && !ballSleeping && !checkingBallClipboard && !ballTouchActive &&
+            !lookupActive && !stopping) idleHandler.postDelayed(tuckBall, 5000L)
     }
 
     // Shrink the actual overlay window to the exposed edge tab. The hidden
@@ -275,7 +287,7 @@ class FloatingSearchService : Service() {
         params.width = dp(52)
         params.x = if (dockedLeft) 0 else bounds().width() - params.width
         view.scaleType = ImageView.ScaleType.FIT_CENTER
-        view.contentDescription = "五味字典悬浮球，点击搜索，可拖动"
+        view.contentDescription = "五味字典悬浮球，点击搜索，拖到屏幕中央取字查询"
         clamp(params)
         updateBallLayout(view, params)
         if (schedule) scheduleBallIdle()
@@ -289,6 +301,10 @@ class FloatingSearchService : Service() {
 
     override fun onCreate() {
         super.onCreate()
+        lookupIdle = lookups.observeIdle {
+            if (!stopping && prefs.getBoolean("requested", false) && Settings.canDrawOverlays(this) &&
+                ball == null && panel == null) showBall()
+        }
         if (!prefs.getBoolean("requested", false) || !Settings.canDrawOverlays(this)) {
             stopSelf()
             return
@@ -315,7 +331,7 @@ class FloatingSearchService : Service() {
             }
             val notification = builder.setSmallIcon(R.drawable.ic_floating_dictionary)
                 .setContentTitle("五味字典悬浮查询")
-                .setContentText("点击悬浮球搜索字词；点击此通知返回设置")
+                .setContentText("点击悬浮球搜索字词；拖到屏幕中央取字查询")
                 .setContentIntent(settings).setOngoing(true)
                 .addAction(Notification.Action.Builder(null, "关闭", stop).build())
                 .build()
@@ -327,6 +343,7 @@ class FloatingSearchService : Service() {
             } else {
                 startForeground(NOTIFICATION_ID, notification)
             }
+            // Load OCR only after an explicit screen-text action, not when restoring the ball.
         } catch (_: RuntimeException) {
             fail("无法启动悬浮查询，请检查系统悬浮窗设置")
         }
@@ -338,7 +355,13 @@ class FloatingSearchService : Service() {
         } else if (!prefs.getBoolean("requested", false) || !Settings.canDrawOverlays(this)) {
             stopSelf()
         } else try {
-            if (ball == null && panel == null) {
+            if(!appearance().optBoolean("ocrRecognitionEnabled",true)) {
+                lookups.snapshot?.takeIf { it.mode == LookupMode.OCR }?.let { lookups.finish(it.id) }
+                ScreenOcrRuntime.release()
+            }
+            if(!appearance().optBoolean("textExtractionEnabled",true))
+                lookups.snapshot?.takeIf { it.mode == LookupMode.ACCESSIBILITY }?.let { lookups.finish(it.id) }
+            if (!lookupActive && ball == null && panel == null) {
                 showBall()
             } else {
                 if (checkingBallClipboard && !appearance().optBoolean("clipboardSearchEnabled", false)) {
@@ -402,7 +425,7 @@ class FloatingSearchService : Service() {
     }
 
     private fun showBall() {
-        if (ball != null) return
+        if (ball != null || lookupActive || stopping) return
         val view = object : ImageView(overlayContext) {
             override fun onWindowFocusChanged(hasWindowFocus: Boolean) {
                 super.onWindowFocusChanged(hasWindowFocus)
@@ -418,7 +441,7 @@ class FloatingSearchService : Service() {
             isFocusable = true
             isFocusableInTouchMode = true
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_YES
-            contentDescription = "五味字典悬浮球，点击搜索，可拖动"
+            contentDescription = "五味字典悬浮球，点击搜索，拖到屏幕中央取字查询，拖到其他位置移动悬浮球"
         }
         val params = parameters(dp(52), dp(52), false).apply {
             alpha = ballOpacity()
@@ -433,12 +456,14 @@ class FloatingSearchService : Service() {
         ballSleeping = false
         view.setOnClickListener { ballClicked() }
         installBallDrag(view, params)
+        // Own the window before attachment can dispatch focus/touch callbacks.
+        ball = view
+        ballParams = params
         try {
             windows.addView(view, params)
-            ball = view
-            ballParams = params
             scheduleBallIdle()
         } catch (_: RuntimeException) {
+            removeBall()
             fail("无法显示悬浮球，请重新授权显示在其他应用上层")
         }
     }
@@ -481,16 +506,21 @@ class FloatingSearchService : Service() {
         panelParams?.let { prefs.edit().putInt("panelX", it.x).putInt("panelY", it.y).apply() }
     }
 
-    private fun showPanel() {
-        if (panel != null) return
+    private fun showPanel(initialQuery: String? = null, keepBall: Boolean = false,
+        clipboardChecked: Boolean = false) {
+        if (panel != null || lookupActive || stopping) return
         idleHandler.removeCallbacks(tuckBall)
         if (checkingBallClipboard) cancelBallClipboardCheck()
         cancelBallMotion()
         saveBallPosition()
-        remove(ball)
-        ball = null
-        ballParams = null
-        val root = FloatingDictionaryPanel(overlayContext, ::configurationPayload,
+        if (!keepBall) {
+            if (!removeBall()) { fail("无法移除悬浮球，请重新开启悬浮查询"); return }
+        }
+        lateinit var root: FloatingDictionaryPanel
+        root = FloatingDictionaryPanel(overlayContext,
+            { configurationPayload() +
+                (if (initialQuery == null) emptyMap() else mapOf("query" to initialQuery)) +
+                (if (clipboardChecked) mapOf("clipboardChecked" to true) else emptyMap()) },
             beginMove = {
                 moveStartX = panelParams?.x ?: 0
                 moveStartY = panelParams?.y ?: 0
@@ -503,7 +533,8 @@ class FloatingSearchService : Service() {
                     panel?.let { try { windows.updateViewLayout(it, params) } catch (_: RuntimeException) {} }
                 }
             },
-            command = { name, query ->
+            command = command@ { name, query ->
+                if (panel !== root || lookupActive || stopping) return@command
                 when (name) {
                     "moved" -> savePanelPosition()
                     "clipboardQueried" -> lastQueriedClipboard = query
@@ -511,6 +542,7 @@ class FloatingSearchService : Service() {
                     "dismiss" -> dismiss()
                     "openApp" -> if (query != null) openInApp(query)
                     "failed" -> {
+                        if (clipboardChecked && lastQueriedClipboard == initialQuery) lastQueriedClipboard = null
                         Toast.makeText(this, "悬浮页面加载失败，请重新打开", Toast.LENGTH_LONG).show()
                         collapse()
                     }
@@ -532,8 +564,10 @@ class FloatingSearchService : Service() {
             panel = root
             panelParams = params
             root.start()
+            if (keepBall) raiseBall()
         } catch (_: RuntimeException) {
             root.dispose()
+            if (!remove(root)) { panel = root; fail("无法清理悬浮窗口，请重新开启悬浮查询"); return }
             panel = null
             panelParams = null
             showBall()
@@ -552,10 +586,171 @@ class FloatingSearchService : Service() {
         }
     }
 
+    private fun beginPreferredLookup(initialSelection:Rect?=null) {
+        if(stopping || lookupActive) return
+        when {
+            appearance().optBoolean("ocrRecognitionEnabled",true) -> beginScreenOcr(initialSelection)
+            appearance().optBoolean("textExtractionEnabled",true) -> beginPointLookup()
+            else -> Toast.makeText(this,"请在悬浮球设置中开启 OCR 识别文字或提取文字查询",Toast.LENGTH_LONG).show()
+        }
+    }
+
+    private fun beginScreenOcr(initialSelection: Rect? = null) {
+        if (stopping || lookupActive || !appearance().optBoolean("ocrRecognitionEnabled",true)) return
+        val requestId = lookups.begin(this, LookupMode.OCR, lookupReturnTarget(initialSelection != null), ::lookupCompleted) ?: return
+        if (checkingBallClipboard) cancelBallClipboardCheck()
+        dragOrigin = null
+        savePanelPosition()
+        idleHandler.removeCallbacks(tuckBall)
+        cancelBallMotion()
+        ScreenOcrRuntime.warmUp(this)
+        try {
+            val permission = Intent(this, ScreenOcrPermissionActivity::class.java)
+                .putExtra(LookupSessions.EXTRA_REQUEST_ID, requestId)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            if (initialSelection != null) permission.putExtra("selectionLeft",initialSelection.left)
+                .putExtra("selectionTop",initialSelection.top).putExtra("selectionRight",initialSelection.right)
+                .putExtra("selectionBottom",initialSelection.bottom)
+            // Request the Activity while a user-touched overlay is still visible (Android 15 BAL rule).
+            startActivity(permission)
+            check(remove(panel)) { "Unable to remove floating panel" }
+            check(removeBall()) { "Unable to remove floating ball" }
+        } catch (_: RuntimeException) {
+            lookups.finish(requestId, LookupOutcome.Failed("无法打开屏幕取字授权页"))
+        }
+    }
+
+    private fun lookupReturnTarget(forceBall: Boolean = false) = LookupReturnTarget(
+        forceBall || ball != null || dragOrigin != null,
+        dragOrigin ?: ballParams?.let { BallPlacement(it.x,it.y,ballSleeping,dockedLeft,bounds().height()) }
+    )
+
+    private fun lookupCompleted(completion: LookupCompletion) {
+        if (stopping) return
+        if (!prefs.getBoolean("requested", false) || !Settings.canDrawOverlays(this)) {
+            dismiss()
+            return
+        }
+        try { restoreCompletedLookup(completion) }
+        catch (_: RuntimeException) { fail("无法恢复悬浮窗口，请重新开启悬浮查询") }
+    }
+
+    private fun restoreCompletedLookup(completion: LookupCompletion) {
+        val target = completion.session.target
+        when (val outcome = completion.outcome) {
+            LookupOutcome.BlackScreen -> {
+                if (appearance().optBoolean("textExtractionEnabled",true)) {
+                    ScreenOcrRuntime.release()
+                    beginPointLookup(target, fromBlackScreen = true)
+                    return
+                }
+                Toast.makeText(this,"截图内容为纯黑，OCR 无法识别；提取文字查询已关闭",Toast.LENGTH_LONG).show()
+            }
+            is LookupOutcome.Failed -> Toast.makeText(this, outcome.message, Toast.LENGTH_LONG).show()
+            else -> Unit
+        }
+        val query = (completion.outcome as? LookupOutcome.Query)?.value?.takeIf(::isClipboardQuery)
+        restoreAfterLookup(target, query)
+    }
+
+    private fun beginPointLookup(target: LookupReturnTarget = lookupReturnTarget(), fromBlackScreen:Boolean=false) {
+        if(stopping || lookupActive) return
+        if(!appearance().optBoolean("textExtractionEnabled",true)) {
+            if(fromBlackScreen) restoreAfterLookup(target, null)
+            return
+        }
+        if(!CrossAppTextService.isConnected()) {
+            if(fromBlackScreen) restoreAfterLookup(target, null)
+            else {dragOrigin=null;snapBallToEdge()}
+            if(CrossAppTextService.isEnabled(this)) {
+                Toast.makeText(this,"点字查询服务正在连接，请稍后重试",Toast.LENGTH_LONG).show()
+            } else {
+                Toast.makeText(this,"请先开启五味字典跨 APP 点字查询服务，返回目标 APP 后再拖到屏幕中央",Toast.LENGTH_LONG).show()
+                if(!CrossAppTextService.openSettings(this))
+                    Toast.makeText(this,"请从系统无障碍设置中开启跨 APP 点字查询",Toast.LENGTH_LONG).show()
+            }
+            return
+        }
+        val id = lookups.begin(this, LookupMode.ACCESSIBILITY, target, ::lookupCompleted) ?: return
+        dragOrigin = null
+        if(checkingBallClipboard) cancelBallClipboardCheck()
+        savePanelPosition()
+        idleHandler.removeCallbacks(tuckBall)
+        cancelBallMotion()
+        try {
+            check(remove(panel))
+            check(removeBall())
+            val started=CrossAppTextService.begin(id)
+            if(!started) error("Point lookup unavailable")
+        } catch(_:RuntimeException) {
+            lookups.finish(id, LookupOutcome.Failed("无法打开点字查询，请确认无障碍服务已开启"))
+        }
+    }
+
+    private fun restoreBallOrigin(origin: BallPlacement? = dragOrigin) {
+        if (lookupActive || stopping) return
+        showBall()
+        val view = ball as? ImageView
+        val params = ballParams
+        if (origin != null && view != null && params != null) {
+            view.setImageDrawable(packageManager.getApplicationIcon(applicationInfo))
+            view.background = null
+            view.scaleType = ImageView.ScaleType.FIT_CENTER
+            params.width = dp(52)
+            params.alpha = ballOpacity()
+            dockedLeft = origin.dockLeft
+            ballSleeping = false
+            val area = bounds()
+            params.x = origin.x
+            params.y = if (origin.areaHeight == area.height()) origin.y else
+                (origin.y.toFloat() / (origin.areaHeight-dp(52)).coerceAtLeast(1) * (area.height()-dp(52)).coerceAtLeast(0)).toInt()
+            updateBallLayout(view,params)
+            if (origin.sleeping) tuckBallIntoEdge() else scheduleBallIdle()
+            saveBallPosition()
+        }
+        dragOrigin = null
+    }
+
+    private fun raiseBall() {
+        val view = ball ?: return
+        val params = ballParams ?: return
+        cancelBallDrag?.invoke(false)
+        cancelBallMotion()
+        if (!remove(view)) return // Keep ownership; never create a second ball.
+        try { windows.addView(view,params) }
+        catch (_: RuntimeException) {
+            if (removeBall()) showBall()
+            else fail("无法恢复悬浮球，请重新开启悬浮查询")
+        }
+    }
+
+    private fun restoreAfterLookup(target: LookupReturnTarget, query: String?) {
+        val keepBall = target.keepBall
+        if (keepBall) restoreBallOrigin(target.ball)
+        val root = panel
+        val params = panelParams
+        if (root == null || params == null) {
+            if (query == null) showBall() else showPanel(query,keepBall)
+            return
+        }
+        try {
+            if (query != null) root.queryOcr(query)
+            clamp(params)
+            if (!root.isAttachedToWindow) windows.addView(root,params)
+            if (keepBall) raiseBall()
+        } catch (_: RuntimeException) {
+            root.dispose()
+            if (!remove(root)) { fail("无法清理悬浮窗口，请重新开启悬浮查询"); return }
+            panel = null; panelParams = null
+            if (query == null) showBall() else showPanel(query,keepBall)
+        }
+    }
+
     private fun collapse() {
+        if (lookupActive || stopping) return
         savePanelPosition()
         panel?.dispose()
-        remove(panel)
+        if (!remove(panel)) { fail("无法收起悬浮窗口，请重新开启悬浮查询"); return }
         panel = null
         panelParams = null
         showBall()
@@ -568,43 +763,85 @@ class FloatingSearchService : Service() {
         var downY = 0f
         var moved = false
         var pointerId = MotionEvent.INVALID_POINTER_ID
+        var origin: BallPlacement? = null
+        var screenOffsetX = 0f
+        var screenOffsetY = 0f
         val slop = ViewConfiguration.get(overlayContext).scaledTouchSlop
+        fun updatePosition(event: MotionEvent) {
+            val index = event.findPointerIndex(pointerId)
+            if (index < 0) return
+            // rawX/Y refer to pointer zero on older Android versions.
+            val rawX = event.getX(index) + event.rawX - event.x
+            val rawY = event.getY(index) + event.rawY - event.y
+            val dx = (rawX - downX).toInt()
+            val dy = (rawY - downY).toInt()
+            val firstMove = !moved && (abs(dx) > slop || abs(dy) > slop)
+            moved = moved || firstMove
+            if (!moved) return
+            view.isPressed = false
+            if (firstMove) {
+                dragOrigin = origin
+                if (ballSleeping) { wakeBall(schedule = false); startX = params.x }
+            }
+            params.x = startX + dx
+            params.y = startY + dy
+            requestBallFrame()
+        }
         fun finish(cancelled: Boolean) {
             pointerId = MotionEvent.INVALID_POINTER_ID
+            ballTouchActive = false
             view.isPressed = false
             if (!moved && !cancelled) view.performClick()
-            else if (moved) snapBallToEdge()
+            else if (moved) {
+                if (cancelled) restoreBallOrigin()
+                else {
+                    clamp(params)
+                    val area=bounds()
+                    val enabled=appearance().optBoolean("ocrRecognitionEnabled",true) ||
+                        appearance().optBoolean("textExtractionEnabled",true)
+                    if(enabled && ScreenOcrLaunchPolicy.isCenterDrop(params.x,params.y,params.width,params.height,
+                            area.width(),area.height(),dp(72))) {
+                        beginPreferredLookup(Rect((params.x+screenOffsetX).toInt(),(params.y+screenOffsetY).toInt(),
+                            (params.x+screenOffsetX+params.width).toInt(),(params.y+screenOffsetY+params.height).toInt()))
+                    } else {
+                        dragOrigin = null
+                        snapBallToEdge()
+                    }
+                }
+            }
             if (ballAnimation == null) scheduleBallIdle()
         }
+        cancelBallDrag = { restore ->
+            if (pointerId != MotionEvent.INVALID_POINTER_ID) {
+                pointerId = MotionEvent.INVALID_POINTER_ID
+                ballTouchActive = false
+                view.isPressed = false
+                if (restore && moved && ball === view && !lookupActive && !stopping) restoreBallOrigin()
+                moved = false
+            }
+        }
         view.setOnTouchListener { _, event ->
+            // Removed/replaced windows may still deliver queued touch events.
+            if (ball !== view || ballParams !== params || lookupActive || stopping) {
+                return@setOnTouchListener true
+            }
             when (event.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
+                    ballTouchActive = true
                     idleHandler.removeCallbacks(tuckBall)
                     if (checkingBallClipboard) cancelBallClipboardCheck()
                     cancelBallMotion()
                     startX = params.x; startY = params.y
+                    origin = BallPlacement(params.x,params.y,ballSleeping,dockedLeft,bounds().height())
+                    screenOffsetX = event.rawX-event.x-params.x
+                    screenOffsetY = event.rawY-event.y-params.y
                     downX = event.rawX; downY = event.rawY; moved = false
                     pointerId = event.getPointerId(0)
                     view.isPressed = true
                     true
                 }
                 MotionEvent.ACTION_MOVE -> {
-                    val index = event.findPointerIndex(pointerId)
-                    if (index >= 0) {
-                        // rawX/Y refer to pointer zero on older Android versions.
-                        val dx = (event.getX(index) + event.rawX - event.x - downX).toInt()
-                        val dy = (event.getY(index) + event.rawY - event.y - downY).toInt()
-                        moved = moved || abs(dx) > slop || abs(dy) > slop
-                        if (moved) {
-                            view.isPressed = false
-                            if (ballSleeping) {
-                                wakeBall(schedule = false)
-                                startX = params.x
-                            }
-                            params.x = startX + dx; params.y = startY + dy
-                            requestBallFrame()
-                        }
-                    }
+                    updatePosition(event)
                     true
                 }
                 MotionEvent.ACTION_POINTER_UP -> {
@@ -612,7 +849,12 @@ class FloatingSearchService : Service() {
                     true
                 }
                 MotionEvent.ACTION_UP -> {
-                    if (pointerId != MotionEvent.INVALID_POINTER_ID) finish(cancelled = false)
+                    if (pointerId != MotionEvent.INVALID_POINTER_ID) {
+                        // The final event may have crossed the edge zone since
+                        // the last MOVE or since the last rendered frame.
+                        updatePosition(event)
+                        finish(cancelled = false)
+                    }
                     true
                 }
                 MotionEvent.ACTION_CANCEL -> {
@@ -626,6 +868,7 @@ class FloatingSearchService : Service() {
 
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
+        if (!lookupActive) cancelBallDrag?.invoke(true)
         if (checkingBallClipboard) cancelBallClipboardCheck()
         cancelBallMotion()
         ballParams?.let { params ->
@@ -648,10 +891,30 @@ class FloatingSearchService : Service() {
         }
     }
 
-    private fun remove(view: View?) {
-        if (view?.isAttachedToWindow == true) {
-            try { windows.removeViewImmediate(view) } catch (_: RuntimeException) {}
+    private fun remove(view: View?): Boolean {
+        if (view == null) return true
+        try {
+            // A WindowManager entry can exist before View.onAttachedToWindow.
+            // Always unregister it; attachment alone cannot prove it is gone.
+            windows.removeViewImmediate(view)
+        } catch (_: IllegalArgumentException) {
+            return !view.isAttachedToWindow && view.parent == null
+        } catch (_: RuntimeException) {
+            return false
         }
+        return !view.isAttachedToWindow && view.parent == null
+    }
+
+    private fun removeBall(): Boolean {
+        idleHandler.removeCallbacks(tuckBall)
+        cancelBallMotion()
+        cancelBallDrag?.invoke(false)
+        if (!remove(ball)) return false
+        cancelBallDrag = null
+        ballTouchActive = false
+        ball = null
+        ballParams = null
+        return true
     }
 
     private fun fail(message: String) {
@@ -660,14 +923,21 @@ class FloatingSearchService : Service() {
     }
 
     private fun dismiss(reason: String? = null) {
+        stopping = true
+        lookups.detach(this)
         idleHandler.removeCallbacks(tuckBall)
         prefs.edit().putBoolean("requested", false).putBoolean("dismissed", true)
             .putString("lastFailure", reason).apply()
+        stopService(Intent(this, ScreenOcrService::class.java))
         onDismissed?.invoke(reason)
         stopSelf()
     }
 
     override fun onDestroy() {
+        stopping = true
+        lookupIdle?.close()
+        lookupIdle = null
+        lookups.detach(this)
         checkingBallClipboard = false
         idleHandler.removeCallbacks(clipboardCheckTimeout)
         idleHandler.removeCallbacks(clipboardCheckFocused)
@@ -676,10 +946,13 @@ class FloatingSearchService : Service() {
         saveBallPosition()
         panel?.dispose()
         remove(panel)
-        remove(ball)
+        removeBall()
         panel = null
-        ball = null
-        if (!prefs.getBoolean("requested", false)) updateConfiguration("{}")
+        if (!prefs.getBoolean("requested", false)) {
+            stopService(Intent(this, ScreenOcrService::class.java))
+            updateConfiguration("{}")
+            ScreenOcrRuntime.release()
+        }
         super.onDestroy()
     }
 

@@ -1,0 +1,11 @@
+{
+  "id": "classic-yizhuan",
+  "sections": 98,
+  "appreciationCharacters": 300991,
+  "changedFields": [
+    "classic-yizhuan.appreciation"
+  ],
+  "backup": "D:\\ChatGPT\\wuwei_dictionary\\output\\culture_yizhuan_commentary_20261026\\before_install.zip",
+  "beforeSha256": "7cb6d6d2a3dda7ca9a7780fdf2c5ec4f2ad53ffaa470795845115d5a84a766d4",
+  "afterSha256": "161db6a781d4faf7a89eaea47f2bf6a892d455e045907b40a5b6292294321447"
+}

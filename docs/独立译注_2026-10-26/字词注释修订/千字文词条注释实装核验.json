@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-qianziwen",
+  "title": "千字文",
+  "passages": 125,
+  "annotatedPassages": 125,
+  "headwords": 258,
+  "selectedSenses": 258,
+  "references": 258,
+  "originalTranslationAndPinyinAssetSha256": "8fbb6b7697fd42dfff4e7871a1a6a717c3eaf27c48d828875bfbd6fcf6753850",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

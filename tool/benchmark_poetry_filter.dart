@@ -2,6 +2,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:wuwei_dictionary/features/data/poetry_binary_codec.dart';
+import 'package:wuwei_dictionary/features/domain/poetry_query.dart';
 
 void main() {
   final bytes = File('assets/data/poetry_items_full.wvp').readAsBytesSync();

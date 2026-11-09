@@ -1,0 +1,11 @@
+CONFLICT	圣人以治天下为事者也必知乱之所自起焉能治之不知乱之所自起则不能治	shèng rén yǐ zhì tiān xià wéi shì zhě yě bì zhī luàn zhī suǒ zì qǐ yān néng zhì zhī bù zhī luàn zhī suǒ zì qǐ zé bù néng zhì	shèng rén yǐ zhì tiān xià wèi shì zhě yě bì zhī luàn zhī suǒ zì qǐ yān néng zhì zhī bù zhī luàn zhī suǒ zì qǐ zé bù néng zhì
+CONFLICT	子自爱不爱父故亏父而自利弟自爱不爱兄故亏兄而自利臣自爱不爱君故亏君而自利此所谓乱也	zǐ zì ài bú ài fù gù kuī fù ér zì lì dì zì ài bú ài xiōng gù kuī xiōng ér zì lì chén zì ài bú ài jūn gù kuī jūn ér zì lì cǐ suǒ wèi luàn yě	zi zì ài bù ài fù gù kuī fù ér zì lì dì zì ài bù ài xiōng gù kuī xiōng ér zì lì chén zì ài bù ài jūn gù kuī jūn ér zì lì cǐ suǒ wèi luàn yě
+CONFLICT	故不孝不慈亡	gù bú xiào bù cí wú	gù bù xiào bù cí wáng
+CONFLICT	故圣人以治天下为事者恶得不禁恶而劝爱	gù shèng rén yǐ zhì tiān xià wéi shì zhě wū dé bú jìn wù ér quàn ài	gù shèng rén yǐ zhì tiān xià wèi shì zhě è dé bù jīn è ér quàn ài
+CONFLICT	故天下兼相爱则治交相恶则乱	gù tiān xià jiān xiāng ài zé zhì jiāo xiāng wù zé luàn	gù tiān xià jiān xiāng ài zé zhì jiāo xiāng è zé luàn
+CONFLICT	故子墨子曰不可以不劝爱人者此也	gù zǐ mò zǐ yuē bù kě yǐ bú quàn ài rén zhě cǐ yě	gù zi mò zi yuē bù kě yǐ bù quàn ài rén zhě cǐ yě
+CONFLICT	父自爱也不爱子故亏子而自利兄自爱也不爱弟故亏弟而自利君自爱也不爱臣故亏臣而自利	fù zì ài yě bú ài zǐ gù kuī zǐ ér zì lì xiōng zì ài yě bú ài dì gù kuī dì ér zì lì jūn zì ài yě bú ài chén gù kuī chén ér zì lì	fù zì ài yě bù ài zi gù kuī zi ér zì lì xiōng zì ài yě bù ài dì gù kuī dì ér zì lì jūn zì ài yě bù ài chén gù kuī chén ér zì lì
+CONFLICT	臣子之不孝君父所谓乱也	chén zǐ zhī bú xiào jūn fù suǒ wèi luàn yě	chén zi zhī bù xiào jūn fù suǒ wèi luàn yě
+CONFLICT	自起则弗能治圣人以治天下为事者也不可不察乱之所自起	zì qǐ zé fú néng zhì shèng rén yǐ zhì tiān xià wéi shì zhě yě bù kě bù chá luàn zhī suǒ zì qǐ	zì qǐ zé fú néng zhì shèng rén yǐ zhì tiān xià wèi shì zhě yě bù kě bù chá luàn zhī suǒ zì qǐ
+CONFLICT	视弟子与臣若其身恶施不慈	shì dì zǐ yǔ chén ruò qí shēn wū shī bù cí	shì dì zǐ yǔ chén ruò qí shēn è shī bù cí
+candidate_rows=78 existing_rows=77143 added_rows=55 added_chars=1151 conflicts=10

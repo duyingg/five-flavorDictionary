@@ -1,0 +1,1350 @@
+[
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86859/",
+    "sha256": "ac4948eede375c133477ccf297300c6af56abc7996154687573b5a23f26ec75b",
+    "characters": 500,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86860/",
+    "sha256": "7634822baba550908f340a122b4dd401318397470af040482e1fd5a7cf914b0e",
+    "characters": 586,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86861/",
+    "sha256": "c130d0f4273de229e4fcf1088ccad21ff7870bf404d7a8cbffd4b3531ca56ad0",
+    "characters": 696,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86862/",
+    "sha256": "f7417afbb54a4c88fd4fba2a985bb4a0f4239997557d034efd27bb0d401cdb95",
+    "characters": 508,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86863/",
+    "sha256": "5b71b3b91ee02c94827210865bd9d765031066e14165110ebcd8699c20c6a4ca",
+    "characters": 877,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86864/",
+    "sha256": "d07e121df9273f89fe85fbe183f2a8c7b1a487142a88afe1538d457583dc9366",
+    "characters": 823,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86865/",
+    "sha256": "ea32857f0fe296dfecc60d8f0ff8b891ebae7ddf580b179350b25bd512ec48dc",
+    "characters": 880,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86866/",
+    "sha256": "8872cae6cf728ccede9a5cbafc7e26393f39c01d276b24865880ee0a85889121",
+    "characters": 621,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86867/",
+    "sha256": "745b775ca0ea171aa5611e2ba4d2e6b6b0d6c849b3c90c329b4a638054bd69e5",
+    "characters": 813,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86868/",
+    "sha256": "66c504867e7b4a3aa3d4153277c505a6e80ef8471a3ab0e04ad0b8151d19094c",
+    "characters": 649,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86869/",
+    "sha256": "9504bc172d5fc25d3b9ce33682958a167a82fac540ff9221f4dbdc42d2abad12",
+    "characters": 1061,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86870/",
+    "sha256": "68d73375742f70056c567b17c6c3befa53012c01a7a78e9ec46c9ebd012269ec",
+    "characters": 999,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86871/",
+    "sha256": "cbe0045c0c7474f0c0105d09d4ac54d6d3914e1db09ae31b5a25e57680448bf4",
+    "characters": 1042,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86872/",
+    "sha256": "eeccb150e5cb86e07e4d1ee2af31e19bacce90c8e7baa543d3a36e5bf932eaac",
+    "characters": 1347,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86709/",
+    "sha256": "86a410974f451410b8cdd71e69749adf2adbec83bd4724d8182c43c23c9e0275",
+    "characters": 913,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86748/",
+    "sha256": "2604a1fa7b75f58f191cd98ba8bd5e53a2b353ff830f2aa0e3ac5b064141378b",
+    "characters": 870,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86749/",
+    "sha256": "4a42cba019fb4a3dffed54ed0fafc36a1165f97f183a01f67be4be84860a340d",
+    "characters": 1026,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86750/",
+    "sha256": "317a688910756c86b015e28f0d15eccffc4693ff0869fa37ea5e473f4fd37485",
+    "characters": 625,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86751/",
+    "sha256": "54c249f8e2c3ebb09593753983185b12bb4ced3e7f3960f77b79dda6c0017e93",
+    "characters": 849,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "lunyu",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86752/",
+    "sha256": "9ea331032c01b151bd57adccdd62f15a58a34cc89d99557ee1fb77837b9f357e",
+    "characters": 377,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/98605/",
+    "sha256": "e334e2f584092bf2998c8461df14db76667d0034977f6882ddc144d7f1083c98",
+    "characters": 223,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86647/",
+    "sha256": "f0de858171f1fae184c892727bc0c668bf22b436c2e8f0c66e9100f88d74bf02",
+    "characters": 36,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86648/",
+    "sha256": "51af3893e6fcbcec2ba4088bd52ab874c9cf95b6b45bdc99bd6e6a099d52abae",
+    "characters": 52,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86649/",
+    "sha256": "5800be37f132adec8a029d1e45c4ac0286bbcd6c253a338daf41e65c53d15693",
+    "characters": 213,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86650/",
+    "sha256": "9d4e728a4e302069369d60c412ca9788d317ec7537907c30eb641fb9382157af",
+    "characters": 42,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86651/",
+    "sha256": "db8e89fe3dc8e607d2662f35af106c5a9e00f70ea85b0f97de95551d5936351e",
+    "characters": 158,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86652/",
+    "sha256": "1834c255b1aa1116610ef001e1cc7aabd76b1f553c4fb3a5c8457b4d2fcbbc0c",
+    "characters": 132,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86653/",
+    "sha256": "08c70c72f60cf719fbda9c0facdb2789492041c4fa702ef30c2b99eeb10cb017",
+    "characters": 90,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86654/",
+    "sha256": "ef227332f990a5153a93707946fbedd278ca00121e26c7b24b2da8ba016988db",
+    "characters": 110,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86655/",
+    "sha256": "309110c71c716c9421980898645f0b69f78dc510d08cf7039c858856e11ebe27",
+    "characters": 285,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "daxue",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/86656/",
+    "sha256": "e4cbd0a54f92df775d1f11850b2e6e86aeedb1def49a5bad712b4ae7f201a216",
+    "characters": 696,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90161/",
+    "sha256": "ed52b95932b838a08d78658dc26d82165fb3aca8583f6644193bbd7d7fd7272a",
+    "characters": 118,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90162/",
+    "sha256": "a4ea96fcf16e88a3889ba6b4676cca9b23d0d5626c9d69e2dd1460e00ee1968a",
+    "characters": 45,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90163/",
+    "sha256": "b8d322b6c52a8393be1b58f1c4db0ec84391a7a89c5629c3c3180a6cbd41abd2",
+    "characters": 22,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90164/",
+    "sha256": "0b02dfb9c5e17a58a30aba95df5706937f272a0176450ce44cd43a4ee41f5286",
+    "characters": 59,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90165/",
+    "sha256": "4a6ef670fe918155b4a58b5936bbcb138bc540ab476aadfc11d5fff9e2ca8098",
+    "characters": 17,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90166/",
+    "sha256": "e21d7c8997cff312e933f5179542941e4f392d1f5918c626c83a93ec3918c2b9",
+    "characters": 45,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90167/",
+    "sha256": "c2c5f6d285aa75070c543bfa3cb9e72d01c13b051f05740238eb61a678bd90c0",
+    "characters": 48,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90168/",
+    "sha256": "f7aad64d8f004a9666b331652ff0ed1dd63bafa031885cb197f0218a656ea73a",
+    "characters": 33,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90169/",
+    "sha256": "bf2cc28924df90cb5a35087e37e33d78ab712bc261f99e505341b4622e6d34c5",
+    "characters": 34,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90170/",
+    "sha256": "4f7354bb6e55574238916e75000c3dfcf6f3b8e9d1ead93a0a4d9c4f7a9e62e2",
+    "characters": 101,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90171/",
+    "sha256": "80f80e2c2e00cc9512f2c8a908b2ea03c45da34ffd9a554fc360a6861964ab84",
+    "characters": 59,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90172/",
+    "sha256": "75961b381e5a645e5eca8f64e91e59d198c100f344482d0adcf650072219e8bf",
+    "characters": 123,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90173/",
+    "sha256": "8cb3b2a1100b9307af1c71c9d2ba7c7cdb2ccc637d4c7e47876cc71da7bbbc8c",
+    "characters": 162,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90174/",
+    "sha256": "e28ca272e3bd8efcfc8227251068455ecfa66d017ac2b0f015a39718a02ac940",
+    "characters": 120,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90175/",
+    "sha256": "4a4603c3774806f1e0d1fabf540391853ce54f494a94e85e63d10ed7d537061f",
+    "characters": 61,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90176/",
+    "sha256": "7ee94d0e145023f476bfa60d4cb2c2ac3b0a8532309c40faf09b05cb9b78ca3c",
+    "characters": 87,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90177/",
+    "sha256": "6589169b53fd69003e77698ee4d882ad852539e12f81b974cbf1d20db9993ee8",
+    "characters": 112,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90178/",
+    "sha256": "f7fe40930a2891cb68173edf09c2a5a79e87e4df9edb0fc21e78fbfee306b711",
+    "characters": 171,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90180/",
+    "sha256": "e2b2042b61987121e697bec54d018816b8517b5ea90e7b19a13a310a5f245963",
+    "characters": 165,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90181/",
+    "sha256": "6eb5bc3c44a74a978d86d211f5f813f594fb215906e469d1eca3410647452dab",
+    "characters": 788,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90182/",
+    "sha256": "a32506123f24c77befaa87f7ff9e0a74bd8d778879f06ddc575550b6eaf1ace9",
+    "characters": 29,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90183/",
+    "sha256": "0b88c599180fa153e97f5dd3345ac3a64448247d41f8c23096399a7630736d39",
+    "characters": 70,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90186/",
+    "sha256": "460651ad57901001dc8f189f1872095002de54fa48519cf24aecde5f595fdfdd",
+    "characters": 43,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90187/",
+    "sha256": "687225e0ac138ceb79099b98e97e443a0096a29578cd436dff72eac01b2ca998",
+    "characters": 61,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90188/",
+    "sha256": "6a991ed84d893737cd80e96ad0d5cc2a94606c38087a56ac6adaf1be92cc9465",
+    "characters": 75,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90189/",
+    "sha256": "3421e8fc1408b087c898d1080203a5ee9f4ea7f653bf85662dec4304155935f1",
+    "characters": 261,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90190/",
+    "sha256": "3412b8c5939db4e3c17db9a0dce7de3cccc1f6c8f42eb46afc4c8093952072f7",
+    "characters": 130,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90191/",
+    "sha256": "4af8c60639a8283b47ce77c13e4fd9939f44a591c226f5859cda0de9198865f3",
+    "characters": 121,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90192/",
+    "sha256": "ac134b6847d1bcc7f5d8bf5505f35384172e31b6ebe93da4dfacc1db8488cab7",
+    "characters": 185,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90193/",
+    "sha256": "22cc110d0f8bd58617fc0efc77340fe92a67448b46b80e8bb860a3fba4809c7a",
+    "characters": 85,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90194/",
+    "sha256": "05f607629309adc2ad7b9a021ca3650c7ec1032a6696301f76af3c8e5e1b7533",
+    "characters": 145,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90195/",
+    "sha256": "d1a636cbee69e39fee56eb462c9de045e82e5296b673f5bc936e1627170c0357",
+    "characters": 68,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "zhongyong",
+    "url": "https://www.cngwzj.com/pygushi/LiangHan/90196/",
+    "sha256": "89724bb08bcece3c1003605fe7c0a98c9d278383028dd13909ec3a393d396e4f",
+    "characters": 221,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sanzijing",
+    "url": "https://www.cngwzj.com/pygushi/SongDai/69813/",
+    "sha256": "dcce3c2b78c83e7aa2b897dd49fce3266656b11c84dbb0a21dc1f67d27deff4a",
+    "characters": 1148,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sanzijing",
+    "url": "https://www.cngwzj.com/pygushi/SongDai/90945/",
+    "sha256": "224dc74334067dd6baf212a2ed6a10c2a7934895dde2b2080f6c564f39e8f810",
+    "characters": 1139,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sanzijing",
+    "url": "https://www.cngwzj.com/pygushi/SongDai/90962/",
+    "sha256": "8b7d5c703d4fadcac0b70970b0c4b116c123b0852672c9a96b5385007ca27b40",
+    "characters": 1454,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sanzijing",
+    "url": "https://www.cngwzj.com/pygushi/SongDai/90963/",
+    "sha256": "a2ac8fe05256a6baff6885e28818915a844be038fa07201be2891a122e9269f2",
+    "characters": 1490,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sanzijing",
+    "url": "https://www.cngwzj.com/pygushi/SongDai/90964/",
+    "sha256": "ab5f55f4ea27b47cb3911c49c695ad7c9177f42ca68dae5e75e963f8e5156853",
+    "characters": 1490,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sanzijing",
+    "url": "https://www.cngwzj.com/pygushi/SongDai/95967/",
+    "sha256": "1e02ff1dfe77ae451a0be5cf665e3af4022c4aa99370af5294c01915b0013ff5",
+    "characters": 1136,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87912/",
+    "sha256": "787321fc0aa0b7325950cbcc83b35dd81cceac236fc6ca7a3b7409d77ec45f2e",
+    "characters": 353,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87913/",
+    "sha256": "a5c8bde559374fcceb2a7699c0ec1dd7bf374fedcdaf5b0b749ec9cbde7560e9",
+    "characters": 357,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87914/",
+    "sha256": "1d391f57394b061b55954ea67a14e8e0d1903dc13bd3a45150b976bc6029b376",
+    "characters": 439,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87915/",
+    "sha256": "d51565f02792e8080b71a40c51e27928c8b422bf94ce035613cd7b8e99ef5f84",
+    "characters": 319,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87916/",
+    "sha256": "28ed8bcd57ae0610a8892e064608a773f11ff3a9dc08c8bc772604d38d493704",
+    "characters": 344,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87917/",
+    "sha256": "fe286ee8c5bc24d6e67d3a1bfdb46eeffe63c602cff953445f44e14300d31973",
+    "characters": 620,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87918/",
+    "sha256": "1632b8a3ad1852f28607474d5d45ae6f51766577b68448a9626bcefca229d4d3",
+    "characters": 489,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87919/",
+    "sha256": "9de5fb5f78fd7a76f06c7c2eae104d155e7adaec10690814ba57eed245a0dc89",
+    "characters": 261,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87920/",
+    "sha256": "4d8377f75cb853fe29566da2f6be6d60d24a5904b42da7b7f0c7055b2ba9a21e",
+    "characters": 628,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87924/",
+    "sha256": "d6a3eb18e14241fe1d106e4744d641a5554b4c8f4a2d92ca3c0d2be1f62f5026",
+    "characters": 561,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87921/",
+    "sha256": "05ba0b46b4c06ec91a39d65e2e89becdfe42620e425992009de55a2f45f1d0f4",
+    "characters": 1084,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87922/",
+    "sha256": "6eb992e1492032377a2a81b4ce0968026404f4dbea9e41d9906339d715939638",
+    "characters": 296,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "sunzi-bingfa",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87923/",
+    "sha256": "34a03289ac22455e6703601dbe978001607269cca6bb45019815c32fa00a61fa",
+    "characters": 481,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88674/",
+    "sha256": "55630ba9c9811240969b0a2aefa94b12aaf11d77a07ca01d16d98cde29c92311",
+    "characters": 1077,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88675/",
+    "sha256": "0f855d4818b5e66698596e2fc1489e77d01f73d86a2c4a80b228d5f1df158f45",
+    "characters": 540,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88676/",
+    "sha256": "88a37fee369eb9bb3f6cb2210d4e8feb4c5a4df4cf1f06869ab4071355ee536b",
+    "characters": 227,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88677/",
+    "sha256": "88f8403b7fa7a33eb68e8d1f5e46591e0776969e36ca2917ce0a6ef6263aba94",
+    "characters": 219,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88678/",
+    "sha256": "9b618336ab8e14ffc4b525dcf91dfc243096f596a94d83d3b88d95f3d47157b9",
+    "characters": 227,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88679/",
+    "sha256": "64a1d72794be4009091ed76713327e6969ceb8808540a898e4b8e613af2c8b6c",
+    "characters": 234,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88680/",
+    "sha256": "42475d33a83ec7887028ee195b2d54b1520d5436fcdb9af4b2e1ac4d3878014d",
+    "characters": 219,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88681/",
+    "sha256": "7744318ec5add55822fa8fbc1d9de72af6eb2878fb9133bbccaae4aabc976346",
+    "characters": 213,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88682/",
+    "sha256": "d52c8ae903d1f95af5501eca0d26c2cafda6c54412195f192f8ae84b844494b4",
+    "characters": 203,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88683/",
+    "sha256": "bd9c2e22923e9f9902ea6ff87bfd63d583d8cc6e10ffd707fb582770035e5896",
+    "characters": 212,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88684/",
+    "sha256": "6a66aeb674f3fcb466ced0f9813b0f01a21f4463b91e19cbd22198d3bf9033e2",
+    "characters": 249,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88685/",
+    "sha256": "3c07e158444442ae86a625e31473c59a11d38f07c32340133b9fca4082476a01",
+    "characters": 217,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88686/",
+    "sha256": "4caf50501a6ba834a34ac99703ffea57b1c55be1180c55af9dc3709a993934b4",
+    "characters": 230,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88687/",
+    "sha256": "2a0b9caf7796ef57478aa4e97151bd6fc4e40a5b2028fd5eeeb34ede8fbeac79",
+    "characters": 199,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88688/",
+    "sha256": "7a9893a697322397f26fb4ce6ea28e8751750134b3c81c4c81d6213235d06808",
+    "characters": 215,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88689/",
+    "sha256": "198273bc34edab715543cb4e75f50306af285306d55c8cdc15256c243ad39a4b",
+    "characters": 216,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88690/",
+    "sha256": "7ca1f7339aca86acbf91d88fdd0eb7648f4d4e399371fa09923426dd9f9d15a1",
+    "characters": 197,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88691/",
+    "sha256": "a5d2be56303bf89bbf9d2a6df01baae015ef204015d0e295479991c076e0ea2e",
+    "characters": 200,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88692/",
+    "sha256": "8230ff661e0843ed088578ff19913ffc53d5840c2c5f914cb4842b06de91d99d",
+    "characters": 183,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88693/",
+    "sha256": "9634912863fd338fc87c9533b33ac567984808c8a96e87a682e0c55f5ef3f128",
+    "characters": 193,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88694/",
+    "sha256": "2d1f961bd6d86a945acea5562cef402b406e7669d73117d2375bf98ee0cf5d9b",
+    "characters": 176,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88695/",
+    "sha256": "097ee6202d1c2b4def74938e8f5aeffae3d59b3fdd29a4634fe0347bf11e1d0a",
+    "characters": 205,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88696/",
+    "sha256": "3cae9d89a6a5f84dfd95c9b974b672f6b264877a3bee03162cbeb6ae59b4fe1f",
+    "characters": 185,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88697/",
+    "sha256": "6ebc914f086479cfeba888e07fcba81c9769066069566d6bec5ad66905260b4f",
+    "characters": 219,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88698/",
+    "sha256": "0800e7eb3fd6f3bc20895f6144bdf15f6b0c7b036aa9d38ba3ae0a0b2fadd5e5",
+    "characters": 214,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88699/",
+    "sha256": "1aa753f1652d9276a443fe6394f77810f261fddb89c45e23def28030ad2bc1da",
+    "characters": 186,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88700/",
+    "sha256": "6256af1bd2815395da3bf866a521266d5521a6965319476ffca380347b8261d8",
+    "characters": 210,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88701/",
+    "sha256": "ceb7b752f12b979d17d2d79af68de2adf2c834335dbc4e51bb660dced6ef9ed3",
+    "characters": 202,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88702/",
+    "sha256": "486c49b3651667a041804da6250de64c762c7c5ad5530a698d08e566fc0933d7",
+    "characters": 223,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/88703/",
+    "sha256": "5dc47c18f7bef3a693c0581f55bb7a5474daeddbac5574848f60bbbf34b3c87b",
+    "characters": 203,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89711/",
+    "sha256": "73c73bd4bfc37d4df915f51fa7bee869aaebef2d36494695ecace4d65638d9e9",
+    "characters": 214,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89712/",
+    "sha256": "3f99d72682f33f5afeb5eb75e43f449153cdcc85f3787de2d1d7bf721075037a",
+    "characters": 237,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89713/",
+    "sha256": "7e81465ddca7049befc7d5bef63fc3e2ce370cabad09083d8ed8fa60451b05a9",
+    "characters": 186,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89714/",
+    "sha256": "e19a020db3622c6120f22d2cfe0012a457a7d231f4adcad9008b69c2018c03b6",
+    "characters": 197,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89715/",
+    "sha256": "a3568312574beabebcdeb9837182b3b541fbe1650db224d07d4c1ba103976ecc",
+    "characters": 203,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89716/",
+    "sha256": "4b820e10b403c6dc83db1f5d085dde9b65369b56f474cffe55d61f95d909f780",
+    "characters": 227,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89717/",
+    "sha256": "092ddde05049463514898cb308f256b57473821f81fa4eba7b294aa3aa8ae178",
+    "characters": 209,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89718/",
+    "sha256": "a2449eea16ed13617bc5dcbe9f58f010c24f762c1713360c0fe446a2e70b0af4",
+    "characters": 251,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89719/",
+    "sha256": "5a0c78302995841651d2d184b25c4d2c9c6042526e0024be54d0e38113b0f60e",
+    "characters": 202,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89720/",
+    "sha256": "daa83c3a1cc4c1075f1b050bfe0179e1c076095610faa800dd9fb12cc2ada183",
+    "characters": 225,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89721/",
+    "sha256": "1601dbbffb35c81d91821281c9d83f25dccabeed3ec9e1fc85bf709be36fd40b",
+    "characters": 232,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89722/",
+    "sha256": "66eb2ef6f49b1f82374e91a316522951170f37dcc1cccbe5076bf35250268594",
+    "characters": 255,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89723/",
+    "sha256": "922ba976819fe7fbeaf03ce36947c6ca9b24f18d2087124df5587154b78800cd",
+    "characters": 245,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89724/",
+    "sha256": "d135f86e83a94da913be1b643cb20c12ce1afe7e106d83b1dc491f9175270fb6",
+    "characters": 208,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89725/",
+    "sha256": "111abd28835e660511d88b5ffd970343bd01b78b23d8ef4f642abe90024c07e7",
+    "characters": 236,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89726/",
+    "sha256": "b68ce8b49b378cf17f35d918e3b289a4c0ba1ab5abd67426b0c0cb093e7830c0",
+    "characters": 177,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89727/",
+    "sha256": "1765594596767c95ff3ff9731ca62e2eb4d03fd1d6ac2e9e6ba6aff4eaff7648",
+    "characters": 263,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89728/",
+    "sha256": "e63927343257329e5465aca3207052df59f7bf3abd03cbb191f5bb14a28341ce",
+    "characters": 217,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89729/",
+    "sha256": "fa7ffee30858b5425fb8e599ef3f403e5ee0c245a8946148982a67d66241a09f",
+    "characters": 235,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89730/",
+    "sha256": "523f2a0ebf56c4e8760139bac93dfc89eb6d874fa4cc0b2771a5abd1cd72aae8",
+    "characters": 223,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89731/",
+    "sha256": "3698b04ce79a05f6ae8a9b71803cb89653024a2f5e908018e78c68ae026f5358",
+    "characters": 242,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89732/",
+    "sha256": "dd7c680379ee809277a380a496de297c94c584fa67d2a703c670795e1b184d34",
+    "characters": 206,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89733/",
+    "sha256": "615d65c94d069c2e36a9a39d8077dc6e0db1db0f09b03cdb51f0ecc9265058d4",
+    "characters": 232,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89734/",
+    "sha256": "9e7642d694b3d4af8cc34371646df5346732cc46666eeedfb4e3562059ba02ec",
+    "characters": 235,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89735/",
+    "sha256": "42f415b9c503ecebeefa4563c3fc1e6c50f22061e9e9dac6c6b46a628177da17",
+    "characters": 266,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89736/",
+    "sha256": "7807e3d92e105bad423b9a4f7175d0fdca8d44330f18cf95efea2ed9a4edda61",
+    "characters": 225,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89737/",
+    "sha256": "2fdbff186ce14e675947b5e056ecd04ef4bc0298e80d1815301547d99118ca19",
+    "characters": 204,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89738/",
+    "sha256": "c222d98a6b42799d7070d349653f2e2eacd3899d7be323bcda90543ac870b6c1",
+    "characters": 166,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89739/",
+    "sha256": "e55fc52503a4fed02b800beb4bff55a723f6f716e07996ab8eed851958005898",
+    "characters": 183,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89740/",
+    "sha256": "a515cd6325545b4aace3af4b9f12e17d6e9ee71ceddb158af964f3a4129b1ef5",
+    "characters": 189,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89741/",
+    "sha256": "48c4c861c1f01a57828a33ac93ca47d068358d3413e50a6c6611bb5d63205f10",
+    "characters": 209,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89742/",
+    "sha256": "e229b2ac6eb7c34592a5d6f9e26169b8da06f1bb06b5f0c5edd50cb0e21a04b4",
+    "characters": 272,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89743/",
+    "sha256": "244809e6a2838d5ea88ea2e4b3e847025454517215d370eb3d07398db301899c",
+    "characters": 204,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89744/",
+    "sha256": "55699f78a3ddc362a981ebe48a4ab6588ce641f4b3ccfcbcb72f378b2010e363",
+    "characters": 206,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89745/",
+    "sha256": "b8d2e6bd24dbf5ee89d10bab58ddefb3d9207e793d3448e20b40b0836713735d",
+    "characters": 2346,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89746/",
+    "sha256": "5f82170e9635f511941f50dd46160e1d750b76ab9782ed326de6c9ef1f4c2d24",
+    "characters": 2139,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89747/",
+    "sha256": "fbae343292a7e614175494fef69202d85bdff4fc5e0da01a932ef692473a18a2",
+    "characters": 974,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89748/",
+    "sha256": "dd599f20c96be9ab1d715ef1298bb9abf9237ff4a8481a0708fafc3e9c208ab7",
+    "characters": 913,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "yizhuan",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/89749/",
+    "sha256": "4416f4f290b49f745619be5451127fc0974059db4d4bca444eb3d2c6328b9424",
+    "characters": 256,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "laozi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87729/",
+    "sha256": "04e7ac0f84585a970e2a3bf06f68db8dc224d44373f9f809377d6085d6a8165d",
+    "characters": 1266,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "laozi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87730/",
+    "sha256": "982654e951ad67495e029be49e6374570a78babadfa3020324014335cbd8a9dc",
+    "characters": 1501,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "laozi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87733/",
+    "sha256": "a3d2eb32e2aaf43b5fb8c2ba112e9a1e457a7881b9ec2d5d30026849683ec39c",
+    "characters": 1315,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "laozi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/87732/",
+    "sha256": "4b40e032883785bac1ef3daae1573762049663331fc3a76ca74484db389b8fb3",
+    "characters": 1446,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94561/",
+    "sha256": "35356117e665d70b2ef70f2161f2142679774d12a0291ce583cf5c5991577d2e",
+    "characters": 736,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94562/",
+    "sha256": "ae1c9518be4fe7bbed807da9484211c5f3141fc4222074df2e20a8056a812917",
+    "characters": 583,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94563/",
+    "sha256": "556deb4427ab8c453e8881bb2042023bd3b4fd77b65adf695c096dec1bfa05c0",
+    "characters": 526,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94564/",
+    "sha256": "637bfd53cff21d7660203d1ebf57d808885a011d698b67e2622ec62b43fabb12",
+    "characters": 363,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94565/",
+    "sha256": "83b19fba81e0f4d5bc96f4d56cc8d9b591b3901af9a2223013596ff2b94da2e2",
+    "characters": 346,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94566/",
+    "sha256": "0e96b89eea49f4ebc92426e6fd688c8468f211bff0e9863f283dc95c2f78ad88",
+    "characters": 373,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94567/",
+    "sha256": "5b2cf2c92bf615b2737fbb99bd609bb850345046ac4d864931656bde4bfc4a8d",
+    "characters": 428,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94568/",
+    "sha256": "e46586ef35ef58bb024ee5e7be635cddc8468c45993da8d980ffe5a33b715a3e",
+    "characters": 490,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94569/",
+    "sha256": "3bbfb40399f57509c46c0d9c77bbf692b460f21d3526b8f93d749b84afc4ce6c",
+    "characters": 589,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94570/",
+    "sha256": "71a7f0ee4cfcd89b9ba8034169d1b4054a7297f45afea3531b8a3522b6dd296c",
+    "characters": 744,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94571/",
+    "sha256": "ea37909a6d72b0d0ba0d2d6a04788866e380eb5065dcac8745918ee6701046bc",
+    "characters": 258,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94572/",
+    "sha256": "b1a5cec7ab4177a0ee7e5fe06a66aa09dcecf5d05e2ca1d14a4933d4112f74fe",
+    "characters": 392,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94573/",
+    "sha256": "e2bca7f56abf8f25159ea469f0fb887ecbe4e4c2e80580096b732c825aefa4f5",
+    "characters": 325,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94574/",
+    "sha256": "faaf65ae713570414ee8b83022f2b6e2e19e8a4f24ef3a1294e3884c22ab0191",
+    "characters": 257,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94575/",
+    "sha256": "bdef6af5753164d8e7c5f14408cd57447453d42aa429e3ed548acb361650eb6a",
+    "characters": 275,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94576/",
+    "sha256": "ca3e12de21eba6dc9c5a32246d11f308e8b3a83276d629d242dc3e2ced3d7d62",
+    "characters": 160,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94577/",
+    "sha256": "d9b0c474a91bc7fe4771bdbe94af11f2b562e791bba69435a12118344877b242",
+    "characters": 161,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94578/",
+    "sha256": "f21e7858065a1444a617b7d8780c1d41318f47b09ccc0df26ba27e3df1b62ad8",
+    "characters": 226,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94579/",
+    "sha256": "466191cb4a5951bbc02938677a37e3f81265e55770142a9094b253afb942c22b",
+    "characters": 200,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94580/",
+    "sha256": "b62138b71ba3ccf1a7c4cbf00e4ac056e4b48b1fb1945fa49e52cb17211f85de",
+    "characters": 76,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "guiguzi",
+    "url": "https://www.cngwzj.com/pygushi/XianQin/94581/",
+    "sha256": "71adf5be5feb1baa9d74cb14ecc14711ccea04990e9fb06819637b4ef32371b0",
+    "characters": 687,
+    "method": "cached_html_recheck"
+  },
+  {
+    "book": "qianziwen",
+    "url": "https://www.cngwzj.com/pygushi/NanBeiChao/69820/",
+    "sha256": "6bc152fa6694799ed5fc25acf92b12c71d4ff236f3c19e7c2de421a4a1ef2044",
+    "characters": 1000,
+    "method": "web_tool_primary_page_text"
+  },
+  {
+    "book": "dizigui",
+    "url": "https://www.cngwzj.com/pygushi/QingDai/95932/",
+    "sha256": "8a8254d4c4490e9446763db99a03d85d40c93868e5549c0dfd67a18d847fe25c",
+    "characters": 1097,
+    "method": "web_tool_primary_page_text"
+  },
+  {
+    "book": "xinjing",
+    "url": "https://www.kba-tx.org/sutras3",
+    "sha256": "6fe1ad56e9f5a78c2b259ce0615553460df1fab8b4448a66013ae6f30bb42b22",
+    "characters": 268,
+    "method": "publisher_html_alternating_pinyin_chinese"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=45207&la=0&powerMode=0",
+    "term": "博弈",
+    "method": "manual_published_term_reading",
+    "basis": "辞书词条，棋局游戏义，与正文一致",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=103712&la=0&powerMode=0",
+    "term": "權輿",
+    "method": "manual_published_term_reading",
+    "basis": "辞书词条，起始义；正文讨论棋局起始布置",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=-1170&la=0&webMd=1",
+    "term": "惴惴",
+    "method": "manual_published_term_reading",
+    "basis": "成语典所引诗经原句即惴惴小心如临于谷",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=25351&la=0&powerMode=0",
+    "term": "翩翩",
+    "method": "manual_published_term_reading",
+    "basis": "辞书词条，手势动作义",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=6497",
+    "term": "喋喋",
+    "method": "manual_published_term_reading",
+    "basis": "喋字第一音项明列喋喋为语多貌，与言辞喋喋一致",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.variants.moe.edu.tw/dictView.jsp?ID=43484",
+    "term": "赧",
+    "method": "manual_published_term_reading",
+    "basis": "辞书单音，羞愧义",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.concised.moe.edu.tw/dictView.jsp?ID=38290&la=0&powerMode=0",
+    "term": "蹙",
+    "method": "manual_published_term_reading",
+    "basis": "辞书单音",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=2942&la=0&powerMode=0",
+    "term": "捺",
+    "method": "manual_published_term_reading",
+    "basis": "辞书单音，并由Zanon棋经译本第18至19页术语拼音确认",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://www.themathesontrust.org/papers/fareasternreligions/Go-Classic-13.pdf",
+    "term": "斡",
+    "method": "manual_published_term_reading",
+    "basis": "Zanon棋经译本第18至19页逐项标音；教育部异体字字典ID19193亦列该音，非从另一义guǎn任意择音",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://www.themathesontrust.org/papers/fareasternreligions/Go-Classic-13.pdf",
+    "term": "枰",
+    "method": "manual_published_term_reading",
+    "basis": "Zanon棋经译本第3页同句专门标音",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  },
+  {
+    "book": "qijing-shisanpian",
+    "url": "https://www.themathesontrust.org/papers/fareasternreligions/Go-Classic-13.pdf",
+    "term": "罫",
+    "method": "manual_published_term_reading",
+    "basis": "Zanon棋经译本第3页同句标音；汉典亦列guà，若与应用字典库存不符则保留待审",
+    "sha256": "07fcf6da6c0afcf1df95fb626078980237a32040466a925eb36f05a08e890886"
+  }
+]

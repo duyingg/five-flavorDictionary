@@ -1,0 +1,93 @@
+[
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 7,
+    "notes": [
+      "“枯棋”在其他古代围棋文献中也有见用，可释棋子；不再仅因字面生僻就断为讹字。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 10,
+    "notes": [
+      "段末书名号与下一段相连，是现用底本的分段状态，不另造不完整书名的通用词条。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 43,
+    "notes": [
+      "“图彼之利”保留现字，具体是审察对方有利处还是另有传写问题，仍需版本比勘。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 51,
+    "notes": [
+      "“离争”的字形、句读待核，不作为已确认的独立棋术名称。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 74,
+    "notes": [
+      "“否藏凶”“灭行”等字样与相关易经、棋论传本需进一步比勘，保留原字；未以通用释义掩盖异文。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 77,
+    "notes": [
+      "“粘子勿前”的训释需要棋图、版本支持；连接棋子的通用义与这一处口诀的选解分开记录。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "notes": [
+      "三十二名中的“劄”“避”与其他棋注的刂、㠔等字形存在对应问题，未把它们无条件合为同一个通用术语。其余可辨名目据古代棋注分别立义，具体形态仍待图谱核校。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 95,
+    "notes": [
+      "现用“避”字与古注所见嶭、㠔等形不同，未按现代“躲避”义强译为一种确定棋形。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 103,
+    "notes": [
+      "“十字”“紐”“角圖”的特定形状、口诀对象需要棋图说明，未仅凭字面编造定式。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 108,
+    "notes": [
+      "“複劫”的具体古义和作弊语境中的“易、盗”仍需核校，未把所有重复劫争一概视为错误。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 111,
+    "notes": [
+      "底本“菳（金改巾）”为字形描述，依《棋诀》附古注列“芇”为候选释字；原文保持。“皆筹”的首字与完整计筹程序仍待校。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 112,
+    "notes": [
+      "打筹、淘子的完整结算程序尚待考证，不把“三”直接解释为现代胜目、贴目或固定让子数。"
+    ]
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 113,
+    "notes": [
+      "金井、辘轳、无休等历史劫形需相应棋图才能完整说明，本轮未制造示意棋谱或指定现代循环劫判例。"
+    ]
+  }
+]

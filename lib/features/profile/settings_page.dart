@@ -1,14 +1,18 @@
+import '../domain/script.dart';
+import '../domain/daily_content.dart';
+import '../domain/appearance.dart';
+import '../domain/app_settings.dart';
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
+import '../../app/settings_actions.dart';
+import '../../core/widgets/action_feedback.dart';
 import '../../core/design/app_theme.dart';
-import '../../core/design/bundled_skin_loader.dart';
-import '../../core/design/skin_package_loader.dart';
+import '../../app/skin_import_providers.dart';
 import '../../core/widgets/committed_slider.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../domain/models.dart';
 import '../floating_search/floating_settings_page.dart';
 
 class SettingsPage extends ConsumerWidget {
@@ -35,14 +39,17 @@ class SettingsPage extends ConsumerWidget {
                 padding: const EdgeInsets.all(20),
                 children: _buildContent(context, ref, settings))),
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (_, __) => const EmptyState(title: '设置读取失败', message: '请重新打开页面'),
+        error: (_, __) => Center(
+            child: TextButton(
+                onPressed: () => ref.invalidate(settingsControllerProvider),
+                child: const Text('设置读取失败，点击重试'))),
       ),
     );
   }
 
   List<Widget> _buildContent(
       BuildContext context, WidgetRef ref, AppSettings settings) {
-    final controller = ref.read(settingsControllerProvider.notifier);
+    final controller = SettingsActions(context, ref);
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
     if (kind == 'skin') {
       return [const _SkinSettingsPanel()];
@@ -410,8 +417,8 @@ class SettingsPage extends ConsumerWidget {
                       onPressed: () => Navigator.pop(context, true),
                       child: const Text('恢复'))
                 ]));
-    if (yes == true) {
-      await ref.read(settingsControllerProvider.notifier).reset();
+    if (yes == true && context.mounted) {
+      await SettingsActions(context, ref).reset();
     }
   }
 
@@ -429,17 +436,17 @@ class SettingsPage extends ConsumerWidget {
                       onPressed: () => Navigator.pop(context, true),
                       child: const Text('清除'))
                 ]));
-    if (yes == true) {
-      await ref.read(favoritesControllerProvider.notifier).clear();
+    if (yes == true && context.mounted) {
+      await runWithFeedback(
+          context, ref.read(favoritesControllerProvider.notifier).clear,
+          failureMessage: '清除收藏失败，请重试');
     }
   }
 
   Future<void> _clearHistory(BuildContext context, WidgetRef ref) async {
-    await ref.read(searchHistoryControllerProvider.notifier).clear();
-    if (context.mounted) {
-      ScaffoldMessenger.of(context)
-          .showSnackBar(const SnackBar(content: Text('查询历史已清空')));
-    }
+    await runWithFeedback(
+        context, ref.read(searchHistoryControllerProvider.notifier).clear,
+        failureMessage: '清除查询历史失败，请重试', successMessage: '查询历史已清空');
   }
 }
 
@@ -452,7 +459,7 @@ class _SidebarWidthSetting extends StatefulWidget {
 
   final double value;
   final Color muted;
-  final ValueChanged<double> onCommitted;
+  final Future<void> Function(double) onCommitted;
 
   @override
   State<_SidebarWidthSetting> createState() => _SidebarWidthSettingState();
@@ -530,6 +537,7 @@ class _SkinSettingsPanel extends ConsumerStatefulWidget {
 }
 
 class _SkinSettingsPanelState extends ConsumerState<_SkinSettingsPanel> {
+  bool _importing = false;
   @override
   Widget build(BuildContext context) {
     final settings = ref.watch(settingsControllerProvider).valueOrNull ??
@@ -556,19 +564,19 @@ class _SkinSettingsPanelState extends ConsumerState<_SkinSettingsPanel> {
               _ColorDot(spec.secondary),
             ]),
             onTap: () {
-              ref.read(settingsControllerProvider.notifier).setSettings(
-                    (value) => value.copyWith(
-                      skin: spec.id,
-                      importedSkin: spec.sourceSkin,
-                    ),
-                  );
+              SettingsActions(context, ref).setSettings(
+                (value) => value.copyWith(
+                  skin: spec.id,
+                  importedSkin: spec.sourceSkin,
+                ),
+              );
             },
           ),
         ),
       Row(children: [
         Expanded(
           child: FilledButton.icon(
-            onPressed: _importSkin,
+            onPressed: _importing ? null : _importSkin,
             icon: const Icon(Icons.file_open_outlined),
             label: const Text('导入皮肤文件'),
           ),
@@ -581,7 +589,9 @@ class _SkinSettingsPanelState extends ConsumerState<_SkinSettingsPanel> {
         ),
       ]),
       if (settings.importedSkin != null &&
-          !BundledSkinLoader.names.contains(settings.importedSkin!.name))
+          !ref
+              .watch(bundledSkinNamesProvider)
+              .contains(settings.importedSkin!.name))
         Align(
           alignment: AlignmentDirectional.centerEnd,
           child: TextButton.icon(
@@ -623,6 +633,8 @@ class _SkinSettingsPanelState extends ConsumerState<_SkinSettingsPanel> {
           settings.importedSkin?.name == spec.sourceSkin?.name);
 
   Future<void> _importSkin() async {
+    if (_importing) return;
+    setState(() => _importing = true);
     try {
       final picked = await FilePicker.pickFile(
         type: FileType.custom,
@@ -630,21 +642,9 @@ class _SkinSettingsPanelState extends ConsumerState<_SkinSettingsPanel> {
       );
       if (picked == null || !mounted) return;
       final bytes = await picked.readAsBytes();
-      final skin = SkinPackageLoader.parse(bytes, picked.name);
-      await ref.read(settingsControllerProvider.notifier).setSettings(
-        (value) {
-          final skins = [
-            for (final existing in value.importedSkins)
-              if (existing.name != skin.name) existing,
-            skin,
-          ];
-          return value.copyWith(
-            skin: AppSkin.imported,
-            importedSkin: skin,
-            importedSkins: skins,
-          );
-        },
-      );
+      if (!mounted) return;
+      final skin =
+          await ref.read(importSkinProvider).execute(bytes, picked.name);
       if (!mounted) return;
       final applied = AppSkinRegistry.of(AppSkin.imported, skin);
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
@@ -658,11 +658,13 @@ class _SkinSettingsPanelState extends ConsumerState<_SkinSettingsPanel> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text('皮肤导入失败：$error')),
       );
+    } finally {
+      if (mounted) setState(() => _importing = false);
     }
   }
 
   Future<void> _removeImportedSkin() async {
-    await ref.read(settingsControllerProvider.notifier).setSettings(
+    await SettingsActions(context, ref).setSettings(
       (value) {
         final activeName = value.importedSkin?.name;
         return value.copyWith(

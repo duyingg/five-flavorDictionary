@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/daily_content_providers.dart';
 import '../../core/widgets/common_widgets.dart';
 
 class LearningPage extends StatelessWidget {
@@ -26,6 +26,12 @@ class LearningPage extends StatelessWidget {
       '查询字词释义与典籍中的原句',
       Icons.menu_book_outlined,
       AppRoutes.learningClassicalDictionary
+    ),
+    (
+      '古诗文词汇',
+      '查阅古诗文词条及各义项',
+      Icons.auto_stories_outlined,
+      AppRoutes.learningPoetryVocabulary
     ),
     (
       '词语成语学习',

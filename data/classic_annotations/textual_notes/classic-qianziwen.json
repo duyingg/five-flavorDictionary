@@ -1,0 +1,65 @@
+[
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 3,
+    "notes": [
+      "现用底本作“律召”，通行本多作“律吕”。律吕是有据的音律术语；“召”字是否讹写须另校，不据此建立“召＝吕”的通用词条。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 24,
+    "notes": [
+      "现用底本作“丝淬”，通行文本常见“丝染”。典故可对应《墨子·所染》的染丝故事，具体字形暂保留校记。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 27,
+    "notes": [
+      "“习听”的具体搭配有异说，词条只列可辨的词义范围，未据此认定某一声学解释。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 32,
+    "notes": [
+      "现用底本作“温清”，侍亲礼语常作“温凊”。“凊”指凉爽，原文中的“清”是否为通写、讹写，作为文本问题保留。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 88,
+    "notes": [
+      "“抗极”的具体训释未定，暂不把尚未校实的整词释义收入通用词库。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 89,
+    "notes": [
+      "现用底本作“林睾”，通行本常作“林皋”。本记录以“林皋”义列为人工核校候选，字形不自动纳入通用检索异体表。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 99,
+    "notes": [
+      "现用底本墙字为扩展区字形“𡓜”。保留原字，未以简繁转换代替字形校定。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 105,
+    "notes": [
+      "现用底本作“籃笋”，传本相关字形与名物解释仍需核校，不以未经确认的现代物名代替。"
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 120,
+    "notes": [
+      "“指薪脩祜”的字形与连属尚待核校。这里分别解释可确认的“祜、绥、劭”，未把“指薪”强定为某一已证实的典故。"
+    ]
+  }
+]

@@ -1,0 +1,3385 @@
+[
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 0,
+    "original": "孫子曰：兵者，國之大事，死生之地，存亡之道，不可不察也。",
+    "translation": "孙子说：军事关系国家大事，关乎人的生死和国家的存亡，不能不认真考察。",
+    "notes": "“兵”在这里包括战争与用兵，不只指士兵；全篇从慎重审察起论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "兵",
+        "definition": "包括战争与用兵。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 1,
+    "original": "故經之以五事，校之以七計，而索其情：一曰道，二曰天，三曰地，四曰將，五曰法。\n道者，令民與上同意，可與之死，可與之生，而不畏危也。",
+    "translation": "因此，用五项条件作纲领，用七方面比较来探求实际情况。五项是道、天、地、将、法。所谓道，是使民众与上位者意愿一致，能够同生共死，而不惧危险。",
+    "notes": "“经”作经纬、纲领，“校”是比较；“道”在本篇首先落在政治认同，不直接等同道家之道。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "經",
+        "definition": "作经纬、纲领。",
+        "kind": "字词"
+      },
+      {
+        "term": "校",
+        "definition": "是比较。",
+        "kind": "字词"
+      },
+      {
+        "term": "道",
+        "definition": "在本篇首先落在政治认同。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 2,
+    "original": "天者，陰陽、寒暑、時制也。",
+    "translation": "天，是阴阳明晦、寒暑变化和时令节候。",
+    "notes": "属于古代作战环境的天时概括，不是单指神意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 3,
+    "original": "地者，高下、遠近、險易、廣狹、死生也。",
+    "translation": "地，是高低、远近、险阻或平易、宽阔或狭窄，以及有利于生存还是容易陷于死亡。",
+    "notes": "“死生”指地形对行动、生存的影响，不是地面本身有生命。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "死生",
+        "definition": "指地形对行动、生存的影响。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 4,
+    "original": "將者，智、信、仁、勇、嚴也。",
+    "translation": "将，是主将的智慧、信用、仁爱、勇气与严整。",
+    "notes": "列五项相互配合的将德，不是只崇勇猛。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 5,
+    "original": "法者，曲制、官道、主用也。",
+    "translation": "法，是编制制度、官职分工和军需费用的管理。",
+    "notes": "“曲制”“官道”“主用”具体训释有分歧，本稿按编制、官制、军用管理三方面释，不声称排除其他古注。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "曲制",
+        "definition": "“官道”“主用”具体训释有分歧。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 6,
+    "original": "凡此五者，將莫不聞，知之者勝，不知者不勝。",
+    "translation": "这五项，将领没有没听过的；真正懂得运用的能胜，不懂得的不能胜。",
+    "notes": "“知”重理解和落实，不只是记住名目。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知",
+        "definition": "重理解和落实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 7,
+    "original": "故校之以七計而索其情，曰：主孰有道？",
+    "translation": "所以，要通过七方面比较探求情况：哪一方君主更能使人归心？",
+    "notes": "七计从本段起至赏罚，分段按底本保留。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 8,
+    "original": "將孰有能？",
+    "translation": "哪一方将领更有才能？",
+    "notes": "比较指挥能力，不能只按名望。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 9,
+    "original": "天地孰得？",
+    "translation": "哪一方更得天时与地利？",
+    "notes": "合天、地两项环境条件比较。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 10,
+    "original": "法令孰行？",
+    "translation": "哪一方法令更能贯彻？",
+    "notes": "“行”是执行，不是只看法令条文多少。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "行",
+        "definition": "是执行。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 11,
+    "original": "兵眾孰強？",
+    "translation": "哪一方兵力更强？",
+    "notes": "“强”可包括数量、装备与组织，不仅人数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "強",
+        "definition": "可包括数量、装备与组织。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 12,
+    "original": "士卒孰練？",
+    "translation": "哪一方士兵训练更熟？",
+    "notes": "“练”指训练与熟习。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "練",
+        "definition": "指训练与熟习。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 13,
+    "original": "賞罰孰明？",
+    "translation": "哪一方赏罚更明白、公允？",
+    "notes": "“明”重清楚可信，赏罚形式属古代军制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "明",
+        "definition": "重清楚可信，赏罚形式属古代军制。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 14,
+    "original": "吾以此知勝負矣。",
+    "translation": "我凭这些来判断胜负。",
+    "notes": "判断以前述比较为根据，不是占卜。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 15,
+    "original": "將聽吾計，用之必勝，留之；將不聽吾計，用之必敗，去之。",
+    "translation": "将领若采纳我的筹划，任用他就有取胜把握，应留下；不采纳，任用就会失败，应让他离去。",
+    "notes": "“将”的句法、主语历来有不同解释，本稿采用论将领是否听计的读法；“必胜”保留原论的断言，不作现代保证。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "必勝",
+        "definition": "保留原论的断言。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 16,
+    "original": "計利以聽，乃為之勢，以佐其外。",
+    "translation": "有利的筹划得到采纳后，还要创造有利态势，来配合计划之外的实际变化。",
+    "notes": "“外”可联系战场施行、常计之外；不宜只译为国外。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "外",
+        "definition": "可联系战场施行、常计之外。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 17,
+    "original": "勢者，因利而制權也。兵者，詭道也。",
+    "translation": "所谓势，就是依据有利条件，灵活调整处置。军事行动，是运用欺敌的道路。",
+    "notes": "“权”指权衡变化，“诡”在此是隐示、欺敌；讲的是古代战争，不泛化成日常相处都应欺骗。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "權",
+        "definition": "指权衡变化。",
+        "kind": "字词"
+      },
+      {
+        "term": "詭",
+        "definition": "是隐示、欺敌。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 18,
+    "original": "故能而示之不能，用而示之不用，近而示之遠，遠而示之近。利而誘之，亂而取之，實而備之，強而避之，怒而撓之，卑而驕之，佚而勞之，親而離之。攻其無備，出其不意。",
+    "translation": "所以，有能力却显得无能力，准备行动却显得不行动；近处使敌以为远，远处使敌以为近。用利益引诱，趁混乱取胜；对方充实就防备，对方强大就避开；易怒就扰动，示以谦卑使其骄傲；安逸就使其疲劳，亲密就离间。攻击没有准备的地方，在没有预料时出现。",
+    "notes": "一组古代欺敌、取势原则；“卑而骄之”取示卑使敌骄解。不是现代具体行动方案，也不作为人际操纵准则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "卑而驕之",
+        "definition": "取示卑使敌骄解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 19,
+    "original": "此兵家之勝，不可先傳也。",
+    "translation": "这些是军事取胜的要领，不能在事先机械地说定。",
+    "notes": "“不可先传”重因敌变化，不是说任何经验都不能教学。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不可先傳",
+        "definition": "重因敌变化。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 20,
+    "original": "夫未戰而廟算勝者，得算多也；未戰而廟算不勝者，得算少也。",
+    "translation": "交战前，在庙堂筹算就判断能够获胜，是有利条件多；判断不能获胜，是有利条件少。",
+    "notes": "“庙算”是古代出师前政治军事谋议，“算”不只是算术运算。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "廟算",
+        "definition": "是古代出师前政治军事谋议。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 21,
+    "original": "多算勝，少算不勝，而況於無算乎？",
+    "translation": "筹算所得多，取胜的可能便大；所得少，便难胜，更何况毫无筹算呢？",
+    "notes": "在保留强对比的同时，译文不把筹算数量变成机械胜率公式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 22,
+    "original": "吾以此觀之，勝負見矣。",
+    "translation": "我由这些观察，便能看出胜负趋向。",
+    "notes": "“见”是显现、可察。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "見",
+        "definition": "是显现、可察。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 23,
+    "original": "孫子曰：凡用兵之法，馳車千駟，革車千乘，帶甲十萬，千里饋糧，則內外之費，賓客之用，膠漆之材，車甲之奉，日費千金，然後十萬之師舉矣。",
+    "translation": "孙子说：按用兵的一般情形，动用快速战车一千乘、运输重车一千乘、披甲士兵十万人，越千里运粮，加上境内境外开支、接待往来人员的费用、胶漆材料及车甲供给，每日耗费巨大，才能使这十万大军出动。",
+    "notes": "“驷”“乘”为古车相关计数，“千金”为巨费概说；车种、单位有古注差别，不将其直接换算为现代金额。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "駟",
+        "definition": "“乘”为古车相关计数。",
+        "kind": "字词"
+      },
+      {
+        "term": "千金",
+        "definition": "为巨费概说。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 24,
+    "original": "其用戰也，貴勝，久則鈍兵挫銳，攻城則力屈，久暴師則國用不足。",
+    "translation": "用兵贵在取得胜利；拖久了，武器损钝、锐气消磨；攻城使力量困竭，长期暴露军队在外，又使国家财用不足。",
+    "notes": "“暴师”指师旅长期在外，不是专指虐待士兵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "暴師",
+        "definition": "指师旅长期在外。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 25,
+    "original": "夫鈍兵挫銳，屈力殫貨，則諸侯乘其弊而起，雖有智者，不能善其後矣。",
+    "translation": "武器损钝、锐气消磨，力量衰竭、财货耗尽，其他诸侯就会趁虚而起；即使有智者，也难以善后。",
+    "notes": "论持久战争的外部风险，不是仅讨论一场战斗长短。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 26,
+    "original": "故兵聞拙速，未睹巧之久也。",
+    "translation": "所以，只听说用兵虽然不够精巧，却能迅速解决；未见凭机巧而久拖仍有好处的。",
+    "notes": "“拙速”“巧久”成对，强调时耗，不等于赞成未经准备仓促开战。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "拙速",
+        "definition": "“巧久”成对，强调时耗。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 27,
+    "original": "夫兵久而國利者，未之有也。",
+    "translation": "战争拖得长久而国家还能获利，这样的事未曾见过。",
+    "notes": "原文作强断言，属于反对耗战的论证，不代替所有历史战争的个案研究。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 28,
+    "original": "故不盡知用兵之害者，則不能盡知用兵之利也。",
+    "translation": "所以，不能充分明白用兵的危害，也就不能充分明白用兵的利益。",
+    "notes": "先知害再论利，区别于只计战术得手。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 29,
+    "original": "善用兵者，役不再籍，糧不三載；取用於國，因糧於敵，故軍食可足也。",
+    "translation": "善于用兵的人，不反复征调，不多次从国内运粮；装备等取自本国，粮食则设法利用敌地供给，军粮因而可以充足。",
+    "notes": "“不再籍”“不三载”的确数与阶段有不同解释，译取避免重复征发远运的大意；敌地取粮是古代战争做法，不当作现代征用授权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 30,
+    "original": "國之貧於師者遠輸，遠輸則百姓貧；近師者貴賣，貴賣則百姓財竭，財竭則急於丘役。",
+    "translation": "国家因军队而贫困，往往在于远途输送；远运使百姓贫困。军队附近物价高涨，也使民财耗尽；财尽之后，赋役又更急迫。",
+    "notes": "“丘役”联系古代按地征发的赋役，不能直接等同某一现代税种。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "丘役",
+        "definition": "联系古代按地征发的赋役。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 31,
+    "original": "力屈財殫，中原內虛於家。百姓之費，十去其七；公家之費，破車罷馬，甲胄矢弩，戟楯蔽櫓，丘牛大車，十去其六。",
+    "translation": "人力与财力都耗尽，国内各家空虚。百姓财费大约损去十分之七；官府因战车损坏、马匹疲敝，以及甲胄、弓弩、戟盾、蔽橹、耕牛、大车等耗损，也约去十分之六。",
+    "notes": "比例是原书对战争耗费的概说，并非本稿核得统计；“罢”取疲，“丘牛”关联赋役供牛，名物有异解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "罷",
+        "definition": "取疲。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 32,
+    "original": "故智將務食於敵，食敵一鍾，當吾二十鍾；萁稈一石，當吾二十石。",
+    "translation": "所以，明智将领重视就敌取食：在敌地得到一钟粮，抵得从本国远运二十钟；就地得到一石草料，也抵得远运二十石。",
+    "notes": "“钟”“石”为古量名，比例强调运输成本，不能原样套算现代物流。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "鍾",
+        "definition": "“石”为古量名，比例强调运输成本。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 33,
+    "original": "故殺敵者，怒也；取敵之利者，貨也。",
+    "translation": "激励士兵奋战杀敌，要调动愤激之心；要使士兵夺取敌方物资，就用财物奖励。",
+    "notes": "呈现古代战斗动员方式，不将鼓动仇恨、抢夺财物当作现代普遍伦理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 34,
+    "original": "故",
+    "translation": "因此，",
+    "notes": "底本把承接词单列，本段须与下一段连读，不补造独立论断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 35,
+    "original": "車戰，得車十乘以上，賞其先得者，而更其旌旗。車雜而乘之，卒善而養之，是謂勝敵而益強。",
+    "translation": "车战中，缴获敌车十乘以上，要奖赏最先有功者，并换上本方旗帜；把缴获车辆编入自己的队伍，善待俘获士卒并供养他们。这叫战胜敌人后使自己更强。",
+    "notes": "“卒善而养之”联系优待、收用俘卒；十乘为原文门槛，不扩展成现代规则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "卒善而養之",
+        "definition": "联系优待、收用俘卒。",
+        "kind": "字词"
+      },
+      {
+        "term": "十乘",
+        "definition": "为原文门槛。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 36,
+    "original": "故兵貴勝，不貴久。",
+    "translation": "所以，用兵贵在获胜，不贵在旷日持久。",
+    "notes": "强调作战目的与成本控制，不是只要快就不问代价。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 37,
+    "original": "故知兵之將，民之司命，國家安危之主也。",
+    "translation": "所以，懂得军事的将领，关系民众的生命，掌握国家安危的关键。",
+    "notes": "“司命”是掌管生命的比喻，非神职身份。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "司命",
+        "definition": "是掌管生命的比喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 38,
+    "original": "孫子曰：凡用兵之法，全國為上，破國次之；全軍為上，破軍次之；全旅為上，破旅次之；全卒為上，破卒次之；全伍為上，破伍次之。",
+    "translation": "孙子说：用兵，以完整保全对方国家而使其屈服为上，毁坏它次之；保全其军为上，击破次之；对旅、卒、伍等各级队伍，也以完整使其屈服为上，破坏次之。",
+    "notes": "军、旅、卒、伍为古代不同编制，不把各级人数硬套为跨时代统一定额。“全”强调不经毁损而达成目的。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "全",
+        "definition": "强调不经毁损而达成目的。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 39,
+    "original": "是故百戰百勝，非善之善者也；不戰而屈人之兵，善之善者也。",
+    "translation": "所以，百战百胜，还不是最好的；不经交战便使对方军队屈服，才是最好。",
+    "notes": "区分战场获胜与以较少破坏达成战略目标。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 40,
+    "original": "故上兵伐謀，其次伐交，其次伐兵，其下攻城。",
+    "translation": "因此，上等用兵在挫败敌方谋划，其次破坏其外交联合，其次打击军队，最下才是攻城。",
+    "notes": "“伐交”联系外交与结盟，不是打击一切民间交往。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "伐交",
+        "definition": "联系外交与结盟。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 41,
+    "original": "攻城之法，為不得已。",
+    "translation": "攻城，是不得已才采用的办法。",
+    "notes": "与下文时间、人命成本相连，不是说城池在任何战争都无战略意义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 42,
+    "original": "修櫓轒轀，具器械，三月而後成；距闉，又三月而後已。將不勝其忿，而蟻附之，殺士三分之一，而城不拔者，此攻之災也。",
+    "translation": "修造蔽护器具和攻城车辆，备齐器械，要三个月才成；堆筑攻城土山，又要三个月。将领若压不住愤怒，令士兵像蚂蚁般攀附城墙，死伤三分之一还攻不下城，就是攻城的灾难。",
+    "notes": "“橹”“轒辒”“距闉”为古攻城装备、土工设施；月数、死伤比为原书例说，不作现代工程定额。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "櫓",
+        "definition": "“轒辒”“距闉”为古攻城装备、土工设施。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 43,
+    "original": "故善用兵者，屈人之兵而非戰也，拔人之城而非攻也，毀人之國而非久也，必以全爭於天下，",
+    "translation": "所以，善用兵的人使敌军屈服而不靠交战，取城而不靠强攻，摧解敌国而不靠长期耗战，务求以保全的方式争胜于天下，",
+    "notes": "“毁国”与“全争”在此重瓦解其抗争、取得控制的战略语境，不添写具体颠覆办法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 44,
+    "original": "故兵不頓而利可全，此謀攻之法也。",
+    "translation": "于是军队不受严重挫损，利益也能较完整地保存。这就是谋攻的办法。",
+    "notes": "“顿”取困顿、挫损，非停顿一次。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "頓",
+        "definition": "取困顿、挫损。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 45,
+    "original": "故用兵之法，十則圍之，五則攻之，倍則分之，敵則能戰之，少則能守之，不若則能避之。故小敵之堅，大敵之擒也。",
+    "translation": "用兵，力量十倍可考虑包围，五倍可进攻，两倍可分制对方；相当时须善于交战，少时须善守，不如时须避开。所以，小力硬抗大敌，会被强敌擒获。",
+    "notes": "倍数为古代力量比较原则，不是机械战斗算法；底本“少则能守”保留，不改作其他版本。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 46,
+    "original": "夫將者，國之輔也。",
+    "translation": "将领，是国家的辅佐。",
+    "notes": "“辅”重职责与作用，非君主私人随从。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "輔",
+        "definition": "重职责与作用。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 47,
+    "original": "輔周則國必強，輔隙則國必弱。",
+    "translation": "辅佐周密，国家就强；辅佐有隙，国家就弱。",
+    "notes": "“周”“隙”分别指周全、缺失，表达军事与国势关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "周",
+        "definition": "“隙”分别指周全、缺失，表达军事与国势关系。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 48,
+    "original": "故君之所以患於軍者三：不知軍之不可以進而謂之進，不知軍之不可以退而謂之退，是為縻軍；不知三軍之事，而同三軍之政，則軍士惑矣；不知三軍之權，而同三軍之任，則軍士疑矣。",
+    "translation": "君主给军队带来祸患有三种：不知军队不能进却命进，不能退却命退，这是束缚军队；不懂军中事务，却用不合适的政务方式干预，士卒便迷惑；不懂临机权变，却干预军中职任，士卒便疑虑。",
+    "notes": "“同三军之政”“同三军之任”古注有差别，本稿取不当混同、干预之意，非现代军政权限的完整规定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "同三軍之政",
+        "definition": "“同三军之任”古注有差别。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 49,
+    "original": "三軍既惑且疑，則諸侯之難至矣，是謂亂軍引勝。",
+    "translation": "军队既迷惑又疑虑，诸侯的威胁就会到来；这叫扰乱自己的军队，把取胜机会送给别人。",
+    "notes": "“引胜”取把胜利引向敌方，非自己引来胜利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "引勝",
+        "definition": "取把胜利引向敌方。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 50,
+    "original": "故知勝有五：知可以戰與不可以戰者勝，識衆寡之用者勝，上下同欲者勝，以虞待不虞者勝，將能而君不御者勝。",
+    "translation": "判断胜势有五点：知道可战与不可战，懂得多与少怎样运用，上下目标一致，以有准备应对无准备，将领有能而君主不作不当牵制。具备这些，便有取胜条件。",
+    "notes": "“不御”取不以不当命令束缚，不能简单推为所有指挥者不受任何约束。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不御",
+        "definition": "取不以不当命令束缚。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 51,
+    "original": "此五者，知勝之道也。",
+    "translation": "这五点，是认识取胜条件的方法。",
+    "notes": "“知胜”重判断条件，不是承诺预测无误。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知勝",
+        "definition": "重判断条件。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 52,
+    "original": "故曰：知彼知己，百戰不殆；不知彼而知己，一勝一負；不知彼不知己，每戰必殆。",
+    "translation": "所以说，了解敌人也了解自己，多次交战也不致陷入危险；不知敌而只知己，胜负互见；双方都不了解，每次作战都危险。",
+    "notes": "“百战不殆”重不陷危境，不能擅改成百分之百获胜。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "百戰不殆",
+        "definition": "重不陷危境。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 53,
+    "original": "孫子曰：昔之善戰者，先為不可勝，以待敵之可勝。",
+    "translation": "孙子说：过去善战的人，先使自己不易被击败，再等待敌人出现可被击败的机会。",
+    "notes": "先自固后待隙，并非无期限被动等待。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 54,
+    "original": "不可勝在己，可勝在敵。故善戰者，能為不可勝，不能使敵之必可勝。",
+    "translation": "不被击败，取决于自身；可击败的机会，取决于敌人。因此，善战者能使自己不败，却不能让敌人必然露出可败之隙。",
+    "notes": "区分可控制的准备与不可强求的对手条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 55,
+    "original": "故曰：勝可知，而不可為。",
+    "translation": "所以说，胜机可以认识，却不能凭空强造。",
+    "notes": "“不可为”不否认主动创造条件，承上不能强迫对方必有漏洞。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 56,
+    "original": "不可勝者，守也；可勝者，攻也。",
+    "translation": "使自己不被击败，重在守；发现对方可以击败，才进攻。",
+    "notes": "攻守随条件转换，不把守攻固定为两个民族或性格。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 57,
+    "original": "守則不足，攻則有餘。",
+    "translation": "采取防守，因进攻条件尚不足；采取进攻，因已有可用的余力。",
+    "notes": "“不足”“有余”依攻守条件理解，不仅按总兵数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不足",
+        "definition": "“有余”依攻守条件理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 58,
+    "original": "善守者，藏於九地之下；善攻者，動於九天之上，故能自保而全勝也。",
+    "translation": "善守者藏得像在九地之下，善攻者发动得像从九天之上到来，所以能自保并争取完整胜利。",
+    "notes": "九地、九天在此夸示深藏与高出，不与后篇九地分类混同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 59,
+    "original": "見勝不過衆人之所知，非善之善者也；戰勝而天下曰善，非善之善者也。",
+    "translation": "只看见众人都能看见的胜利，不算最好；打赢后让天下都称赞，也还未必是最好。",
+    "notes": "重在胜前布局，非否定所有公开可见的成就。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 60,
+    "original": "故舉秋毫不為多力，見日月不為明目，聞雷霆不為聰耳。",
+    "translation": "举起秋毫不算力大，看见日月不算眼明，听见雷霆不算耳聪。",
+    "notes": "以容易达到的事比喻仅识显然胜机不足称善。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 61,
+    "original": "古之所謂善戰者，勝於易勝者也。",
+    "translation": "古人所说善战，是能在对手已容易被击败时取胜。",
+    "notes": "着重使局面先利，不以艰险搏命作为唯一能力证明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 62,
+    "original": "故善戰者之勝也，無智名，無勇功。",
+    "translation": "所以，善战者取胜，未必有惊人的智名，也未必有显赫的勇功。",
+    "notes": "因胜势早已形成，表面不显奇险，不是说将领无需智慧勇气。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 63,
+    "original": "故其戰勝不忒。不忒者，其所措必勝，勝已敗者也。",
+    "translation": "因此，他取胜少有差失；不差失，在于所安排的条件已能取胜，是胜过已经处于败势的敌人。",
+    "notes": "“忒”是差错，“已败”指条件、态势已败，不必等同已经正式投降。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "忒",
+        "definition": "是差错。",
+        "kind": "字词"
+      },
+      {
+        "term": "已敗",
+        "definition": "指条件、态势已败。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 64,
+    "original": "故善戰者，立於不敗之地，而不失敵之敗也。",
+    "translation": "所以，善战者立于不败的条件上，也不放过敌方败隙。",
+    "notes": "与只守不动区分，强调自固与识机并行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 65,
+    "original": "是故勝兵先勝而後求戰，敗兵先戰而後求勝。",
+    "translation": "因此，胜利的军队先建立胜势再求战，失败的军队先贸然开战再求侥幸取胜。",
+    "notes": "“先胜”是先有有利条件，不是逻辑上未战已结束战争。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "先勝",
+        "definition": "是先有有利条件。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 66,
+    "original": "善用兵者，修道而保法，故能為勝敗之政。",
+    "translation": "善用兵的人，修治使人归心的道，保持法度，因此能够掌握胜败的治理条件。",
+    "notes": "“修道保法”兼政治与组织，非只靠战术奇计。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 67,
+    "original": "兵法：一曰度，二曰量，三曰數，四曰稱，五曰勝。",
+    "translation": "兵法的衡量次序是：度、量、数、称、胜。",
+    "notes": "依次涉及测地、估量资源容量、计算数量、比较轻重、判断胜势；各名古注有细分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 68,
+    "original": "地生度，度生量，量生數，數生稱，稱生勝。故勝兵若以鎰稱銖，敗兵若以銖稱鎰。",
+    "translation": "地形产生度量依据，度量据以估算容量，容量据以计算数量，数量据以比较力量，比较据以判断胜势。因此，胜军如用一镒去称一铢，败军如用一铢去称一镒。",
+    "notes": "镒、铢是古重量单位，借悬殊轻重喻力量差距，不据此直接换算现代兵力比。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 69,
+    "original": "勝者之戰民也，若決積水於千仞之溪者，形也。",
+    "translation": "胜者使用军队，如从极高的山谷决下积水，这就是形所形成的力量。",
+    "notes": "“仞”为古长度单位；千仞夸高，“战民”指组织士卒作战。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "仞",
+        "definition": "为古长度单位。",
+        "kind": "字词"
+      },
+      {
+        "term": "戰民",
+        "definition": "指组织士卒作战。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 70,
+    "original": "孫子曰：凡治衆如治寡，分數是也；鬥衆如鬥寡，形名是也；三軍之衆，可使必受敵而無敗者，奇正是也；兵之所加，如以碫投卵者，虛實是也。",
+    "translation": "孙子说：管理大部队如管理小部队，靠编制分工；指挥大部队如指挥小部队，靠标志号令；大军受敌而不败，靠奇正配合；攻击像石块投向鸡蛋，靠分清虚实。",
+    "notes": "“分数”不是数学分式，“形名”联系旗帜、金鼓等指挥信号，“碫”为坚石。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "形名",
+        "definition": "联系旗帜、金鼓等指挥信号。",
+        "kind": "字词"
+      },
+      {
+        "term": "碫",
+        "definition": "为坚石。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 71,
+    "original": "凡戰者，以正合，以奇勝。",
+    "translation": "一般交战，以正面常规力量接敌，再凭出其不意的力量取胜。",
+    "notes": "“正”“奇”随用途相对，不固定为正义与邪恶，也不等于固定某一支部队。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "正",
+        "definition": "“奇”随用途相对。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 72,
+    "original": "故善出奇者，無窮如天地，不竭如江海。",
+    "translation": "善于运用奇兵的人，变化如天地无穷，如江海不竭。",
+    "notes": "夸变化丰富，不是战术不受资源限制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 73,
+    "original": "終而復始，日月是也。",
+    "translation": "终而复始，像日月的运行。",
+    "notes": "以循环喻奇正变化不断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 74,
+    "original": "死而復生，四時是也。聲不過五，五聲之變，不可勝聽也；色不過五，五色之變，不可勝觀也；味不過五，五味之變，不可勝嘗也；戰勢不過奇正，奇正之變，不可勝窮也。",
+    "translation": "消歇而又生发，像四季循环。基本声调不过五类，组合变化却听不尽；基本颜色不过五类，变化却看不尽；基本滋味不过五类，变化却尝不尽；作战态势不过奇正，变化也穷尽不了。",
+    "notes": "五声、五色、五味是古代分类，不是现代声学、色彩学或味觉研究的完整基本量。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 75,
+    "original": "奇正相生，如循環之無端，孰能窮之哉？",
+    "translation": "奇正互相转化，像没有起点终点的圆环，谁能把变化穷尽呢？",
+    "notes": "重点在相对转换，不是任何随机变化都有利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 76,
+    "original": "激水之疾，至於漂石者，勢也；鷙鳥之疾，至於毀折者，節也。",
+    "translation": "急流迅猛得能漂走石头，是势；猛禽疾下能摧折猎物，是节。",
+    "notes": "“势”偏蓄成力量，“节”偏发力时机与短促节度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "勢",
+        "definition": "偏蓄成力量。",
+        "kind": "字词"
+      },
+      {
+        "term": "節",
+        "definition": "偏发力时机与短促节度。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 77,
+    "original": "故善戰者，其勢險，其節短。",
+    "translation": "所以，善战者所蓄态势峻急，发动时机短促。",
+    "notes": "“险”形容势能陡急，不等于无谓冒险。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "險",
+        "definition": "形容势能陡急。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 78,
+    "original": "勢如彍弩，節如發機。\n紛紛紜紜，鬥亂而不可亂也；渾渾沌沌，形圓而不可敗也。亂生於治，怯生於勇，弱生於強。治亂，數也；勇怯，勢也；強弱，形也。\n故善動敵者，形之，敵必從之；予之，敵必取之。以利動之，以卒待之。\n故善戰者，求之於勢，不責於人，故能擇人而任勢。任勢者，其戰人也，如轉木石。木石之性，安則靜，危則動，方則止，圓則行。",
+    "translation": "势如张满的弩，节如扣动弩机。即使战斗纷杂，也不能使己方真乱；阵形浑成，也不易败。示乱须以有序为本，示怯须以勇为本，示弱须以强为本。治乱关乎编制，勇怯关乎态势，强弱关乎部署。善于调动敌人，显出某种形势，敌人便跟随；给出诱因，敌人便趋取。以利益引动，再以备好的兵力等待。善战者着重利用势，不把要求全压在个人身上，因而能够选人并发挥态势。利用势使人作战，如使木石滚动：放稳则静，处险则动，方的易止，圆的易行。",
+    "notes": "本段并有多层论述，完整按现有段落翻译。“乱生于治”等按示形的根基理解；“以卒待之”之卒有兵力、最终等异解，此稿取士卒。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "亂生於治",
+        "definition": "等按示形的根基理解。",
+        "kind": "字词"
+      },
+      {
+        "term": "以卒待之",
+        "definition": "之卒有兵力、最终等异解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 79,
+    "original": "故善戰人之勢，如轉圓石於千仞之山者，勢也。",
+    "translation": "所以，善于组织作战的态势，就像使圆石从高山上滚下；这就是势的作用。",
+    "notes": "以借势说明组织与条件的力量，不把士卒当无责任主体的物件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 80,
+    "original": "孫子曰：凡先處戰地而待敵者佚，後處戰地而趨戰者勞。故善戰者，致人而不致於人。",
+    "translation": "孙子说：先到战地等敌，比较从容；后来赶赴战地急于交战，就疲劳。所以，善战者使敌人受自己调动，而不受敌人调动。",
+    "notes": "“致人”指使敌来、掌握主动，不是把所有行动都解释成操控他人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "致人",
+        "definition": "指使敌来、掌握主动。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 81,
+    "original": "能使敵自至者，利之也；能使敵不得至者，害之也。故敵佚能勞之，飽能饑之，安能動之。",
+    "translation": "能让敌人自己来到，是因为以利引之；能让敌人不能来到，是因为使其有所顾忌。因此，可以使安逸者劳顿、饱足者饥乏、安定者移动。",
+    "notes": "一组古代战场主动权论述，不新增现代设施、行动细节。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 82,
+    "original": "出其所不趨，趨其所不意。\n行千里而不勞者，行於無人之地也。",
+    "translation": "从敌人来不及趋救的地方出现，赶向敌人未曾预料之处。行军很远而不受困扰，是因为走在没有敌军阻碍的地方。",
+    "notes": "“无人之地”在军事语境指少敌阻，不是断言当地没有居民；前句“所不趋”也有不同释读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 83,
+    "original": "攻而必取者，攻其所不守也；守而必固者，守其所不攻也。",
+    "translation": "攻而能取，是攻对方没有有效防守处；守而能固，是守住对方不能有效攻击的要害。",
+    "notes": "“所不守”“所不攻”重虚实、主动权，不按没有任何士卒的字面绝对化。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "所不守",
+        "definition": "“所不攻”重虚实、主动权。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 84,
+    "original": "故善攻者，敵不知其所守；善守者，敵不知其所攻。",
+    "translation": "所以，善攻使敌人不知道该守哪里，善守使敌人不知道该攻哪里。",
+    "notes": "通过变化隐藏重点，并非超自然隐身。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 85,
+    "original": "微乎微乎！至于無形；神乎神乎！至于無聲，故能為敵之司命。\n進而不可禦者，沖其虛也；退而不可追者，速而不可及也。",
+    "translation": "精微到看不出形，神妙到听不到声，因此能掌握敌军行动的关键。前进难以阻挡，是冲击空虚处；退却难以追上，是行动迅速而不可及。",
+    "notes": "“无形无声”夸示意图难察，“司命”为掌握生死关键的比喻。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "司命",
+        "definition": "为掌握生死关键的比喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 86,
+    "original": "故我欲戰，敵雖高壘深溝，不得不與我戰者，攻其所必救也；我不欲戰，雖畫地而守之，敵不得與我戰者，乖其所之也。",
+    "translation": "我想交战，敌人即使深沟高垒也不得不出来，是因为攻其必须救援处；我不想交战，即使划地作守，敌人也难迫我作战，是因为改变了它原定的趋向。",
+    "notes": "“画地”夸守备不厚也可避战，“乖其所之”取使其行动目标受扰，不补造具体计谋。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "畫地",
+        "definition": "夸守备不厚也可避战。",
+        "kind": "字词"
+      },
+      {
+        "term": "乖其所之",
+        "definition": "取使其行动目标受扰。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 87,
+    "original": "故形人而我無形，則我專而敵分。我專為一，敵分為十，是以十攻其一也，則我衆而敵寡。能以衆擊寡者，則吾之所與戰者，約矣。",
+    "translation": "使敌人露出部署，而自己不露重点，我方就能集中、敌方却分散。我方集中一处，敌方分为十处，局部便形成以十对一。我多敌少，与我实际交战的敌力便有限。",
+    "notes": "十、一为集中分散的示意，非所有战斗的固定数量公式；“约”取少、局限。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "約",
+        "definition": "取少、局限。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 88,
+    "original": "吾所與戰之地不可知，不可知，則敵所備者多，敵所備者多，則吾之所與戰者寡矣。",
+    "translation": "我将要交战的地点不让敌人预知，它要防备的地方就多；备处越多，实际同我交战的兵力就越少。",
+    "notes": "论局部优势由不确定性形成，不等于总兵力已凭空减少。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 89,
+    "original": "故備前則後寡，備後則前寡，備左則右寡，備右則左寡，無所不備，則無所不寡。",
+    "translation": "防前，后面就少；防后，前面就少；防左，右边就少；防右，左边就少。处处都防，便处处不足。",
+    "notes": "说明有限兵力分配取舍，不是否定全面安全管理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 90,
+    "original": "寡者，備人者也；衆者，使人備己者也。",
+    "translation": "兵力显少，是因为处处防别人；兵力能集中显多，是使别人处处防自己。",
+    "notes": "“众寡”着眼于可投入的局部有效力量。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 91,
+    "original": "故知戰之地，知戰之日，則可千里而會戰；",
+    "translation": "知道交战地点和日期，就能够从远处按时会师。",
+    "notes": "“千里”概说远途，前提是侦知、协调及条件允许。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "千里",
+        "definition": "概说远途，前提是侦知、协调及条件允许。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 92,
+    "original": "不知戰之地，不知戰之日，則左不能救右，右不能救左，前不能救後，後不能救前，而況遠者數十里，近者數里乎！",
+    "translation": "不知道地点与日期，就会左不能援右、右不能援左、前后不能相救，更何况各部远隔几十里、近也隔几里呢！",
+    "notes": "强调时间、空间协调，不以古里数机械预测现代通信和机动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 93,
+    "original": "以吾度之，越人之兵雖多，亦奚益於勝敗哉！",
+    "translation": "据我衡量，越军即使人数多，对于最终胜负又能增益多少呢！",
+    "notes": "“越人”对应古代吴越语境，不能脱离时代拿现代族群作军事定性。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 94,
+    "original": "故曰：勝可擅也。",
+    "translation": "所以说，胜势是可以争取并掌握的。",
+    "notes": "底本“擅”取专有、掌握；与前文不可强造敌隙不矛盾，此处重集中条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 95,
+    "original": "敵雖衆，可使無鬥。",
+    "translation": "敌军虽多，也可以使它难以合力交战。",
+    "notes": "“无斗”按不能有效投入战斗理解，不必等于每人都完全不战。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 96,
+    "original": "故策之而知得失之計，作之而知動靜之理，形之而知死生之地，角之而知有餘不足之處。故形兵之極，至於無形。",
+    "translation": "因此，筹察可知得失，触动可知动静，示形可知其安危之地，试探比较可知其强弱所在。所以，部署的极致，在于使敌看不出固定形迹。",
+    "notes": "“策、作、形、角”分别侧重筹察、触动、示形、较试；属古代试敌观察原则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 97,
+    "original": "無形，則深間不能窺，智者不能謀。因形而措勝於衆，衆不能知。人皆知我所以勝之形，而莫知吾所以制勝之形。",
+    "translation": "没有固定形迹，深入的间谍也难窥测，智者也难预谋。根据敌情把胜利展现在众人眼前，众人却未必知道其所以然；人们看见获胜的结果，却不知道如何组织成这样的胜势。",
+    "notes": "区分可见结果与制胜过程；“无形”不指真实没有部署。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無形",
+        "definition": "不指真实没有部署。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 98,
+    "original": "故其戰勝不復，而應形於無窮。",
+    "translation": "所以，取胜的方式不机械重复，而是随对方形势作无穷变化。",
+    "notes": "“不复”指不照抄旧法，非既往经验毫无价值。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不復",
+        "definition": "指不照抄旧法。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 99,
+    "original": "夫兵形象水，水之行，避高而趨下；兵之勝，避實而擊虛。水因地而制行，兵因敵而制勝。故兵無成勢，無恒形，能因敵變化而取勝者，謂之神。",
+    "translation": "军队的部署像水：水避高趋低，用兵避坚实、击空虚。水因地而变流向，兵因敌而求胜。所以，兵没有永远固定的势，也没有永远固定的形；能随敌变化而取胜，才称得上神妙。",
+    "notes": "比喻强调因势调整，不是水流原理可直接推导全部战争规则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 100,
+    "original": "故五行無常勝，四時無常位，日有短長，月有死生。",
+    "translation": "所以，五行没有一行永远占胜，四季没有一季永远居位，白昼有长短，月亮有晦明。",
+    "notes": "五行相胜与月之死生是古代变化观，“死生”在此为月暗月明，并非月球生灭。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "死生",
+        "definition": "为月暗月明。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 101,
+    "original": "孫子曰：凡用兵之法，將受命於君，合軍聚衆，交和而舍，莫難於軍爭。",
+    "translation": "孙子说：用兵，将领受君命，合军聚众，与敌相接而驻营，其中最难的是争取有利条件。",
+    "notes": "“交和而舍”释义有异，此稿依两军接近、驻舍理解；“军争”不是军内争吵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "交和而舍",
+        "definition": "释义有异。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 102,
+    "original": "軍爭之難者，以迂為直，以患為利。",
+    "translation": "军争难在把迂远转为便捷，把不利转为有利。",
+    "notes": "“直”重实现目的的有效，不只是地图直线。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "直",
+        "definition": "重实现目的的有效。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 103,
+    "original": "故迂其途，而誘之以利，後人發，先人至，此知迂直之計者也。\n故軍爭為利，軍爭為危。",
+    "translation": "使行路看似迂回，同时用利益牵动对方，便可后出发而先到。这是懂得迂直转换的人。争利既可能得利，也可能招险。",
+    "notes": "“迂其途”之主语可有不同读法，本稿保留迂行配合诱利的大意，不编造路线。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 104,
+    "original": "舉軍而爭利，則不及；委軍而爭利，則輜重捐。",
+    "translation": "全军一起赶去争利，往往来不及；丢开大部队轻装争利，又会损失辎重。",
+    "notes": "“委军”联系舍弃后续、轻装急行，两难关乎速度与保障。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "委軍",
+        "definition": "联系舍弃后续、轻装急行，两难关乎速度与保障。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 105,
+    "original": "是故卷甲而趨，日夜不處，倍道兼行，百里而爭利，則擒三軍將，勁者先，疲者後，其法十一而至；五十里而爭利，則蹶上軍將，其法半至；三十里而爭利，則三分之二至。",
+    "translation": "因此，卷起铠甲急走，昼夜不停，加倍赶路；为争利急行百里，可能连主将也被俘，强者先到、疲者落后，通常仅十分之一到达；急行五十里，前军也易受挫，约一半到达；急行三十里，约三分之二到达。",
+    "notes": "距离、比例是古代强行军的经验表述，不是现代体能训练处方；“蹶”取挫败。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "蹶",
+        "definition": "取挫败。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 106,
+    "original": "是故軍無輜重則亡，無糧食則亡，無委積則亡。",
+    "translation": "所以，军队没有辎重、没有粮食、没有储备，都可能败亡。",
+    "notes": "“委积”为储积物资；三者相联而非互不重叠的现代分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "委積",
+        "definition": "为储积物资。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 107,
+    "original": "故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+    "translation": "不了解诸侯意图，就不能预定结交；不知山林险阻、低湿沼泽的形势，就不能行军；不用熟悉当地的人引导，就难得地利。",
+    "notes": "“乡导”即向导，“豫交”含预先安排交往联盟。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "鄉導",
+        "definition": "即向导。",
+        "kind": "字词"
+      },
+      {
+        "term": "豫交",
+        "definition": "含预先安排交往联盟。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 108,
+    "original": "故兵以詐立，以利動，以分合為變者也。",
+    "translation": "军事行动凭欺敌立足，按利益而动，用分散与集中实现变化。",
+    "notes": "译出古战术思想，不扩展为欺骗一般公众的正当理由。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 109,
+    "original": "故其疾如風，其徐如林，侵掠如火，不動如山，難知如陰，動如雷震。",
+    "translation": "迅速如风，舒缓整肃如林，侵掠如火，稳守不动如山，难以窥知如阴暗，发动如雷震。",
+    "notes": "六个比喻分述不同状态，不是同时要求一切行动又快又不动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 110,
+    "original": "掠鄉分衆，廓地分利，懸權而動。",
+    "translation": "获取乡野物资，要分布兵力；拓展土地，要分配利益；权衡轻重以后再行动。",
+    "notes": "“掠乡分众”“廓地分利”有不同古注，按分兵取给、分利组织解释；为历史内容，不构成现实掠夺建议。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 111,
+    "original": "先知迂直之計者勝，此軍爭之法也。\n《",
+    "translation": "预先懂得迂直之计的人能取胜，这是军争的原则。",
+    "notes": "段末书名号与下一段连读，不改变原分段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 112,
+    "original": "軍政》曰：「言不相聞，故為金鼓；視不相見，故為旌旗。」",
+    "translation": "《军政》说：“话语彼此听不见，所以使用金鼓；身形彼此看不清，所以使用旗帜。”",
+    "notes": "《军政》为原文所引兵书名，“金”联系钲等金属号器。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "金",
+        "definition": "联系钲等金属号器。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 113,
+    "original": "夫金鼓旌旗者，所以一民之耳目也。",
+    "translation": "金鼓与旗帜，是用来统一士卒的听觉、视觉指令。",
+    "notes": "“民”在此指军众，非所有民众日常耳目都要一致。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "民",
+        "definition": "指军众。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 114,
+    "original": "民既專一，則勇者不得獨進，怯者不得獨退，此用衆之法也。",
+    "translation": "号令统一，勇者不能独自前冲，怯者不能独自后退；这就是指挥众人的方法。",
+    "notes": "强调协同行动与纪律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 115,
+    "original": "故夜戰多金鼓，晝戰多旌旗，所以變人之耳目也。",
+    "translation": "所以，夜战多用金鼓，昼战多用旗帜，以适应耳目所能接收的信号。",
+    "notes": "“变”联系因昼夜而改用信号，不是改变人体器官。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "變",
+        "definition": "联系因昼夜而改用信号。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 116,
+    "original": "三軍可奪氣，將軍可奪心。",
+    "translation": "军队的锐气可以受挫，将军的意志也可以被动摇。",
+    "notes": "“夺气”“夺心”重士气和判断，不是夺取灵魂。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "奪氣",
+        "definition": "“夺心”重士气和判断。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 117,
+    "original": "是故朝氣銳，晝氣惰，暮氣歸。",
+    "translation": "因此，初起锐气盛，历时渐久容易懈怠，到了后期便思归。",
+    "notes": "朝、昼、暮可同时喻交战士气阶段，不能只当钟表时段的必然规律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 118,
+    "original": "故",
+    "translation": "因此，",
+    "notes": "与下一段连读，底本单列承接词。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 119,
+    "original": "善用兵者，避其銳氣，擊其惰歸，此治氣者也；",
+    "translation": "善用兵者，避开对手锐气正盛时，乘其疲惫思归时再击；这是掌握士气。",
+    "notes": "“治气”是管理与判断士气，不是呼吸医疗术。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "治氣",
+        "definition": "是管理与判断士气。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 120,
+    "original": "以治待亂，以靜待嘩，此治心者也；",
+    "translation": "用整齐应对混乱，用沉静应对喧嚣，这是保持心志。",
+    "notes": "“治心”着眼指挥心理稳定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "治心",
+        "definition": "着眼指挥心理稳定。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 121,
+    "original": "以近待遠，以佚待勞，以飽待饑，此治力者也；",
+    "translation": "在近处等候远来，用休整充分应对疲劳，用饱足应对饥乏，这是掌握体力。",
+    "notes": "从补给、距离与休整讨论条件，不仅个人肌力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 122,
+    "original": "無邀正正之旗，無擊堂堂之陣，此治變者也。\n故用兵之法，高陵勿向，背丘勿逆，佯北勿從，銳卒勿攻，餌兵勿食，歸師勿遏，圍師必闕，窮寇勿迫，此用兵之法也。",
+    "translation": "不截击旗号齐整的队伍，不硬击阵容堂皇的军阵，这是掌握变化。用兵不要仰攻高地，不要迎击背靠山丘的对手；不追佯败，不攻锐卒，不吞诱饵，不硬拦归军；围敌须留余口，穷敌不要逼迫过甚。",
+    "notes": "本段完整译出后接原则。它们是古代条件性经验，不应机械视为任何地形、技术条件下的绝对禁令。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 123,
+    "original": "孫子曰：凡用兵之法，將受命於君，合軍聚眾。圮地無舍，衢地合交，絕地無留，圍地則謀，死地則戰。途有所不由，軍有所不擊，城有所不攻，地有所不爭，君命有所不受。故將通於九變之利者，知用兵矣；將不通於九變之利，雖知地形，不能得地之利矣；治兵不知九變之術，雖知地利，不能得人之用矣。",
+    "translation": "孙子说：将领受命组军，遇毁败难行地不驻宿，交通要地重结交，隔绝地不久留，被围则谋出路，死地则奋战。有路不走，有军不击，有城不攻，有地不争，也有君命不受。通晓这些变通利益，才算知兵；不懂变通，即使知地形也用不上地利；不懂变通的治军，即使有地利也用不好人。",
+    "notes": "“九变”重多端变化，不强凑现存文字必须恰九条。“君命不受”限于本文临机军事判断，不是现代普遍免责。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "九變",
+        "definition": "重多端变化。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 124,
+    "original": "是故智者之慮，必雜於利害，雜於利而務可信也，雜於害而患可解也。",
+    "translation": "智者考虑问题，必把利害合看：困境中考虑有利处，事情才可成；得利时考虑危害，祸患才可解。",
+    "notes": "“杂于利”“杂于害”是双向权衡，不能只列有利证据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "雜於利",
+        "definition": "“杂于害”是双向权衡。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 125,
+    "original": "是故屈諸侯者以害，役諸侯者以業，趨諸侯者以利。",
+    "translation": "使诸侯屈服，靠它所忌惮的损害；使其受牵制，靠使它忙于应付的事务；使其趋赴，靠它所求的利益。",
+    "notes": "“业”在此是需应付之事，非现代职业；为古代竞争政治观。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "業",
+        "definition": "是需应付之事。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 126,
+    "original": "故用兵之法，無恃其不來，恃吾有以待之；無恃其不攻，恃吾有所不可攻也。",
+    "translation": "用兵不要寄望敌人不来，要依靠自己有准备；不要寄望敌人不攻，要依靠自身具备难攻的条件。",
+    "notes": "强调可控准备，不是鼓励先发战争。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 127,
+    "original": "故將有五危︰必死，可殺也﹔必生，可虜也﹔忿速，可侮也﹔廉潔，可辱也﹔愛民，可煩也。",
+    "translation": "将领有五种危险：只知拼死，易被杀；只求活命，易被俘；急躁易怒，易被挑衅；过度顾惜清名，易被羞辱激动；一味忧爱民众，易被牵累。",
+    "notes": "批评的是德性失度或执一，不是仁爱、廉洁本身为错；古军政语境不作现代心理诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 128,
+    "original": "凡此五者，將之過也，用兵之災也。",
+    "translation": "这五项，是将领可能有的偏失，也是用兵的祸端。",
+    "notes": "“过”侧重过度、失当。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "過",
+        "definition": "侧重过度、失当。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 129,
+    "original": "覆軍殺將，必以五危，不可不察也。",
+    "translation": "军队覆败、将领被杀，可能由这五种危险而来，不能不审察。",
+    "notes": "原文“必”作强告诫；译文不把五项当作战争失败的全部唯一成因。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 130,
+    "original": "孫子曰：凡處軍相敵，絕山依谷，視生處高，戰隆無登，此處山之軍也。",
+    "translation": "孙子说：部署军队、观察敌情，越山应依谷地，向阳处选高地，遇高处敌军不要仰攻；这是山地驻军的原则。",
+    "notes": "“视生”常释向阳，“战隆”指战于高地；不将其当现代野外安全手册。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "視生",
+        "definition": "常释向阳。",
+        "kind": "字词"
+      },
+      {
+        "term": "戰隆",
+        "definition": "指战于高地。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 131,
+    "original": "絕水必遠水，客絕水而來，勿迎之于水內，令半濟而擊之，利；欲戰者，無附于水而迎客，視生處高，無迎水流，此處水上之軍也。",
+    "translation": "渡河后离开水边；敌军渡来，不在水中迎战，待其半渡而击较有利。若求战，不贴水迎敌；驻高向阳，不逆水流迎击。这是水边驻军的原则。",
+    "notes": "古代河流作战经验，未增加现代工程、武器或实施细节。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 132,
+    "original": "絕斥澤，惟亟去無留，若交軍於斥澤之中，必依水草，而背衆樹，此處斥澤之軍也。",
+    "translation": "穿越盐碱沼泽，要尽快离开，不可停留；若不得不在沼泽交战，就依靠水草，背靠树木。",
+    "notes": "“斥泽”是低湿盐碱地一类地貌，非现代边境检查区。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "斥澤",
+        "definition": "是低湿盐碱地一类地貌。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 133,
+    "original": "平陸處易，而右背高，前死後生，此處平陸之軍也。",
+    "translation": "平地驻军，选择平坦地，右侧和后方依高，前有难地、后有生地，这是平陆驻军的原则。",
+    "notes": "“前死后生”具体训释有差别，本稿取前难后易、背有凭依之意，不编造地形图。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "前死後生",
+        "definition": "具体训释有差别。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 134,
+    "original": "凡此四軍之利，黃帝之所以勝四帝也。",
+    "translation": "掌握这四种环境的有利条件，是黄帝据说能胜四帝的缘故。",
+    "notes": "黄帝战四帝属传统历史传说层，不作为已证战役。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 135,
+    "original": "凡軍好高而惡下，貴陽而賤陰，養生而處實，軍無百疾，是謂必勝。",
+    "translation": "驻军通常喜高厌低、重向阳避阴湿，照顾生养、处于坚实之地，减少疾病，才有胜利保障。",
+    "notes": "“军无百疾”为理想夸说，不能承诺择地即可杜绝疾病。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "軍無百疾",
+        "definition": "为理想夸说。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 136,
+    "original": "丘陵堤防，必處其陽，而右背之，",
+    "translation": "遇丘陵堤防，应据其向阳面，并使它在右侧、后方形成依靠。",
+    "notes": "“右背”是原文传统方向安排，不把它绝对化为所有场景通用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "右背",
+        "definition": "是原文传统方向安排。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 137,
+    "original": "此兵之利，地之助也。",
+    "translation": "这是军事得利，也是地形给予的助益。",
+    "notes": "承上地利对行动的辅助。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 138,
+    "original": "上雨，水沫至，欲涉者，待其定也。",
+    "translation": "上游降雨，河中浮沫冲来，想渡水时应等水势安定。",
+    "notes": "“上雨”指上游有雨，重点是察洪水征兆，不是完整涉水安全指南。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "上雨",
+        "definition": "指上游有雨，重点是察洪水征兆。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 139,
+    "original": "凡地有絕澗，遇天井、天牢、天羅、天陷、天隙，必亟去之，勿近也。吾遠之，敵近之；吾迎之，敵背之。軍旁有險阻、潢井、葭葦、林木、蘙薈者，必謹覆索之，此伏奸之所處也。",
+    "translation": "遇绝涧、天井、天牢、天罗、天陷、天隙等险地，应赶快离开，不要靠近；自己远离，使敌近之；自己面对，使敌背之。军旁有险阻、低洼积水、芦苇、林木和茂草，须仔细反复搜索，因为可能藏伏兵、奸细。",
+    "notes": "六种险地为古代形势名，不能仅凭字面等同现代地图标准术语；“覆索”为复查搜察。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "覆索",
+        "definition": "为复查搜察。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 140,
+    "original": "敵近而靜者，恃其險也；遠而挑戰者，欲人之進也；其所居易者，利也；",
+    "translation": "敌近而安静，多因依仗险势；敌远却挑战，多想引人前进；敌驻地平易，可能是在示利诱我。",
+    "notes": "均为原文经验性征象，不能据单一现象作必然判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 141,
+    "original": "衆樹動者，來也；衆草多障者，疑也；鳥起者，伏也；獸駭者，覆也；塵高而銳者，車來也；卑而廣者，徒來也；散而條達者，樵采也；少而往來者，營軍也；",
+    "translation": "树林成片摇动，可能有敌来；草间多遮障，可能设疑阵；鸟突然飞起，可能有埋伏；兽惊奔，可能有伏袭。尘高而尖，多为车来；低而广，多为步兵来；散成条状，多为樵采；尘少而往来，多为营地活动。",
+    "notes": "尘迹、动物反应受多种因素影响，译文用可能、多为表其经验性质；非可靠单一侦察法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 142,
+    "original": "辭卑而益備者，進也；辭強而進驅者，退也；輕車先出，居其側者，陣也；無約而請和者，謀也；奔走而陳兵者，期也；半進半退者，誘也；杖而立者，饑也；汲而先飲者，渴也；見利而不進者，勞也；鳥集者，虛也；夜呼者，恐也；軍擾者，將不重也；旌旗動者，亂也；吏怒者，倦也；粟馬肉食，軍無懸缻，而不返其舍者，窮寇也；諄諄翕翕，徐與人言者，失衆也；數賞者，窘也；數罰者，困也；先暴而後畏其衆者，不精之至也；來委謝者，欲休息也。",
+    "translation": "言辞谦卑却加强准备，可能将进；措辞强硬又前驱示势，可能将退。轻车先出居侧，是布阵；无约而求和，可能有谋；奔走陈兵，是赶赴约会时机；半进半退，是诱动。倚兵器而立，可能饥饿；取水先自饮，可能口渴；见利不进，可能疲劳；鸟落营中，可能营空；夜间惊呼，可能恐慌；军中扰动，可能将领威信不足；旗帜纷动，可能阵乱；官吏急怒，可能疲倦。用粮喂马、杀畜吃肉，不再悬锅、不回营舍，可能已作绝境打算。反复柔声笼络，可能失去军心；频赏可能窘迫，频罚可能困难；先暴虐后惧怕部众，是极不会治军；来使委婉致谢，可能想休整。",
+    "notes": "本段为古代相敌征候集，全部按现用段落译出，不把征象当必然证据。“进驱”“期”“粟马肉食”“诸谆翕翕”等有古注差别，采用与上下文可通的读法，待校。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 143,
+    "original": "兵怒而相迎，久而不合，又不相去，必謹察之。",
+    "translation": "敌军怒气冲冲迎来，却久不交战，也不离去，一定要谨慎察看其意图。",
+    "notes": "表面情绪不能替代对实际行动的观察。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 144,
+    "original": "故兵非貴益多也，惟無武進，足以併力、料敵、取人而已。夫惟無慮而易敵者，必擒於人。",
+    "translation": "兵力不以越多越可贵，只要不轻率冒进，能集中力量、判断敌情、选用合适的人就够了。无筹虑而轻敌的人，必容易受制于人。",
+    "notes": "“取人”也有取胜于人等释法，此稿取选用人才，保留异义待审；“武进”取恃勇冒进。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "武進",
+        "definition": "取恃勇冒进。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 145,
+    "original": "卒未親附而罰之，則不服，不服則難用也。卒已親附而罰不行，則不可用也。",
+    "translation": "士卒还未亲附就惩罚，会不服，不服就难指挥；已经亲附却不能执行纪律，也不能使用。",
+    "notes": "论信任与纪律配合，不是体罚合法性依据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 146,
+    "original": "故令之以文，齊之以武，是謂必取。",
+    "translation": "以文德教令引导，以军纪整齐，才是争取胜利的办法。",
+    "notes": "“文”“武”在此分别侧重教化与纪律，不是文学、武术课程。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "文",
+        "definition": "“武”在此分别侧重教化与纪律。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 147,
+    "original": "令素行以教其民，則民服；令素不行以教其民，則民不服。",
+    "translation": "平日号令能落实，用来教导士卒，士卒便服；平日不能落实，士卒就不服。",
+    "notes": "“素”指平常，纪律应有连续可信性。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "素",
+        "definition": "指平常，纪律应有连续可信性。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 148,
+    "original": "令素行者，與衆相得也。",
+    "translation": "号令平常能够落实，是因为同众人相互信服、配合。",
+    "notes": "“相得”重上下相应，不仅单向压服。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "相得",
+        "definition": "重上下相应。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 149,
+    "original": "孫子曰：凡地形有通者、有掛者、有支者、有隘者、有險者、有遠者。",
+    "translation": "孙子说：地形有通、挂、支、隘、险、远六类。",
+    "notes": "各名在下文按行动关系定义，不是现代地貌学六分法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 150,
+    "original": "我可以往，彼可以來，曰通。通形者，先居高陽，利糧道，以戰則利。",
+    "translation": "我能往、敌能来的，叫通地。此地先占高处向阳处，保证粮道，交战较有利。",
+    "notes": "“通”重双方行动可达，非无任何地形差异。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "通",
+        "definition": "重双方行动可达。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 151,
+    "original": "可以往，難以返，曰掛。掛形者，敵無備，出而勝之；敵若有備，出而不勝，難以返，不利。",
+    "translation": "可以前进、难以返回的，叫挂地。敌无备可出而取胜；敌有备而不能胜，就难返，因而不利。",
+    "notes": "“挂”比喻进出不对称的牵挂、受阻。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "掛",
+        "definition": "比喻进出不对称的牵挂、受阻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 152,
+    "original": "我出而不利，彼出而不利，曰支。支形者，敵雖利我，我無出也，引而去之，令敵半出而擊之，利。",
+    "translation": "我出不利、敌出也不利，叫支地。即使敌示利，也不要贸然出；可退引其出，等其部分出来再击。",
+    "notes": "原文条件性原则，不新增现代行动线路。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 153,
+    "original": "隘形者，我先居之，必盈之以待敵。若敵先居之，盈而勿從，不盈而從之。",
+    "translation": "隘地，我方先到，就应充实守备待敌；敌先到，守备充足便不强进，不充足才考虑进取。",
+    "notes": "“盈”取充满、守备充足，不能只数地面站满多少人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "盈",
+        "definition": "取充满、守备充足。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 154,
+    "original": "險形者，我先居之，必居高陽以待敵；若敵先居之，引而去之，勿從也。",
+    "translation": "险地，我先到应据高向阳等敌；敌先到，就退离，不要仰从。",
+    "notes": "强调不以不利条件硬争。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 155,
+    "original": "遠形者，勢均，難以挑戰，戰而不利。",
+    "translation": "相距遥远、力量相当，难以主动挑战，交战不利。",
+    "notes": "“远形”是双方距离条件，非一切远征必败的断语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "遠形",
+        "definition": "是双方距离条件。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 156,
+    "original": "凡此六者，地之道也，將之至任，不可不察也。",
+    "translation": "这六项，是利用地形的道理，也是将领重大责任，不能不察。",
+    "notes": "“至任”是极重要的职责。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "至任",
+        "definition": "是极重要的职责。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 157,
+    "original": "故兵有走者、有弛者、有陷者、有崩者、有亂者、有北者。凡此六者，非天之災，將之過也。",
+    "translation": "军队有奔走、松弛、陷没、崩溃、混乱、败北六种问题。这不是天降灾害，而是将领的过失。",
+    "notes": "把可控组织问题归于指挥责任，不拿天命推卸。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 158,
+    "original": "夫勢均，以一擊十，曰走；卒强吏弱，曰弛；吏强卒弱，曰陷；大吏怒而不服，遇敵懟而自戰，將不知其能，曰崩；將弱不嚴，教道不明，吏卒無常，陳兵縱橫，曰亂；將不能料敵，以少合衆，以弱擊強，兵無選鋒，曰北。",
+    "translation": "条件相近却以一当十，是走；士卒强、军官弱，是弛；军官强、士卒弱，是陷；高级军官愤怒不服、遇敌自行开战而主将不知其能，是崩；主将软弱、纪律教育不明、官兵职守不定、阵列杂乱，是乱；不能料敌，以少敌众、以弱敌强，又无精锐先锋，是北。",
+    "notes": "六败为本书特定定义，强弱指训练、约束等综合关系，非简单个人肌力；“上军”等编制不按现代军衔换算。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 159,
+    "original": "凡此六者，敗之道也，將之至任，不可不察也。",
+    "translation": "这六种情况，都是走向失败的途径，属将领重大责任，不能不察。",
+    "notes": "重在识别可改善的组织缺陷。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 160,
+    "original": "夫地形者，兵之助也。",
+    "translation": "地形，是作战的辅助条件。",
+    "notes": "不把地形视作无需人事判断就必胜的原因。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 161,
+    "original": "料敵制勝，計險厄遠近，上將之道也。",
+    "translation": "判断敌人以争取胜利，计算险易、远近，是优秀将领的职责。",
+    "notes": "“上将”这里指高明将领，不是现代军衔上将。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "上將",
+        "definition": "这里指高明将领。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 162,
+    "original": "知此而用戰者必勝，不知此而用戰者必敗。",
+    "translation": "懂得这些并据以作战，就有胜利保障；不懂却作战，就会失败。",
+    "notes": "“必”是原论强调，不能当作现代无例外预测。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "必",
+        "definition": "是原论强调。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 163,
+    "original": "故戰道必勝，主曰無戰，必戰可也；戰道不勝，主曰必戰，無戰可也。",
+    "translation": "如果依作战条件能胜，即使君主说不战，也可以作战；如果条件不能胜，即使君主说必战，也可以不战。",
+    "notes": "强调将领基于实情的判断；具体法定权限须由所处制度规定，不能直接套作现代越权授权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 164,
+    "original": "是故進不求名，退不避罪，唯民是保，而利合於主，國之寶也。\n視卒如嬰兒，故可以與之赴深溪；視卒如愛子，故可與之俱死。",
+    "translation": "因此，进不为求名，退不为避罪，只求保全民众、符合国家正当利益，这样的将领是国宝。看待士卒如幼儿，才能同赴艰险；视如爱子，才能共同面对死亡。",
+    "notes": "原文“利合于主”联系君主、国家利益；关爱士卒不能用作迫使他人牺牲的道德绑架。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 165,
+    "original": "厚而不能使，愛而不能令，亂而不能治，譬若驕子，不可用也。",
+    "translation": "厚待却不能指挥，爱护却不能施令，混乱却不能治理，就像溺爱的孩子，难以使用。",
+    "notes": "区分仁爱与纵容；“骄子”为旧时教育比喻，不鼓励严酷惩戒。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "驕子",
+        "definition": "为旧时教育比喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 166,
+    "original": "知吾卒之可以擊，而不知敵之不可擊，勝之半也；知敵之可擊，而不知吾卒之不可以擊，勝之半也；知敵之可擊，知吾卒之可以擊，而不知地形之不可以戰，勝之半也。",
+    "translation": "只知己军能攻，不知敌军不可攻，只掌握一半；只知敌可攻，不知己军不能攻，也只一半；双方都知，却不知地形不宜战，仍只掌握一半。",
+    "notes": "“半”是认识不完整的比喻，不是精确五成胜率。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "半",
+        "definition": "是认识不完整的比喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 167,
+    "original": "故知兵者，動而不迷，舉而不窮。",
+    "translation": "所以，懂得军事的人，行动不迷乱，发起行动不易困穷。",
+    "notes": "建立在知己、知彼、知地的准备上。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 168,
+    "original": "故曰：知彼知己，勝乃不殆；知天知地，勝乃可全。",
+    "translation": "所以说，知彼知己，胜利才不易陷险；知天知地，胜利才能更完整。",
+    "notes": "“可全”重保全利益和军队，不只取得局部战果。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "可全",
+        "definition": "重保全利益和军队。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 169,
+    "original": "孫子曰：凡用兵之法，有散地，有輕地，有爭地，有交地，有衢地，有重地，有圮地，有圍地，有死地。諸侯自戰其地者，為散地；入人之地而不深者，為輕地；我得則利，彼得亦利者，為爭地；我可以往，彼可以來者，為交地；諸侯之地三屬，先至而得天下之衆者，為衢地；入人之地深，背城邑多者，為重地；山林、險阻、沮澤，凡難行之道者，為圮地；所由入者隘，所從歸者迂，彼寡可以擊吾之衆者，為圍地；疾戰則存，不疾戰則亡者，為死地。",
+    "translation": "孙子说：地势情境有九类：本国作战叫散地；入敌境不深叫轻地；双方得之都利叫争地；双方可往来叫交地；多国相接、先到可得各方助力叫衢地；深入敌境、背后已过许多城邑叫重地；山林险阻沼泽等难行处叫圮地；入口狭、归路迂、敌少能制我众叫围地；快战可存、不战将亡叫死地。",
+    "notes": "九地按战略处境分类，不是九种土壤；“三属”概言多方接壤，不强定所有情形恰三国。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "三屬",
+        "definition": "概言多方接壤。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 170,
+    "original": "是故散地則無戰，輕地則無止，爭地則無攻，交地則無絕，衢地則合交，重地則掠，圮地則行，圍地則謀，死地則戰。",
+    "translation": "所以，散地不轻战，轻地不久停，争地不硬攻已占之敌，交地不使联系断绝，衢地重结交，重地取给，圮地通过，围地谋出路，死地奋战。",
+    "notes": "“无攻”依争地已有强敌占据时理解；均须与定义相配，不作脱离条件的口号。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無攻",
+        "definition": "依争地已有强敌占据时理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 171,
+    "original": "所謂古之善用兵者，能使敵人前後不相及，衆寡不相恃，貴賤不相救，上下不相收，卒離而不集，兵合而不齊。",
+    "translation": "古代善用兵者，能使敌前后不及、大小部不能互靠、上下不能互救收整，分散难集、合兵也不协调。",
+    "notes": "说明破坏敌方协同的战略效果，未补现代破坏手段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 172,
+    "original": "合於利而動，不合於利而止。",
+    "translation": "符合利益才行动，不符合就停止。",
+    "notes": "反对因情绪或惯性行动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 173,
+    "original": "敢問︰「敵衆整而將來，待之若何？」",
+    "translation": "有人问：“敌人兵多、整齐地开来，该怎样应对？”",
+    "notes": "设问承接强敌来势。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 174,
+    "original": "曰：「先奪其所愛，則聽矣。」",
+    "translation": "回答说：“先控制它最重视的东西，它就会受牵制。”",
+    "notes": "“所爱”指战略重心、所重利益，原文未指定具体目标，不扩写为攻击平民等内容。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "所愛",
+        "definition": "指战略重心、所重利益，原文未指定具体目标。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 175,
+    "original": "故",
+    "translation": "因此，",
+    "notes": "承接词单列，后文连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 176,
+    "original": "兵之情主速，乘人之不及，由不虞之道，攻其所不戒也。",
+    "translation": "用兵的实际要求在于迅速，乘对方来不及应对，从它未料到的途径行动，攻其未戒备处。",
+    "notes": "为古代机动原则，不增加现代可执行路线或装备。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 177,
+    "original": "凡為客之道，深入則專，主人不克。掠于饒野，三軍足食。謹養而勿勞，併氣積力，運兵計謀，為不可測。",
+    "translation": "在外作战，深入后意志较集中，防守方较难制服；从富饶地区取粮，供足军食。谨慎养护，不使过劳，集中士气、积蓄力量，调动与谋划使敌难测。",
+    "notes": "“客”“主”分别指外来、地主之军；取给、征掠为古代语境，不构成现代占用许可。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "客",
+        "definition": "“主”分别指外来、地主之军。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 178,
+    "original": "投之無所往，死且不北。死焉不得，士人盡力。",
+    "translation": "置于无路可退的处境，便可能至死不逃；既无退避死亡的办法，士卒就会尽力。",
+    "notes": "“死焉不得”句法有异解，本稿依无避死之路理解。此为原书极端情境论，不作为制造危险、逼迫下属的正当手段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 179,
+    "original": "兵士甚陷則不懼，無所往則固，深入則拘，不得已則鬥。",
+    "translation": "士卒深陷险境反不退惧，无处可去便坚固，深入便受拘束，不得已便战斗。",
+    "notes": "强烈处境论有历史局限，真实人员可能有多种反应，不是普遍心理规律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 180,
+    "original": "是故其兵不修而戒，不求而得，不約而親，不令而信。禁祥去疑，至死無所之。",
+    "translation": "因此，不待整饬也能警戒，不待索求也能努力，不待约定也相亲，不待反复命令也信守。禁绝祥瑞迷信，去掉疑惑，直到死境也不再分心他向。",
+    "notes": "末句“无所之”有不同读法，此取无旁顾。原论可与前篇天时观并看，不把禁祥理解为现代禁止合理质疑。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 181,
+    "original": "吾士無餘財，非惡貨也；無餘命，非惡壽也。",
+    "translation": "士卒没有余财，不是厌恶财物；不留余命，不是厌恶长寿。",
+    "notes": "是不得已处境下的付出，不能以此声称士兵天然喜贫好死。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 182,
+    "original": "令發之日，士卒坐者涕沾襟，偃臥者淚交頤。投之無所往者，則諸、劌之勇也。",
+    "translation": "命令下达之日，坐着的人泪湿衣襟，躺着的人泪流满面；置于无处可退，便可能显出专诸、曹刿般的勇气。",
+    "notes": "“诸、刿”的人物对应有曹刿、曹沫等异说，本稿按字面常见对应并标待校；伤痛与勇敢并存，不应浪漫化绝境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 183,
+    "original": "故善用兵者，譬如率然。率然者，常山之蛇也。",
+    "translation": "善用兵，就像率然。率然是常山传说中的蛇。",
+    "notes": "以蛇的整体反应作比，是否对应具体生物不在本稿确认。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 184,
+    "original": "擊其首則尾至，擊其尾則首至，擊其中則首尾俱至。",
+    "translation": "击头则尾来救，击尾则头来救，击中间则头尾一起来救。",
+    "notes": "喻部队相互呼应，不是动物学实测结论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 185,
+    "original": "敢問︰「兵可使如率然乎？」曰︰「可。",
+    "translation": "有人问：“军队也能像率然吗？”答：“可以。",
+    "notes": "与下文同舟之喻连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 186,
+    "original": "夫吳人與越人相惡也，當其同舟而濟。遇風，其相救也，如左右手。」",
+    "translation": "吴人与越人本相仇，若同船渡水遇风，他们也会互救，像左右手一样。”",
+    "notes": "传统吴越关系的设喻，不是断言所有两国人民天然相仇。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 187,
+    "original": "是故方馬埋輪，未足恃也；齊勇如一，政之道也；剛柔皆得，地之理也。",
+    "translation": "所以，仅拴住马、埋住车轮，不足依靠；使勇气协调一致，在于治理；使刚柔各得其用，在于地势处境。",
+    "notes": "“方马”有缚马等释法，此稿取系拴；重点是靠组织、共同处境而非单靠阻逃设施。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 188,
+    "original": "故善用兵者，攜手若使一人，不得已也。",
+    "translation": "所以，善用兵者使众人携手如同一人，是共同处境使其不得不如此。",
+    "notes": "“不得已”说明共同压力，不应泛化为日常管理应剥夺退出权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不得已",
+        "definition": "说明共同压力。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 189,
+    "original": "將軍之事，靜以幽，正以治。",
+    "translation": "将军办事，应沉静而谋虑深藏，端正而治理有序。",
+    "notes": "“幽”取深隐，“正”指端正整齐。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "幽",
+        "definition": "取深隐。",
+        "kind": "字词"
+      },
+      {
+        "term": "正",
+        "definition": "指端正整齐。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 190,
+    "original": "能愚士卒之耳目，使之無知；",
+    "translation": "能使士卒的耳目不知全部意图，避免计划外泄；",
+    "notes": "这是古代保密观，不能解作士兵不应有任何知识、权利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 191,
+    "original": "易其事，革其謀，使人無識；易其居，迂其途，使人不得慮。",
+    "translation": "改变行动安排、调整谋划，使人难识；更换驻地、迂回道路，使人难预判。",
+    "notes": "“人”可兼对外窥测者；不增加具体欺骗部属的现代实施方法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "人",
+        "definition": "可兼对外窥测者。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 192,
+    "original": "帥與之期，如登高而去其梯；帥與之深入諸侯之地，而發其機，焚舟破釜，若驅群羊。驅而往，驅而來，莫知所之。",
+    "translation": "主帅授以任务，如登高后撤去梯子；率军深入后发动，如焚舟破釜，像驱羊往来，使人不知道最后将往何处。",
+    "notes": "这些为古代绝境、保密比喻，不能作为现实制造生命危险或控制人员的指导。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 193,
+    "original": "聚三軍之衆，投之於險，此謂將軍之事也。",
+    "translation": "聚集大军，投入险要处境，这是原书所说将军承担的事情。",
+    "notes": "保持历史原意，不将“投险”美化为普遍领导能力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 194,
+    "original": "九地之變，屈伸之利，人情之理，不可不察",
+    "translation": "九地的变化，进退屈伸的利益，以及人情的道理，都不能不考察",
+    "notes": "原文句尾“也”独立分到下一段，译文在此保留未完关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 195,
+    "original": "也。",
+    "translation": "啊。",
+    "notes": "本段仅为上句语气助词，不虚构新内容来填充。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 196,
+    "original": "凡為客之道，深則專，淺則散。",
+    "translation": "在外作战，深入较易集中，浅入较易离散。",
+    "notes": "为本书关于客军心理的概括，非无条件群体规律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 197,
+    "original": "去國越境而師者，絕地也；四達者，衢地也；入深者，重地也；入淺者，輕地也；背固前隘者，圍地也；無所往者，死地也。",
+    "translation": "离国越境出师，是绝地；四通之处是衢地；深入为重地，浅入为轻地；后有障碍前有狭隘为围地；无处可退为死地。",
+    "notes": "复述处境分类；“背固”之固可联系险固，不把它简单理解成有安全后盾。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "背固",
+        "definition": "之固可联系险固。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 198,
+    "original": "是故散地，吾將一其志；輕地，吾將使之屬；爭地，吾將趨其後；交地，吾將謹其守；衢地，吾將固其結；重地，吾將繼其食；圮地，吾將進其途；圍地，吾將塞其闕；死地，吾將示之以不活。",
+    "translation": "因此，散地要统一志向；轻地使各部相连；争地使后续迅速跟上；交地谨慎守备；衢地巩固盟结；重地续足军食；圮地尽快通过；围地堵住本方退隙以固志；死地示明无退生路。",
+    "notes": "“塞其阙”与前篇围敌必阙对象不同，本篇说己军。本稿解释历史思路，不认可现实封锁安全逃生口。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "塞其闕",
+        "definition": "与前篇围敌必阙对象不同，本篇说己军。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 199,
+    "original": "故兵之情：圍則禦，不得已則鬥，過則從。",
+    "translation": "军众的一般情形，是被围便抵御，不得已便战斗，陷入深险便听从。",
+    "notes": "“过则从”有不同释义，此稿取处于过险之境；不作现代行为预测或胁迫依据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "過則從",
+        "definition": "有不同释义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 200,
+    "original": "是故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+    "translation": "不了解诸侯谋划，不能预作结交；不了解山林险阻沼泽，不能行军；不用当地向导，不能充分得地利。",
+    "notes": "与《军争》复文，保持现有原文，不擅删重复。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 201,
+    "original": "四五者，不知一，非霸王之兵也。",
+    "translation": "这些方面，有一项不懂，就不足以成为霸王之军。",
+    "notes": "“四五者”指若干要项，所指有异说，不强凑清单恰四或五。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 202,
+    "original": "夫霸王之兵，伐大國，則其衆不得聚；威加於敵，則其交不得合。",
+    "translation": "霸王之军攻大国，能使其军众难聚；威势加于敌，能使其盟友难合。",
+    "notes": "“霸王”在这里为强国之主的军队，不是小说人物名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "霸王",
+        "definition": "为强国之主的军队。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 203,
+    "original": "是故不爭天下之交，不養天下之權，信己之私，威加於敵，則其城可拔，其國可隳。",
+    "translation": "因此，不必一味争夺天下交结，也不必处处培植外部权势；伸展自己的谋划、把威势加于敌，就能取城、摧解其国。",
+    "notes": "“信”取伸，“私”指自身谋划；此处与合交原则的条件关系待整体理解，不能断章称完全不需外交。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "信",
+        "definition": "取伸。",
+        "kind": "字词"
+      },
+      {
+        "term": "私",
+        "definition": "指自身谋划。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 204,
+    "original": "施無法之賞，懸無政之令。犯三軍之衆，若使一人。",
+    "translation": "施行超出常格的奖赏，发布不同于常规的号令，调动大军如同调动一人。",
+    "notes": "“无法”“无政”不是现代法治意义下任意违法，而指原书非常军令；不构成当代越法授权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 205,
+    "original": "犯之以事，勿告以言；犯之以利，勿告以害。",
+    "translation": "用任务引导他们，不把全部谋划说出；用有利目标推动，不把一切危害都预告。",
+    "notes": "解释古代信息控制观，不据此赞成隐瞒劳动、作业中的生命安全风险。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 206,
+    "original": "投之亡地然後存，陷之死地然後生。",
+    "translation": "投入似将败亡之地而后求存，陷于死境而后求生。",
+    "notes": "为极端处境论，不能当作制造事故、自伤或强迫他人的办法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 207,
+    "original": "夫衆陷於害，然後能為勝敗。",
+    "translation": "众人陷于危害，然后才可能奋力争取胜负。",
+    "notes": "承接不得已而战，不说危害必然使人更强。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 208,
+    "original": "故為兵之事，在於佯順敵之意，併敵一向，千里殺將，是謂巧能成事者也。",
+    "translation": "用兵的事情，在于先表现顺从敌意，再集中力量于一个方向，即使远赴也能打击其指挥关键；这叫巧于成事。",
+    "notes": "“千里杀将”为古代战略结果语，本稿不提供针对现实个人的实施细节。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "千里殺將",
+        "definition": "为古代战略结果语。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 209,
+    "original": "是故政舉之日，夷關折符，無通其使；厲於廊廟之上，以誅其事。",
+    "translation": "因此，决定出兵时，关闭关口、停止通行凭证，不通敌使；在庙堂严肃商议，决定军事事务。",
+    "notes": "“夷关折符”具体字义、制度有异说，此稿取封禁关通、断符信；“诛其事”不作把事情处死的字面解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 210,
+    "original": "敵人開闔，必亟入之，",
+    "translation": "敌方一露出可乘的空隙，就要及时把握。",
+    "notes": "“开阖”喻出现门户、机会，不直接解释某现代设施入口。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "開闔",
+        "definition": "喻出现门户、机会。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 211,
+    "original": "先其所愛，微與之期，",
+    "translation": "先控制对方重视的要点，隐微地与它争取时机。",
+    "notes": "“微与之期”古注有秘密约期、勿拘日期等异说，本稿暂取不显露而把握时机，列为待校。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 212,
+    "original": "踐墨隨敵，以決戰事。",
+    "translation": "按原定尺度推进，又随敌变化，以决定战事。",
+    "notes": "“践墨”联系践行绳墨、谋划，也有异解；不擅补绝对固定方案。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 213,
+    "original": "是故始如處女，敵人開戶；後如脫兔，敵不及拒。",
+    "translation": "起初如安静的少女，使敌放松门户；随后如逃脱的兔子，快得让敌来不及抵御。",
+    "notes": "“处女”“脱兔”为古代静动比喻，不以性别规定现实人的性格。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "處女",
+        "definition": "“脱兔”为古代静动比喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 214,
+    "original": "孫子曰：凡火攻有五：一曰火人，二曰火積，三曰火輜，四曰火庫，五曰火隊。",
+    "translation": "孙子说：火攻有五类：焚烧人员营处、粮草积储、运输辎重、仓库和行进队伍。",
+    "notes": "“火队”也有焚烧通道设施等异解；此为历史战争文本译释，不增添点火、配制或现实目标操作细节。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "火隊",
+        "definition": "也有焚烧通道设施等异解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 215,
+    "original": "行火必有因，烟火必素具。",
+    "translation": "施行火攻必须有相应条件，所需烟火器具须预先备好。",
+    "notes": "“因”指可凭借条件；不在本稿展开器具制作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "因",
+        "definition": "指可凭借条件。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 216,
+    "original": "發火有時，起火有日。",
+    "translation": "用火有适当时节，也要考虑当日条件。",
+    "notes": "与下文干燥、风候相连，不作为现实纵火指南。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 217,
+    "original": "時者，天之燥也。日者，月在箕、壁、翼、軫也。凡此四宿者，風起之日也。",
+    "translation": "时节，是天气干燥；所谓日，是月亮经过箕、壁、翼、轸等星宿的时候，古人认为这些日子易起风。",
+    "notes": "星宿与风的对应属于古代天文气象观，无可靠普遍预测依据；不以此安排实际用火。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 218,
+    "original": "凡火攻，必因五火之變而應之：",
+    "translation": "使用火攻，要随这五种火势情形作出应对。",
+    "notes": "“五火之变”与前列火攻种类及后述变化相关，不硬设现代五级火灾标准。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "五火之變",
+        "definition": "与前列火攻种类及后述变化相关。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 219,
+    "original": "火發於內，則早應之於外；",
+    "translation": "火从敌营内部起来，外部便及早配合。",
+    "notes": "历史战场句意，不增加现代袭击细节。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 220,
+    "original": "火發而其兵靜者，待而勿攻，極其火力，可從而從之，不可從則止；",
+    "translation": "起火后敌兵仍安静，就等待，不贸然攻击；等火势发展，能随势进就进，不能进就停止。",
+    "notes": "重观察与不机械跟进；不是消防救援程序。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不",
+        "definition": "是消防救援程序。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 221,
+    "original": "火可發於外，無待於內，以時發之；",
+    "translation": "具备从外部起火的条件，就不必等待内部，择时而动。",
+    "notes": "仅释古文逻辑，不提供现实点火技术。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 222,
+    "original": "火發上風，無攻下風；",
+    "translation": "火从上风处发起，不从下风方向迎击火势。",
+    "notes": "古代军火经验；现实火灾应依专业疏散救援指引，不能用此代替。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 223,
+    "original": "晝風久，夜風止。",
+    "translation": "白天起的风可能延续较久，夜间的风可能止息。",
+    "notes": "原文概说昼夜风候，不是所有地域、天气必然规律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 224,
+    "original": "凡軍必知有五火之變，以數守之。",
+    "translation": "军队必须知道火势变化，并依据条件测察防备。",
+    "notes": "“数”取推度、规律，非仅数五个数字。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "數",
+        "definition": "取推度、规律。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 225,
+    "original": "故以火佐攻者明，以水佐攻者強。",
+    "translation": "用火助攻，重明察；用水助攻，能增强力量。",
+    "notes": "不把两个字机械变成火必智、水必强的定律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 226,
+    "original": "水可以絕，不可以奪。",
+    "translation": "水能阻断联系，却不能像火那样直接夺毁一切物资。",
+    "notes": "“夺”有夺取、毁夺等异解，此稿按与火相较的破坏作用理解，保留待校。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "奪",
+        "definition": "有夺取、毁夺等异解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 227,
+    "original": "夫戰勝攻取，而不修其功者凶，命曰「費留」。",
+    "translation": "打赢、攻取以后，却不修治巩固所得功业，就有危险，这叫费用耗留而成果不实。",
+    "notes": "“费留”古注有费财留滞等释法；“修功”可含善后、论功，未强定单义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 228,
+    "original": "故曰：明主慮之，良將修之，",
+    "translation": "所以，明君要考虑，良将要修治落实。",
+    "notes": "承上战后成果与代价，不只攻取本身。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 229,
+    "original": "非利不動，非得不用，非危不戰。",
+    "translation": "没有利益不动，没有所得不用兵，不到危急不交战。",
+    "notes": "体现慎战条件，“得”指可实现的目的，不是任何微小利益都可开战。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "得",
+        "definition": "指可实现的目的。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 230,
+    "original": "主不可以怒而興師，將不可以慍而致戰。合於利而動，不合於利而止。",
+    "translation": "君主不能因愤怒而发兵，将领不能因怨愤而交战；有利才行动，无利就停止。",
+    "notes": "防止个人情绪主导公共生死。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 231,
+    "original": "怒可以復喜，慍可以復悅，亡國不可以復存，死者不可以復生。",
+    "translation": "愤怒可以转为喜悦，怨愤可以恢复平和，国家亡了却难再恢复，死人更不能复生。",
+    "notes": "原文“不可复存”为不可挽回之戒，不以政权名称后来复用来抹去实际损失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 232,
+    "original": "故明主慎之，良將警之，此安國全軍之道也。",
+    "translation": "所以，明君慎重，良将警惕；这是安国、保全军队的道路。",
+    "notes": "以慎战而非好战收束火攻篇。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 233,
+    "original": "孫子曰：凡興師十萬，出征千里，百姓之費，公家之奉，日費千金，內外騷動，怠于道路，不得操事者，七十萬家。",
+    "translation": "孙子说：兴兵十万、远征千里，民众与官府每日耗费巨大，境内境外扰动，道路劳顿，受影响而不能正常从业的，可能达到七十万家。",
+    "notes": "数字为古代赋役负担的论说，并非本稿统计或现代征兵推算公式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 234,
+    "original": "相守數年，以爭一日之勝，而愛爵祿百金，不知敵之情者，不仁之至也，非人之將也，非主之佐也，非勝之主也。",
+    "translation": "对峙数年只为争取一日决胜，却吝惜爵禄与赏金，不肯弄清敌情，这是极大的不仁，不配做军众主将、君主辅佐，也不配主持胜事。",
+    "notes": "“爱”取吝惜；重在以较小侦知成本减少整体战争损失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "愛",
+        "definition": "取吝惜。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 235,
+    "original": "故明君賢將，所以動而勝人，成功出於眾者，先知也。",
+    "translation": "明君贤将一动能胜、成就超出众人，缘于事先掌握情况。",
+    "notes": "“先知”指情报与判断，不是宗教先知身份。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "先知",
+        "definition": "指情报与判断。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 236,
+    "original": "先知者，不可取於鬼神，不可象於事，不可驗於度，必取於人，知敵之情者也。",
+    "translation": "事先了解敌情，不能从鬼神求得，不能只凭相似往事推测，也不能只靠度数测算，必须从知道敌情的人那里取得。",
+    "notes": "明确人的信息来源重要，但不否定一切分析、测量；反对以占卜、空类比取代实情。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 237,
+    "original": "故用間有五：有鄉間，有內間，有反間，有死間，有生間。",
+    "translation": "用间有五类：乡间、内间、反间、死间、生间。",
+    "notes": "“间”指提供隐秘敌情或传递信息的人与活动，类别下文定义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "間",
+        "definition": "指提供隐秘敌情或传递信息的人与活动，类别下文定义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 238,
+    "original": "五間俱起，莫知其道，是謂「神紀」，人君之寶也。",
+    "translation": "五类配合而运作，使外人不知其途径，称为神妙的纲纪，是君主的重要凭借。",
+    "notes": "“神纪”为精密隐密的形容，不是神秘组织名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "神紀",
+        "definition": "为精密隐密的形容。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 239,
+    "original": "鄉間者，因其鄉人而用之；",
+    "translation": "乡间，是利用对方当地人提供信息。",
+    "notes": "解释历史术语，不引导招募现实个人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 240,
+    "original": "內間者，因其官人而用之；",
+    "translation": "内间，是利用对方官员提供信息。",
+    "notes": "“官人”指任官者，不是现代称呼丈夫。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "官人",
+        "definition": "指任官者。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 241,
+    "original": "反間者，因其敵間而用之；",
+    "translation": "反间，是把对方派来的间谍转为己用。",
+    "notes": "为古代反间定义，不展开现代策反技术。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 242,
+    "original": "死間者，為誑事於外，令吾間知之，而傳於敵間也；",
+    "translation": "死间，是在外造出虚假情况，让本方间者知悉，再由其传给敌方间者。",
+    "notes": "“死”联系任务暴露后的危险，并非本书鼓励读者自伤；只释历史制度，不补具体造假操作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "死",
+        "definition": "联系任务暴露后的危险。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 243,
+    "original": "生間者，反報也。",
+    "translation": "生间，是能够回来报告情报的人。",
+    "notes": "“反”同返，重点是返回复命。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "反",
+        "definition": "同返，重点是返回复命。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 244,
+    "original": "故三軍之事，莫親於間，賞莫厚於間，事莫密於間，",
+    "translation": "军中事务，没有比间者更需亲近信任的，没有比其更宜厚赏的，也没有比相关事务更需保密的。",
+    "notes": "三组“莫”是强调语，非实际预算最高项的统计。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 245,
+    "original": "非聖智不能用間，非仁義不能使間，非微妙不能得間之實。",
+    "translation": "没有明智不能善用间，没有仁义不能使其尽力，没有精细判断不能取得真实情报。",
+    "notes": "说明保密之外还须信任、判断，不把一切所得消息都视为真实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 246,
+    "original": "微哉！微哉！",
+    "translation": "精微啊，精微啊！",
+    "notes": "叹其细密，不另造行动内容。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 247,
+    "original": "無所不用間也。",
+    "translation": "各方面都可能需要掌握隐秘情况。",
+    "notes": "“无所不用间”属古代军事语境，不作为侵害私人隐私的普遍授权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 248,
+    "original": "間事未發而先聞者，間與所告者皆死。",
+    "translation": "机密尚未实行却已泄露，原书规定间者和知情泄密者都处死。",
+    "notes": "呈现古代严酷军法，不赞成或创设现代死刑适用；实际责任须依法律程序认定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 249,
+    "original": "凡軍之所欲擊，城之所欲攻，人之所欲殺，必先知其守將、左右、謁者、門者、舍人之姓名，令吾間必索知之。",
+    "translation": "准备打击的军队、攻击的城邑、针对的人，都要先了解守将、近侍、通报者、守门者与门客的姓名，让掌情报者查明。",
+    "notes": "解释古代关系情报观，不为现实个人提供定位、跟踪或攻击资料。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 250,
+    "original": "必索敵人之間來間我者，因而利之，導而舍之，故反間可得而用也；",
+    "translation": "要查知敌方派来刺探的人，给以利益、加以引导安置，才可能转为反间。",
+    "notes": "只译历史原则，不增加针对现实间谍或个人的策反方案。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 251,
+    "original": "因是而知之，故鄉間、內間可得而使也；因是而知之，故死間為誑事，可使告敵；",
+    "translation": "由反间掌握情况，才便于使用乡间、内间；也才知道怎样使虚假信息通过死间传向敌方。",
+    "notes": "本段是古书五间配合的论说，不提供可部署的现代欺骗内容。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 252,
+    "original": "因是而知之，故生間可使如期。",
+    "translation": "也由此，使生间能够按预定要求返回报告。",
+    "notes": "“如期”可含按期、按预定事项；不保证现实情报活动可精确控制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "如期",
+        "definition": "可含按期、按预定事项。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 253,
+    "original": "五間之事，主必知之，知之必在於反間，故反間不可不厚也。",
+    "translation": "五间事务，主将必须了解；掌握这些尤其依赖反间，所以不可不厚待反间。",
+    "notes": "“主”可指君主、主持者，本稿依军政主持者理解，未把反间当唯一事实来源。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "主",
+        "definition": "可指君主、主持者。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 254,
+    "original": "昔殷之興也，伊摯在夏；周之興也，呂牙在殷。",
+    "translation": "从前商朝兴起，伊挚曾在夏；周朝兴起，吕牙曾在商。",
+    "notes": "伊挚即伊尹，吕牙联系吕尚。原书用两人经历说明先知敌情，不宜仅凭此断定他们现代意义上都是秘密间谍。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "伊摯",
+        "definition": "即伊尹，吕牙联系吕尚。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 255,
+    "original": "故明君賢將，能以上智為間者，必成大功。",
+    "translation": "所以，明君贤将能用极明智的人掌握隐情，就能成就大功。",
+    "notes": "“上智”强调人的识见，不是必须身份最高。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "上智",
+        "definition": "强调人的识见。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 256,
+    "original": "此兵之要，三軍之所恃而動也。",
+    "translation": "这是用兵的重要关键，是大军据以行动的凭借。",
+    "notes": "全书以实情支撑决策收束，不是只靠某一情报即可保证胜利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  }
+]

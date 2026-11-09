@@ -1,0 +1,3117 @@
+[
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 0,
+    "original": "天命之謂性，率性之謂道，修道之謂教。",
+    "translation": "上天赋予人的，叫作性；顺着本性而行，叫作道；修治、落实这条道路，叫作教。",
+    "notes": "“命”含赋予之意，“率”是循顺；这是本篇的天人性道观，不等同于现代遗传学。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "命",
+        "definition": "含赋予之意。",
+        "kind": "字词"
+      },
+      {
+        "term": "率",
+        "definition": "是循顺。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 1,
+    "original": "道也者，不可須臾離也，可離非道也。",
+    "translation": "道，是片刻也不应离开的；可以离开的，就不是这里所说的道。",
+    "notes": "“道”指贯穿日常的正当原则，不是外在的一项可选技艺。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "道",
+        "definition": "指贯穿日常的正当原则。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 2,
+    "original": "是故君子戒慎乎其所不睹，恐懼乎其所不聞。",
+    "translation": "因此，君子对自己未能看见的地方也戒慎，对未能听闻的地方也心存警惕。",
+    "notes": "强调没有直接监督时的自律，不是要求持续恐慌或相信暗中有人监视。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 3,
+    "original": "莫見乎隱，莫顯乎微，",
+    "translation": "没有比隐蔽处更容易显出真实的，也没有比细微处更能显露端倪的。",
+    "notes": "用反衬说内在意念、微小行为会显出人的真实状态。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 4,
+    "original": "故君子慎其獨也。",
+    "translation": "所以，君子在独自面对自己时格外谨慎。",
+    "notes": "“慎独”也含别人不知而自己知道的内在处，不限于身体独居。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 5,
+    "original": "喜怒哀樂之未發，謂之中；發而皆中節，謂之和。中也者，天下之大本也；和也者，天下之達道也。",
+    "translation": "喜怒哀乐还未发动，称为中；发动而都合乎适当分寸，称为和。中是天下的根本，和是天下共同通行的道路。",
+    "notes": "“中”不是情绪的平均值，“中节”的“中”指符合节度；本篇不以完全没有情感为目标。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "中節",
+        "definition": "的“中”指符合节度。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 6,
+    "original": "致中和，天地位焉，萬物育焉。",
+    "translation": "使中与和得到充分实现，天地便各安其位，万物便得到生长。",
+    "notes": "这是本篇将伦理秩序推及天地的理想论述，不是个人情绪能直接操纵自然的科学命题。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 7,
+    "original": "仲尼曰：「君子中庸，小人反中庸。",
+    "translation": "孔子说：“君子实行中庸，小人却背离中庸。",
+    "notes": "“仲尼”是孔子的字；此处君子小人按修养高下对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "仲尼",
+        "definition": "是孔子的字。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 8,
+    "original": "君子之中庸也，君子而時中；小人之中庸也，小人而無忌憚也。」",
+    "translation": "君子的中庸，在于有君子之德，并能随具体时宜而合乎正道；小人自以为的中庸，却是毫无顾忌。”",
+    "notes": "底本“小人之中庸”与上句“反中庸”有语义张力，按其冒称或反面表现译，不改字。“时中”不是一味折中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 9,
+    "original": "子曰：「中庸其至矣乎！",
+    "translation": "孔子说：“中庸，大概是极高的境界了吧！",
+    "notes": "本段与下一段连读，赞其难能。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 10,
+    "original": "民鮮能久矣！」",
+    "translation": "人们已经很久难以做到它了！”",
+    "notes": "“久”可联系久未能行的时间，也有久守困难的解释；本稿取前者，不把异说隐去。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 11,
+    "original": "子曰：「道之不行也，我知之矣：知者過之，愚者不及也。",
+    "translation": "孔子说：“道为什么不能实行，我知道了：自以为聪明的人走过了头，愚昧的人又达不到。",
+    "notes": "“知者”取聪明智巧者，“过”“不及”都指偏离适当尺度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知者",
+        "definition": "取聪明智巧者。",
+        "kind": "字词"
+      },
+      {
+        "term": "過",
+        "definition": "“不及”都指偏离适当尺度。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 12,
+    "original": "道之不明也，我知之矣：賢者過之，不肖者不及也。",
+    "translation": "道为什么不能彰明，我知道了：有才德的人做过了头，才德不足的人又做不到。",
+    "notes": "与上一段交错论知与行的偏差，不把贤者的所有积极行为都解释为过错。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 13,
+    "original": "人莫不飲食也，鮮能知味也。」",
+    "translation": "人人都要吃喝，真正能辨明滋味的却少。”",
+    "notes": "以日常饮食比喻人虽身处道中却未必体察。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 14,
+    "original": "子曰：「道其不行矣夫！」",
+    "translation": "孔子说：“道恐怕难以实行了啊！”",
+    "notes": "感叹现实中中庸难行，不等于放弃论道。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 15,
+    "original": "子曰：「舜其大知也與！",
+    "translation": "孔子说：“舜大概真是有大智慧的人吧！",
+    "notes": "下文以好问、察言、取中说明大智。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 16,
+    "original": "舜好問而好察邇言，隱惡而揚善，",
+    "translation": "舜喜欢向人请教，也注意考察平近的言语；不张扬人的坏处，而表彰人的善处。",
+    "notes": "“迩言”是近处、平实之言；“隐恶”在取言语之善的语境中，不等于要求隐瞒公共危害。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "邇言",
+        "definition": "是近处、平实之言。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 17,
+    "original": "執其兩端，用其中於民，",
+    "translation": "把握相对的两端，从中选择合宜的办法用来对待民众。",
+    "notes": "“中”是恰当，不是两种意见机械各取一半。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "中",
+        "definition": "是恰当。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 18,
+    "original": "其斯以爲舜乎！」",
+    "translation": "这大概就是舜之所以成为舜的缘故吧！”",
+    "notes": "归结舜的德智典范，并非生物学上解释身份。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 19,
+    "original": "子曰：「人皆曰予知，驅而納諸罟擭陷阱之中，而莫之知辟也。",
+    "translation": "孔子说：“人人都说自己聪明，可被驱赶进罗网、捕兽机关和陷阱，却不知道躲避。",
+    "notes": "“罟”“擭”分别指网、捕兽器；以入阱比喻缺少实际识见。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "罟",
+        "definition": "“擭”分别指网、捕兽器。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 20,
+    "original": "人皆曰予知，擇乎中庸，而不能期月守也。」",
+    "translation": "人人都说自己聪明，可选择中庸以后，连一个月也难以坚持。”",
+    "notes": "“期月”在此取整月之意；不作现代预约月份解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "期月",
+        "definition": "取整月之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 21,
+    "original": "子曰：「回之爲人也，擇乎中庸，得一善，則拳拳服膺而弗失之矣。」",
+    "translation": "孔子说：“颜回选择中庸，得到一点善，就牢牢记在心上，不让它丢失。”",
+    "notes": "“拳拳”形容恳切持守，“服膺”是牢记心中；颜回为孔子弟子。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "拳拳",
+        "definition": "形容恳切持守。",
+        "kind": "字词"
+      },
+      {
+        "term": "服膺",
+        "definition": "是牢记心中。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 22,
+    "original": "子曰：「天下國家可均也，爵禄可辭也，白刃可蹈也，中庸不可能也。」",
+    "translation": "孔子说：“天下国家可以治理均平，爵位俸禄可以辞让，锋利的刀刃也有人敢踏过去，中庸却难以做到。”",
+    "notes": "“蹈白刃”是勇决之喻，不鼓励冒险自伤；以强烈比较突出持中之难。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 23,
+    "original": "子路問強。",
+    "translation": "子路询问什么叫强。",
+    "notes": "子路是孔子弟子仲由，“强”在此是德性与力量的问题。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "子路",
+        "definition": "是孔子弟子仲由。",
+        "kind": "字词"
+      },
+      {
+        "term": "強",
+        "definition": "是德性与力量的问题。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 24,
+    "original": "子曰：「南方之強與？北方之強與？抑而強與？",
+    "translation": "孔子说：“你问的是南方的强，北方的强，还是你应当追求的强？",
+    "notes": "“而”在末句按你、你的理解，不作转折连词。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "而",
+        "definition": "在末句按你、你的理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 25,
+    "original": "寬柔以教，不報無道，南方之強也，",
+    "translation": "以宽厚柔和教导人，受了无道的对待也不以暴报暴，是南方所重的强。",
+    "notes": "地域性格是古代概括，不能用来给今天南北人群作固定心理分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 26,
+    "original": "君子居之。衽金革，死而不厭，北方之強也，",
+    "translation": "君子可以安处其中。以兵器铠甲为卧具，宁死也不厌倦争战，是北方所重的强。",
+    "notes": "“衽金革”借枕戈卧甲说勇武，“厌”取厌弃；不把战死当作现代普遍道德要求。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "衽金革",
+        "definition": "借枕戈卧甲说勇武。",
+        "kind": "字词"
+      },
+      {
+        "term": "厭",
+        "definition": "取厌弃。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 27,
+    "original": "而強者居之。故君子和而不流，強哉矯！",
+    "translation": "好勇的人处在其中。所以，君子能够和谐而不随波逐流，这才是真正刚强啊！",
+    "notes": "“而强者”暂按好强、尚武者理解；“矫”形容强健。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "而強者",
+        "definition": "暂按好强、尚武者理解。",
+        "kind": "字词"
+      },
+      {
+        "term": "矯",
+        "definition": "形容强健。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 28,
+    "original": "中立而不倚，強哉矯！",
+    "translation": "坚持中正，不偏倚一边，这才是真正刚强啊！",
+    "notes": "“中立”在此是伦理上的不偏，不等于现代外交中立或无立场。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "中立",
+        "definition": "是伦理上的不偏。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 29,
+    "original": "國有道，不變塞焉，強哉矯！",
+    "translation": "国家有道，发达以后也不改变困顿时所守的原则，这才是真正刚强啊！",
+    "notes": "“不变塞”传统联系未达、困塞时的操守，译文取这一读法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不變塞",
+        "definition": "传统联系未达、困塞时的操守。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 30,
+    "original": "國無道，至死不變，強哉矯！」",
+    "translation": "国家无道，直到生命终结仍不改变所守的原则，这才是真正刚强啊！”",
+    "notes": "原文赞守道至死；不应据此要求处于危险者拒绝求助、避险。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 31,
+    "original": "子曰：「素隱行怪，後世有述焉，吾弗爲之矣。",
+    "translation": "孔子说：“探索幽隐而故作怪异，或许后世会有人传述，但我不做这种事。",
+    "notes": "“素隐”有读作索隐的解释，取刻意探奇；“有述”不代表因流传就值得效法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "有述",
+        "definition": "不代表因流传就值得效法。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 32,
+    "original": "君子遵道而行，半塗而廢，吾弗能已矣。君子依乎中庸，遯世不見知而不悔，唯聖者能之。",
+    "translation": "循道而行却半途而废，我做不到。君子依中庸而行，即使隐退于世、不为人知也不后悔，只有圣者能做到。",
+    "notes": "“吾弗能已”按不能中途停止理解；“遯”同遁，不见知指不受理解、赏识。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "遯",
+        "definition": "同遁。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 33,
+    "original": "君子之道費而隱。",
+    "translation": "君子所行的道，作用广大而根理幽微。",
+    "notes": "“费”在这里取广大、广用，不是花费金钱。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "費",
+        "definition": "取广大、广用。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 34,
+    "original": "夫婦之愚，可以與知焉，及其至也，雖聖人亦有所不知焉；",
+    "translation": "普通男女即使见识有限，也可以知道其中一些；至于最精深处，即使圣人也有所不知。",
+    "notes": "“夫妇”在此借指普通人，不只讨论夫妻关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "夫婦",
+        "definition": "借指普通人。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 35,
+    "original": "夫婦之不肖，可以能行焉，及其至也，雖聖人亦有所不能焉。",
+    "translation": "普通男女即使才德不高，也可以实践其中一些；至于极处，即使圣人也有所不能。",
+    "notes": "说明道的日用可行与深远无穷同时存在。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 36,
+    "original": "天地之大也，人猶有所憾。",
+    "translation": "天地这样广大，人对它仍会感到有所遗憾。",
+    "notes": "“憾”取不足、缺憾之感，不是指天地有人的情绪。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "憾",
+        "definition": "取不足、缺憾之感。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 37,
+    "original": "故君子語大，天下莫能載焉；語小，天下莫能破焉。詩云：『鳶飛戾天，魚躍于淵。』",
+    "translation": "所以，说到它的大，天下也难以容载；说到它的小，天下也难以再把它分破。《诗》说：“鸢鸟飞到天上，鱼儿跃在深潭。”",
+    "notes": "“破”联系分割；借天地间动植物说明道无处不在，不是物理尺寸计算。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "破",
+        "definition": "联系分割。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 38,
+    "original": "言其上下察也。",
+    "translation": "这说的是，道在上下之间都显现得很清楚。",
+    "notes": "“察”在此取昭著、显现，不作侦察解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "察",
+        "definition": "取昭著、显现。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 39,
+    "original": "君子之道，造端乎夫婦，及其至也，察乎天地。」",
+    "translation": "君子之道，从普通男女的日用发端，达到深广处，便显现于天地之间。”",
+    "notes": "“造端”指开始；把日用与天地贯通是本篇论证。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "造端",
+        "definition": "指开始。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 40,
+    "original": "子曰：「道不遠人。",
+    "translation": "孔子说：“道并不远离人。",
+    "notes": "下文用伐柯比喻说明实践准则就在人的关系中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 41,
+    "original": "人之爲道而遠人，不可以爲道。",
+    "translation": "如果实行道，却把它弄得远离人的实际，就不能算这里的道。",
+    "notes": "反对离开人的生活去追逐玄远形式，不是否定抽象思考本身。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 42,
+    "original": "詩云：『伐柯伐柯，其則不遠。』",
+    "translation": "《诗》说：“砍木做斧柄，砍木做斧柄，取法的样子并不远。”",
+    "notes": "“柯”为斧柄，“则”为可取法的准样。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "柯",
+        "definition": "为斧柄。",
+        "kind": "字词"
+      },
+      {
+        "term": "則",
+        "definition": "为可取法的准样。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 43,
+    "original": "執柯以伐柯，睨而視之，猶以爲遠。",
+    "translation": "拿着已有斧柄的斧头去砍新斧柄，斜眼看看手中的样子，还会觉得彼此有距离。",
+    "notes": "以工具取法说明外在样板仍有间隔，接着转入推己及人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 44,
+    "original": "故君子以人治人，改而止。忠恕違道不遠，",
+    "translation": "所以，君子依据人的实际来引导人，改正了就停止。尽己之心、推己及人，离道就不远。",
+    "notes": "“以人治人”不作以暴制暴解，“止”指不苛求不休。“违”是离。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "止",
+        "definition": "指不苛求不休。",
+        "kind": "字词"
+      },
+      {
+        "term": "違",
+        "definition": "是离。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 45,
+    "original": "施諸己而不願，亦勿施於人。",
+    "translation": "自己不愿受到的对待，也不要施加给别人。",
+    "notes": "这是恕的原则，还应兼顾对方实际意愿，不能只以自己偏好代替他人需要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 46,
+    "original": "君子之道四，丘未能一焉：所求乎子，以事父，未能也；所求乎臣，以事君，未能也；所求乎弟，以事兄，未能也；所求乎朋友，先施之，未能也。",
+    "translation": "君子的行道有四方面，我孔丘还没有一方面自认做到：要求儿子的，自己用来奉事父亲，还做得不够；要求臣子的，用来奉事君主，还做得不够；要求弟弟的，用来奉事兄长，还做得不够；要求朋友的，自己先做到，也还做得不够。",
+    "notes": "孔丘为孔子自称；是自我反省的表达，不作量化能力自评。君臣、父子等义务处于古代伦理制度中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 47,
+    "original": "庸德之行，庸言之謹。有所不足，不敢不勉；有餘，不敢盡。言顧行，行顧言，",
+    "translation": "日常德行，要实行；日常言语，要谨慎。有不足，不敢不努力；有余裕，也不敢把话说满。言语照看行动，行动照看言语。",
+    "notes": "“有余不敢尽”依言语不过满理解；“庸”指日常，不是平庸低劣。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "庸",
+        "definition": "指日常。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 48,
+    "original": "君子胡不慥慥爾！",
+    "translation": "君子怎么能不笃实认真呢！",
+    "notes": "“慥慥”形容笃实、踏实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "慥慥",
+        "definition": "形容笃实、踏实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 49,
+    "original": "君子素其位而行，不願乎其外。",
+    "translation": "君子依据自己所处的位置行事，不贪求职责、处境之外的东西。",
+    "notes": "“素”取现居、依凭，“不愿外”不等于不许改善处境或争取正当权利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "素",
+        "definition": "取现居、依凭。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 50,
+    "original": "素富貴，行乎富貴；素貧賤，行乎貧賤；素夷狄，行乎夷狄；素患難，行乎患難：",
+    "translation": "处在富贵中，就做富贵处境中合宜的事；处在贫贱中，就做贫贱处境中合宜的事；到了边远族群之间，就按那里情形行事；身处患难，就按患难情形行事。",
+    "notes": "“夷狄”是旧时族群称谓，译文用中性表达；不把贫富或地域变成人格高低。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "夷狄",
+        "definition": "是旧时族群称谓。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 51,
+    "original": "君子無入而不自得焉。",
+    "translation": "君子无论到哪里，都能保持内心的安顿。",
+    "notes": "“自得”是自处有道，不是自满自大，也不否认困境的痛苦。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "自得",
+        "definition": "是自处有道。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 52,
+    "original": "在上位不陵下，在下位不援上，正己而不求於人，則無怨。",
+    "translation": "居上位，不欺凌下属；居下位，不攀附上司。端正自己，不把责任一味推给别人，便少有怨恨。",
+    "notes": "“援上”指攀援依附，不反对正当沟通申诉。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "援上",
+        "definition": "指攀援依附。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 53,
+    "original": "上不怨天，下不尤人。",
+    "translation": "向上不怨天，向下不责怪别人。",
+    "notes": "重自我反省，不等于把一切不公归咎自己或禁止公共批评。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 54,
+    "original": "故君子居易以俟命，小人行險以徼幸。」",
+    "translation": "所以，君子安处平易正当之地，等待时命；小人冒险走邪路，希求侥幸。”",
+    "notes": "“居易”不等于懒散，“行险”在此重不正当取巧，不是一切合理冒险都属小人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "行險",
+        "definition": "重不正当取巧。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 55,
+    "original": "子曰：「射有似乎君子，",
+    "translation": "孔子说：“射箭，有些地方像君子的修养。",
+    "notes": "由射艺转入自省比喻。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 56,
+    "original": "失諸正鵠，反求諸其身。",
+    "translation": "没有射中靶心，就反过来从自己身上找原因。",
+    "notes": "“正鹄”指箭靶的目标处；此喻强调检讨技术与判断，不排斥检查器具、环境原因。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "正鵠",
+        "definition": "指箭靶的目标处。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 57,
+    "original": "君子之道，譬如行遠必自邇，譬如登高必自卑。",
+    "translation": "君子行道，好比走远路必须从近处起步，登高处必须从低处开始。",
+    "notes": "“卑”指低处，非人格卑贱；说明渐进。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "卑",
+        "definition": "指低处。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 58,
+    "original": "詩曰：『妻子好合，如鼓瑟琴。",
+    "translation": "《诗》说：“妻子儿女情意和合，如同琴瑟协调地演奏。",
+    "notes": "“妻子”在这里是妻与子，不只指配偶一人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "妻子",
+        "definition": "是妻与子。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 59,
+    "original": "兄弟既翕，和樂且耽。",
+    "translation": "兄弟也和睦，欢悦而长相安乐。",
+    "notes": "“翕”取和合，“耽”取乐、长久乐于其中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "翕",
+        "definition": "取和合。",
+        "kind": "字词"
+      },
+      {
+        "term": "耽",
+        "definition": "取乐、长久乐于其中。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 60,
+    "original": "宜爾室家，樂爾妻帑。』」",
+    "translation": "使你一家和顺，使妻子儿女快乐。”",
+    "notes": "“妻帑”指妻与子女，帑在此不指钱库。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "妻帑",
+        "definition": "指妻与子女，帑在此不指钱库。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 61,
+    "original": "子曰：「父母其順矣乎！」",
+    "translation": "孔子说：“这样，父母也就安适顺心了吧！”",
+    "notes": "由家庭成员和谐推及父母感受。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 62,
+    "original": "子曰：「鬼神之爲德，其盛矣乎！",
+    "translation": "孔子说：“鬼神的作用，真是盛大啊！",
+    "notes": "以下为古代祭祀与鬼神观念，译出思想内容，不当作超自然存在的实验证明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 63,
+    "original": "視之而弗見，聽之而弗聞，體物而不可遺。",
+    "translation": "看它看不见，听它听不到，却体现于万物，不能遗落。",
+    "notes": "“体物”依构成、体现在万物之中解，属于本篇形上论述。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "體物",
+        "definition": "依构成、体现在万物之中解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 64,
+    "original": "使天下之人齊明盛服，以承祭祀，",
+    "translation": "使天下的人斋戒洁净，穿着整肃，来承行祭祀。",
+    "notes": "“齐”在此联系斋，“明”取洁净；是古代礼仪。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "齊",
+        "definition": "联系斋。",
+        "kind": "字词"
+      },
+      {
+        "term": "明",
+        "definition": "取洁净。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 65,
+    "original": "洋洋乎如在其上，如在其左右。",
+    "translation": "仿佛充满周围，好像就在人的上方、左右。",
+    "notes": "“如”是如同、仿佛，表现祭祀者的临在感。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "如",
+        "definition": "是如同、仿佛，表现祭祀者的临在感。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 66,
+    "original": "詩曰：『神之格思，不可度思！矧可射思！』",
+    "translation": "《诗》说：“神灵的来临，不可揣度；又怎么可以怠慢呢！”",
+    "notes": "“格”是至，“射”在此取厌怠之意，句末“思”为语助，不作思考解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "格",
+        "definition": "是至。",
+        "kind": "字词"
+      },
+      {
+        "term": "射",
+        "definition": "取厌怠之意，句末“思”为语助。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 67,
+    "original": "夫微之顯，誠之不可揜，如此夫！」",
+    "translation": "隐微却能显现，真实的作用不可遮掩，竟是这样啊！”",
+    "notes": "“诚”在这里兼及真实不妄的存在与作用，不仅是说话诚实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "誠",
+        "definition": "兼及真实不妄的存在与作用。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 68,
+    "original": "子曰：「舜其大孝也與！",
+    "translation": "孔子说：“舜，大概真是至孝的人吧！",
+    "notes": "以舜的尊位、德行与宗庙承续说明传统孝道。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 69,
+    "original": "德爲聖人，尊爲天子，富有四海之内。宗廟饗之，子孫保之。",
+    "translation": "德行达到圣人，地位尊为天子，拥有四海之内；祖庙祭享他，子孙承保他的基业。",
+    "notes": "“饗”在这里指祭祀享祀；叙述理想王者的身后荣典。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "饗",
+        "definition": "指祭祀享祀。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 70,
+    "original": "故大德必得其位，必得其禄，必得其名，必得其壽。",
+    "translation": "所以，有大德的人，必得到相应的地位、俸禄、名声与寿命。",
+    "notes": "这是本文德福相应的理想断言，不是现实中有德者必定富贵长寿的保证。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 71,
+    "original": "故天之生物，必因其材而篤焉。",
+    "translation": "所以，上天生养万物，总依其材质而加以厚待、发展。",
+    "notes": "“材”指禀受的资质，“笃”取增厚；属于传统天道说。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "材",
+        "definition": "指禀受的资质。",
+        "kind": "字词"
+      },
+      {
+        "term": "篤",
+        "definition": "取增厚。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 72,
+    "original": "故栽者培之，傾者覆之。",
+    "translation": "所以，栽立得稳的得到培植，倾斜将倒的则被推倒。",
+    "notes": "以植木比喻天道扶善、危者倾覆，不可用来责怪受灾困苦者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 73,
+    "original": "詩曰：『嘉樂君子，憲憲令德。宜民宜人，受禄于天。",
+    "translation": "《诗》说：“可嘉可乐的君子，光明显著的美德；使众民安宜，受天赐禄。",
+    "notes": "“宪宪”底本文字联系光显盛美的传统释义；引诗接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "憲憲",
+        "definition": "底本文字联系光显盛美的传统释义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 74,
+    "original": "保佑命之，自天申之。』",
+    "translation": "上天保佑并授予使命，再三赐下福祐。”",
+    "notes": "“申”是重复、申加，承接天命祝颂。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "申",
+        "definition": "是重复、申加，承接天命祝颂。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 75,
+    "original": "故大德者必受命。」",
+    "translation": "因此，大德之人必承受天命。”",
+    "notes": "总结古代德与王权正当性相联的观念。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 76,
+    "original": "子曰：「無憂者，其唯文王乎！以王季爲父，以武王爲子，父作之，子述之。武王纘大王、王季、文王之緒，壹戎衣而有天下，",
+    "translation": "孔子说：“无所忧虑的，大概是文王吧！有王季做父亲，有武王做儿子，父亲开创，儿子承继。武王继承太王、王季、文王的事业，一次披甲兴兵便得天下。",
+    "notes": "“一戎衣”为概括性赞颂，不是说征伐只有一次动作；“大王”通常对应太王，字形按底本留。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "大王",
+        "definition": "通常对应太王，字形按底本留。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 77,
+    "original": "身不失天下之顯名。尊爲天子，富有四海之内。宗廟饗之，子孫保之。",
+    "translation": "自身保持显扬于天下的名声，尊为天子，拥有四海；祖庙祭享他，子孙承保其基业。",
+    "notes": "这是传统歌颂周王德业的表述，不作所有历史评价的一致结论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 78,
+    "original": "武王末受命，周公成文、武之德，追王大王、王季，上祀先公以天子之禮。",
+    "translation": "武王晚年承受天命，周公完成文王、武王的德业，追尊太王、王季为王，并以天子礼向上祭祀先公。",
+    "notes": "“追王”指追授王号；“先公”是周先世未称王的祖先。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "追王",
+        "definition": "指追授王号。",
+        "kind": "字词"
+      },
+      {
+        "term": "先公",
+        "definition": "是周先世未称王的祖先。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 79,
+    "original": "斯禮也，達乎諸侯、大夫，及士、庶人。父爲大夫，子爲士，葬以大夫，祭以士。父爲士，子爲大夫，葬以士，祭以大夫。期之喪達乎大夫，三年之喪達乎天子。父母之喪，無貴賤，一也。」",
+    "translation": "这样的礼，通行于诸侯、大夫，也涉及士、庶人。父亲是大夫、儿子是士，按大夫礼下葬，按士礼祭祀；父亲是士、儿子是大夫，按士礼下葬，按大夫礼祭祀。服一年丧的制度通到大夫，三年丧通到天子；为父母服丧，不分贵贱，要求一致。",
+    "notes": "反映古代等级、丧祭礼制。“期”指周年；不同礼仪按死者、生者身份分别规定，不是现代丧葬标准。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "期",
+        "definition": "指周年。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 80,
+    "original": "子曰：「武王、周公，其達孝矣乎！",
+    "translation": "孔子说：“武王、周公，大概真懂得通达的孝道吧！",
+    "notes": "“达孝”指深通、善于实现孝，不只是远方尽孝。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "達孝",
+        "definition": "指深通、善于实现孝。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 81,
+    "original": "夫孝者，善繼人之志，善述人之事者也。",
+    "translation": "所谓孝，是善于继承先人的志向，善于接续先人的事业。",
+    "notes": "“人”在此联系先人；承继不等于所有旧事都不可反思改变。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "人",
+        "definition": "联系先人。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 82,
+    "original": "春秋脩其祖廟，陳其宗器，設其裳衣，薦其時食。",
+    "translation": "春秋祭祀时，修整祖庙，陈列宗庙礼器，设置先人的衣裳，献上时令食物。",
+    "notes": "“春秋”概言按时祭祀；宗器、裳衣各属礼仪陈设。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "春秋",
+        "definition": "概言按时祭祀。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 83,
+    "original": "宗廟之禮，所以序昭穆也；",
+    "translation": "宗庙中的礼，用来排列昭穆的世代次序。",
+    "notes": "“昭穆”是宗庙按世代交替排列的制度，非一般姓名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "昭穆",
+        "definition": "是宗庙按世代交替排列的制度。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 84,
+    "original": "序爵，所以辨貴賤也；序事，所以辨賢也；旅酬下爲上，所以逮賤也；燕毛，所以序齒也。",
+    "translation": "按爵位排列，是为区别等级；按职事安排，是为分辨贤能；依次酬酒时让位低者也向位高者进献，是使地位低的人能够参与；宴饮按发色年长排列，是为区别年龄。",
+    "notes": "“燕毛”联系宴礼序齿；各项为旧时礼制，不等同现代人格贵贱或酒桌强制劝酒。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "燕毛",
+        "definition": "联系宴礼序齿。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 85,
+    "original": "踐其位，行其禮，奏其樂，敬其所尊，愛其所親，事死如事生，事亡如事存，孝之至也。",
+    "translation": "立于先人所立之位，行其礼，奏其乐；敬其所敬，爱其所亲；对亡者保持在世时的敬意，对不在者保持如仍在的关怀，这是孝的极致。",
+    "notes": "强调祭祀与记忆的延续，不要求否认亲人死亡或停止正常生活。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 86,
+    "original": "郊社之禮，所以事上帝也。宗廟之禮，所以祀乎其先也。",
+    "translation": "郊祭、社祭之礼，是用来奉事天地神祇；宗庙之礼，是用来祭祀先人。",
+    "notes": "原文合称“事上帝”，传统区分郊天、社地，译文标出两类对象，不说社祭只祭天。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 87,
+    "original": "明乎郊社之禮，禘嘗之義，治國其如示諸掌乎！」",
+    "translation": "明白郊社礼与禘、尝祭的意义，治国不就像看掌中之物那样清楚了吗！”",
+    "notes": "“禘”“尝”为祭名；是本篇以礼推政的比喻，不是掌握祭仪即可解决所有治理问题。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "禘",
+        "definition": "“尝”为祭名。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 88,
+    "original": "哀公問政。",
+    "translation": "鲁哀公询问政事。",
+    "notes": "哀公为鲁国君主，“政”指治国。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "哀公",
+        "definition": "为鲁国君主。",
+        "kind": "字词"
+      },
+      {
+        "term": "政",
+        "definition": "指治国。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 89,
+    "original": "子曰：「文武之政，布在方策。",
+    "translation": "孔子说：“文王、武王的政事，写在简策之上。",
+    "notes": "“方策”是书写材料及文献的代称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "方策",
+        "definition": "是书写材料及文献的代称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 90,
+    "original": "其人存，則其政舉；其人亡，則其政息。",
+    "translation": "有能实行的人，这些政事就兴起；这样的人不在，政事也就停息。",
+    "notes": "“其人”指合宜的施行者，强调制度还须有人落实，不等于法律只随个人存亡。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "其人",
+        "definition": "指合宜的施行者，强调制度还须有人落实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 91,
+    "original": "人道敏政，地道敏樹。",
+    "translation": "人的作用，使政治迅速开展；土地的作用，使草木迅速生长。",
+    "notes": "“敏”取勤敏、易成之意，以种植比治政。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "敏",
+        "definition": "取勤敏、易成之意，以种植比治政。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 92,
+    "original": "夫政也者，蒲盧也。故爲政在人，",
+    "translation": "政事如同蒲苇，适宜条件下便能生长。所以，为政的关键在人。",
+    "notes": "“蒲卢”有蒲苇、蜾蠃等不同解释，本稿取蒲苇生长说，不声称排除异说。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 93,
+    "original": "取人以身，脩身以道，脩道以仁。",
+    "translation": "选任人才，要从自身修养出发；修养自身，要依据道；践行道，要落实仁。",
+    "notes": "“取人以身”取自身端正而知人取人，不作只选亲近自己者解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "取人以身",
+        "definition": "取自身端正而知人取人。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 94,
+    "original": "仁者人也，親親爲大；",
+    "translation": "仁关乎做人，亲爱亲人是其中重要的内容。",
+    "notes": "“仁者人也”兼有字义相发；“为大”是重视，不表示仁只及亲属。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "仁者人也",
+        "definition": "兼有字义相发。",
+        "kind": "字词"
+      },
+      {
+        "term": "爲大",
+        "definition": "是重视。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 95,
+    "original": "義者宜也，尊賢爲大。",
+    "translation": "义，就是合宜，尊重贤者是其中重要的内容。",
+    "notes": "以宜释义，强调判断是否恰当，不是只按身份服从。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 96,
+    "original": "親親之殺，尊賢之等，禮所生也。",
+    "translation": "亲爱亲属有亲疏差等，尊重贤者有不同等次，礼由此形成。",
+    "notes": "“杀”在此指递减、差等，不是杀害；反映传统差序伦理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "殺",
+        "definition": "指递减、差等。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 97,
+    "original": "在下位不獲乎上，民不可得而治矣。",
+    "translation": "居于下位而得不到上级信任，就难以治理民众。",
+    "notes": "这句以古代官僚授权为条件，不表示公民事务都依个人好恶。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 98,
+    "original": "故君子不可以不脩身；",
+    "translation": "所以，君子不能不修养自身。",
+    "notes": "承接取人、修身及为政的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 99,
+    "original": "思脩身，不可以不事親；思事親，不可以不知人；思知人，不可以不知天。",
+    "translation": "想修养自身，就不能不奉事父母；想奉事父母，就不能不了解人；想了解人，就不能不了解天。",
+    "notes": "“知天”涉及本篇天命、人性的理论关系，不是只认识天气。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知天",
+        "definition": "涉及本篇天命、人性的理论关系。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 100,
+    "original": "天下之達道五，所以行之者三。曰君臣也，父子也，夫婦也，昆弟也，朋友之交也，五者天下之達道也。",
+    "translation": "天下通行的关系有五种，用来践行它们的德性有三种。君臣、父子、夫妇、兄弟、朋友交往，是这里所说的五种关系。",
+    "notes": "“达道”是本篇列出的五伦，不是现代所有社会关系的完整表。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "達道",
+        "definition": "是本篇列出的五伦。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 101,
+    "original": "知、仁、勇三者，天下之達德也，",
+    "translation": "智慧、仁爱、勇气，是天下通行的三种德性。",
+    "notes": "“知”在此通智的意义，不只是知识数量。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知",
+        "definition": "通智的意义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 102,
+    "original": "所以行之者一也。",
+    "translation": "使这些德性能够实行的根本，是同一个。",
+    "notes": "“一”依下文诚来理解，指真实无妄、持之以恒的根本。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "一",
+        "definition": "依下文诚来理解，指真实无妄、持之以恒的根本。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 103,
+    "original": "或生而知之，或學而知之，或困而知之，及其知之，一也。",
+    "translation": "有人生来明白，有人学习后明白，有人受困后明白；到真正明白时，其结果是相同的。",
+    "notes": "着眼于最终认识，不等于先天与后天学习路径没有差别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 104,
+    "original": "或安而行之，或利而行之，或勉強而行之；及其成功，一也。」",
+    "translation": "有人安然而行，有人看出益处而行，有人勉力而行；达到成就时，其结果是相同的。",
+    "notes": "“勉强”在此是努力勉励，不是被迫违背意愿；强调可经努力达到。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "勉強",
+        "definition": "是努力勉励。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 105,
+    "original": "子曰：「好學近乎知，力行近乎仁，知恥近乎勇。",
+    "translation": "孔子说：“爱好学习，接近智慧；努力实践，接近仁；懂得羞耻，接近勇。",
+    "notes": "“知耻”指知道什么行为不正当，不是以羞辱他人作为教育方式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知恥",
+        "definition": "指知道什么行为不正当。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 106,
+    "original": "知斯三者，則知所以脩身；知所以脩身，則知所以治人；知所以治人，則知所以治天下國家矣。「",
+    "translation": "知道这三点，就知道怎样修养自身；知道修身，就知道怎样治理人；知道治理人，就知道怎样治理天下国家了。",
+    "notes": "是从修身推向政治的理论次序，并非现实治理只需三条格言。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 107,
+    "original": "凡爲天下國家有九經，曰脩身也，尊賢也，親親也，敬大臣也，體羣臣也，子庶民也，來百工也，柔遠人也，懷諸侯也。",
+    "translation": "治理天下国家有九项常则：修养自身，尊重贤能，亲爱亲族，敬重大臣，体恤群臣，爱护百姓，招徕工匠，安抚远方人，关怀诸侯。",
+    "notes": "“经”是常则，“子庶民”的子作视如子女、爱护解；“来”“柔”“怀”均含招致、安抚之意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "經",
+        "definition": "是常则。",
+        "kind": "字词"
+      },
+      {
+        "term": "子庶民",
+        "definition": "的子作视如子女、爱护解。",
+        "kind": "字词"
+      },
+      {
+        "term": "來",
+        "definition": "“柔”“怀”均含招致、安抚之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 108,
+    "original": "脩身則道立，尊賢則不惑，親親則諸父昆弟不怨，敬大臣則不眩，體羣臣則士之報禮重，子庶民則百姓勸，來百工則財用足，柔遠人則四方歸之，懷諸侯則天下畏之。「",
+    "translation": "修身，道就能树立；尊贤，判断就不迷惑；亲亲，父辈兄弟便少怨；敬大臣，政务便不紊乱；体群臣，士人便厚报礼遇；爱百姓，民众便愿努力；招工匠，财用便足；安抚远人，四方便归附；关怀诸侯，天下便敬重。",
+    "notes": "九组是作者列举的理想效果，不作为任何单一政策必然成功的预测；“畏”在末句取敬畏。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "畏",
+        "definition": "在末句取敬畏。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 109,
+    "original": "齊明盛服，非禮不動，所以脩身也；去讒遠色，賤貨而貴德，所以勸賢也；尊其位，重其禄，同其好惡，所以勸親親也；官盛任使，所以勸大臣也；忠信重禄，所以勸士也；時使薄斂，所以勸百姓也；",
+    "translation": "斋戒洁净、衣着整肃、不做非礼之事，用来修身；去掉谗言影响、远离色欲诱惑、轻财重德，用来鼓励贤能；尊重亲族的地位，厚其俸禄，体谅其好恶，用来劝勉亲族；配置充足属官以供任使，用来劝勉大臣；以忠信相待、给予合宜厚禄，用来劝勉士人；按时役使、减轻赋敛，用来劝勉百姓。",
+    "notes": "反映古代亲族、官爵和赋役制度；“官盛任使”取备属官供任使说。译文不是要求现代公职给亲属优先待遇。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "官盛任使",
+        "definition": "取备属官供任使说。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 110,
+    "original": "日省月試，既廩稱事，所以勸百工也；",
+    "translation": "经常考察、按月检验，按工作成果给予粮禄，用来鼓励工匠。",
+    "notes": "“既廪称事”有供给粮禄与工作相称之意，不据此规定现代工资形式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "既廩稱事",
+        "definition": "有供给粮禄与工作相称之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 111,
+    "original": "送往迎來，嘉善而矜不能，所以柔遠人也，",
+    "translation": "送别离去的人，迎接到来的人；赞许其善，体谅其不足，用来安抚远方来人。",
+    "notes": "“不能”指力有不及，“矜”是怜惜、体谅，不是骄矜。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不能",
+        "definition": "指力有不及。",
+        "kind": "字词"
+      },
+      {
+        "term": "矜",
+        "definition": "是怜惜、体谅。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 112,
+    "original": "繼絶世，舉廢國，治亂持危，朝聘以時，厚往而薄來，所以懷諸侯也。「",
+    "translation": "延续绝嗣的世系，恢复被废的邦国，平治动乱，扶持危局，按时朝聘，给出的厚些、收受的薄些，用来关怀诸侯。",
+    "notes": "是周代封建诸侯秩序的理想，不可直接套作现代国际干预方案。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 113,
+    "original": "凡爲天下國家有九經，所以行之者一也。",
+    "translation": "治理天下国家虽有九项常则，贯彻它们的根本却是一个。",
+    "notes": "“一”仍指诚，重在不虚假地落实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "一",
+        "definition": "仍指诚，重在不虚假地落实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 114,
+    "original": "凡事豫則立，不豫則廢。",
+    "translation": "凡事事先有所准备，才能成立；没有准备，就容易败坏。",
+    "notes": "“豫”同预，讲准备的重要性，不否定应急变通。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "豫",
+        "definition": "同预，讲准备的重要性。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 115,
+    "original": "言前定則不跲，事前定則不困，行前定則不疚，道前定則不窮。「",
+    "translation": "话预先想定，就不易语塞；事预先安排，就不易受困；行为预先考虑，就不易悔恨；道路预先明确，就不易走入穷境。",
+    "notes": "“跲”指绊住、语塞，“疚”指愧悔；是一般劝诫，不保证准备后没有意外。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "跲",
+        "definition": "指绊住、语塞。",
+        "kind": "字词"
+      },
+      {
+        "term": "疚",
+        "definition": "指愧悔。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 116,
+    "original": "在下位不獲乎上，民不可得而治矣；",
+    "translation": "居于下位却得不到上级信任，就难以治理民众。",
+    "notes": "此处复说前文，后面层层追溯信任的根源。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 117,
+    "original": "獲乎上有道，不信乎朋友，不獲乎上矣；信乎朋友有道，不順乎親，不信乎朋友矣；順乎親有道，反諸身不誠，不順乎親矣；誠身有道，不明乎善，不誠乎身矣。「",
+    "translation": "要得到上级信任，有其办法：不被朋友信任，就难得到上级信任；要被朋友信任，有其办法：与父母关系不顺，就难被朋友信任；要与父母关系和顺，有其办法：反省自身不真实，就难与父母和顺；要使自身真实，也有办法：不明白善，就不能使自身真实。",
+    "notes": "是本篇的伦理推论，不是现实中家庭关系不佳就必定不可信；“顺亲”也不取消对不当要求的判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 118,
+    "original": "誠者，天之道也；誠之者，人之道也。",
+    "translation": "真实无妄，是天的道路；努力达到真实无妄，是人的道路。",
+    "notes": "“诚”在这里比不撒谎更广，涉及存在、德性与实现。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "誠",
+        "definition": "比不撒谎更广，涉及存在、德性与实现。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 119,
+    "original": "誠者不勉而中，不思而得，從容中道，聖人也。",
+    "translation": "本来真实无妄的人，不费强勉便合宜，不经刻意思索便有所得，从容合乎道，这就是圣人。",
+    "notes": "描写理想圣人境界，不说普通人应放弃思考。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 120,
+    "original": "誠之者，擇善而固執之者也。「",
+    "translation": "努力达到诚的人，是选择善，并牢牢坚持的人。",
+    "notes": "“固执”在古文这里是坚定持守，不带现代固执己见的贬义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "固執",
+        "definition": "在古文这里是坚定持守。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 121,
+    "original": "博學之，審問之，慎思之，明辨之，篤行之。",
+    "translation": "广泛学习，细致请问，审慎思考，清楚辨别，切实行动。",
+    "notes": "五个环节互相配合，不只扩大信息摄入。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 122,
+    "original": "有弗學，學之弗能弗措也；有弗問，問之弗知弗措也；有弗思，思之弗得弗措也；有弗辨，辨之弗明弗措也；有弗行，行之弗篤弗措也。",
+    "translation": "可以不轻易开始学，一旦学了，没有学会就不放下；可以不轻易问，一旦问了，没有弄懂就不放下；可以不轻易想，一旦想了，没有所得就不放下；可以不轻易辨，一旦辨了，没有分清就不放下；可以不轻易做，一旦做了，没有踏实完成就不放下。",
+    "notes": "“措”指放置、停止，强调坚持探求；现代执行仍须有合理休息、调整和纠错，不是无条件困在无解任务中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "措",
+        "definition": "指放置、停止，强调坚持探求。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 123,
+    "original": "人一能之，己百之；人十能之，己千之。",
+    "translation": "别人一次能做到，自己就下百倍工夫；别人十次能做到，自己就下千倍工夫。",
+    "notes": "百、千夸示勤勉，不是精确学习次数或过劳指标。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 124,
+    "original": "果能此道矣，雖愚必明，雖柔必強。「",
+    "translation": "真能这样去做，即使起初迟钝也会明白，即使柔弱也会坚强。",
+    "notes": "是鼓励持续努力的理想表达，不应把未达成者一概归咎不够努力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 125,
+    "original": "自誠明，謂之性。自明誠，謂之教。",
+    "translation": "从真诚自然通向明察，叫作天性；从明察努力达到真诚，叫作教化。",
+    "notes": "“自”作从；本篇区分自然成就与学习修养两种路径。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "自",
+        "definition": "作从。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 126,
+    "original": "誠則明矣，明則誠矣。「",
+    "translation": "真诚便能明察，明察便能真诚。",
+    "notes": "说诚与明相互贯通，不是声称主观确信就等于事实正确。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 127,
+    "original": "唯天下至誠，爲能盡其性；能盡其性，則能盡人之性；能盡人之性，則能盡物之性；能盡物之性，則可以贊天地之化育；可以贊天地之化育，則可以與天地參矣。「",
+    "translation": "只有天下最为真诚的人，才能充分实现自己的本性；实现自身之性，便能帮助实现他人的本性；实现他人之性，便能帮助实现万物之性；由此能够协助天地的生养变化，进而与天地并立为三。",
+    "notes": "“尽性”是充分实现，不是耗尽。“参”取三者并列；属于儒家天人论的理想，不是个人可以支配自然规律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "參",
+        "definition": "取三者并列。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 128,
+    "original": "其次致曲。曲能有誠，",
+    "translation": "其次，从某一方面细微的善处用功；把这一方面推到充分，也能达到真诚。",
+    "notes": "“曲”指局部、偏至的一端，不在此作歪曲、欺诈解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "曲",
+        "definition": "指局部、偏至的一端。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 129,
+    "original": "誠則形，形則著，著則明，明則動，動則變，變則化。",
+    "translation": "真诚便显于行为，显于行为便昭著，昭著便明亮，明亮便能感动，感动便带来改变，改变便进入更深的化育。",
+    "notes": "“形、著、明、动、变、化”是由内及外的递进，不是自然科学的分级机制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 130,
+    "original": "唯天下至誠爲能化。「",
+    "translation": "只有天下最为真诚，才可能达到这样的化育。",
+    "notes": "“化”承上感化、变化，不泛指任何改变。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "化",
+        "definition": "承上感化、变化。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 131,
+    "original": "至誠之道，可以前知。",
+    "translation": "至诚的道路，能够预知征兆。",
+    "notes": "下文涉及祥瑞、占卜，是古代观念，不能当作预测政治或个人命运的可靠方法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 132,
+    "original": "國家將興，必有禎祥；國家將亡，必有妖孽。",
+    "translation": "国家将兴起，原文认为必有吉祥征象；将败亡，原文认为必有反常灾异。",
+    "notes": "明确是传统祥瑞灾异说，不据此判断现实事件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 133,
+    "original": "見乎蓍龜，動乎四體。",
+    "translation": "这些征兆会显于蓍草、龟甲的占卜，也会见于人的身体举动。",
+    "notes": "“四体”通常联系四肢仪态；占卜无可靠预测依据，本稿只解释历史思想。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "四體",
+        "definition": "通常联系四肢仪态。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 134,
+    "original": "禍福將至，善，必先知之；不善，必先知之。",
+    "translation": "祸福将临，无论是善的还是不善的，都能预先察知。",
+    "notes": "承接至诚前知的理想叙述，不承诺人能靠修养获得超自然预言能力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 135,
+    "original": "故至誠如神。「",
+    "translation": "所以，至诚被形容得像神明。",
+    "notes": "“如”是比拟；不把真实诚恳的人等同必然全知。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "如",
+        "definition": "是比拟。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 136,
+    "original": "誠者自成也；而道，自道也。「",
+    "translation": "诚，是成就自身；道，是自己应当践行的道路。",
+    "notes": "后“道”有导引、践行之释，本稿依自我践道解，不作自己随意定义一切道路。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 137,
+    "original": "誠者，物之終始，不誠無物。",
+    "translation": "诚贯穿事物的终始；没有真实的实现，也就没有这里所说的成物。",
+    "notes": "“无物”属于本篇形上用语，不是说人一撒谎宇宙万物便不存在。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無物",
+        "definition": "属于本篇形上用语。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 138,
+    "original": "是故君子誠之爲貴。「",
+    "translation": "所以，君子把实现真诚看得最可贵。",
+    "notes": "“诚之”是主动使之诚，与单纯声称诚实不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "誠之",
+        "definition": "是主动使之诚，与单纯声称诚实不同。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 139,
+    "original": "誠者非自成己而已也，",
+    "translation": "诚，不只是成就自己而已，",
+    "notes": "与下段合读，转入成己与成物。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 140,
+    "original": "所以成物也。",
+    "translation": "也要使外在的人与事物得到成就。",
+    "notes": "“物”在此广及他人、事物，不只无生命物件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "物",
+        "definition": "广及他人、事物。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 141,
+    "original": "成己，仁也；成物，知也。性之德也，合外内之道也。「故時措之宜也。",
+    "translation": "成就自己，是仁；成就外物，是智。二者都是本性的德，是贯通内外的道路。因此，施用时应随时合宜。",
+    "notes": "“时措”指适时施行；本段引号异常按现有顺序理解，不据排版制造新讲话者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "時措",
+        "definition": "指适时施行。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 142,
+    "original": "故至誠無息。",
+    "translation": "所以，至诚是不停息的。",
+    "notes": "“无息”指真实德行持续，不是身体无需睡眠。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無息",
+        "definition": "指真实德行持续。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 143,
+    "original": "不息則久，久則徵，",
+    "translation": "不停息便长久，长久便能得到验证。",
+    "notes": "“征”取证验、显著的成效，不作征兵解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "徵",
+        "definition": "取证验、显著的成效。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 144,
+    "original": "徵則悠遠，悠遠則博厚，博厚則高明。「",
+    "translation": "有了验证，影响便悠远；悠远便广大深厚；广大深厚便高远明朗。",
+    "notes": "为德性影响的层层展开，不是必然量化增长关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 145,
+    "original": "博厚，所以載物也；高明，所以覆物也；悠久，所以成物也。",
+    "translation": "广大深厚，能够承载万物；高远明朗，能够覆盖万物；悠长持久，能够成就万物。",
+    "notes": "借天地性质比拟德性作用，“载”“覆”均有比喻意味。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "載",
+        "definition": "“覆”均有比喻意味。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 146,
+    "original": "博厚配地，高明配天，悠久無疆。",
+    "translation": "广大深厚可以配地，高远明朗可以配天，悠长持久没有边界。",
+    "notes": "“配”是相配、相参，不是现代的配偶关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "配",
+        "definition": "是相配、相参。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 147,
+    "original": "如此者，不見而章，不動而變，無爲而成。",
+    "translation": "达到这样，不必显露却自会彰明，不必强作却产生变化，不刻意作为而有所成就。",
+    "notes": "“无为”在此强调自然成效，不能等同什么责任都不承担。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無爲",
+        "definition": "强调自然成效。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 148,
+    "original": "天地之道，可壹言而盡也。其爲物不貳，則其生物不測。「",
+    "translation": "天地之道，可以用一句话概括：它成就万物真实专一，所以生养万物的变化不可穷测。",
+    "notes": "“不贰”取专一不二；不是说自然只有一个简单因素。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不貳",
+        "definition": "取专一不二。",
+        "kind": "字词"
+      },
+      {
+        "term": "不",
+        "definition": "是说自然只有一个简单因素。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 149,
+    "original": "天地之道：博也，厚也，高也，明也，悠也，久也。",
+    "translation": "天地的道路，是广大、深厚、高远、明朗、悠长、持久。",
+    "notes": "六项为本篇所取天地德性的形容。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 150,
+    "original": "今夫天，斯昭昭之多，及其無窮也，日月星辰繫焉，萬物覆焉。",
+    "translation": "看天，从一小片明亮处看起，推到其无穷广大，日月星辰悬列其中，万物都在其覆盖之下。",
+    "notes": "从局部推至整体的修辞，不是现代天体运行模型。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 151,
+    "original": "今夫地，一撮土之多，及其廣厚，載華嶽而不重，振河海而不洩，萬物載焉。",
+    "translation": "看地，从一撮土看起，推到其广厚，承载华山也不觉重，容纳河海也不泄漏，万物都由它承载。",
+    "notes": "“振”在此按容纳、收摄解释；“不重”“不泄”为赞天地的夸饰。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "振",
+        "definition": "按容纳、收摄解释。",
+        "kind": "字词"
+      },
+      {
+        "term": "不重",
+        "definition": "“不泄”为赞天地的夸饰。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 152,
+    "original": "今夫山，一卷石之多，及其廣大，草木生之，禽獸居之，寶藏興焉。",
+    "translation": "看山，从一块卷石大小看起，推到其广大，草木生长，禽兽栖居，宝藏蕴生。",
+    "notes": "“卷石”指小石、拳石一类的形象，不是把石头卷起来。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "卷石",
+        "definition": "指小石、拳石一类的形象。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 153,
+    "original": "今夫水，一勺之多，及其不測，黿鼉、鮫龍、魚鼈生焉，貨財殖焉。詩曰：『惟天之命，於穆不已』",
+    "translation": "看水，从一勺看起，推到其深不可测，鼋、鼍、蛟龙、鱼、鳖生在其中，财物也由此繁殖。《诗》说：“上天的命运运行，深远而不停息。”",
+    "notes": "蛟龙等属古代物类、神异观念；“货财殖”可含水产、交通收益，不是水自然生成钱币。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "貨財殖",
+        "definition": "可含水产、交通收益。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 154,
+    "original": "蓋曰天之所以爲天也。『於乎不顯，文王之德之純！』",
+    "translation": "这大概说的是，天之所以为天。又说：“多么显明啊，文王德行的纯一！”",
+    "notes": "“不显”在诗中常有反诘赞显之读法，此稿依之，不译为德行隐藏不明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 155,
+    "original": "蓋曰文王之所以爲文也，純亦不已。「",
+    "translation": "这大概说的是，文王之所以称文，就在于纯一而不停息。",
+    "notes": "“文”联系文王谥号与德业，不是文学水平的单项判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "文",
+        "definition": "联系文王谥号与德业。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 156,
+    "original": "大哉聖人之道！",
+    "translation": "圣人之道，真广大啊！",
+    "notes": "转入礼仪与德性的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 157,
+    "original": "洋洋乎發育萬物，峻極于天。",
+    "translation": "浩大地发育万物，高峻到与天相接。",
+    "notes": "夸饰圣道的化育作用，不当作物理高度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 158,
+    "original": "優優大哉！禮儀三百，威儀三千，",
+    "translation": "宽广充裕啊！大的礼仪三百，细的威仪三千，",
+    "notes": "三百、三千概说礼节繁多，不能据此断定某一现存礼书恰有这些条目。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 159,
+    "original": "待其人然後行。",
+    "translation": "都要等适当的人来实行。",
+    "notes": "强调条文、仪式离不开真实德行与施行者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 160,
+    "original": "故曰：苟不至德，至道不凝焉。」\n「",
+    "translation": "所以说，如果没有至高的德，至高的道就不能凝聚落实。",
+    "notes": "“凝”取凝成、落实，不是冻结。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "凝",
+        "definition": "取凝成、落实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 161,
+    "original": "故君子尊德性而道問學，致廣大而盡精微，極高明而道中庸。温故而知新，敦厚以崇禮。「",
+    "translation": "因此，君子既尊重德性，也循着请问学习而进；既达到广大，也穷究精微；既追求高明，也实行日常合宜的中庸。温习旧知以获得新知，持心敦厚而崇尚礼。",
+    "notes": "成组对举强调德性与问学、广大与精微的配合，不是二选一。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 162,
+    "original": "是故居上不驕，爲下不倍；國有道，其言足以興；國無道，其默足以容。",
+    "translation": "所以，居上不骄傲，居下不背弃职分；国家有道，言论足以振兴事功；国家无道，沉默也足以保存自己。",
+    "notes": "“倍”通背；“兴”“容”依进用于世、容身理解。沉默不是对一切危害都不得发声的命令。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "倍",
+        "definition": "通背。",
+        "kind": "字词"
+      },
+      {
+        "term": "興",
+        "definition": "“容”依进用于世、容身理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 163,
+    "original": "詩曰：『既明且哲，以保其身。』",
+    "translation": "《诗》说：“既明白事理，又能审慎判断，以保全自身。”",
+    "notes": "“明哲保身”原重明察与合宜，不必套作今天自私避责的贬义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 164,
+    "original": "其此之謂與！」",
+    "translation": "大概就是这个意思吧！”",
+    "notes": "承上引诗归结进退有道。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 165,
+    "original": "子曰：「愚而好自用，賤而好自專，",
+    "translation": "孔子说：“愚昧却喜欢自以为是，身位不足却喜欢擅作主张，",
+    "notes": "“贱”指古代身位低下，不是人格低贱；下文围绕礼制创制权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "賤",
+        "definition": "指古代身位低下。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 166,
+    "original": "生乎今之世，反古之道。",
+    "translation": "生在当今时代，却一味复行古代的办法。",
+    "notes": "“反古”取反归于古；所批评的是脱离现实地复古，不是反对研究古代。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "反古",
+        "definition": "取反归于古。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 167,
+    "original": "如此者，烖及其身者也。",
+    "translation": "这样的人，灾祸就会落到自身。",
+    "notes": "“烖”同灾；是古代政治秩序下的告诫，不代表所有创新或复古必遭灾。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "烖",
+        "definition": "同灾。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 168,
+    "original": "非天子不議禮，不制度，不考文。",
+    "translation": "不是天子，不议定礼制，不制定制度，不考定文字。",
+    "notes": "陈述古代中央王权对于礼、度、文的专属要求，不是现代学者无权研究文字制度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 169,
+    "original": "今天下車同軌，書同文，行同倫。",
+    "translation": "如今，天下车辆的轨度相同，书写使用同一体系，行为遵循相应伦理。",
+    "notes": "是理想统一秩序的表述，不能拿来证明现实中所有地域差异已被消除。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 170,
+    "original": "雖有其位，苟無其德，不敢作禮樂焉；雖有其德，苟無其位，亦不敢作禮樂焉。」",
+    "translation": "即使有地位，没有相应的德，也不敢制作礼乐；即使有德，没有相应地位，也不敢制作礼乐。”",
+    "notes": "古代制礼作乐须德位兼具的主张，非现代文化创作许可规则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 171,
+    "original": "子曰：「吾説夏禮，杞不足徵也。吾學殷禮，有宋存焉。吾學周禮，今用之，吾從周。",
+    "translation": "孔子说：“我讲夏礼，杞国资料不足以证验；我学习殷礼，宋国还有保存；我学习周礼，它今天仍在用，所以我从周礼。",
+    "notes": "杞、宋分别联系夏、商后裔封国；“征”是证验。不能据此认为周礼毫无变动地完整传至今。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "徵",
+        "definition": "是证验。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 172,
+    "original": "王天下有三重焉，其寡過矣乎！",
+    "translation": "统治天下的人若重视三方面，过失大概会少些吧！",
+    "notes": "“三重”通常联系议礼、制度、考文；本稿沿此，不自行添造三种个人德目。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "三重",
+        "definition": "通常联系议礼、制度、考文。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 173,
+    "original": "上焉者雖善無徵，",
+    "translation": "上代的制度即使好，若缺少证验，",
+    "notes": "“上焉者”依上古之制解，承接考核礼制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "上焉者",
+        "definition": "依上古之制解，承接考核礼制。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 174,
+    "original": "無徵不信，不信民弗從；",
+    "translation": "缺少证验，就难以使人相信；不能使人相信，民众就不会跟从。",
+    "notes": "强调可验证的根据，不是只靠权威下令。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 175,
+    "original": "下焉者雖善不尊，不尊不信，不信民弗從。",
+    "translation": "处在下位的人，即使主张好，缺少相应尊位，也难取信；不能取信，民众便不跟从。",
+    "notes": "这是古代德位、政治信任关系，不认可现代人的意见价值由等级决定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 176,
+    "original": "故君子之道，本諸身，徵諸庶民，",
+    "translation": "所以，君子所行的道，以自身为根本，并在民众那里得到验证。",
+    "notes": "“征诸庶民”重民众的实际反应与作用，不是把民意当无须辨别的唯一事实来源。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "徵諸庶民",
+        "definition": "重民众的实际反应与作用。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 177,
+    "original": "考諸三王而不繆，建諸天地而不悖，質諸鬼神而無疑，百世以俟聖人而不惑。",
+    "translation": "考察夏商周三王而不谬误，立于天地而不违背，向鬼神求证而无疑，等待百世后的圣人也不迷惑。",
+    "notes": "古代以历史、天地、鬼神、后世为相互印证的理论；涉及神明处不作现代可检验事实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 178,
+    "original": "質諸鬼神而無疑，知天也；百世以俟聖人而不惑，知人也。",
+    "translation": "向鬼神求证而无疑，是了解天；等待百世后的圣人而不迷惑，是了解人。",
+    "notes": "“知天”“知人”为本篇思想中的贯通，不是具备预测所有人事能力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "知天",
+        "definition": "“知人”为本篇思想中的贯通。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 179,
+    "original": "是故君子動而世爲天下道，行而世爲天下法，言而世爲天下則。",
+    "translation": "所以，君子一举一动，可以世代成为天下的道路、法度与准则。",
+    "notes": "三个“世”突出影响长久；是理想人格赞颂。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 180,
+    "original": "遠之則有望，近之則不厭。",
+    "translation": "离得远的人向往，接近的人也不厌弃。",
+    "notes": "强调近远皆受其感召，不是说现实没有任何批评者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 181,
+    "original": "詩曰：『在彼無惡，在此無射。庶幾夙夜，以永終譽。』",
+    "translation": "《诗》说：“在那边不使人厌恶，在这里不使人厌倦；愿早晚努力，使美誉长久保全。”",
+    "notes": "“射”在此取厌的古义；“庶几”是希望。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "射",
+        "definition": "取厌的古义。",
+        "kind": "字词"
+      },
+      {
+        "term": "庶幾",
+        "definition": "是希望。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 182,
+    "original": "君子未有不如此而蚤有譽於天下者也。」",
+    "translation": "君子没有不这样做、却能早早享誉天下的。”",
+    "notes": "“蚤”同早；本文强调德行先于美誉，不保证现实中名誉必然公正。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "蚤",
+        "definition": "同早。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 183,
+    "original": "仲尼祖述堯舜，憲章文武，上律天時，下襲水土。",
+    "translation": "孔子继承阐述尧舜，取法文王武王；向上顺应天时，向下依循地理水土。",
+    "notes": "“祖述”“宪章”都是取法、继述，不是编写现代宪法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "祖述",
+        "definition": "“宪章”都是取法、继述。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 184,
+    "original": "譬如天地之無不持載，無不覆幬，譬如四時之錯行，如日月之代明。",
+    "translation": "像天地一样，无不承载、无不覆盖；像四季相错运行，像日月交替放明。",
+    "notes": "用天地、时序、日月比喻孔子思想的广大与条理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 185,
+    "original": "萬物並育而不相害，道並行而不相悖。",
+    "translation": "万物一同生长而不互相伤害，各种道路一同运行而不互相违背。",
+    "notes": "是协调秩序的理想表达，不否认自然界和社会现实存在竞争冲突。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 186,
+    "original": "小德川流，大德敦化，",
+    "translation": "细小的德用如流水分行，宏大的德用敦厚化育。",
+    "notes": "“小德”“大德”指作用层次，不是把人固定分成大小贵贱。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "小德",
+        "definition": "“大德”指作用层次。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 187,
+    "original": "此天地之所以爲大也。",
+    "translation": "这就是天地之所以广大的缘故。",
+    "notes": "承接兼容、分行与整体化育。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 188,
+    "original": "唯天下至聖，爲能聰明叡知，足以有臨也；寬裕温柔，足以有容也；發強剛毅，足以有執也；齊莊中正，足以有敬也；文理密察，足以有别也。",
+    "translation": "只有天下至圣的人，才能聪敏明察，足以统领；宽裕温和，足以包容；奋发刚毅，足以坚持；庄敬中正，足以受敬；条理细密，足以辨别。",
+    "notes": "“临”联系临治，“齐”通斋敬之义；五组分别说不同德性能力，不是单凭权位即成圣。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "臨",
+        "definition": "联系临治。",
+        "kind": "字词"
+      },
+      {
+        "term": "齊",
+        "definition": "通斋敬之义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 189,
+    "original": "溥博淵泉，而時出之。",
+    "translation": "这些德性广大而深厚，并随适当时机显现。",
+    "notes": "“时出”强调适时运用，不是不断夸示自己。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "時出",
+        "definition": "强调适时运用。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 190,
+    "original": "溥博如天，淵泉如淵。",
+    "translation": "广大如天，深厚如渊。",
+    "notes": "“渊泉”借深水喻内在德量。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "淵泉",
+        "definition": "借深水喻内在德量。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 191,
+    "original": "見而民莫不敬，言而民莫不信，行而民莫不説。",
+    "translation": "显现时，民众没有不敬的；发言时，没有不信的；行动时，没有不欣悦的。",
+    "notes": "“说”通悦的意义；是至圣理想效果的强烈修辞，非真实民意统计。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "説",
+        "definition": "通悦的意义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 192,
+    "original": "是以聲名洋溢乎中國，施及蠻貃。",
+    "translation": "所以声名充满中原，又延伸到边远族群。",
+    "notes": "“中国”在此指中原区域，“蛮貊”为旧称，不作为现代民族优劣划分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "中國",
+        "definition": "指中原区域。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 193,
+    "original": "舟車所至，人力所通，天之所覆，地之所載，日月所照，霜露所隊，凡有血氣者，莫不尊親，故曰配天。",
+    "translation": "船车所能到、人力所能通之处，天覆地载、日月照临、霜露降下之处，凡有血气的众生，都尊重亲近他，所以说与天相配。",
+    "notes": "“队”取坠、降，“血气”联系有生之人；以普遍范围赞圣，不作已证实的全球接受率。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "隊",
+        "definition": "取坠、降。",
+        "kind": "字词"
+      },
+      {
+        "term": "血氣",
+        "definition": "联系有生之人。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 194,
+    "original": "唯天下至誠，爲能經綸天下之大經，立天下之大本，知天地之化育。",
+    "translation": "只有天下至诚的人，才能组织天下重大的常道，树立天下根本，理解天地的生养变化。",
+    "notes": "“经纶”借整理丝线喻规划治理，“大经”是根本道义，不是某部经书简称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "經綸",
+        "definition": "借整理丝线喻规划治理。",
+        "kind": "字词"
+      },
+      {
+        "term": "大經",
+        "definition": "是根本道义。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 195,
+    "original": "夫焉有所倚？肫肫其仁！",
+    "translation": "哪里还要依靠外在的支撑呢？他的仁是多么恳切深厚！",
+    "notes": "“倚”联系倚靠；不解释为圣人无需资源、他人合作或现实条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "倚",
+        "definition": "联系倚靠。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 196,
+    "original": "淵淵其淵！",
+    "translation": "他的深厚，像渊水一般深！",
+    "notes": "“渊渊”为叠词赞其深远。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "淵淵",
+        "definition": "为叠词赞其深远。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 197,
+    "original": "浩浩其天！",
+    "translation": "他的广大，像天空一样浩瀚！",
+    "notes": "“其天”以天比德量，不是声称人成为天空。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "其天",
+        "definition": "以天比德量。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 198,
+    "original": "苟不固聰明聖知達天德者，其孰能知之？",
+    "translation": "如果不是真正聪明睿智、通达天德的人，又有谁能理解这样的境界？",
+    "notes": "“固”取确实、真正，“圣知”联系圣智。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "固",
+        "definition": "取确实、真正。",
+        "kind": "字词"
+      },
+      {
+        "term": "聖知",
+        "definition": "联系圣智。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 199,
+    "original": "詩曰「衣錦尚絅」，惡其文之著也。",
+    "translation": "《诗》说“穿锦衣还罩一层薄衣”，是因为不愿华美纹饰过分显露。",
+    "notes": "“絅”为罩在外面的薄单衣；借服饰说不炫耀，不是要求隐藏所有才能。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "絅",
+        "definition": "为罩在外面的薄单衣。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 200,
+    "original": "故君子之道，闇然而日章；小人之道，的然而日亡。",
+    "translation": "所以，君子的道路，看似含蓄，却一天比一天显明；小人的道路，看似耀眼，却一天比一天衰落。",
+    "notes": "“闇然”“的然”对举含蓄与显露，重点在内在积累与外在炫示的差别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "闇然",
+        "definition": "“的然”对举含蓄与显露，重点在内在积累与外在炫示的差别。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 201,
+    "original": "君子之道：淡而不厭，簡而文，温而理，知遠之近，知風之自，知微之顯，可與入德矣。",
+    "translation": "君子的道路，平淡却不使人厌倦，简约却有条理文采，温和却讲道理；知道远处的成效从近处开始，知道风气有其来由，知道隐微终会显露，就可进入修德的门径。",
+    "notes": "“风之自”指风气的来源，“知远之近”是由近达远，不是远近颠倒。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "風之自",
+        "definition": "指风气的来源。",
+        "kind": "字词"
+      },
+      {
+        "term": "知遠之近",
+        "definition": "是由近达远。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 202,
+    "original": "詩云：「潛雖伏矣，亦孔之昭。」",
+    "translation": "《诗》说：“即使潜藏伏匿，也仍显明得很。”",
+    "notes": "以潜伏亦昭著提醒内在不可自欺，不是断言所有秘密即时可见。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 203,
+    "original": "故君子内省不疚，無惡於志。",
+    "translation": "所以，君子向内反省而无愧疚，志意中没有值得羞恶的地方。",
+    "notes": "“无恶于志”指无愧于内心，不是没有任何喜恶情绪。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無惡於志",
+        "definition": "指无愧于内心。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 204,
+    "original": "君子所不可及者，其唯人之所不見乎！",
+    "translation": "君子最难令人企及的，大概就在别人看不见的地方吧！",
+    "notes": "指独处与内在修养，不是有意隐藏才让人不及。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 205,
+    "original": "詩云：「相在爾室，尚不愧于屋漏。」",
+    "translation": "《诗》说：“看看你在室内，是否即使处于屋角也无愧。”",
+    "notes": "“屋漏”为室内角落的旧称，不宜按现代漏雨的房屋理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "屋漏",
+        "definition": "为室内角落的旧称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 206,
+    "original": "故君子不動而敬，不言而信。",
+    "translation": "所以，君子不必动作示人，已经敬慎；不必出言证明，已经可信。",
+    "notes": "强调内外一致的自然表现，不取消承诺与证据的必要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 207,
+    "original": "詩曰：「奏假無言，時靡有争。」",
+    "translation": "《诗》说：“进献感通，不待多言，这时没有争竞。”",
+    "notes": "“奏假”与祭祀进达、感格相关，译文取其无言肃敬之意；不编造特定祭礼程序。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "奏假",
+        "definition": "与祭祀进达、感格相关。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 208,
+    "original": "是故君子不賞而民勸，不怒而民威於鈇鉞。",
+    "translation": "因此，君子不靠赏赐，民众也愿努力；不发怒，民众也比面对斧钺更敬畏。",
+    "notes": "是德化强于赏罚的理想修辞；“鈇钺”为刑威象征，不是倡导暴力震慑。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "鈇鉞",
+        "definition": "为刑威象征。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 209,
+    "original": "詩曰：「不顯惟德，百辟其刑之。」",
+    "translation": "《诗》说：“多么显明的德行啊，众位诸侯都来效法。”",
+    "notes": "“不显”依反诘赞显解，“刑”在此取法、效法，不是受刑。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不顯",
+        "definition": "依反诘赞显解。",
+        "kind": "字词"
+      },
+      {
+        "term": "刑",
+        "definition": "取法、效法。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 210,
+    "original": "是故君子篤恭而天下平。",
+    "translation": "所以，君子笃厚恭敬，天下便能安定。",
+    "notes": "承接德化理想，不把复杂天下秩序简化成可保证的个人德性结果。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 211,
+    "original": "詩云：「予懷明德，不大聲以色。」",
+    "translation": "《诗》说：“我怀念光明的德行，不凭大声呵斥、厉色示人。”",
+    "notes": "“声色”在此指声调、面色，不是现代常说的歌舞女色。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 212,
+    "original": "子曰：「聲色之於以化民，末也。詩曰『德輶如毛』，",
+    "translation": "孔子说：“以声调脸色教化民众，是末节。《诗》说‘德轻得像羽毛’，",
+    "notes": "“末”指外在末节；“輶”为轻，后文进一步说明德不可以具体物象尽言。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "末",
+        "definition": "指外在末节。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 213,
+    "original": "毛猶有倫；『上天之載，無聲無臭』，",
+    "translation": "羽毛毕竟还可以拿同类事物比较；至于‘上天的作为，没有声音，也没有气味’，",
+    "notes": "“伦”联系同类可比，“载”取事、作为，“臭”是气味，不限臭味。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "倫",
+        "definition": "联系同类可比。",
+        "kind": "字词"
+      },
+      {
+        "term": "載",
+        "definition": "取事、作为。",
+        "kind": "字词"
+      },
+      {
+        "term": "臭",
+        "definition": "是气味。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-zhongyong",
+    "passageIndex": 214,
+    "original": "至矣！」",
+    "translation": "这才到了最高的境地啊！”",
+    "notes": "以无声无臭赞不靠外在炫示的德化，收束全篇；不作自然神学已获证明的结论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  }
+]

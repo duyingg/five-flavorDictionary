@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wuwei_dictionary/features/culture/culture_pages.dart';
+import 'package:wuwei_dictionary/features/domain/poetry_text.dart';
 
 Future<List<Map<String, dynamic>>> passages(String id) async {
   final raw = await rootBundle.loadString(
@@ -37,11 +37,11 @@ void main() {
         .toList();
     expect(headings.length, 81);
     expect(headings.take(3), [
-      '道经 · 第一章',
-      '道经 · 第二章',
-      '道经 · 第三章',
+      '道經 · 第一章',
+      '道經 · 第二章',
+      '道經 · 第三章',
     ]);
-    expect(headings.last, '德经 · 第八十一章');
+    expect(headings.last, '德經 · 第八十一章');
   });
 
   test('诗词行首孤立标点归入上一句', () {

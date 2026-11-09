@@ -1,8 +1,8 @@
+import '../domain/app_settings.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/design/app_theme.dart';
 import '../../core/widgets/skin_widgets.dart';
-import '../domain/models.dart';
 
 /// Reuses the global skin's resources and typography, with deeper surfaces.
 abstract final class FloatingTheme {

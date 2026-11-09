@@ -1,0 +1,110 @@
+[
+  {
+    "book": "论语",
+    "id": "classic-lunyu",
+    "totalCharacters": 15929,
+    "nonconflictingEvidenceCharacters": 15575,
+    "disputeCharacters": 1,
+    "noExactEvidenceCharacters": 353,
+    "annotatedPagesParsed": 20
+  },
+  {
+    "book": "大学",
+    "id": "classic-daxue",
+    "totalCharacters": 1753,
+    "nonconflictingEvidenceCharacters": 1687,
+    "disputeCharacters": 1,
+    "noExactEvidenceCharacters": 65,
+    "annotatedPagesParsed": 11
+  },
+  {
+    "book": "中庸",
+    "id": "classic-zhongyong",
+    "totalCharacters": 3567,
+    "nonconflictingEvidenceCharacters": 3514,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 53,
+    "annotatedPagesParsed": 33
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "totalCharacters": 1056,
+    "nonconflictingEvidenceCharacters": 1004,
+    "disputeCharacters": 7,
+    "noExactEvidenceCharacters": 45,
+    "annotatedPagesParsed": 6
+  },
+  {
+    "book": "千字文",
+    "id": "classic-qianziwen",
+    "totalCharacters": 1000,
+    "nonconflictingEvidenceCharacters": 712,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 288,
+    "annotatedPagesParsed": 0
+  },
+  {
+    "book": "孙子兵法",
+    "id": "classic-sunzi-bingfa",
+    "totalCharacters": 6083,
+    "nonconflictingEvidenceCharacters": 5861,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 222,
+    "annotatedPagesParsed": 13
+  },
+  {
+    "book": "弟子规",
+    "id": "classic-dizigui",
+    "totalCharacters": 1080,
+    "nonconflictingEvidenceCharacters": 1062,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 18,
+    "annotatedPagesParsed": 0
+  },
+  {
+    "book": "心经",
+    "id": "classic-xinjing",
+    "totalCharacters": 260,
+    "nonconflictingEvidenceCharacters": 161,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 99,
+    "annotatedPagesParsed": 0
+  },
+  {
+    "book": "棋经十三篇",
+    "id": "classic-qijing-shisanpian",
+    "totalCharacters": 1841,
+    "nonconflictingEvidenceCharacters": 38,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 1803,
+    "annotatedPagesParsed": 0
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "totalCharacters": 15294,
+    "nonconflictingEvidenceCharacters": 14178,
+    "disputeCharacters": 8,
+    "noExactEvidenceCharacters": 1108,
+    "annotatedPagesParsed": 69
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "totalCharacters": 5297,
+    "nonconflictingEvidenceCharacters": 4984,
+    "disputeCharacters": 8,
+    "noExactEvidenceCharacters": 305,
+    "annotatedPagesParsed": 4
+  },
+  {
+    "book": "鬼谷子",
+    "id": "classic-guiguzi",
+    "totalCharacters": 7880,
+    "nonconflictingEvidenceCharacters": 7094,
+    "disputeCharacters": 0,
+    "noExactEvidenceCharacters": 786,
+    "annotatedPagesParsed": 21
+  }
+]

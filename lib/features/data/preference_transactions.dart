@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../core/async/serial_task_queue.dart';
+
 /// Coordinates read/modify/write operations between the app and floating view.
 /// Stored values continue to use the existing SharedPreferences plugin format.
 abstract final class PreferenceTransactions {
@@ -11,7 +13,7 @@ abstract final class PreferenceTransactions {
       MethodChannel('com.duyingg.fiveflavordictionary/preference_transactions');
   static final _changes = StreamController<String>.broadcast();
   static bool _listening = false;
-  static Future<void> _localTail = Future<void>.value();
+  static final _localWrites = SerialTaskQueue();
 
   static Stream<String> get changes {
     if (!_listening &&
@@ -45,10 +47,7 @@ abstract final class PreferenceTransactions {
     }
 
     if (token == null) {
-      final next = _localTail.then((_) => perform());
-      _localTail =
-          next.then<void>((_) {}, onError: (Object _, StackTrace __) {});
-      return next;
+      return _localWrites.add(perform);
     }
     try {
       return await perform();

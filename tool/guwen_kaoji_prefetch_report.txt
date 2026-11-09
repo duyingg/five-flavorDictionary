@@ -1,0 +1,17 @@
+ERROR	https://www.cngwzj.com/pygushi/LiangHan/48624/	error: <urlopen error [Errno 2] No such file or directory>
+PROGRESS	25/310	{'cached': 0, 'fetched': 24, 'error': 1}
+PROGRESS	50/310	{'cached': 0, 'fetched': 49, 'error': 1}
+PROGRESS	75/310	{'cached': 0, 'fetched': 74, 'error': 1}
+PROGRESS	100/310	{'cached': 17, 'fetched': 82, 'error': 1}
+PROGRESS	125/310	{'cached': 34, 'fetched': 90, 'error': 1}
+ERROR	https://www.cngwzj.com/pygushi/QingDai/90236/	error: <urlopen error [Errno 2] No such file or directory>
+PROGRESS	150/310	{'cached': 38, 'fetched': 110, 'error': 2}
+PROGRESS	175/310	{'cached': 60, 'fetched': 113, 'error': 2}
+PROGRESS	200/310	{'cached': 78, 'fetched': 120, 'error': 2}
+PROGRESS	225/310	{'cached': 89, 'fetched': 134, 'error': 2}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/48532/	error: <urlopen error [Errno 2] No such file or directory>
+ERROR	https://www.cngwzj.com/pygushi/TangDai/67882/	error: The read operation timed out
+PROGRESS	250/310	{'cached': 94, 'fetched': 152, 'error': 4}
+PROGRESS	275/310	{'cached': 96, 'fetched': 175, 'error': 4}
+PROGRESS	300/310	{'cached': 103, 'fetched': 193, 'error': 4}
+PROGRESS	310/310	{'cached': 103, 'fetched': 203, 'error': 4}

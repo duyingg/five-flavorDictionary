@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
 
-import '../features/dictionary/single_han_validator.dart';
+import '../features/dictionary/han_query.dart';
 import 'app_routes.dart';
 import 'router.dart';
 
@@ -42,6 +42,7 @@ class _ClipboardSearchCoordinatorState extends State<ClipboardSearchCoordinator>
   bool _foreground = true;
   bool _windowFocused = true;
   bool _reading = false;
+  bool _readScheduled = false;
   bool _readAgain = false;
   bool _allowAnyPending = false;
   bool _resumeCheckPending = false;
@@ -91,6 +92,11 @@ class _ClipboardSearchCoordinatorState extends State<ClipboardSearchCoordinator>
     if (!kIsWeb && defaultTargetPlatform == TargetPlatform.android) {
       _subscription ??= _events.receiveBroadcastStream().listen(
         (event) {
+          if (event is Map && event['handled'] is String) {
+            // A native focused read already supplied the launch query.
+            _lastClipboard = event['handled'] as String;
+            return;
+          }
           if (event == 'blur') {
             _windowFocused = false;
             _session++;
@@ -146,12 +152,22 @@ class _ClipboardSearchCoordinatorState extends State<ClipboardSearchCoordinator>
 
   void _requestRead({bool allowAnyPage = false}) {
     if (!_active || (!allowAnyPage && !_isResult(_path))) return;
-    if (_reading) {
-      _readAgain = true;
-      _allowAnyPending |= allowAnyPage;
-      return;
-    }
-    unawaited(_readClipboard(allowAnyPage: allowAnyPage));
+    _readAgain = true;
+    _allowAnyPending |= allowAnyPage;
+    if (_reading || _readScheduled) return;
+    _readScheduled = true;
+    // Focus and change can arrive together. Merge the burst before making a
+    // platform clipboard read; retain a later change while a read is in flight.
+    scheduleMicrotask(() {
+      _readScheduled = false;
+      if (!_readAgain) return;
+      final allowAny = _allowAnyPending;
+      _readAgain = false;
+      _allowAnyPending = false;
+      if (_active && (allowAny || _isResult(_path))) {
+        unawaited(_readClipboard(allowAnyPage: allowAny));
+      }
+    });
   }
 
   Future<void> _readClipboard({required bool allowAnyPage}) async {
@@ -161,6 +177,9 @@ class _ClipboardSearchCoordinatorState extends State<ClipboardSearchCoordinator>
     try {
       final data = await Clipboard.getData(Clipboard.kTextPlain);
       if (!_active || session != _session) return;
+      // A newer notification arrived during the platform read. Its queued
+      // read owns navigation; do not briefly open an obsolete result first.
+      if (_readAgain) return;
       if (origin != _path) {
         _resumeCheckPending = false;
         return;
@@ -168,24 +187,18 @@ class _ClipboardSearchCoordinatorState extends State<ClipboardSearchCoordinator>
       // Android may resume before the window has focus. Leave the pending
       // check armed when no data is accessible and retry on the focus event.
       if (data == null) {
-        _lastClipboard = null;
         return;
       }
       _resumeCheckPending = false;
       final text = data.text?.trim() ?? '';
       if (text == _lastClipboard) return;
       _lastClipboard = text;
-      final characters = text.characters.take(17).toList(growable: false);
-      if (characters.isEmpty || characters.length > 16) return;
-      if (characters.any(
-        (value) => const SingleHanValidator().validate(value) is! ValidHan,
-      )) {
-        return;
-      }
+      final query = HanQuery.parse(text);
+      if (query == null) return;
       if (!allowAnyPage && !_isResult(_path)) return;
-      final destination = characters.length == 1
-          ? AppRoutes.character(text)
-          : AppRoutes.word(text);
+      final destination = query.isCharacter
+          ? AppRoutes.character(query.value)
+          : AppRoutes.word(query.value);
       if (_router.routerDelegate.currentConfiguration.uri.toString() ==
           destination) {
         return;

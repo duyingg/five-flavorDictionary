@@ -1,6 +1,7 @@
+import 'package:wuwei_dictionary/features/domain/script.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wuwei_dictionary/features/domain/character_visibility.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
 
 ChineseEntry entry({
   required CharacterScript script,

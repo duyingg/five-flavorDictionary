@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-dizigui",
+  "title": "弟子规",
+  "passages": 115,
+  "annotatedPassages": 115,
+  "headwords": 173,
+  "selectedSenses": 182,
+  "references": 199,
+  "originalTranslationAndPinyinAssetSha256": "e95c86297112d3aba60ebf23e92860629a611621a6fd4383a8b8b10d3722e931",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

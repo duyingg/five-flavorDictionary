@@ -1,3 +1,4 @@
+import '../features/domain/app_settings.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -5,10 +6,10 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../features/dictionary/han_query.dart';
-import '../features/floating_search/floating_preferences.dart';
+import '../features/domain/floating_preferences.dart';
+import 'floating_preferences_provider.dart';
 import '../features/floating_search/floating_search_platform.dart';
-import '../features/domain/models.dart';
-import 'providers.dart';
+import 'user_state_providers.dart';
 import 'app_routes.dart';
 import 'router.dart';
 
@@ -71,6 +72,7 @@ class _FloatingSearchCoordinatorState
           settings.importedSkin,
           settings.scriptDisplay,
           settings.keepSearchHistory,
+          settings.showFavorites,
           settings.experimentalFeaturesEnabled && settings.leftHanded,
           settings.reduceDecoration,
         );

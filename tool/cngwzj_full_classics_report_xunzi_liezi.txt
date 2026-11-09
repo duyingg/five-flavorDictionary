@@ -1,0 +1,43 @@
+PAGE	classic-xunzi	143	1085/1626	https://www.cngwzj.com/pygushi/XianQin/66797/
+PAGE	classic-xunzi	124	1283/1567	https://www.cngwzj.com/pygushi/XianQin/88560/
+PAGE	classic-xunzi	108	1357/1625	https://www.cngwzj.com/pygushi/XianQin/88561/
+PAGE	classic-xunzi	1	4/2520	https://www.cngwzj.com/pygushi/XianQin/88562/
+PAGE	classic-xunzi	4	17/2015	https://www.cngwzj.com/pygushi/XianQin/88563/
+PAGE	classic-xunzi	8	60/1600	https://www.cngwzj.com/pygushi/XianQin/88564/
+PAGE	classic-xunzi	80	462/1215	https://www.cngwzj.com/pygushi/XianQin/88565/
+PAGE	classic-xunzi	355	2941/4080	https://www.cngwzj.com/pygushi/XianQin/88566/
+PAGE	classic-xunzi	8	55/4029	https://www.cngwzj.com/pygushi/XianQin/88567/
+PAGE	classic-xunzi	3	20/4041	https://www.cngwzj.com/pygushi/XianQin/88568/
+PAGE	classic-xunzi	9	42/4759	https://www.cngwzj.com/pygushi/XianQin/88569/
+PAGE	classic-xunzi	327	2119/3786	https://www.cngwzj.com/pygushi/XianQin/88570/
+PAGE	classic-xunzi	2	17/1567	https://www.cngwzj.com/pygushi/XianQin/88571/
+PAGE	classic-xunzi	4	25/848	https://www.cngwzj.com/pygushi/XianQin/88572/
+PAGE	classic-xunzi	12	62/3852	https://www.cngwzj.com/pygushi/XianQin/88573/
+PAGE	classic-xunzi	4	51/2672	https://www.cngwzj.com/pygushi/XianQin/88574/
+PAGE	classic-xunzi	96	525/1745	https://www.cngwzj.com/pygushi/XianQin/88575/
+PAGE	classic-xunzi	4	22/3984	https://www.cngwzj.com/pygushi/XianQin/88576/
+PAGE	classic-xunzi	5	20/4105	https://www.cngwzj.com/pygushi/XianQin/88577/
+PAGE	classic-xunzi	138	1107/1617	https://www.cngwzj.com/pygushi/XianQin/88578/
+PAGE	classic-xunzi	2	10/3137	https://www.cngwzj.com/pygushi/XianQin/88579/
+PAGE	classic-xunzi	1	6/2863	https://www.cngwzj.com/pygushi/XianQin/88580/
+PAGE	classic-xunzi	3	20/3066	https://www.cngwzj.com/pygushi/XianQin/88581/
+PAGE	classic-xunzi	67	560/780	https://www.cngwzj.com/pygushi/XianQin/88582/
+PAGE	classic-xunzi	1	4/1339	https://www.cngwzj.com/pygushi/XianQin/88583/
+PAGE	classic-xunzi	2	8/1121	https://www.cngwzj.com/pygushi/XianQin/88584/
+PAGE	classic-xunzi	293	1706/4215	https://www.cngwzj.com/pygushi/XianQin/88585/
+PAGE	classic-xunzi	119	1101/1432	https://www.cngwzj.com/pygushi/XianQin/88586/
+PAGE	classic-xunzi	103	812/1076	https://www.cngwzj.com/pygushi/XianQin/88587/
+PAGE	classic-xunzi	1	7/573	https://www.cngwzj.com/pygushi/XianQin/88588/
+PAGE	classic-xunzi	122	729/1429	https://www.cngwzj.com/pygushi/XianQin/88589/
+PAGE	classic-xunzi	2	12/1178	https://www.cngwzj.com/pygushi/XianQin/88590/
+PAGE	classic-liezi	262	2400/3040	https://www.cngwzj.com/pygushi/XianQin/88484/
+PAGE	classic-liezi	358	2010/5355	https://www.cngwzj.com/pygushi/XianQin/88485/
+PAGE	classic-liezi	253	1977/2699	https://www.cngwzj.com/pygushi/XianQin/88486/
+PAGE	classic-liezi	300	2453/3237	https://www.cngwzj.com/pygushi/XianQin/88487/
+PAGE	classic-liezi	420	3080/4829	https://www.cngwzj.com/pygushi/XianQin/88488/
+PAGE	classic-liezi	251	1678/3006	https://www.cngwzj.com/pygushi/XianQin/88489/
+PAGE	classic-liezi	333	2245/4047	https://www.cngwzj.com/pygushi/XianQin/88490/
+PAGE	classic-liezi	428	3629/4560	https://www.cngwzj.com/pygushi/XianQin/88491/
+CONFLICT	不可以不
+CONFLICT	内不可以阿子弟外不可以隐远
+SUMMARY	rows=4656	conflicts=2 chars=35201

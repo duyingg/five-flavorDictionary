@@ -1,13 +1,18 @@
+import '../domain/script.dart';
+import '../domain/daily_content.dart';
+import '../domain/app_settings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../app/providers.dart';
+import '../../app/repository_providers.dart';
+import '../../app/user_state_providers.dart';
+import '../../app/settings_actions.dart';
+import '../../app/daily_content_providers.dart';
 import '../../app/app_routes.dart';
 import '../../core/widgets/common_widgets.dart';
 import '../../core/widgets/global_han_lookup.dart';
 import '../dictionary/single_han_validator.dart';
-import '../domain/models.dart';
 import '../index_search/index_search_page.dart';
 
 class HomePage extends ConsumerStatefulWidget {
@@ -169,12 +174,12 @@ class _HomePageState extends ConsumerState<HomePage>
                                           item: item,
                                           compact: compact,
                                           onOpen: null,
-                                          onTypeSelected: (type) => ref
-                                              .read(settingsControllerProvider
-                                                  .notifier)
-                                              .setSettings((current) =>
-                                                  current.copyWith(
-                                                      dailyContentType: type)),
+                                          onTypeSelected: (type) =>
+                                              SettingsActions(context, ref)
+                                                  .setSettings((current) =>
+                                                      current.copyWith(
+                                                          dailyContentType:
+                                                              type)),
                                           onReroll: () => ref
                                               .read(
                                                   dailyRerollProvider.notifier)
@@ -186,13 +191,12 @@ class _HomePageState extends ConsumerState<HomePage>
                                             compact: compact,
                                             onOpen: () =>
                                                 _openDailyContent(item),
-                                            onTypeSelected: (type) => ref
-                                                .read(settingsControllerProvider
-                                                    .notifier)
-                                                .setSettings((current) =>
-                                                    current.copyWith(
-                                                        dailyContentType:
-                                                            type)),
+                                            onTypeSelected: (type) =>
+                                                SettingsActions(context, ref)
+                                                    .setSettings((current) =>
+                                                        current.copyWith(
+                                                            dailyContentType:
+                                                                type)),
                                             onReroll: () => ref
                                                 .read(dailyRerollProvider
                                                     .notifier)

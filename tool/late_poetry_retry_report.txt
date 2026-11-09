@@ -1,0 +1,2 @@
+ERROR	https://www.cngwzj.com/pygushi/QingDai/91215/	error: <urlopen error [Errno 2] No such file or directory>
+PROGRESS	5/5	{'cached': 0, 'fetched': 4, 'error': 1}

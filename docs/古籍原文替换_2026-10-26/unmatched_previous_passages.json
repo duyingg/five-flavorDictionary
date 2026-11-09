@@ -1,0 +1,4880 @@
+{
+  "lunyu": [
+    {
+      "previousPassage": 5,
+      "heading": "",
+      "original": "孝弟也者，其为仁之本与！ 子曰： 巧言令色，鲜矣仁！",
+      "translation": "孝悌，这是仁爱的根本！ 孔子说： 花言巧语，满脸谄媚之色的人，很少会有仁爱之心。"
+    },
+    {
+      "previousPassage": 12,
+      "heading": "",
+      "original": "虽曰未学，吾必谓之学矣。",
+      "translation": "这样的人，尽管他自己谦虚说没有学习，我也一定说他已经学习过了。"
+    },
+    {
+      "previousPassage": 15,
+      "heading": "",
+      "original": "曾子曰： 慎终追远，民德归厚矣。",
+      "translation": "曾子说： 慎重办理父母的丧事，虔诚祭祀远代先祖，这样就能使百姓的德行趋归敦厚。"
+    },
+    {
+      "previousPassage": 26,
+      "heading": "",
+      "original": "子曰： 君子食无求饱，居无求安，敏于事而慎于言，就有道而正焉，可谓好学也已。",
+      "translation": "孔子说： 君子，不追求饮食的饱足，不追求居住的舒适，做事情勤劳敏捷，说话小心谨慎，亲近有德之人来匡正自己，这样就算得上好学了。"
+    },
+    {
+      "previousPassage": 28,
+      "heading": "",
+      "original": "子曰： 可也。",
+      "translation": "孔子说： 这样可以算不错了。"
+    },
+    {
+      "previousPassage": 31,
+      "heading": "",
+      "original": "子曰： 赐也，始可与言《诗》已矣，告诸往而知来者。",
+      "translation": "孔子说： 子贡呀，你能从我已经讲过的话中领会到我还没有说到的意思，举一反三，我现在可以同你谈论《诗经》了。"
+    },
+    {
+      "previousPassage": 33,
+      "heading": "为政篇",
+      "original": "子曰： 为政以德，譬如北辰，居其所而众星共之。 子曰： 《诗》三百，一言以蔽之，曰： 思无邪 。",
+      "translation": "孔子说： 用道德来统治国家的人，就会像北极星一样处在一定的位置，所有的星辰都会环绕在它的周围。 孔子说： 《诗经》三百篇，可以用一句话来概括它，就是 思想纯正 。"
+    },
+    {
+      "previousPassage": 37,
+      "heading": "",
+      "original": "樊迟御，子告之曰： 孟孙问孝于我，我对曰 无违 。",
+      "translation": "不久，樊迟替孔子驾车，孔子告诉他说： 孟孙问我什么是孝道，我回答他说不要违背礼。"
+    },
+    {
+      "previousPassage": 51,
+      "heading": "",
+      "original": "人焉廋哉？",
+      "translation": "这样，这个人怎样能隐藏得了呢？"
+    },
+    {
+      "previousPassage": 62,
+      "heading": "",
+      "original": "子曰： 多闻阙疑，慎言其余，则寡尤；多见阙殆，慎行其余，则寡悔。",
+      "translation": "孔子说： 要多听，不明白的地方先放在一旁不说，对于真正懂得的，也要谨慎地说出来，这样就能少犯错误；要多看，有疑惑的先放在一旁不做，对于真正懂的，也要谨慎地去做，这样就能减少事后懊悔。"
+    },
+    {
+      "previousPassage": 65,
+      "heading": "",
+      "original": "孔子对曰： 举直错诸枉，则民服；举枉错诸直，则民不服。",
+      "translation": "孔子回答说： 提拔那些正直的人，让他们居于不正直的人之上，老百姓就会服从了；把不正直的人提拔上来，让他们居于正直的人之上，老百姓就不会服从统治了。"
+    },
+    {
+      "previousPassage": 67,
+      "heading": "",
+      "original": "子曰： 临之以庄，则敬；孝慈，则忠；举善而教不能，则劝。",
+      "translation": "孔子说： 如果你用庄重的态度对待他们，他们就会恭敬；如果你能孝顺父母、爱护幼小，他们就会忠诚；如果你能任用贤能之士，教育能力低下的人，他们就会互相勉励。"
+    },
+    {
+      "previousPassage": 90,
+      "heading": "",
+      "original": "揖让而升，下而饮。",
+      "translation": "如果有的话，那就一定是射箭。"
+    },
+    {
+      "previousPassage": 100,
+      "heading": "",
+      "original": "子曰： 不知也。",
+      "translation": "孔子说： 我不知道。"
+    },
+    {
+      "previousPassage": 102,
+      "heading": "",
+      "original": "指其掌。",
+      "translation": "说着指了指自己的手掌。"
+    },
+    {
+      "previousPassage": 108,
+      "heading": "",
+      "original": "吾从周。",
+      "translation": "我主张接受周朝的制度。"
+    },
+    {
+      "previousPassage": 114,
+      "heading": "",
+      "original": "子贡欲去告朔之饩羊，子曰： 赐也！尔爱其羊，我爱其礼。",
+      "translation": "子贡提出去掉每月初一日告祭祖庙用的活羊。孔子说： 赐，你爱惜那只羊，我却爱惜那种礼。"
+    },
+    {
+      "previousPassage": 138,
+      "heading": "",
+      "original": "子曰： 唯仁者能好人，能恶人。",
+      "translation": "孔子说： 只有那些有仁德的人，才能够正确地喜爱应当喜爱的人，厌恶应当厌恶的人。"
+    },
+    {
+      "previousPassage": 143,
+      "heading": "",
+      "original": "君子无终食之间违仁，造次必于是，颠沛必于是。",
+      "translation": "君子不会有吃一顿饭的时间离开仁德，即使在匆忙紧迫的情况下也一定要遵守仁的准则，在颠沛流离的时候也和仁同在。"
+    },
+    {
+      "previousPassage": 145,
+      "heading": "",
+      "original": "好仁者，无以尚之；恶不仁者，其为仁矣，不使不仁者加乎其身，有能一日用其力于仁矣乎？",
+      "translation": "喜欢仁德的人，是再好不过了；讨厌不仁德的人，他实行仁德，只是为了不使不仁德的事物加在自己身上。有谁能一天都把自己的力量用在实行仁德上吗？"
+    },
+    {
+      "previousPassage": 156,
+      "heading": "",
+      "original": "何有？",
+      "translation": "难道这有什么困难吗？"
+    },
+    {
+      "previousPassage": 158,
+      "heading": "",
+      "original": "子曰： 不患无位，患所以立；不患莫己知，求为可知也。",
+      "translation": "孔子说： 不要老是想着官位，要担心自己有没有能力胜任这个职务。"
+    },
+    {
+      "previousPassage": 163,
+      "heading": "",
+      "original": "子曰： 事父母几谏，见志不从，又敬不违，劳而不怨。",
+      "translation": "孔子说： 事奉父母，对于他们一些不对的地方要委婉地劝说。"
+    },
+    {
+      "previousPassage": 165,
+      "heading": "",
+      "original": "子曰： 三年无改于父之道，可谓孝矣。 子曰： 父母之年，不可不知也。一则以喜，一则以惧。",
+      "translation": "孔子说： 父母还健在时，就不要远离他们；如果一定要出远门，也必须告知自己所去的地方。"
+    },
+    {
+      "previousPassage": 171,
+      "heading": "公冶长篇",
+      "original": "子谓公冶长： 可妻也，虽在缧绁之中，非其罪也！",
+      "translation": "孔子谈论到公冶长时，说： 可以把女儿嫁与他为妻，他虽然有过牢狱之灾，但这并不是他的罪过。"
+    },
+    {
+      "previousPassage": 174,
+      "heading": "",
+      "original": "以其兄之子妻之。",
+      "translation": "于是把自己的侄女嫁给了他。"
+    },
+    {
+      "previousPassage": 186,
+      "heading": "",
+      "original": "子说。",
+      "translation": "孔子听了很高兴。"
+    },
+    {
+      "previousPassage": 190,
+      "heading": "",
+      "original": "子曰： 不知也。",
+      "translation": "孔子说： 不知道。"
+    },
+    {
+      "previousPassage": 199,
+      "heading": "",
+      "original": "宰予昼寝，子曰： 朽木不可雕也，粪土之墙不可圬也，于予与何诛？",
+      "translation": "宰予白天睡觉。孔子说： 腐烂的木头不堪雕刻，烂草加泥巴垒成的墙无法粉刷。对于宰予，还能再苛求什么呢！"
+    },
+    {
+      "previousPassage": 214,
+      "heading": "",
+      "original": "子张问曰： 令尹子文三仕为令尹，无喜色，三已之无愠色，旧令尹之政必以告新令尹，何如？",
+      "translation": "子张问孔子说： 子文几次担任令尹的职务，没有显出高兴的样子；几次被免职，也没有显出怨恨的样子。"
+    },
+    {
+      "previousPassage": 216,
+      "heading": "",
+      "original": "曰： 仁矣乎？",
+      "translation": "孔子说： 可算算得上是对国家尽忠了。"
+    },
+    {
+      "previousPassage": 217,
+      "heading": "",
+      "original": "曰： 未知，焉得仁？",
+      "translation": "子张问： 算得上是仁德了吗？"
+    },
+    {
+      "previousPassage": 221,
+      "heading": "",
+      "original": "违之，何如？ 子曰： 清矣。",
+      "translation": "再到了一国，说： 这里的执政者和我国的崔子差不多 ，还是离开了。这人怎么样？ 孔子说： 很清高。"
+    },
+    {
+      "previousPassage": 222,
+      "heading": "",
+      "original": "曰： 仁矣乎？",
+      "translation": "子张说： 算得上有仁德吗？"
+    },
+    {
+      "previousPassage": 223,
+      "heading": "",
+      "original": "曰： 未知，焉得仁？",
+      "translation": "孔子说： 不知道，这怎么能算有仁德呢？"
+    },
+    {
+      "previousPassage": 225,
+      "heading": "",
+      "original": "子曰： 宁武子，邦有道则知，邦无道则愚。",
+      "translation": "孔子说： 宁武子这个人，当国家政治清明时，他就显得聪明，当国家政治黑暗时，他就装得很愚笨。"
+    },
+    {
+      "previousPassage": 226,
+      "heading": "",
+      "original": "其知可及也，其愚不可及也。 子在陈，曰： 归与！",
+      "translation": "他的那种聪明别人可以做得到，他的那种装傻别人就做不到了。 孔子在陈国说： 回去吧！"
+    },
+    {
+      "previousPassage": 227,
+      "heading": "",
+      "original": "归与！",
+      "translation": "回去吧！"
+    },
+    {
+      "previousPassage": 235,
+      "heading": "",
+      "original": "子路曰： 愿车马衣轻裘，与朋友共，敝之而无憾。",
+      "translation": "子路说： 我希望将车马、轻软的皮衣都拿出来，与朋友们共同享用，即使用坏了也不懊恼。"
+    },
+    {
+      "previousPassage": 265,
+      "heading": "",
+      "original": "一箪食，一瓢饮，在陋巷，人不堪其忧，回也不改其乐。",
+      "translation": "一竹篮饭，一瓢水，住在简陋的小巷子里，别人都忍受不了这种穷困清苦，颜回却没有改变他好学的乐趣。"
+    },
+    {
+      "previousPassage": 266,
+      "heading": "",
+      "original": "贤哉，回也！",
+      "translation": "颜回的品质是多么高尚啊！"
+    },
+    {
+      "previousPassage": 270,
+      "heading": "",
+      "original": "子游为武城宰，子曰： 女得人焉尔乎？",
+      "translation": "子游做了武城的长官。孔子说： 你在那里得到了人才没有？"
+    },
+    {
+      "previousPassage": 288,
+      "heading": "",
+      "original": "觚哉！",
+      "translation": "这也算是觚吗？"
+    },
+    {
+      "previousPassage": 289,
+      "heading": "",
+      "original": "宰我问曰： 仁者，虽告之曰： 井有仁焉。 其从之也？",
+      "translation": "宰我问道： 对于有仁德的人，别人告诉他井里掉下去一位仁人，他是不是也会跳下去？"
+    },
+    {
+      "previousPassage": 294,
+      "heading": "",
+      "original": "天厌之！",
+      "translation": "让上天厌弃我吧！"
+    },
+    {
+      "previousPassage": 298,
+      "heading": "",
+      "original": "可谓仁乎？",
+      "translation": "可以说他是有仁德的人吗？"
+    },
+    {
+      "previousPassage": 300,
+      "heading": "",
+      "original": "尧、舜其犹病诸！",
+      "translation": "就连尧、舜大概都很难做到呢。"
+    },
+    {
+      "previousPassage": 308,
+      "heading": "",
+      "original": "子曰： 志于道，据于德，依于仁，游于艺。",
+      "translation": "孔子说： 以道为志向，以德为根据，以仁为依靠，而游憩于礼、乐、射、御、书、数六艺之中。"
+    },
+    {
+      "previousPassage": 310,
+      "heading": "",
+      "original": "子曰： 不愤不启，不悱不发，举一隅不以三隅反，则不复也。",
+      "translation": "孔子说： 教导学生，不到他冥思苦想仍领会不了的时候，不去开导他；不到他想表达又找不到合适的言辞表达的时候，不去启发他。教给他一个东西，如果他不能举一反三，就不要重复教他了。"
+    },
+    {
+      "previousPassage": 319,
+      "heading": "",
+      "original": "子之所慎：斋，战，疾。",
+      "translation": "孔子所谨慎小心对待的是斋戒、战争和疾病这三件事。"
+    },
+    {
+      "previousPassage": 325,
+      "heading": "",
+      "original": "曰： 怨乎？",
+      "translation": "子贡又问： 他们有怨恨吗？"
+    },
+    {
+      "previousPassage": 328,
+      "heading": "",
+      "original": "子曰： 饭疏食饮水，曲肱而枕之，乐亦在其中矣。",
+      "translation": "孔子说： 我整天吃粗粮，喝冷水，弯着胳膊做枕头，也自得其乐。"
+    },
+    {
+      "previousPassage": 331,
+      "heading": "",
+      "original": "子所雅言，《诗》、《书》、执礼，皆雅言也。",
+      "translation": "孔子有时讲雅言，读《诗》、念《书》和执行礼事，用的都是雅言。"
+    },
+    {
+      "previousPassage": 351,
+      "heading": "",
+      "original": "人洁己以进，与其洁也，不保其往也。 子曰： 仁远乎哉？",
+      "translation": "何必做得太过分呢？别人修饰容仪而来要求上进，就应该赞成他的这种做法，而不要总是抓住他的过去不放。 孔子说： 仁难道离我们很遥远吗？"
+    },
+    {
+      "previousPassage": 354,
+      "heading": "",
+      "original": "孔子曰： 知礼。",
+      "translation": "孔子说： 他懂得礼。"
+    },
+    {
+      "previousPassage": 358,
+      "heading": "",
+      "original": "巫马期以告，子曰： 丘也幸，苟有过，人必知之。",
+      "translation": "巫马期把这句话告诉了孔子。孔子说： 我真是幸运。如果有错误，别人一定会指出来让我知道。"
+    },
+    {
+      "previousPassage": 370,
+      "heading": "",
+      "original": "与其不孙也，宁固。",
+      "translation": "与其不恭顺，宁可寒酸。"
+    },
+    {
+      "previousPassage": 374,
+      "heading": "",
+      "original": "子曰： 恭而无礼则劳；慎而无礼则葸；勇而无礼则乱；直而无礼则绞。",
+      "translation": "孔子说： 恭敬却不知礼，就会徒劳无功；谨慎却不知礼，便会畏缩拘谨；勇猛却不知礼，容易莽撞闯祸；心直口快却不知礼，会显得尖利刻薄。"
+    },
+    {
+      "previousPassage": 399,
+      "heading": "",
+      "original": "子曰： 不在其位，不谋其政。",
+      "translation": "孔子说： 不担任这个职务，就不去过问这个职务范围内的事情。"
+    },
+    {
+      "previousPassage": 402,
+      "heading": "",
+      "original": "子曰： 学如不及，犹恐失之。 子曰： 巍巍乎！",
+      "translation": "孔子说： 学习知识就像追赶什么似的，追赶上了又担心会丢失。 孔子说： 多么崇高啊！"
+    },
+    {
+      "previousPassage": 413,
+      "heading": "",
+      "original": "子曰： 禹，吾无间然矣。菲饮食而致孝乎鬼神，恶衣服而致美乎黼冕，卑宫室而尽力乎沟洫。",
+      "translation": "孔子说： 对于禹，我对他没什么意见；他的饮食很简单却尽力去孝敬鬼神；衣服简朴，祭祀时却尽量穿得华美，他自己住的宫室很低矮，却把力量完全用于沟渠水利上。"
+    },
+    {
+      "previousPassage": 414,
+      "heading": "",
+      "original": "禹，吾无间然矣。",
+      "translation": "禹，我对他确实没有意见了。"
+    },
+    {
+      "previousPassage": 426,
+      "heading": "",
+      "original": "太宰问于子贡曰： 夫子圣者与，何其多能也？",
+      "translation": "太宰问子贡说： 孔夫子是圣人吗？为什么他如此博学多才呢？"
+    },
+    {
+      "previousPassage": 428,
+      "heading": "",
+      "original": "子闻之，曰： 太宰知我乎？",
+      "translation": "孔子听到后说： 太宰怎么会了解我呢？"
+    },
+    {
+      "previousPassage": 432,
+      "heading": "",
+      "original": "无知也。",
+      "translation": "也会有没有知识的时候。"
+    },
+    {
+      "previousPassage": 434,
+      "heading": "",
+      "original": "我叩其两端而竭焉。",
+      "translation": "我从首尾两头开始反过来叩问他，一步步问到穷竭处，问题就不解自明了。"
+    },
+    {
+      "previousPassage": 444,
+      "heading": "",
+      "original": "欺天乎？",
+      "translation": "骗上天吧？"
+    },
+    {
+      "previousPassage": 450,
+      "heading": "",
+      "original": "我待贾者也。 子欲居九夷。",
+      "translation": "我是等待着那些识货的人来，等到那些真正认得美玉的人来买啊。 孔子想要搬到九夷地方去居住。"
+    },
+    {
+      "previousPassage": 463,
+      "heading": "",
+      "original": "四十、五十而无闻焉，斯亦不足畏也已。 子曰： 法语之言，能无从乎？",
+      "translation": "一个人如果到了四五十岁的时候还没有什么名望，这样的人也就不值得敬畏了。 孔子说： 合乎礼法原则的话，能够不听从吗？"
+    },
+    {
+      "previousPassage": 476,
+      "heading": "",
+      "original": "室是远尔。",
+      "translation": "只是由于家住的地方太远了。"
+    },
+    {
+      "previousPassage": 478,
+      "heading": "乡党篇",
+      "original": "孔子于乡党，恂恂如也，似不能言者；其在宗庙朝庭，便便言，唯谨尔。",
+      "translation": "孔子在家乡时，非常恭顺温和，好似不会说话的样子。但他在宗庙里、朝廷上，说话却明白畅达，只是说得很谨慎。"
+    },
+    {
+      "previousPassage": 482,
+      "heading": "",
+      "original": "趋进，翼如也。",
+      "translation": "快步向前时，好像鸟儿舒展开了翅膀。"
+    },
+    {
+      "previousPassage": 487,
+      "heading": "",
+      "original": "摄齐升堂，鞠躬如也，屏气似不息者。",
+      "translation": "他提起衣服的下摆走上堂去，显得小心谨慎，憋住气，好像不呼吸一样。"
+    },
+    {
+      "previousPassage": 514,
+      "heading": "",
+      "original": "乡人饮酒，杖者出，斯出矣。",
+      "translation": "同本乡人在一块儿饮酒，等老年人都出去了，自己这才出去。"
+    },
+    {
+      "previousPassage": 519,
+      "heading": "",
+      "original": "不问马。",
+      "translation": "不问马的情况怎么样。"
+    },
+    {
+      "previousPassage": 523,
+      "heading": "",
+      "original": "入太庙，每事问。朋友死，无所归，曰： 于我殡。",
+      "translation": "孔子病了，国君来探望他，他便头朝东躺着，身上盖上朝服，拖着大带子。"
+    },
+    {
+      "previousPassage": 531,
+      "heading": "",
+      "original": "色斯举矣，翔而后集。曰： 山梁雌雉，时哉时哉！",
+      "translation": "孔子在山谷中行走，看见一群野鸡在那儿飞，孔子神色动了一下，野鸡飞着盘旋了一阵后，又落在了一处。孔子说： 这些山梁上的母野鸡，得其时呀！得其时呀！"
+    },
+    {
+      "previousPassage": 545,
+      "heading": "",
+      "original": "鲤也死，有棺而无椁，吾不徒行以为之椁。以吾从大夫之后，不可徒行也。 颜渊死。子曰： 噫！",
+      "translation": "我不能卖掉车子步行来给他置办椁。因为我曾经做过大夫，是不可以徒步出行的。 颜渊死了，孔子说： 唉！"
+    },
+    {
+      "previousPassage": 546,
+      "heading": "",
+      "original": "天丧予！",
+      "translation": "天要亡我呀！"
+    },
+    {
+      "previousPassage": 547,
+      "heading": "",
+      "original": "天丧予！",
+      "translation": "天要亡我呀！"
+    },
+    {
+      "previousPassage": 571,
+      "heading": "",
+      "original": "子曰： 回也其庶乎，屡空。赐不受命而货殖焉，亿则屡中。 子张问善人之道，子曰： 不践迹，亦不入于室。",
+      "translation": "孔子说： 如果不沿着前人的脚印走，其学问和修养就不到家。孔子说： 总是谈论、赞许那些言语诚实的人。"
+    },
+    {
+      "previousPassage": 576,
+      "heading": "",
+      "original": "子曰： 闻斯行之。",
+      "translation": "孔子说： 听到了就行动起来。"
+    },
+    {
+      "previousPassage": 593,
+      "heading": "",
+      "original": "子路率尔而对曰： 千乘之国，摄乎大国之间，加之以师旅，因之以饥馑，由也为之，比及三年，可使有勇，且知方也。",
+      "translation": "子路不假思索地回答说： 一个拥有上千辆兵车的国家，夹在大国之间，加上外国军队的侵犯，接着又遇上饥荒；如果让我治理这个国家，等到三年功夫，就可以使人人勇敢善战，而且还懂得做人的道理。"
+    },
+    {
+      "previousPassage": 594,
+      "heading": "",
+      "original": "夫子哂之。 求，尔何如？",
+      "translation": "孔子听了，微微一笑。 冉有，你怎么样？"
+    },
+    {
+      "previousPassage": 597,
+      "heading": "",
+      "original": "赤！",
+      "translation": "公西华，你怎么样？"
+    },
+    {
+      "previousPassage": 602,
+      "heading": "",
+      "original": "曰： 暮春者，春服既成，冠者五六人，童子六七人，浴乎沂，风乎舞雩，咏而归。",
+      "translation": "曾皙说： 暮春时节，春天的衣服已经穿上了。和几个成年人、几个孩童到沂水里游泳，在舞雩台上吹吹风，一路唱着歌儿回来。"
+    },
+    {
+      "previousPassage": 640,
+      "heading": "",
+      "original": "虎豹之鞟犹犬羊之鞟。",
+      "translation": "去掉了毛的虎、豹皮，就如同去掉了毛的犬、羊皮一样。"
+    },
+    {
+      "previousPassage": 647,
+      "heading": "",
+      "original": "爱之欲其生，恶之欲其死；既欲其生又欲其死，是惑也。 诚不以富，亦只以异。",
+      "translation": "喜爱一个人，就希望他活下去，厌恶起来就恨不得他立刻死去。既想要他活，又想要他死，这就是迷惑。正如《诗经》上所说的： 不是她家比我富，是你变心的缘故。"
+    },
+    {
+      "previousPassage": 656,
+      "heading": "",
+      "original": "子曰： 博学于文，约之以礼，亦可以弗畔矣夫。",
+      "translation": "孔子说： 君子广泛地学习文献典籍，再用礼来加以约束，这样也就不会离经叛道了。"
+    },
+    {
+      "previousPassage": 672,
+      "heading": "",
+      "original": "在邦必闻，在家必闻。",
+      "translation": "他们在诸侯的国家一定虚有其名，在大夫的封地也一定虚有其名。"
+    },
+    {
+      "previousPassage": 680,
+      "heading": "",
+      "original": "樊迟未达，子曰： 举直错诸枉，能使枉者直。",
+      "translation": "樊迟还是不明白。孔子说： 选拔正直的人，罢黜各种奸邪之人，这样就能使邪者归正。"
+    },
+    {
+      "previousPassage": 681,
+      "heading": "",
+      "original": "樊迟退，见子夏，曰： 乡也吾见于夫子而问知，子曰： 举直错诸枉，能使枉者直 ，何谓也？",
+      "translation": "樊迟退出来，见到子夏说： 刚才我见到老师，问他什么是 智 ，老师说： 选拔正直的人，罢黜各种奸邪之人，这样就能使邪者归正。 这是什么意思？"
+    },
+    {
+      "previousPassage": 683,
+      "heading": "",
+      "original": "舜有天下，选于众，举皋陶，不仁者远矣。",
+      "translation": "舜管理天下，在众人中选拔人才，选了皋陶，不仁的人就被疏远了。"
+    },
+    {
+      "previousPassage": 684,
+      "heading": "",
+      "original": "汤有天下，选于众，举伊尹，不仁者远矣。",
+      "translation": "汤管理天下，在众人中选拔人才，选了伊尹，不仁的人就被疏远了。"
+    },
+    {
+      "previousPassage": 685,
+      "heading": "",
+      "original": "子贡问友，子曰： 忠告而善道之，不可则止，毋自辱焉。",
+      "translation": "子贡问应该怎样对待朋友。孔子说： 忠言相告，好话对导，他不听就算了，不要自取其辱。"
+    },
+    {
+      "previousPassage": 689,
+      "heading": "",
+      "original": "仲弓为季氏宰，问政，子曰： 先有司，赦小过，举贤才。",
+      "translation": "子路请求多讲一些，孔子说： 不要倦怠。 仲弓做了季氏的家臣，询问怎么管理政事。孔子说： 先责成手下负责具体事务的官吏，让他们各负其责，赦免他们的小过错，提拔贤能的人。"
+    },
+    {
+      "previousPassage": 690,
+      "heading": "",
+      "original": "曰： 焉知贤才而举之？",
+      "translation": "仲弓又问： 怎样才能知道哪些人是贤才并把他们选拔出来呢？"
+    },
+    {
+      "previousPassage": 691,
+      "heading": "",
+      "original": "曰： 举尔所知。尔所不知，人其舍诸？",
+      "translation": "孔子说： 选拔你所知道的，那些你所不知道的，别人难道会埋没他吗？"
+    },
+    {
+      "previousPassage": 695,
+      "heading": "",
+      "original": "奚其正？",
+      "translation": "辨正它们干什么呢？"
+    },
+    {
+      "previousPassage": 714,
+      "heading": "",
+      "original": "曰： 富之。",
+      "translation": "孔子说： 让他们富裕起来。"
+    },
+    {
+      "previousPassage": 716,
+      "heading": "",
+      "original": "曰： 教之。",
+      "translation": "孔子说： 对他们进行教化。"
+    },
+    {
+      "previousPassage": 731,
+      "heading": "",
+      "original": "孔子对曰： 言不可以若是其几也。",
+      "translation": "孔子回答说： 不可能有这样的话，但有近乎这样的话。"
+    },
+    {
+      "previousPassage": 737,
+      "heading": "",
+      "original": "叶公语孔子曰： 吾党有直躬者，其父攘羊，而子证之。",
+      "translation": "叶公告诉孔子说： 我的家乡有个正直的人，他的父亲偷了别人的羊，他就将他的父亲告发了。"
+    },
+    {
+      "previousPassage": 743,
+      "heading": "",
+      "original": "曰： 敢问其次。",
+      "translation": "子贡说： 请问次一等的 士 是什么样的？"
+    },
+    {
+      "previousPassage": 745,
+      "heading": "",
+      "original": "曰： 敢问其次。",
+      "translation": "子贡说： 请问再次一等的 士 是什么样的？"
+    },
+    {
+      "previousPassage": 751,
+      "heading": "",
+      "original": "善夫！",
+      "translation": "这句话说得真好啊！ ！"
+    },
+    {
+      "previousPassage": 754,
+      "heading": "",
+      "original": "子曰： 君子和而不同，小人同而不和。 子贡问曰： 乡人皆好之，何如？",
+      "translation": "孔子说： 君子可以与他周围保持和谐融洽的氛围，但他对待任何事情都持有自己的独立见解，而不是人云亦云，盲目附和；小人则没有自己独立的见解，虽然常和他人保持一致，但实际并不讲求真正的和谐贯通。 子贡问孔子说： 乡里人都喜欢他，那这个人怎么样？"
+    },
+    {
+      "previousPassage": 755,
+      "heading": "",
+      "original": "子曰： 未可也。",
+      "translation": "孔子说： 这还不能肯定。"
+    },
+    {
+      "previousPassage": 757,
+      "heading": "",
+      "original": "子曰： 未可也。",
+      "translation": "孔子说： 这也是不能肯定的。"
+    },
+    {
+      "previousPassage": 777,
+      "heading": "",
+      "original": "尚德哉若人！",
+      "translation": "这个人崇尚道德啊！"
+    },
+    {
+      "previousPassage": 784,
+      "heading": "",
+      "original": "问管仲，曰： 人也。夺伯氏骈邑三百，饭疏食，没齿无怨言。",
+      "translation": "又问管仲是什么样的人，孔子说： 他是个仁人，他剥夺了伯氏骈邑三百户的封地，使伯氏只能吃相粮，却至死没有怨言。"
+    },
+    {
+      "previousPassage": 791,
+      "heading": "",
+      "original": "公明贾对曰： 以告者过也。",
+      "translation": "公明贾回答道： 这是告诉你话的那个人的错。"
+    },
+    {
+      "previousPassage": 794,
+      "heading": "",
+      "original": "岂其然乎？ 子曰： 臧武仲以防求为后于鲁，虽曰不要君，吾不信也。",
+      "translation": "孔子说： 臧武仲凭借防邑请求鲁君在鲁国替臧氏立后代，即便有人说他不是要挟君主，我不相信。"
+    },
+    {
+      "previousPassage": 808,
+      "heading": "",
+      "original": "陈成子弑简公，孔子沐浴而朝，告于哀公曰： 陈恒弑其君，请讨之。",
+      "translation": "成子杀了齐简公。孔子在家斋戎沐浴后去朝见鲁哀公，告诉哀公说： 陈恒杀了他的君主，请出兵讨伐他。"
+    },
+    {
+      "previousPassage": 809,
+      "heading": "",
+      "original": "公曰： 告夫三子。",
+      "translation": "哀公说： 你去向季孙、仲孙、孟孙三人报告吧！"
+    },
+    {
+      "previousPassage": 810,
+      "heading": "",
+      "original": "孔子曰： 以吾从大夫之后，不敢不告也，君曰 告夫三子 者！",
+      "translation": "孔子退朝后说： 因为我曾经做过大夫，不敢不来报告。可君主却对我说 去向那三人报告 。"
+    },
+    {
+      "previousPassage": 811,
+      "heading": "",
+      "original": "之三子告，不可。孔子曰： 以吾从大夫之后，不敢不告也。",
+      "translation": "孔子去向那三位大夫报告，但三位大夫不愿派兵讨伐，孔子又说： 因为我曾经做过大夫，所以不敢不来报告呀！"
+    },
+    {
+      "previousPassage": 818,
+      "heading": "",
+      "original": "使乎！",
+      "translation": "好一位使者呀！"
+    },
+    {
+      "previousPassage": 819,
+      "heading": "",
+      "original": "子曰： 不在其位，不谋其政。",
+      "translation": "孔子说： 不在那个职位上，就不去考虑那个职位上的事。"
+    },
+    {
+      "previousPassage": 834,
+      "heading": "",
+      "original": "以直报怨，以德报德。",
+      "translation": "用正直来回报怨恨，用恩德来回报恩德。"
+    },
+    {
+      "previousPassage": 839,
+      "heading": "",
+      "original": "子服景伯以告，曰： 夫子固有惑志于公伯寮，吾力犹能肆诸市朝。",
+      "translation": "子服景伯把这件事告诉了孔子，说： 季孙氏已经被公伯寮迷惑了，我的力量还能让公伯寮的尸首在街头示众。"
+    },
+    {
+      "previousPassage": 848,
+      "heading": "",
+      "original": "既而曰： 鄙哉，硁硁乎！莫己知也，斯已而已矣。",
+      "translation": "一会儿又说： 声音硁硁的，真可鄙呀，没有人了解自己，就只为自己就是了。"
+    },
+    {
+      "previousPassage": 851,
+      "heading": "",
+      "original": "末之难矣。 子张曰： 《书》云， 高宗谅阴，三年不言。",
+      "translation": "子张说： 《尚书》上说， 殷高宗守丧，三年不谈政事。"
+    },
+    {
+      "previousPassage": 852,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 858,
+      "heading": "",
+      "original": "曰： 如斯而已乎？",
+      "translation": "子路说： 这样就够了吗？"
+    },
+    {
+      "previousPassage": 874,
+      "heading": "",
+      "original": "子曰： 由，知德者鲜矣。 子曰： 无为而治者其舜也与！",
+      "translation": "懂得德的人太少了。 孔子说： 能够不做什么就治理天下的人，大概只有舜吧？他做了些什么呢？"
+    },
+    {
+      "previousPassage": 891,
+      "heading": "",
+      "original": "子曰： 已矣乎！",
+      "translation": "孔子说： 罢了罢了！"
+    },
+    {
+      "previousPassage": 892,
+      "heading": "",
+      "original": "吾未见好德如好色者也。",
+      "translation": "我从来没有见过喜欢美德如同喜欢美色一样的人。"
+    },
+    {
+      "previousPassage": 903,
+      "heading": "",
+      "original": "子曰： 君子不以言举人，不以人废言。",
+      "translation": "孔子说： 君子不因为一个人的话说得好就举荐他，也不因为一个人的德行不好就不采纳他的正确意见。"
+    },
+    {
+      "previousPassage": 906,
+      "heading": "",
+      "original": "己所不欲，勿施于人。",
+      "translation": "自己不愿意的，不要强加给别人。"
+    },
+    {
+      "previousPassage": 915,
+      "heading": "",
+      "original": "子曰： 吾尝终日不食、终夜不寝以思，无益，不如学也。",
+      "translation": "孔子说： 我曾经整日不吃饭，整夜不睡觉，去思考问题，结果没有什么好处，还不如去学习为好。"
+    },
+    {
+      "previousPassage": 931,
+      "heading": "",
+      "original": "皆坐，子告之曰： 某在斯，某在斯。",
+      "translation": "等大家都坐下来，孔子告诉他： 某某在这里，某某在这里。"
+    },
+    {
+      "previousPassage": 939,
+      "heading": "",
+      "original": "危而不持，颠而不扶，则将焉用彼相矣？",
+      "translation": "有了危险不去扶助，跌倒了不去搀扶，那还用辅助的人干什么呢？"
+    },
+    {
+      "previousPassage": 957,
+      "heading": "",
+      "original": "孔子曰： 君子有三戒：少之时，血气未定，戒之在色；及其壮也，血气方刚，戒之在斗；及其老也，血气既衰，戒之在得。",
+      "translation": "孔子说： 君子有三种戒忌：年少时，血气不定，要戒除女色；等到到壮年了，血气方刚，需要戒除善斗的心理；等到到老年的时候，血气衰弱了，要戒贪。"
+    },
+    {
+      "previousPassage": 963,
+      "heading": "",
+      "original": "吾闻其语矣。",
+      "translation": "我见到过这样的人，也听到过这样的话。"
+    },
+    {
+      "previousPassage": 966,
+      "heading": "",
+      "original": "其斯之谓与？",
+      "translation": "说的就是这个意思吧。"
+    },
+    {
+      "previousPassage": 970,
+      "heading": "",
+      "original": "对曰： 未也。",
+      "translation": "他说： 不学《诗》就不会应对说话。"
+    },
+    {
+      "previousPassage": 980,
+      "heading": "",
+      "original": "曰： 不可。",
+      "translation": "不可以。"
+    },
+    {
+      "previousPassage": 983,
+      "heading": "",
+      "original": "子曰： 性相近也，习相远也。 子曰： 唯上知与下愚不移。",
+      "translation": "孔子说： 人的原始天性是相近的，只是在后天不同的环境中受到不同的影响后才会产生区别。 孔子说： 只有上等的智者与下等的愚者是改变不了的。"
+    },
+    {
+      "previousPassage": 1004,
+      "heading": "",
+      "original": "对曰： 未也。",
+      "translation": "子路回答说： 没有。"
+    },
+    {
+      "previousPassage": 1015,
+      "heading": "",
+      "original": "子曰： 乡愿，德之贼也。",
+      "translation": "孔子说： 是非不分的老好人，是道德的败坏者。"
+    },
+    {
+      "previousPassage": 1022,
+      "heading": "",
+      "original": "子曰： 巧言令色，鲜矣仁。",
+      "translation": "孔子说： 花言巧语，装出和颜悦色的样子，这种人的仁心就很少了。"
+    },
+    {
+      "previousPassage": 1041,
+      "heading": "",
+      "original": "子路曰： 君子尚勇乎？",
+      "translation": "做做这些，也比什么都不做的好。 子路说： 君子崇尚勇敢吗？"
+    },
+    {
+      "previousPassage": 1048,
+      "heading": "",
+      "original": "子曰： 唯女子与小人为难养也，近之则不逊，远之则怨。",
+      "translation": "孔子说： 恃宠者与小人，他们都很难培养自己的浩然正气，难养身、心、性、命，所以与之相处要有远近分寸，太近了容易失礼，坏了规矩；过于远离，又容易招致怨恨，而不利于儒学的传承。"
+    },
+    {
+      "previousPassage": 1056,
+      "heading": "",
+      "original": "齐景公待孔子曰： 若季氏，则吾不能。 以季、孟之间待之，曰： 吾老矣，不能用也。",
+      "translation": "齐景公讲到对待孔子的礼节时说： 像鲁国国君对待季氏那样对待孔子，那我做不到，只能用低于季氏而高于孟氏的规格来对待他。 又说： 我老了，不能用了。"
+    },
+    {
+      "previousPassage": 1057,
+      "heading": "",
+      "original": "孔子行。",
+      "translation": "孔子离开了齐国。"
+    },
+    {
+      "previousPassage": 1067,
+      "heading": "",
+      "original": "曰： 是也。",
+      "translation": "子路说： 是的。"
+    },
+    {
+      "previousPassage": 1072,
+      "heading": "",
+      "original": "对曰： 然。",
+      "translation": "子路说： 是的。"
+    },
+    {
+      "previousPassage": 1076,
+      "heading": "",
+      "original": "子路行以告，夫子怃然曰： 鸟兽不可与同群，吾非斯人之徒与而谁与？",
+      "translation": "子路回来后把情况报告给孔子。孔子很失望地说： 人是不能与飞禽走兽合群共处的，如果不同世上的人群打交道还与谁打交道呢？"
+    },
+    {
+      "previousPassage": 1083,
+      "heading": "",
+      "original": "明日，子路行以告，子曰： 隐者也。",
+      "translation": "第二天，子路赶上孔子，把这件事向他作了报告。孔子说： 这是个隐士啊。"
+    },
+    {
+      "previousPassage": 1091,
+      "heading": "",
+      "original": "谓： 虞仲、夷逸隐居放言，身中清，废中权。",
+      "translation": "又说： 虞仲、夷逸，避世隐居，放肆直言，立身清白，弃官合乎权宜。"
+    },
+    {
+      "previousPassage": 1093,
+      "heading": "",
+      "original": "太师挚适齐，亚饭干适楚，三饭缭适蔡，四饭缺适秦，鼓方叔入于河，播鼗武入于汉，少师阳、击磬襄入于海。",
+      "translation": "太师挚到齐国去了，亚饭乐师干到楚国去了，三饭乐师缭到蔡国去了，四饭乐师缺到秦国去了，打鼓的乐师方叔去了黄河地区，敲小鼓的乐师武去了汉水一带，少师阳和击磬的襄到了海滨。"
+    },
+    {
+      "previousPassage": 1098,
+      "heading": "",
+      "original": "焉能为亡？ 子夏之门人问交于子张，子张曰： 子夏云何？",
+      "translation": "子夏的学生问子张应该怎么交朋友。子张说： 子夏是怎么说的？"
+    },
+    {
+      "previousPassage": 1135,
+      "heading": "",
+      "original": "子服景伯以告子贡，子贡曰： 譬之宫墙，赐之墙也及肩，窥见室家之好；夫子之墙数仞，不得其门而入，不见宗庙之美、百官之富。",
+      "translation": "子服景伯把这一番话告诉了子贡。子贡说： 就用围墙作比喻吧，我家围墙只有齐肩高，从墙外可以看到里面房屋的美好。我老师的围墙有几仞高，找不到大门走进去，就看不见里面宗庙的雄美、房屋的富丽。"
+    },
+    {
+      "previousPassage": 1142,
+      "heading": "",
+      "original": "子贡曰： 君子一言以为知，一言以为不知，言不可不慎也。",
+      "translation": "子贡说： 君子的一句话就可以表现他的智识，一句话也可以表现他的不智，所以说话不可以不慎重。"
+    },
+    {
+      "previousPassage": 1146,
+      "heading": "尧曰篇",
+      "original": "尧曰： 咨！",
+      "translation": "尧说： 啧啧！"
+    },
+    {
+      "previousPassage": 1150,
+      "heading": "",
+      "original": "曰： 予小子履，敢用玄牡，敢昭告于皇皇后帝：有罪不敢赦，帝臣不蔽，简在帝心。",
+      "translation": "商汤说： 我履谨用黑色的公牛来祭祀，向伟大的天帝祷告：有罪的人我不敢擅自赦免，您的臣仆的善恶我也不隐瞒掩盖，都由天帝的心来分辨、选择。"
+    },
+    {
+      "previousPassage": 1155,
+      "heading": "",
+      "original": "兴灭国，继绝世，举逸民，天下之民归心焉。",
+      "translation": "复兴灭亡了的国家，承续已断绝的宗族，提拔被遗落的人才，天下的百姓就会诚心归服了。"
+    },
+    {
+      "previousPassage": 1159,
+      "heading": "",
+      "original": "子曰： 尊五美，屏四恶，斯可以从政矣。",
+      "translation": "孔子说： 要尊崇五种美德，摒除四种恶政，这样就可以治理政事了。"
+    },
+    {
+      "previousPassage": 1169,
+      "heading": "",
+      "original": "子曰： 不教而杀谓之虐；不戒视成谓之暴；慢令致期谓之贼；犹之与人也，出纳之吝谓之有司。",
+      "translation": "孔子说： 不进行教化就杀戮叫作虐，不加申诫便强求别人做出成绩叫作暴，起先懈怠而又突然限期完成叫作贼，好比给人财物，出手吝啬叫作小家子气的官吏。"
+    },
+    {
+      "previousPassage": 1170,
+      "heading": "",
+      "original": "孔子曰： 不知命，无以为君子也；不知礼，无以立也；不知言，无以知人也。",
+      "translation": "孔子说： 不懂得天命，就不能做君子；不知道礼仪，就不能立身处世；不善于分辨别人的话语，就不能真正了解他。"
+    }
+  ],
+  "daxue": [
+    {
+      "previousPassage": 15,
+      "heading": "",
+      "original": "《诗》曰： 周虽旧邦，其命维新。",
+      "translation": "《诗经》说： 周朝虽然是旧的国家，但却禀受了新的天命。"
+    },
+    {
+      "previousPassage": 17,
+      "heading": "第四章",
+      "original": "《诗》云： 邦畿千里，维民所止。 《诗》云： 缗蛮黄鸟，止于丘隅。",
+      "translation": "《诗经》说： 皇都及其周围都是百姓居住的地方。 《诗经》又说：  绵蛮 叫着的黄鸟，栖息在山冈上。"
+    },
+    {
+      "previousPassage": 22,
+      "heading": "",
+      "original": "有匪君子，如切如磋，如琢如磨。",
+      "translation": "有一位文质彬彬的君子，研究学问如加工骨器，不断切磋；修炼自己如打磨美玉，反复琢磨。"
+    },
+    {
+      "previousPassage": 24,
+      "heading": "",
+      "original": "有匪君子，终不可谖兮！",
+      "translation": "这样的一个文质彬彬的君子，真是令人难忘啊！"
+    },
+    {
+      "previousPassage": 25,
+      "heading": "",
+      "original": "如切如磋 者，道学也。 如琢如磨 者，自修也。 瑟兮僴兮 者，恂栗也。 赫兮喧兮 者，威仪也。 有匪君子，终不可谖兮 者，道盛德至善，民之不能忘也。",
+      "translation": "这里所说的 如加工骨器，不断切磋 ，是指做学问的态度；这里所说的 如打磨美玉，反复琢磨 ，是指自我修炼的精神；说他 庄重而开朗 ，是指他内心谨慎而有所戒惧；说他 仪表堂堂 ，是指他非常威严；说 这样一个文质彬彬的君子，可真是令人难忘啊！"
+    },
+    {
+      "previousPassage": 30,
+      "heading": "",
+      "original": "此谓知本，此谓知之至也。",
+      "translation": "这就称为知道了根本，这就称为理解到了极至。"
+    },
+    {
+      "previousPassage": 31,
+      "heading": "第六章",
+      "original": "所谓致知在格物者，言欲致吾之知，在即物而穷其理也。",
+      "translation": "所说的 致知在格物 ，说的是要让自己知晓达到一种极致的程度，就必须接触事物并且彻底研究事物的道理。"
+    },
+    {
+      "previousPassage": 32,
+      "heading": "",
+      "original": "盖人心之灵莫不有知，而天下之物莫不有理，唯于理有未穷，故其知有不尽也，是以《大学》始教，必使学者即凡天下之物，莫不因其已知之理而益穷之，以求至乎其极。",
+      "translation": "人的心灵都具有认识能力，而天下万事万物都总有一定的原理，只不过因为这些原理还没有被彻底认识，所以使知识显得很有局限。因此，《大学》一开始就教学习者接触天下万事万物，用自己已有的知识去进一步探究，以彻底认识万事万物的原理。"
+    },
+    {
+      "previousPassage": 33,
+      "heading": "",
+      "original": "至于用力之久，而一旦豁然贯通焉，则众物之表里精粗无不到，而吾心之全体大用无不明矣。此谓物格，此谓知之至也。",
+      "translation": "经过长期用功，总有一天会豁然贯通，到那时，万事万物的里外巨细都被认识得清清楚楚，而自己内心的一切认识能力都得到淋漓尽致的发挥，再也没有蔽塞。"
+    },
+    {
+      "previousPassage": 36,
+      "heading": "",
+      "original": "故君子必慎其独也。",
+      "translation": "所以君子一定要在独处的时候保持谨慎的态度。"
+    },
+    {
+      "previousPassage": 37,
+      "heading": "",
+      "original": "小人闲居为不善，无所不至，见君子而后厌然，掩其不善，而著其善。",
+      "translation": "品德低下的人在私下里无恶不作，一见到品德高尚的人便躲躲闪闪，掩盖自己所做的坏事而自吹自擂。"
+    },
+    {
+      "previousPassage": 45,
+      "heading": "第九章",
+      "original": "所谓齐其家在修其身者，人之其所亲爱而辟焉，之其所贱恶而辟焉，之其所畏敬而辟焉，之其所哀矜而辟焉，之其所敖惰而辟焉。",
+      "translation": "之所以说管理好家庭和家族要先修养自身，是因为人们对于自己亲爱的人会有偏爱；对于自己厌恶的人会有偏恨；对于自己敬畏的人会有偏向；对于自己同情的人会有偏心；对于自己轻视的人会有偏见。"
+    },
+    {
+      "previousPassage": 48,
+      "heading": "第十章",
+      "original": "所谓治国必先齐其家者，其家不可教而能教人者，无之。故君子不出家而成教于国。孝者，所以事君也；悌者，所以事长也；慈者，所以使众也。《康诰》曰： 如保赤子。",
+      "translation": "之所以说治理国家必须先管理好自己的家庭和家族，是因为不能管教好家人而能管教好别人的人，是没有的，所以，有修养的人在家里就受到了治理国家方面的教育：对父母的孝顺可以用于侍奉君主；对兄长的恭敬可以用于侍奉官长；对子女的慈爱可以用于统治民众。《康诰》说： 如同爱护婴儿一样。"
+    },
+    {
+      "previousPassage": 53,
+      "heading": "",
+      "original": "尧、舜帅天下以仁，而民从之。桀、纣帅天下以暴，而民从之。",
+      "translation": "尧舜用仁爱统治天下，老百姓就跟随着仁爱；桀纣用凶暴统治天下，老百姓就跟随着凶暴。"
+    },
+    {
+      "previousPassage": 64,
+      "heading": "第十一章",
+      "original": "所谓平天下在治其国者，上老老而民兴孝，上长长而民兴悌，上恤孤而民不倍，是以君子有絜矩之道也。",
+      "translation": "之所以说平定天下要治理好自己的国家，是因为，在上位的人尊敬老人，老百姓就会孝顺自己的父母，在上位的人尊重长辈，老百姓就会尊重自己的兄长；在上位的人体恤救济孤儿，老百姓也会同样跟着去做。所以，品德高尚的人总是实行以身作则，推己及人的 絜矩之道 。"
+    },
+    {
+      "previousPassage": 78,
+      "heading": "",
+      "original": "《楚书》曰： 楚国无以为宝，惟善以为宝。",
+      "translation": "《楚书》说： 楚国没有什么是宝，只是把善当作宝。"
+    },
+    {
+      "previousPassage": 79,
+      "heading": "",
+      "original": "舅犯曰： 亡人无以为宝，仁亲以为宝。",
+      "translation": "舅犯说， 我逃亡之人，不以富贵为宝，只是把仁爱当作宝。"
+    },
+    {
+      "previousPassage": 81,
+      "heading": "",
+      "original": "人之有技，若己有之；人之彦圣，其心好之，不啻若自其口出。实能容之，以能保我子孙黎民，尚亦有利哉！",
+      "translation": "别人有了什么本领，就好像他自己有了；别人的才能，别人的美德，他都衷心地赞美，不但口头上加以称道，而且还能包容推荐他们，这就使我的子孙黎民得到保护，也有利于国家。"
+    },
+    {
+      "previousPassage": 82,
+      "heading": "",
+      "original": "人之有技，媢嫉以恶之；人之彦圣，而违之，俾不通：实不能容，以不能保我子孙黎民，亦曰殆哉！",
+      "translation": "别人有了什么本领，他就嫉妒厌恶；别人的才能，别人的美德，他压着盖着不让君王知道，不能包容推荐，因而使我的子孙黎民不能得到保护，对国家也很危险。"
+    },
+    {
+      "previousPassage": 86,
+      "heading": "",
+      "original": "好人之所恶，恶人之所好，是谓拂人之性，灾必逮夫身。",
+      "translation": "喜欢众人所厌恶的，厌恶众人所喜欢的，这是违背人的本性，灾难必定要落到自己身上。"
+    },
+    {
+      "previousPassage": 93,
+      "heading": "",
+      "original": "此谓国不以利为利，以义为利也。",
+      "translation": "这意思是说，一个国家不应该以财货为利益，而应该以仁义为利益。"
+    },
+    {
+      "previousPassage": 94,
+      "heading": "",
+      "original": "长国家而务财用者，必自小人矣。彼为善之，小人之使为国家，灾害并至。",
+      "translation": "做了国君却还一心想着聚敛财货，这必然是有小人在诱导，而那国君还以为这些小人是好人，让他们去处理国家大事，结果是天灾人祸一齐降临。"
+    },
+    {
+      "previousPassage": 96,
+      "heading": "",
+      "original": "此谓国不以利为利，以义为利也。",
+      "translation": "所以，一个国家不应该以财货为利益，而应该以仁义为利益。"
+    }
+  ],
+  "zhongyong": [
+    {
+      "previousPassage": 8,
+      "heading": "",
+      "original": "君子之中庸也，君子而时中。小人之反中庸也，小人而无忌惮也。",
+      "translation": "君子的言行符合中庸，是因为君子能随时根据不同的情况，恰到好处地把握中正的原则，行事处世有度；小人之所以背离中庸，是因为他们不能约束自己的言行，主观武断，没有准则，无所顾忌。"
+    },
+    {
+      "previousPassage": 32,
+      "heading": "",
+      "original": "君子遵道而行，半途而废：吾弗能已矣。",
+      "translation": "德行高尚的人遵循中庸之道去做事，但是半途而废，不能坚持下去，而我是绝不会停止的。"
+    },
+    {
+      "previousPassage": 33,
+      "heading": "",
+      "original": "君子依乎中庸，遁世不见知而不悔。唯圣者能之。",
+      "translation": "真正的君子遵循中庸之道，即使一生默默无闻不被人知道也不后悔，这只有圣人才能做得到。"
+    },
+    {
+      "previousPassage": 58,
+      "heading": "第十五章",
+      "original": "君子之道，辟如行远必自迩，辟如登高必自卑。",
+      "translation": "君子施行中庸之道，就像走远路一样，必定要从近处开始；就像登高山一样，必定要从低处起步。"
+    },
+    {
+      "previousPassage": 77,
+      "heading": "第十八章",
+      "original": "子曰： 无忧者，其惟文王乎。",
+      "translation": "孔子说： 古代帝王中无忧无虑的，大概只有周文王吧！"
+    },
+    {
+      "previousPassage": 78,
+      "heading": "",
+      "original": "以王季为父，以武王为子。父作之，子述之。武王缵太王、王季、文王之绪。壹戎衣，而有天下。",
+      "translation": "王季是他的父亲，周武王是他的儿子，父亲王季为他开创了事业，儿子武王继承了他的遗愿，完成他还没有完成的事业。武王继续着曾祖太王、祖父王季、父亲文王未完成的大业，灭掉了大殷，夺得了天下。"
+    },
+    {
+      "previousPassage": 80,
+      "heading": "",
+      "original": "武王末受命，周公成文武之德。追王太王、王季，上祀先公以天子之礼。",
+      "translation": "周武王晚年受命于天平定天下，周公成就文王武王的德行，追尊太王、王季为王，用天子的祭祀祭祖先。"
+    },
+    {
+      "previousPassage": 99,
+      "heading": "",
+      "original": "在下位，不获乎上，民不可得而治矣。",
+      "translation": "在下位的人，不能得到长官的信任，就没办法治理人民了。"
+    },
+    {
+      "previousPassage": 104,
+      "heading": "",
+      "original": "所以行之者一也。",
+      "translation": "实践大道的道理是同样的。"
+    },
+    {
+      "previousPassage": 118,
+      "heading": "",
+      "original": "在下位不获乎上，民不可得而治矣。",
+      "translation": "在下位的人，如果得不到在上位的人信任，就不可能治理好平民百姓。"
+    },
+    {
+      "previousPassage": 142,
+      "heading": "",
+      "original": "所以成物也。",
+      "translation": "自我完善是仁，完善事物是智。"
+    },
+    {
+      "previousPassage": 150,
+      "heading": "",
+      "original": "天地之道，可一言而尽也。其为物不贰，则其生物不测。",
+      "translation": "天地的法则，简直可以用一个 诚 字来囊括：诚本身专一不二，所以生育万物多得不可估量。"
+    },
+    {
+      "previousPassage": 155,
+      "heading": "",
+      "original": "今夫水，一勺之多，及其不测，鼋、鼍、蛟、龙、鱼、鳖生焉，货财殖焉。诗云， 维天之命，於穆不已。",
+      "translation": "今天我们所说的水，原本不过是一勺一勺聚积起来的，可等到它浩瀚无涯时，蛟龙鱼鳖等都在里面生长，珍珠珊瑚等值价的东西都在里面繁殖。《诗经》上说： 只有上天的定命，深远不止。"
+    },
+    {
+      "previousPassage": 161,
+      "heading": "",
+      "original": "待其人而後行。",
+      "translation": "这些都有待于圣人来实行。"
+    },
+    {
+      "previousPassage": 169,
+      "heading": "",
+      "original": "如此者灾及其身者也。",
+      "translation": "这样做，灾祸一定会降临到自己的身上。"
+    },
+    {
+      "previousPassage": 186,
+      "heading": "",
+      "original": "辟如天地之无不持载，无不覆帱。",
+      "translation": "就像天地那样没有什么不能承载，没有什么不能覆盖。"
+    },
+    {
+      "previousPassage": 187,
+      "heading": "",
+      "original": "辟如四时之错行，如日月之代明。",
+      "translation": "又好像四季的交错运行，日月交替光明。"
+    },
+    {
+      "previousPassage": 191,
+      "heading": "第三十一章",
+      "original": "唯天下至圣，为能聪明睿知足以有临也；宽裕温柔足以有容也；发强刚毅、足以有执也；齐庄中正足以有敬也；文理密察足以有别也。",
+      "translation": "只有天下崇高的圣人，才能做到聪明智慧，能够居于上位统治天下；宽宏大量，温和柔顺，能够包容天下；奋发勇健，刚强坚毅，能够决断天下大事；威严庄重，忠诚正直，能够博得人们的尊敬；条理清晰，详辨明察，能够辨别是非邪正。"
+    },
+    {
+      "previousPassage": 195,
+      "heading": "",
+      "original": "是以声名洋溢乎中国，施及蛮貊。",
+      "translation": "这样，美好的名声广泛流传在中国，并且传播到边远的少数民族地区。"
+    },
+    {
+      "previousPassage": 207,
+      "heading": "",
+      "original": "君子之所不可及者，其唯人之所不见乎。",
+      "translation": "君子的德行之所以高于一般人，大概就是在这些不被人看见的地方吧？"
+    },
+    {
+      "previousPassage": 217,
+      "heading": "",
+      "original": "至矣。",
+      "translation": "这才是最高的境界啊！"
+    }
+  ],
+  "yizhuan": [
+    {
+      "previousPassage": 2,
+      "heading": "",
+      "original": "乾道变化，各正性命，保合太和，乃利贞。",
+      "translation": "乾道在变化，各自正定其本性与命理，保全住太和之气，才能 利贞 。"
+    },
+    {
+      "previousPassage": 35,
+      "heading": "",
+      "original": "同人曰乾行也。",
+      "translation": "《同人》卦说： 于郊野与人同志，亨通，利于涉越大河 。"
+    },
+    {
+      "previousPassage": 78,
+      "heading": "",
+      "original": "险之时用大矣哉。",
+      "translation": "坎险时的功用太大啦！"
+    },
+    {
+      "previousPassage": 81,
+      "heading": "彖传上 · 咸",
+      "original": "咸，感也。",
+      "translation": "咸，感应。"
+    },
+    {
+      "previousPassage": 85,
+      "heading": "彖传上 · 恒",
+      "original": "恒，久也。",
+      "translation": "恒，恒久。"
+    },
+    {
+      "previousPassage": 97,
+      "heading": "彖传下 · 明夷",
+      "original": "明入地中，明夷。",
+      "translation": "光明进入地中，是为明夷。"
+    },
+    {
+      "previousPassage": 114,
+      "heading": "",
+      "original": "解之时大矣哉。",
+      "translation": "《解》卦之时太大啦！"
+    },
+    {
+      "previousPassage": 122,
+      "heading": "彖传下 · 夬",
+      "original": "夬，决也，刚决柔也。",
+      "translation": "夬，决去。阳刚决去阴柔。"
+    },
+    {
+      "previousPassage": 128,
+      "heading": "彖传下 · 萃",
+      "original": "萃，聚也。",
+      "translation": "萃，聚。"
+    },
+    {
+      "previousPassage": 132,
+      "heading": "彖传下 · 困",
+      "original": "困，刚揜也。",
+      "translation": "困，阳刚被掩蔽。"
+    },
+    {
+      "previousPassage": 137,
+      "heading": "彖传下 · 革",
+      "original": "革，水火相息，二女同居，其志不相得，曰革。巳日乃孚，革而信之。",
+      "translation": "革，水火互相熄灭，二女住在一起，其心志不同，故称革。 巳日才有诚心 ，变革而使人相信。"
+    },
+    {
+      "previousPassage": 140,
+      "heading": "",
+      "original": "革之时大矣哉。",
+      "translation": "《革》卦时的作用太大啦！"
+    },
+    {
+      "previousPassage": 141,
+      "heading": "彖传下 · 鼎",
+      "original": "鼎，象也。",
+      "translation": "鼎，象物。"
+    },
+    {
+      "previousPassage": 145,
+      "heading": "彖传下 · 艮",
+      "original": "艮，止也。",
+      "translation": "艮，止。"
+    },
+    {
+      "previousPassage": 158,
+      "heading": "彖传下 · 丰",
+      "original": "丰，大也。",
+      "translation": "丰，大。"
+    },
+    {
+      "previousPassage": 165,
+      "heading": "彖传下 · 兑",
+      "original": "兑，说也。",
+      "translation": "兑，说。"
+    },
+    {
+      "previousPassage": 169,
+      "heading": "",
+      "original": "兑之大，民劝矣哉。",
+      "translation": "说服的力量太大啦！民众是被劝服的呵！"
+    },
+    {
+      "previousPassage": 180,
+      "heading": "",
+      "original": "有飞鸟之象焉，飞鸟遗之音，不宜上宜下大吉，上逆而下顺也。",
+      "translation": "有 飞鸟 之象。 飞鸟过后遗音犹在，不宜上而宜下，大吉 。往上逆而向下顺呵！"
+    },
+    {
+      "previousPassage": 196,
+      "heading": "象传上 · 蒙",
+      "original": "山下出泉，蒙；君子以果行育德。利用刑人，以正法也。",
+      "translation": "《蒙卦》的卦象是坎下艮上，为山下有泉水之表象，但要想发现甘泉，必须设法准确地找出泉水的位置，即意味着先必须进行启蒙教育。君子必须行动果断，才能培养出良好的品德。"
+    },
+    {
+      "previousPassage": 198,
+      "heading": "",
+      "original": "勿用取女，行不顺也。困蒙之吝，独远实也。童蒙之吉，顺以巽也。利用御寇，上下顺也。",
+      "translation": "蒙童谦逊，则老师乐教，其教育结果自然是比较有效的，当然也是吉祥的。 启蒙教育要及早实行，要针对蒙童的缺点，先发治人 ，因为只有这样，才能使老师和蒙童互相配合，才能达到治病救人、上下一心的目的。"
+    },
+    {
+      "previousPassage": 200,
+      "heading": "",
+      "original": "需于郊，不犯难行也。利用恒无咎，未失常也。需于沙，衍在中也。虽小有言，以终吉也。需于泥，灾在外也。自我致寇，敬慎不败也。需于血，顺以听也。酒食贞吉，以中正也。不速之客来，敬之终吉。虽不当位，未大失也。",
+      "translation": "在郊外等待 ，表明不能冒险轻率前行； 长久耐心地等候时机，不会有什么祸患 ，表明没有偏离正道，没有偏离天地恒常之理。 在沙滩上等待 ，表明宽宏大量不急躁；虽然受到一些非难和指责，但终久能获得吉祥。 在泥泞中等待 ，说明灾祸还在外面，尚未殃及本身；自己招引来强盗，说明要处处谨慎小心才能避开危险。 在血泊中等待 ，表明此时必须沉着冷静，顺应时势，听天由命，以等待转机。 准备好酒食招待客人，占问的结果是吉祥的 ，说明此时处于中位，完美无缺。 不请自来的三位客人到来，对他们恭敬而且热情地招待，终久获得吉祥 ，表明此时尽管处在不适当的地位，但还没有遭受大的损失。"
+    },
+    {
+      "previousPassage": 214,
+      "heading": "象传上 · 履",
+      "original": "上天下泽，履；君子以辩上下，定民志。",
+      "translation": "《履卦》的卦象是兑下乾上，为天下有泽之表象。"
+    },
+    {
+      "previousPassage": 217,
+      "heading": "象传上 · 泰",
+      "original": "天地交，泰；后以财成天地之道，辅相天地之宜，以左右民。拔茅征吉，志在外也。",
+      "translation": "《泰卦》的卦象为乾下坤上，地气上升，乾气下降，为地气居于乾气之上之表象，阴阳二气一升一降，互相交合，顺畅通达；君主这时要掌握时机，善于裁节调理，以成就天地交合之道，促成天地化生万物之机宜，护佑天下百姓，使他们安居乐业。"
+    },
+    {
+      "previousPassage": 223,
+      "heading": "",
+      "original": "大有初九，无交害也。大车以载，积中不败也。",
+      "translation": "君子在这个时候要阻止邪恶，颂扬一切善行，顺应天命，替天行道，以保护万物性命。"
+    },
+    {
+      "previousPassage": 224,
+      "heading": "",
+      "original": "公用亨于天子，小人害也。匪其彭无咎，明辨皙也。",
+      "translation": "《大有卦》第六爻位的吉祥，是上天保佑有道德的人，是上天赐给的福分，只有顺天应人，才能大有收获，得到大量的财富。"
+    },
+    {
+      "previousPassage": 225,
+      "heading": "象传上 · 谦",
+      "original": "地中有山，谦；君子以裒多益寡，称物平施。谦谦君子，卑以自牧也。",
+      "translation": "《谦卦》的卦象是艮下坤上，为高山隐藏于地中之表象，象征高才美德隐藏于心中而不外露，所以称作谦。君子总是损多益少，衡量各种事物，然后取长补短，使其平均。"
+    },
+    {
+      "previousPassage": 239,
+      "heading": "象传上 · 噬嗑",
+      "original": "雷电，噬嗑；先王以明罚勅法。",
+      "translation": "《噬磕卦》的卦象是震下离上，为雷电交击之表象。"
+    },
+    {
+      "previousPassage": 249,
+      "heading": "象传上 · 剥",
+      "original": "山附于地，剥；上以厚下安宅。",
+      "translation": "《剥卦》的卦象是坤下艮上，好比高山受侵蚀而风化，逐渐接近于地面之表象，因而象征剥落；位居在上的人看到这一现象，应当加强基础，使它更加厚实，只有这样才能巩固其住所而不至发生危险。"
+    },
+    {
+      "previousPassage": 255,
+      "heading": "象传上 · 无妄",
+      "original": "天下雷行，物与无妄；先王以茂对时育万物。无妄之往，得志也。",
+      "translation": "《无妄卦》的卦象是震下乾上，好比在天的下面有雷在运行之表象，象征着天用雷的威势警戒万物，并赋予万物以不妄动妄求的本性；从前的君主顺应天命，尽其所能地遵循天时以养育万物的生长。"
+    },
+    {
+      "previousPassage": 257,
+      "heading": "象传上 · 大畜",
+      "original": "天在山中，大畜；君子以多识前贤往行，以畜其德。有厉利已，不犯灾也。舆说輹，中无尤也。",
+      "translation": "《大畜卦》的第四爻位的 大吉大利 ，是因为能够防患于未然，未雨而绸缪，因而是可喜的。 《大畜卦》的第五爻位的吉祥，是因为能够抓住事物的关键，从根本上予以治理，因而是可庆可贺的。 四通八达，多么畅通无阻的天街大道 ，是说由于大量畜养积聚贤士，天下已经贤路大开了。"
+    },
+    {
+      "previousPassage": 258,
+      "heading": "象传上 · 颐",
+      "original": "山下有雷，颐；君子以慎言语，节饮食。观我朵颐，亦不足贵也。",
+      "translation": "《颐卦》的卦象是震下艮上，为雷在山下震动之表象，引申为咀嚼食物时上颚静止、下颚活动的状态，因而象征颐养；颐养必须坚守正道，所以君子应当言语谨慎以培养美好的品德，节制饮食以养育健康的身体。"
+    },
+    {
+      "previousPassage": 260,
+      "heading": "象传上 · 大过",
+      "original": "泽灭木，大过；君子以独立不惧，遁世无闷。藉用白茅，柔在下也。老夫女妻，过以相与也。栋桡之凶，不可以有辅也。栋隆之吉，不桡乎下也。枯杨生华，何可久也。无妇士夫，亦可丑也。过涉之凶，不可咎也。",
+      "translation": "用白色的茅草衬垫在器物的下面 ，是说行为非常小心谨慎，所以不会发生什么灾祸。 老年男子娶了位年轻的妻子 ，虽为过分，但由于能够刚柔相济，所以不会发生不利的情况。 房屋的栋梁受重压而弯曲，结果必然发生凶险 ，是因为阳刚极为过分，所以不能再来辅助它，否则后果将不堪设想。 房屋的栋梁向上隆起，克服了弯曲，可以获得吉祥 ，是由于九四爻本身能使栋梁不再向下弯曲。 已经枯萎的杨树重新又盛开鲜艳的花朵 ，表面现象又怎么可以长久保持下去呢？ 已经衰老的妇人嫁给了年富力强的男子 ，这种婚配是会令人深感羞耻的。 涉过深之水会发生凶险 ，但如果能及时补救，还是可以化险为夷，最终不会有祸患。"
+    },
+    {
+      "previousPassage": 262,
+      "heading": "",
+      "original": "习坎入坎，失道凶也。求小得，未出中也。来之坎坎，终无功也。樽酒簋贰，刚柔际也。坎不盈，中未大也。上六失道，凶三岁也。",
+      "translation": "流水相继而至、潮涌而来，必须充满前方无数极深的陷坑才能继续向前，所以象征重重的艰险困难；君子因此应当坚持不懈地努力，反复不间断地推进教育事业。 置身于重重的艰险困难之中，落入到陷坑的最底下 ，是因为不能坚守正道，自身软弱无能，又得不到外援，所以遭遇凶险。 虽不能脱险，但在一定程度上还是可以解决一些小问题的 ，说明仍未脱离险境。 往来进退都处在重重陷坑之间 ，是说虽急于求得平安，结果是欲速则不达，最终还是不能摆脱危险，走出困境。 一樽酒两簋饭 ，是说在艰险困难的情况下能够推心置腹、相互信任地交往，刚柔相济，所以最终免遭灾祸。 奔流的水还未溢出陷坑 ，说明居中而不自大，所以，还不会发生灾害。 《坎卦》的第六爻位面临艰险困难，不能坚守正道，所以遭受三年的凶险。"
+    },
+    {
+      "previousPassage": 270,
+      "heading": "象传上 · 恒",
+      "original": "雷风，恒；君子以立不易方。浚恒之凶，始求深也。",
+      "translation": "《恒卦》的卦象是巽下震上，为风雷交加之表象，二者常是相辅相成而不停地活动的形象，因而象征常久；君子效法这一现象，应当树立自身的形象，坚守常久不变的正道。"
+    },
+    {
+      "previousPassage": 297,
+      "heading": "象传下 · 损",
+      "original": "山下有泽，损；君子以惩忿窒欲。巳事遄往，尚合志也。九二利贞，中以为志也。",
+      "translation": "《损卦》的卦象是兑下艮上，为山下有湖泽之表象，湖泽渐深而高山愈来愈高，象征着减损；按照这一现象中包含的哲理来做人，君子就应该抑制狂怒暴躁的脾性，杜绝世俗的欲望，也就是摒弃格调不高的低级趣味，不断培养高尚的品德。"
+    },
+    {
+      "previousPassage": 298,
+      "heading": "",
+      "original": "一人行，三则疑也。损其疾，亦可喜也。六五元吉，自上祐也。弗损益之，大得志也。",
+      "translation": "停下正在做的事情赶快前去助人 ，处在尊位的柔弱之辈正需要帮助，地位卑下的阳刚之士首当其冲，义不容辞，立刻牺牲自己的事业而成人之美，表现出尊贵者心心相印的关系。"
+    },
+    {
+      "previousPassage": 299,
+      "heading": "象传下 · 益",
+      "original": "风雷，益；君子以见善则迁，有过则改。元吉无咎，下不厚事也。",
+      "translation": "《益卦》的卦象是震下巽上，为狂风和惊雷互相激荡，相得益彰之表象，象征 增益 的意思；从中得到的启示就是：君子应当看到良好的行为就马上向它看齐，有了过错就马上改正，不断增强自身的美好品德。"
+    },
+    {
+      "previousPassage": 304,
+      "heading": "",
+      "original": "不胜而往，咎也。有戎勿恤，得中道也。",
+      "translation": "君子从中得一启迪：应该自觉地向下层民众广施恩德，否则如果高高在上，不施恩德，就会遭到忌恨。"
+    },
+    {
+      "previousPassage": 307,
+      "heading": "象传下 · 姤",
+      "original": "天下有风，姤；后以施命诰四方。系于金柅，柔道牵也。",
+      "translation": "《姤卦》的卦象是巽下乾上，为天底下刮着风，风吹遍天地间各个角落，与万物相依之表象，象征着 相遇 ；正如风吹拂大地的情形一样，君王也应该颁布政令通告四面八方。"
+    },
+    {
+      "previousPassage": 311,
+      "heading": "象传下 · 萃",
+      "original": "泽上于地，萃；君子以除戎器，戒不虞。乃乱乃萃，其志乱也。",
+      "translation": "《萃卦》的卦象是：坤下兑上，为地上有湖，四面八方的细流都源源不断汇入湖中之表象，象征着聚合；在这种众流会聚的时候，必然会现鱼龙混杂、泥沙俱下的情况，因此君子应当修缮甲杖兵器，以防发生意想不到的变故。"
+    },
+    {
+      "previousPassage": 316,
+      "heading": "象传下 · 困",
+      "original": "泽无水，困；君子以致命遂志。入于幽谷，幽不明也。",
+      "translation": "《困卦》的卦象是坎下兑上，为泽中无水之表象，象征困顿；作为君子应该身处穷困而不气馁，为实现自己的志向，不惜牺牲生命。"
+    },
+    {
+      "previousPassage": 324,
+      "heading": "",
+      "original": "巳日革之，行有嘉也。",
+      "translation": "君子根据变革的规律制定历法以明辨春、夏、秋、冬四季的变化。"
+    },
+    {
+      "previousPassage": 331,
+      "heading": "象传下 · 艮",
+      "original": "兼山，艮；君子以思不出其位。艮其趾，未失正也。",
+      "translation": "《艮卦》的卦象是艮下艮上，为两山重叠之表象，象征着抑止；君子的思想应当切合实际，不可超越自己所处的地位。"
+    },
+    {
+      "previousPassage": 332,
+      "heading": "",
+      "original": "不拯其随，未退听也。艮其限，危熏心也。艮其身，止诸躬也。艮其辅，以中正也。敦艮之吉，以厚终也。",
+      "translation": "抑止应该在脚趾迈出之前 ，这就说明没有失去正道。 不能迈步追随应该追随的人 ，又不能退下来听从抑止的意见，因而心中不快。 抑止腰部的行动 ，说明危险将像熊熊的烈火一样烧灼他的心。 抑止身体上部不动 ，自我控制不超越本身的地位。 抑止于口不随便乱说 ，说明六五爻居于中位能守中道。 能够以敦厚笃实的德行抑止邪欲，就吉祥 ，说明上九能够将敦厚的德行保持至终。"
+    },
+    {
+      "previousPassage": 333,
+      "heading": "象传下 · 渐",
+      "original": "山上有木，渐；君子以居贤德善俗。小子之厉，义无咎也。",
+      "translation": "《渐卦》的卦象是艮下巽上，表明高山上的树木逐渐长得高大，象征循序渐进；君子观看高山上的树木逐渐长得高大的情况，由是修养德性，改善社会的风尚、礼节和习惯。"
+    },
+    {
+      "previousPassage": 335,
+      "heading": "象传下 · 归妹",
+      "original": "泽上有雷，归妹；君子以永终知敝。归妹以娣，以恒也。",
+      "translation": "《归妹卦》的卦象是兑下震上，兑又代表少女，震又代表长男为嫁出少女之表象；君子应当永远使夫妇和谐，白头偕老，防止夫妇关系被破坏。"
+    },
+    {
+      "previousPassage": 338,
+      "heading": "象传下 · 丰",
+      "original": "雷电皆至，丰；君子以折狱致刑。虽旬无咎，过旬灾也。",
+      "translation": "《丰卦》的卦象是离下雷上，离又代表闪电，震为雷，为雷电同时到来之表象，象征着盛大丰满；君子应该像雷电那样，审案用刑正大光明。"
+    },
+    {
+      "previousPassage": 354,
+      "heading": "象传下 · 节",
+      "original": "泽上有水，节；君子以制数度，议德行。不出户庭，知通塞也。不出门庭凶，失时极也。不节之嗟，又谁咎也？安节之亨，承上道也。甘节之吉，居位中也。苦节贞凶，其道穷也。",
+      "translation": "不迈出庭院 ，说明知晓通则当行，阻则当止的道理。 因过分节制而不跨出门庭 ，因此失去了适中、妥当的时机。 虽然不能节制，但能嗟叹自悔 ，这样的话，又有谁能给它造成祸患呢？ 能安然实行节制，故而亨通 ，说明谨守柔顺尊上之道。 能适度节制从而让人感到美而适中，是吉祥的 ，这是由于居位中正的缘故。 因节制过分，则会感到苦涩，而且会发生凶险 ，因为过分节制必然导致末路穷途。"
+    },
+    {
+      "previousPassage": 355,
+      "heading": "象传下 · 中孚",
+      "original": "泽上有风，中孚；君子以议狱缓死。初九虞吉，志未变也。",
+      "translation": "《中孚卦》的卦象是兑下巽上，为泽上有风，风吹动着泽水之表象，比喻没有诚信之德施及不到的地方，说明极为诚信；君子应当效法 中孚 之象，广施信德，慎重地议论刑法讼狱，宽缓死刑。"
+    },
+    {
+      "previousPassage": 356,
+      "heading": "",
+      "original": "其子和之，中心愿也。或鼓或罢，位不当也。马匹亡，绝类上也。有孚挛如，位正当也。翰音登于天，何可长也？",
+      "translation": "《中孚卦》的第一爻位 能安守诚信，可以获得吉祥 ，是因为其没有他求的志向没有改变。 鹤的那些同类们一声声地应和着它 ，说明它们表露出了内心的意愿。 或者敲起战鼓发动进攻，或者兵疲将乏而致败退 ，均是因为六三爻居位不正的缘故。 好马失掉了匹配 ，是指六四爻诚信专一，断绝与同类之间的交往，而专心事奉君主。 具有诚信之德并以其牵系天下人心 ，是指居位中正适当，说明中心诚信这种教化作用可以施及整个邦国。 鸟高飞着，鸣叫声响彻天空 ，这种声音虚而不实，声高于情，怎么可能长久保持呢？"
+    },
+    {
+      "previousPassage": 357,
+      "heading": "象传下 · 小过",
+      "original": "山上有雷，小过；君子以行过乎恭，丧过乎哀，用过乎俭。飞鸟以凶，不可如何也。",
+      "translation": "《小过卦》的卦象是艮下震上，为山上响雷之表象，雷声超过了寻常的雷鸣，以此比喻 小有过越 ，君子应效法 小过 之象，在一些寻常小事上能略有过分，如行止时过分恭敬，遇到丧事时过分悲哀，日常用度过分节俭，为的是矫枉过正。"
+    },
+    {
+      "previousPassage": 359,
+      "heading": "象传下 · 既济",
+      "original": "水在火上，既济；君子以思患而豫防之。曳其轮，义无咎也。",
+      "translation": "《既济卦》的卦象是离下坎上，为水在火上之表象，比喻用火煮食物，食物已熟，象征事情已经成功；君子应有远大的目光，在事情成功之后，就要考虑将来可能出现的种种弊端，防患于未然，采取预防措施。"
+    },
+    {
+      "previousPassage": 366,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 369,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 372,
+      "heading": "",
+      "original": "君德也。",
+      "translation": "就是说民间出现了有才德的君子。"
+    },
+    {
+      "previousPassage": 374,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 377,
+      "heading": "",
+      "original": "知至至之，可与几也。知终终之，可与存义也。",
+      "translation": "知道事业可以发展就发展它，从而努力去捕捉一瞬即逝的事机；知道事业应该终止就终止它，从而保持行为的道义。"
+    },
+    {
+      "previousPassage": 380,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 385,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 392,
+      "heading": "",
+      "original": "何谓也？",
+      "translation": "这是什么意思？"
+    },
+    {
+      "previousPassage": 393,
+      "heading": "",
+      "original": "子曰： 贵而无位，高而无民，贤人在下位而无辅，是以动而有悔也。",
+      "translation": "孔子说： 身份显贵而没有根基，地位崇高而没有人民，有才德的压抑在下层，不能获得他们的辅助，因此有所行动必招祸殃。"
+    },
+    {
+      "previousPassage": 397,
+      "heading": "",
+      "original": "乾始能以美利利天下，不言所利，大矣哉，大哉乾乎，刚健中正，纯粹精也。",
+      "translation": "利、贞，是讲天具有恩惠之情，永恒之性。乾为天，只有天才能把美满的利益施予天下，而且从不提起它的恩德，伟大呀！伟大的上天！真正是刚强、劲健、适中、均衡，达到了纯粹精妙的境地。"
+    },
+    {
+      "previousPassage": 402,
+      "heading": "",
+      "original": "君德也。",
+      "translation": "这就是说出现了有才德的君子。"
+    },
+    {
+      "previousPassage": 405,
+      "heading": "",
+      "original": "故 无咎 。",
+      "translation": "但没有灾难。"
+    },
+    {
+      "previousPassage": 414,
+      "heading": "",
+      "original": "由辩之不早辩也。",
+      "translation": "这是由于君父不曾早日辨清真相才导致的。"
+    },
+    {
+      "previousPassage": 438,
+      "heading": "",
+      "original": "是故君子居则观其象而玩其辞，动则观其变而玩其占，是以自天佑之，吉无不利。",
+      "translation": "有得于心，所以乐趣无穷。所以君子平居之时就观察易象而探索玩味它的文辞；一有行动，则观察《易经》的变化，而玩味占筮的吉凶。所以能如大有卦上九爻辞所说： 从上天祐助之，完全的吉而没有不利的。"
+    },
+    {
+      "previousPassage": 439,
+      "heading": "系辞传上 · 第三章",
+      "original": "彖者，言乎象者也；爻者，言乎变者也。吉凶者，言乎其失得也；悔吝者，言乎其小疵也。无咎者，善补过者也。",
+      "translation": "彖辞 是解释全卦的道理现象的。 爻辞 是说明每一爻的变化的。 吉凶 是说明其成功或失败的。 悔吝 是说明其小有弊病与过错的。 无咎 是要人善于补救其过失的意思。"
+    },
+    {
+      "previousPassage": 459,
+      "heading": "系辞传上 · 第八章",
+      "original": "圣人有以见天下之赜，而拟诸其形容，像其物宜，是故谓之象。",
+      "translation": "圣人见天下万事万物的繁杂，因而拟测万事万物的形态，而归纳为八个基本卦，以象征万事万物所适宜的物象，所以叫做 象 。"
+    },
+    {
+      "previousPassage": 460,
+      "heading": "",
+      "original": "圣人有以见天下之动，而观其会通，以行其典礼，系辞焉以断其吉凶，是故谓之爻。",
+      "translation": "圣人见天下一切动作营为的千变万化，而观察其可以会而通之之道，制成六十四卦三百八十四爻，以显现一切动作营为的常体，复合系之以辞，而断定它的吉凶，因此就成为 爻 。"
+    },
+    {
+      "previousPassage": 468,
+      "heading": "",
+      "original": "《同人》：先号啕而后笑。子曰： 君子之道，或出或处，或默或语。二人同心，其利断金。",
+      "translation": "同人九五，在居尊得位，在天下和同之先，本有艰难，故号咷大哭，以至诚感人，终至天下和同，故后快乐而笑。 孔子申论之，言： 君子之道，或出而服务天下，或隐处而独善其身，或沉默，或言语，如二人同心，其锋利足断坚硬的金属。"
+    },
+    {
+      "previousPassage": 484,
+      "heading": "",
+      "original": "《易》曰 负且乘，致寇至。",
+      "translation": "《易经》解卦六三说： 背负着东西，又且乘在车上，势必招致盗寇的来临呀。"
+    },
+    {
+      "previousPassage": 488,
+      "heading": "",
+      "original": "《易》曰： 负且乘，致寇至。",
+      "translation": "《易经》说： 负且乘，致寇至。"
+    },
+    {
+      "previousPassage": 491,
+      "heading": "",
+      "original": "天数五，地数五，五位相得而各有合；天数二十有五，地数三十，凡天地之数五十有五，此所以成变化而行鬼神也。大衍之数五十，其用四十有九。分而为二以像两，挂一以像三，揲之以四以象四时，归奇于扐以象闰；五岁再闰，故再扐而后挂。",
+      "translation": "任意分为二堆以象两仪，从右手堆中取一根挂于左手小指无名指间以象三才，以四根四根分之，以象四时的运行，先以右手取左手的蓍草，以四根四根数之，将其余数或一或二或三或四，挂于无名指与中指间，以象农历的三年一闰，再以左手取右手堆的蓍草用四四分之，将其余数或一或二或三或四，挂于中指与食指间，以象农历的五年两闰。如是将挂于左手的蓍草取出，非五即九，即成一变，是谓再扐而后挂。"
+    },
+    {
+      "previousPassage": 492,
+      "heading": "",
+      "original": "《乾》之策二百一十有六，《坤》之策百四十有四，凡三百六十，当期之日。",
+      "translation": "乾为阳，策即推算蓍草的根数，阳数九，以四时乘之为卅六，再以六爻乘之为二百一十六。坤为阴，阴数六，以四时乘之为廿四，再以六爻乘之为一百四十四。二策相加凡三百六十，相当于一年的日数。"
+    },
+    {
+      "previousPassage": 496,
+      "heading": "",
+      "original": "显道神德行，是故可与酬酢，可与佑神矣。",
+      "translation": "故《易经》可使道术显明于天下，使德行神妙莫测，所以可以应酬于人间之世，而如获得神明的祐助了。"
+    },
+    {
+      "previousPassage": 510,
+      "heading": "",
+      "original": "神以知来，知以藏往，其孰能与于此哉！",
+      "translation": "《易经》之神妙足以知道将来变化之理，其智慧足以储藏既往的知识经验。谁能参赞于此呢？"
+    },
+    {
+      "previousPassage": 511,
+      "heading": "",
+      "original": "古之聪明睿知，神武而不杀者夫。",
+      "translation": "唯有古之聪明深智，神武而不嗜杀人者能如此而已。"
+    },
+    {
+      "previousPassage": 513,
+      "heading": "",
+      "original": "圣人以此斋戒，以神明其德夫。",
+      "translation": "圣人以此斋戒其心，以神明他德业的幽深吧！"
+    },
+    {
+      "previousPassage": 515,
+      "heading": "",
+      "original": "是故《易》有太极，是生两仪。两仪生四象。四象生八卦。八卦定吉凶，吉凶生大业。是故法象莫大乎天地；变通莫大乎四时；县象着明莫大乎日月；崇高莫大乎富贵；备物致用，立成器以为天下利，莫大乎圣人探赜索隐，钩深致远，以定天下之吉凶，成天下之亹亹者，莫大乎蓍龟。",
+      "translation": "所以《易经》之原始有太极，太极即阴阳未生浑茫广大之气，太极变而产生天地，是谓两仪；两仪变而产生金木水火，是谓四象；四象变而生生天地水火风雷山泽，是谓乾坤坎离巽震艮兑八卦；由此八卦相重而产生六十四卦三百八十四爻，以含盖宇宙万象，而系之以辞用断吉凶，因此有了《易经》；遵循《易经》之道即能趋吉避凶，而造成伟大的事业。所以可以使人取法的现象，没有比天地更大的了；穷则变，变则通的，没有比四时更大的了。悬挂物象，显著光明，照耀天下的，没有比日月更大的了；崇高的事业，没有比富而且贵更大的了；具备器物，以适人类的适用，设立完成许多器具以利益天下的，没有比圣人更伟大的了；探求繁杂的物象，索求幽隐的事理，钩求深远的道术，使人获致远大的前途，以决定天下的吉凶，成就天下勤勉的事业的，没有比卜筮所用的 蓍草 和 龟甲 更伟大的了。"
+    },
+    {
+      "previousPassage": 516,
+      "heading": "",
+      "original": "是故天生神物，圣人则之；天地变化，圣人效之；天垂象，见吉凶，圣人像之；河出图，洛出书，圣人则之。《易》有四象，所以示也。",
+      "translation": "所以天生蓍草和龟的神物，圣人就取用它以作卜筮为人所取法。天地的变化，圣人就效法它。天垂示物象，现出吉凶的征兆，圣人就取法它。黄河有龙马负图，洛水有神龟负书的祥瑞征兆，圣人于是效法它，运用它。《易》有以上 神物、变化。"
+    },
+    {
+      "previousPassage": 518,
+      "heading": "系辞传上 · 第十二章",
+      "original": "《易》曰： 自天佑之，吉无不利。",
+      "translation": "《易经》大有上九爻辞言： 从上天获得祐助，完全吉而无不利。"
+    },
+    {
+      "previousPassage": 519,
+      "heading": "",
+      "original": "子曰： 佑者，助也。天之所助者，顺也；人之所助者，信也。",
+      "translation": "孔子说： 祐是扶助的意思，上天所扶助的是能顺大道的规范的人。"
+    },
+    {
+      "previousPassage": 520,
+      "heading": "",
+      "original": "履信思乎顺，又以尚贤也。是以也。 子曰： 书不尽言，言不尽意。 然则圣人之意，其不可见乎？",
+      "translation": "孔子说： 书是不能完全表达作者是要讲的话的，言语是不能表达我们的心意的，那么圣人的心意，难道就不能被了解了吗？"
+    },
+    {
+      "previousPassage": 521,
+      "heading": "",
+      "original": "子曰： 圣人立象以尽意，设卦以尽情伪，系辞焉以尽其言。变而通之以尽利，鼓之舞之以尽神。",
+      "translation": "孔子说： 圣人树立象数的规范，以竭尽未能完全表达的心意，使人因象以悟其心意，设置六十四卦以竭尽宇宙万事万物的情态，复系之以文辞，以尽其所未能表达的言语，又变而通之，以尽其利，鼓励之，激扬之，以尽神奇奥妙的能事。"
+    },
+    {
+      "previousPassage": 522,
+      "heading": "",
+      "original": "乾坤，其《易》之蕴邪？乾坤成列，而《易》立乎其中矣。",
+      "translation": "乾坤也就是天地，它是《易经》的精蕴呀，乾坤既成列于上下，《易经》的道理也就肇定于其中了。"
+    },
+    {
+      "previousPassage": 525,
+      "heading": "",
+      "original": "是故夫象，圣人有以见天下之赜，而拟诸其形容，像其物宜，是故谓之象。",
+      "translation": "所以《易经》所谓象，乃因圣人见天下万事万物的繁杂，而拟测其形态的种类，象征其物象的适宜，因此谓之 象 。"
+    },
+    {
+      "previousPassage": 526,
+      "heading": "",
+      "original": "圣人有以见天下之动，而观其会通，以行其典礼，系辞焉以断其吉凶，是故谓之爻。",
+      "translation": "圣人见天下一切动作营为的众多，而观察它可以会而通之之道，以制定其经常的规范，订成三百八十四种动态的指规，又系以文辞，以断定它的吉凶，所以谓之 爻 。"
+    },
+    {
+      "previousPassage": 528,
+      "heading": "系辞传下 · 第一章",
+      "original": "八卦成列，像在其中矣；因而重之，爻在其中矣；刚柔相推，变在其中焉；系辞焉而命之，动在其中矣。",
+      "translation": "八卦之中，乾坤相对，震与巽相对，离与坎相对，兑与艮相对，八卦对待成列，举凡天地间两两相重，成为六位的卦，以应事实的需要，因而八八六十四卦、三百八十四爻，都在其中了。阴阳两爻，递相推移，宇宙间的千变万化，都在其中了。各卦各爻，圣人都系以文辞，分别指出吉凶的征兆，于是人间所有的动作营为，和趋吉避凶的道理，都在其中了。"
+    },
+    {
+      "previousPassage": 529,
+      "heading": "",
+      "original": "吉凶悔吝者，生乎动者也；刚柔者，立本者也；变通者，趋时者也。",
+      "translation": "人事之间，所以有吉凶悔吝的产生，是由于动作营为的结果。阴阳两爻，是设立卦象以推演宇宙间万事万物的根本。推移变通，正是所以趋向于真理或时机的变化的。"
+    },
+    {
+      "previousPassage": 536,
+      "heading": "",
+      "original": "曰仁。",
+      "translation": "那就要靠仁爱的道德了。"
+    },
+    {
+      "previousPassage": 538,
+      "heading": "",
+      "original": "曰财。",
+      "translation": "那就要有财物。"
+    },
+    {
+      "previousPassage": 540,
+      "heading": "系辞传下 · 第二章",
+      "original": "古者包羲氏之王天下也，仰则观象于天，俯则观法于地，观鸟兽之文与地之宜，近取诸身，远取诸物，于是始作八卦，以通神明之德，以类万物之情。",
+      "translation": "古时包羲氏的治理天下，上则观察天上日月星辰的现象，下则观察大地高下卑显种种的法则，又观察鸟兽羽毛的文采，和山川水土的地利，近的就取象于人的一身，远的就取象于宇宙万物，于是创作出八卦，以融会贯通神明的德性，参赞天地的化育，以比类万物的情状。"
+    },
+    {
+      "previousPassage": 541,
+      "heading": "",
+      "original": "作结绳而为网罟，以佃以渔，盖取诸离。",
+      "translation": "编绳结网，做为捕捉鱼、鸟的工具，以猎兽捕鱼，是取象于离卦的。"
+    },
+    {
+      "previousPassage": 542,
+      "heading": "",
+      "original": "包羲氏没，神农氏作，斫木为耜，揉木为耒，耒耨之利，以教天下，盖取诸《益》。",
+      "translation": "离中虚，像孔眼，又离为目，有网罟的象征。包羲氏死后，神农氏兴起，砍削树木做成犁头，曲转木材为犁柄，以便耕种和除草，创作许多耕作器具，教导人民，使天下增加粮食，互相交换所需要的货物后回家，是取象于益卦。"
+    },
+    {
+      "previousPassage": 546,
+      "heading": "",
+      "original": "是以 自天佑之，吉无不利 。",
+      "translation": "能循此变通的原则，何事不成？所以有如天助一般，当然吉无不利了。"
+    },
+    {
+      "previousPassage": 551,
+      "heading": "",
+      "original": "断木为杵，掘地为臼，杵臼之利，万民以济，盖取诸小过。弦木为弧，剡木为矢，弧矢之利，以威天下，盖取诸睽。",
+      "translation": "发明杵臼，以利民食，是取象于小过卦。将柔韧的小木条做成绳索弓，把木材削成箭，用弓箭的利益，来威服天下，是取象于睽卦。"
+    },
+    {
+      "previousPassage": 555,
+      "heading": "",
+      "original": "上古结绳而治，后世圣人易之以书契，百官以治，万民以察，盖取诸夬。",
+      "translation": "上古无文字，结绳以记事，以后不敷使用了，圣人便发明文书契据，百官也利于治理，万民也赖于此书契，而有所稽察，不致于误事，是取象于夬卦。"
+    },
+    {
+      "previousPassage": 556,
+      "heading": "系辞传下 · 第三章",
+      "original": "是故《易》者，象也；象也者，象也。",
+      "translation": "所以《易经》的内容，就是描述万事万物的形象。《易经》的卦象，就是用以拟效宇宙间万事万物的形象的。"
+    },
+    {
+      "previousPassage": 565,
+      "heading": "",
+      "original": "天下何思何虑？",
+      "translation": "同归于一个好的理想，有百种不同的思虑。"
+    },
+    {
+      "previousPassage": 570,
+      "heading": "",
+      "original": "精义入神，以致用也；利用安身，以崇德也。过此以往，未之或知也；穷神知化，德之盛也。 《易》曰： 困于石，据于蒺藜，入于其宫，不见其妻，凶。",
+      "translation": "困卦六三爻辞说： 前进则受困于坚硬的巨石，后退则又依据于多刺的蒺藜上面，异常痛苦。如此的进退失据，没有归宿，即使返家，也见不到自己的妻子，是多么不利。"
+    },
+    {
+      "previousPassage": 580,
+      "heading": "",
+      "original": "此之谓也。  善不积不足以成名，恶不积不足以灭身。小人以小善为无益而弗为也，以小恶为无伤而弗去也，故恶积而不可掩，罪大而不可解。",
+      "translation": "善行不积累，就不足以成名于天下，罪恶不累积，也不足以自灭其身，小人做事，完全以利害关系为出发点，以为做出小小善事，不会得到什么好处，便索性不去做了，以为做些小的差错，无伤大体，便不改过，因此日积月累，罪恶便盈满天下，以致无法掩盖和不可解救的地步。"
+    },
+    {
+      "previousPassage": 585,
+      "heading": "",
+      "original": "子曰： 德薄而位尊，知小而谋大，力少而任重，鲜不及矣。",
+      "translation": "天下国家的治安，就好像维系在丛生的苞桑一样，是要常常戒慎警惕的呀。  孔子说： 德性浅薄而身居尊位，才知狭小而图谋大事，力量很小，却担当天下的重任，很少有不及于灾祸的。"
+    },
+    {
+      "previousPassage": 596,
+      "heading": "",
+      "original": "《易》曰： 不远复，无祗悔，元吉。",
+      "translation": "《易经》复挂初九爻辞上说： 迷途了，走到未远的地方，即时回头猛省，便不至于有太大的悔吝，经此警觉，则有大吉。"
+    },
+    {
+      "previousPassage": 597,
+      "heading": "",
+      "original": "天地氤氲，万物化醇。",
+      "translation": "天地二气缠绵交密，互相会和，使万物感应，精纯完固。"
+    },
+    {
+      "previousPassage": 603,
+      "heading": "系辞传下 · 第六章",
+      "original": "子曰： 乾坤，其《易》之门耶？",
+      "translation": "易理的变化，是从乾坤两卦开始，像人们启示门而出，乾坤相对，该是易理所从而出的两扇门吧？"
+    },
+    {
+      "previousPassage": 613,
+      "heading": "",
+      "original": "谦，尊而光；复，小而辨于物；恒，杂而不厌；损，先难而后易；益，长裕而不设；困，穷而通；井，居其所而迁；巽，称而隐。",
+      "translation": "益卦教人迁善改过，使德性日益宽大。"
+    },
+    {
+      "previousPassage": 614,
+      "heading": "",
+      "original": "履以和行，谦以制礼，复以自知，恒以一德，损以远害，益以兴利，困以寡怨，井以辨义，巽以行权。",
+      "translation": "困卦教人穷困不乱，守着正道，是道德的分辨。并卦教人德泽似井，取之不尽，用之不竭，以达到道德的地步。巽卦是教人因势利导，是道德的制宜。"
+    },
+    {
+      "previousPassage": 622,
+      "heading": "",
+      "original": "若夫杂物撰德，辩是与非，则非其中爻不备。",
+      "translation": "而上爻为卦末，全卦形体已经具备了，涵义自然毕露，容易领会了。"
+    },
+    {
+      "previousPassage": 624,
+      "heading": "",
+      "original": "知者观其彖辞，则思过半矣。二与四同功而异位，其善不同；二多誉，四多惧，近也。",
+      "translation": "等到初爻的文辞已定，则顺此立二三四五及上爻的文辞，顺爻位的次序，由下而上，全卦六爻的文辞就逐渐形成，到了上爻，不过是卦义的终结而已。"
+    },
+    {
+      "previousPassage": 625,
+      "heading": "",
+      "original": "柔之为道，不利远者；其要无咎。其用柔中也。三与五同功而异位，三多凶，五多功，贵贱之等也。",
+      "translation": "六爻中的第三爻与第五爻，同属阳刚的部位，三与五互成一卦，它们的功用是相同的，而位置是不同的。三居下卦之极，在臣下之位，故多凶害。五居上卦之中，位君上之位，象征高明中正，众星拱照，故多功。这是爻位等次有尊卑贵贱之差异的关系。"
+    },
+    {
+      "previousPassage": 626,
+      "heading": "",
+      "original": "其柔危，其刚胜耶？",
+      "translation": "岂是属于柔爻的，必定是危殆吗？属于阳刚的，一定优胜吗？"
+    },
+    {
+      "previousPassage": 628,
+      "heading": "",
+      "original": "有天道焉，有人道焉，有地道焉。兼三才而两之，故六。六者非它也，三材之道也。",
+      "translation": "易学以三划，象征天、人、地的三个位置，易理是相生相对，天有昼夜，地有水陆，人有男女，所以卦爻两两成列，合两个三爻的卦而为一个六爻的卦，兼两爻为一位，五为阳，上为阴，阴阳成象，故五与上为天位，三与四为人位，初与二为地位，为刚柔为形体。"
+    },
+    {
+      "previousPassage": 630,
+      "heading": "系辞传下 · 第十一章",
+      "original": "《易》之兴也，其当殷之末世，周之盛德耶？",
+      "translation": "易学的兴盛，大概在商朝的末期，周朝兴盛光明的时候。"
+    },
+    {
+      "previousPassage": 631,
+      "heading": "",
+      "original": "当文王与纣之事耶？",
+      "translation": "描述的应该是文王和商纣王那个时期的事情。"
+    },
+    {
+      "previousPassage": 646,
+      "heading": "说卦传 · 第一章",
+      "original": "昔者，圣人之作易也，幽赞神明而生蓍。参天两地而倚数，观变於阴阳，而立卦；发挥於刚柔，而生爻；和顺於道德，而理於义；穷理尽性，以至於命。",
+      "translation": "往昔圣人创制周易的时候，感叹自然的神奇现象之隐幽深邃，为了明于智慧，赞助万物；而创造出用蓍草为筹算，以数理的形式运算，感应自然，占筮的方法。大地是个平衡体，其道一阴一阳，数为偶为二；在二的上面在加一个天文的垂象，在天成象，在地成形，是为三，所以天数为三。"
+    },
+    {
+      "previousPassage": 662,
+      "heading": "说卦传 · 第十章",
+      "original": "乾天也，故称父，坤地也，故称母；震一索而得男，故谓之长男；巽一索而得女，故谓之长女；坎再索而得男，故谓之中男；离再索而得女，故谓之中女；艮三索而得男，故谓之少男；兑三索而得女，故谓之少女。",
+      "translation": "这个里面最重要的是长男为震卦，因为长男将来是一家之主，要承担重任，所以为震卦。少男为艮为得止，年龄小，一般得关爱也多，得止息。中男在长男和少男之间，没有长男的重任，也没有少男得关爱，所以中男为坎为陷。长女为巽卦，性格谦逊，逊退，逊让，有照顾弟妹的责任。少女得关爱多，为兑卦，兑者悦也，高兴受宠。"
+    },
+    {
+      "previousPassage": 663,
+      "heading": "说卦传 · 第十一章",
+      "original": "乾为天、为圜、为君、为父、为玉、为金、为寒、为冰、为大赤、为良马、为瘠马、为驳马、为木果。",
+      "translation": "乾为天，这个天一是有形的天体运行，古人观察天地变化认为，在天成象，则在地成形。主动在天，随动在地。"
+    },
+    {
+      "previousPassage": 672,
+      "heading": "",
+      "original": "艮为山、为径路、为小石、为门阙、为果苽、为阍寺、为指、为狗、为鼠、为黔喙之属。",
+      "translation": "为狗，狗看门，止陌生人入。为鼠，鼠小心谨慎，见危则止。为黔喙之属。黔，默也。喙，嘴也。虎豹默待物以嘴。万物见虎豹之类而止，明知山有虎，不向虎山行。"
+    },
+    {
+      "previousPassage": 675,
+      "heading": "",
+      "original": "其於地也，刚卤。",
+      "translation": "其於地也，刚卤。"
+    },
+    {
+      "previousPassage": 678,
+      "heading": "序卦传 · 下篇",
+      "original": "有天地，然后有万物；有万物，然后有男女；有男女，然后有夫妇；有夫妇，然后有父子；有父子，然后有君臣；有君臣，然后有上下；有上下，然后礼义有所错。",
+      "translation": "有天地，然后有万物；有万物，然后有男女；有男女，然后有夫妇；有夫妇，然后有父子；有父子然后有君臣；有君臣，然后有上下；有上下，然后礼义有所错。"
+    },
+    {
+      "previousPassage": 681,
+      "heading": "",
+      "original": "物不可以久居其所，故受之以《遁》。",
+      "translation": "事物不可能长久存在而不衰退。事物退藏静养，慢慢的大壮盛。"
+    },
+    {
+      "previousPassage": 682,
+      "heading": "",
+      "original": "《遁》者，退也。物不可以终遁，故受之以《大壮》。",
+      "translation": "事物处于大壮盛，跃跃欲试，不可能始终处壮而不有所前进。"
+    },
+    {
+      "previousPassage": 685,
+      "heading": "",
+      "original": "晋必有所伤，故受之以《明夷》。",
+      "translation": "家道穷困，命运一定乖违。性格乖违失德，一定感召灾难。"
+    },
+    {
+      "previousPassage": 703,
+      "heading": "",
+      "original": "穷大者必失其所居，故受之以《旅》。",
+      "translation": "大而穷困的国家，其人民一定失去原有的居所，旅居国外；自身文化文明贬值，对自己的传统失去信心，盲目崇拜别人的文明。"
+    },
+    {
+      "previousPassage": 711,
+      "heading": "",
+      "original": "有信者必行之，故受之以《小过》。",
+      "translation": "小过，有小事物通过。有正当事物通过实行，一定成功。既，已经。济，渡河，喻成功。"
+    },
+    {
+      "previousPassage": 712,
+      "heading": "",
+      "original": "有过物者必济，故受之以《既济》。",
+      "translation": "事物的发展，久则穷；而事物不可以久处穷，穷则思变。"
+    },
+    {
+      "previousPassage": 714,
+      "heading": "杂卦传 · 全文",
+      "original": "《乾》刚《坤》柔，《比》乐《师》忧。",
+      "translation": "乾卦刚健，坤卦阴柔。比卦快乐，师卦忧愁。"
+    },
+    {
+      "previousPassage": 715,
+      "heading": "",
+      "original": "《临》、《观》之义，或与或求。",
+      "translation": "临卦和观卦的意义，或者是给与，或者是请求。"
+    },
+    {
+      "previousPassage": 717,
+      "heading": "",
+      "original": "《震》，起也。《艮》，止也。",
+      "translation": "震卦是奋起。"
+    },
+    {
+      "previousPassage": 718,
+      "heading": "",
+      "original": "《损》、《益》盛衰之始也。",
+      "translation": "艮卦是静止。损卦和益卦是盛大和衰微的开始。"
+    },
+    {
+      "previousPassage": 719,
+      "heading": "",
+      "original": "《大畜》时也。",
+      "translation": "大畜卦是讲时机。"
+    },
+    {
+      "previousPassage": 720,
+      "heading": "",
+      "original": "《无妄》灾也。",
+      "translation": "无妄卦是讲灾祸。"
+    },
+    {
+      "previousPassage": 721,
+      "heading": "",
+      "original": "《萃》聚而《升》不来也。",
+      "translation": "萃卦是聚集，升卦是不来。"
+    },
+    {
+      "previousPassage": 722,
+      "heading": "",
+      "original": "《谦》轻而《豫》怠也。",
+      "translation": "谦卦是轻浮，豫卦是懈怠。"
+    },
+    {
+      "previousPassage": 723,
+      "heading": "",
+      "original": "《噬嗑》食也，《贲》无色也。",
+      "translation": "噬嗑是吃东西。贲卦是没有颜色。"
+    },
+    {
+      "previousPassage": 724,
+      "heading": "",
+      "original": "《兑》见而《巽》伏也。",
+      "translation": "兑卦是看见，巽卦是逊伏。"
+    },
+    {
+      "previousPassage": 726,
+      "heading": "",
+      "original": "《剥》烂也，《复》反也。",
+      "translation": "剥卦是烂掉。复卦是回去。"
+    },
+    {
+      "previousPassage": 727,
+      "heading": "",
+      "original": "《晋》昼也。",
+      "translation": "晋卦是白天。"
+    },
+    {
+      "previousPassage": 728,
+      "heading": "",
+      "original": "《明夷》诛也。",
+      "translation": "明夷卦是诛杀。"
+    },
+    {
+      "previousPassage": 729,
+      "heading": "",
+      "original": "《井》通而《困》相遇也。",
+      "translation": "井卦是水通于地上，困卦是彼此相逢。"
+    },
+    {
+      "previousPassage": 730,
+      "heading": "",
+      "original": "《咸》速也。",
+      "translation": "咸卦是迅速。"
+    },
+    {
+      "previousPassage": 731,
+      "heading": "",
+      "original": "《恒》久也。",
+      "translation": "恒卦是永久。"
+    },
+    {
+      "previousPassage": 732,
+      "heading": "",
+      "original": "《涣》离也。",
+      "translation": "涣卦是离散。"
+    },
+    {
+      "previousPassage": 733,
+      "heading": "",
+      "original": "《节》止也。",
+      "translation": "节卦是节制。"
+    },
+    {
+      "previousPassage": 734,
+      "heading": "",
+      "original": "《解》缓也。",
+      "translation": "解卦是缓和。"
+    },
+    {
+      "previousPassage": 735,
+      "heading": "",
+      "original": "《蹇》难也。",
+      "translation": "蹇卦是困难。"
+    },
+    {
+      "previousPassage": 736,
+      "heading": "",
+      "original": "《睽》外也。《家人》内也。",
+      "translation": "睽卦是讲外面，家人卦是讲家里。"
+    },
+    {
+      "previousPassage": 737,
+      "heading": "",
+      "original": "《否》、《泰》反其类也。",
+      "translation": "否卦和泰卦将变得各自与它的同类相反。"
+    },
+    {
+      "previousPassage": 738,
+      "heading": "",
+      "original": "《大壮》则止，《遁》则退也。",
+      "translation": "大壮卦是停止。"
+    },
+    {
+      "previousPassage": 739,
+      "heading": "",
+      "original": "《大有》众也。",
+      "translation": "遁卦是后退。大有卦讲得到众人支持。"
+    },
+    {
+      "previousPassage": 740,
+      "heading": "",
+      "original": "《同人》亲也。",
+      "translation": "同人卦讲与众人亲近。"
+    },
+    {
+      "previousPassage": 741,
+      "heading": "",
+      "original": "《革》去故也。",
+      "translation": "革卦是去掉旧的。"
+    },
+    {
+      "previousPassage": 742,
+      "heading": "",
+      "original": "《鼎》取新也。",
+      "translation": "鼎卦是取得新的。"
+    },
+    {
+      "previousPassage": 743,
+      "heading": "",
+      "original": "《小过》过也。",
+      "translation": "小过卦是讲小有过失的。"
+    },
+    {
+      "previousPassage": 744,
+      "heading": "",
+      "original": "《中孚》信也。",
+      "translation": "中孚卦是讲要有信用。"
+    },
+    {
+      "previousPassage": 745,
+      "heading": "",
+      "original": "《丰》多故也。",
+      "translation": "丰卦是讲多事。"
+    },
+    {
+      "previousPassage": 747,
+      "heading": "",
+      "original": "《离》上而《坎》下也。",
+      "translation": "离卦是火向上升。坎卦是水向下降。"
+    },
+    {
+      "previousPassage": 748,
+      "heading": "",
+      "original": "《小畜》寡也。",
+      "translation": "小畜卦是讲少。"
+    },
+    {
+      "previousPassage": 749,
+      "heading": "",
+      "original": "《履》不处也。",
+      "translation": "履卦是讲不停止。"
+    },
+    {
+      "previousPassage": 750,
+      "heading": "",
+      "original": "《需》不进也。",
+      "translation": "需卦是不前进。"
+    },
+    {
+      "previousPassage": 751,
+      "heading": "",
+      "original": "《讼》不亲也。《大过》颠也。",
+      "translation": "讼卦是不相亲，大过卦是讲颠倒。"
+    },
+    {
+      "previousPassage": 752,
+      "heading": "",
+      "original": "《姤》遇也，柔遇刚也，《渐》女归待男行也。",
+      "translation": "媚卦是讲碰上，是阴柔碰上阳刚。渐卦是女子出嫁要等待男子亲迎才走。"
+    },
+    {
+      "previousPassage": 753,
+      "heading": "",
+      "original": "《颐》养正也。",
+      "translation": "颐卦是培养正气。"
+    },
+    {
+      "previousPassage": 754,
+      "heading": "",
+      "original": "《既济》定也。",
+      "translation": "既济卦是已经成功。"
+    },
+    {
+      "previousPassage": 755,
+      "heading": "",
+      "original": "《归妹》女之终也。",
+      "translation": "归妹卦是女郎的终了。"
+    },
+    {
+      "previousPassage": 756,
+      "heading": "",
+      "original": "《未济》男之穷也。",
+      "translation": "未济卦是男子的穷困。"
+    }
+  ],
+  "laozi": [
+    {
+      "previousPassage": 5,
+      "heading": "",
+      "original": "故有无相生，难易相成，长短相形，高下相倾，音声相和，前后相随，恒也。",
+      "translation": "因为事物都是互相对立而出现的，所以有和无由互相对立而诞生，难和易由互相对立而形成，长和短由互相对立而体现，高和下由互相对立而存在，音和声由互相对立而和谐，前和后由互相对立而出现。"
+    },
+    {
+      "previousPassage": 10,
+      "heading": "",
+      "original": "使夫知者不敢为也。",
+      "translation": "即使民知道了也不敢知不敢要。"
+    },
+    {
+      "previousPassage": 22,
+      "heading": "",
+      "original": "绵绵若存，用之不勤。",
+      "translation": "连绵不绝啊！它就是这样不断的永存，作用是无穷无尽的。"
+    },
+    {
+      "previousPassage": 26,
+      "heading": "",
+      "original": "非以其无私耶？故能成其私。",
+      "translation": "这不正是因为他不自私，反而能够成就自身吗？"
+    },
+    {
+      "previousPassage": 29,
+      "heading": "",
+      "original": "居善地，心善渊，与善仁，言善信，政善治，事善能，动善时。",
+      "translation": "品性高洁的人，居处善于选择地方，心胸善于保持沉静而深不可测，待人善于真诚、友爱和无私，说话善于恪守信用，为政善于精简处理，能把国家治理好，处事能够善于发挥所长，行动善于把握时机。"
+    },
+    {
+      "previousPassage": 31,
+      "heading": "道经 · 第九章",
+      "original": "持而盈之，不如其已。揣而锐之，不可长保。",
+      "translation": "手里拿了东西再加得很满，不如适时停止；显露锋芒，锐势难以保持长久。"
+    },
+    {
+      "previousPassage": 33,
+      "heading": "",
+      "original": "富贵而骄，自遗其咎。功遂身退，天之道也。",
+      "translation": "富贵又骄纵，定会给自己带来祸害；功成名就之后就退隐，这是符合自然规律的道理。"
+    },
+    {
+      "previousPassage": 35,
+      "heading": "",
+      "original": "专气致柔，能如婴儿乎？",
+      "translation": "聚集精气达到柔和，能像初生的婴儿一样吗？"
+    },
+    {
+      "previousPassage": 37,
+      "heading": "",
+      "original": "爱民治国，能无为乎？",
+      "translation": "爱民治国能遵行自然无为的规律吗？"
+    },
+    {
+      "previousPassage": 39,
+      "heading": "",
+      "original": "明白四达，能无知乎？",
+      "translation": "通达四方，能不玩弄权术和心智吗？"
+    },
+    {
+      "previousPassage": 49,
+      "heading": "",
+      "original": "故贵以身为天下者，若可寄天下；爱以身为天下者，若可托天下。",
+      "translation": "所以，把天下看得和自己的生命一样宝贵的人，才可以把天下的重担交付于他；爱天下和爱自己的生命一样的人，才可以把天下的责任托付与他。"
+    },
+    {
+      "previousPassage": 52,
+      "heading": "",
+      "original": "其上不皦，其下不昧，绳绳兮不可名，复归於无物。",
+      "translation": "它的上面并不显得明亮，它的下面也不显得昏暗，它绵延不绝而又不可名状，又总要回到看不见物体的虚无状态。"
+    },
+    {
+      "previousPassage": 55,
+      "heading": "",
+      "original": "执今之道，以御今之有。",
+      "translation": "把握着早已存在的 道 ，来驾驭现实存在的具体事物。"
+    },
+    {
+      "previousPassage": 58,
+      "heading": "",
+      "original": "夫唯不可识，故强为之容；豫兮若冬涉川；犹兮若畏四邻；俨兮其若客；涣兮若冰之将释；敦兮其若朴；旷兮其若谷；混兮其若浊；孰能浊以止，静之徐清？",
+      "translation": "正因为深不可识，所以只能勉强地描述一些他的外在形象：他的小心谨慎啊，就像冬天赤脚涉水过河时那样逡巡不前；他的警觉戒备啊，就好像居于强邻的包围之中，不得不时时警惕万分；他的拘谨严肃啊，就像在做客一样；他的融合可亲啊，就好像正在消融的冰；他的醇厚质朴啊，就像没有雕琢过的原木；他的旷远豁达啊，就像空旷的山谷一样；他的浑厚宽容啊，就像浑浊的江河大流一样。谁能使浑浊安静下来，慢慢澄清？"
+    },
+    {
+      "previousPassage": 61,
+      "heading": "",
+      "original": "夫唯不盈，故能蔽而新成。",
+      "translation": "正因为他从不自满，所以能遮蔽自己而达到新的境界。"
+    },
+    {
+      "previousPassage": 65,
+      "heading": "",
+      "original": "归根曰静，静曰复命。",
+      "translation": "返回到它的本根就叫做 静 ， 静 就叫做复归本性。"
+    },
+    {
+      "previousPassage": 68,
+      "heading": "道经 · 第十七章",
+      "original": "太上，不知有之；其次，亲而誉之；其次，畏之；其次，侮之。",
+      "translation": "最好的统治者，人民并不知道他的存在；其次的统治者，人民亲近他并且称赞他；再次的统治者，人民畏惧他；更次的统治者，人民轻蔑他。"
+    },
+    {
+      "previousPassage": 69,
+      "heading": "",
+      "original": "信不足焉，有不信焉。",
+      "translation": "统治者威信不足，人民才不相信他。"
+    },
+    {
+      "previousPassage": 72,
+      "heading": "道经 · 第十九章",
+      "original": "绝圣弃智，民利百倍；绝仁弃义，民复孝慈；绝巧弃利，盗贼无有。此三者，以为文不足，故令有所属。见素抱朴，少私寡欲，绝学无忧。",
+      "translation": "抛弃聪明智巧，人民可以得到百倍的好处；杜绝仁慈，抛弃道义，人民可以恢复孝慈的本性；抛弃巧诈和获利，就不会再出现盗贼。 圣智、仁义、巧利 这三者全是巧饰，作为治理社会病态的法则是不够的，所以要使人们的思想认识有所归属，保持纯洁朴实的本性，减少私欲杂念，抛弃圣智礼法的浮文，才能免于忧患。"
+    },
+    {
+      "previousPassage": 77,
+      "heading": "",
+      "original": "我独泊兮其未兆，如婴儿之未孩；儡儡兮若无所归。",
+      "translation": "而人们却熙熙攘攘的拥挤在一条仕途的小路上，如同去参加盛大的宴席，如同春天里登台眺望美景。"
+    },
+    {
+      "previousPassage": 78,
+      "heading": "",
+      "original": "众人皆有馀，而我独若遗。我愚人之心也哉！",
+      "translation": "唯独我漠然于此而无动于衷，混混沌沌的样子，就像婴儿还不会发出嘻笑声；又象疲倦闲散的样子，好像浪子没有归宿。众人都富余的东西，我反而要舍弃。"
+    },
+    {
+      "previousPassage": 79,
+      "heading": "",
+      "original": "沌沌兮！",
+      "translation": "我真是只有一颗愚人的心啊！"
+    },
+    {
+      "previousPassage": 98,
+      "heading": "",
+      "original": "故从事於道者，同於道；德者，同於德；失者，同於失。",
+      "translation": "所以，从事于道的就同于道，从事于德的就同于德，失道失德的，行为就是暴戾恣肆。"
+    },
+    {
+      "previousPassage": 100,
+      "heading": "",
+      "original": "信不足焉，有不信焉。",
+      "translation": "统治者的诚信不足，就会有人不信任。"
+    },
+    {
+      "previousPassage": 102,
+      "heading": "",
+      "original": "其在道也，曰余食赘形，物或恶之，故有道者不处。",
+      "translation": "从 道 的角度衡量，以上这些急躁炫耀的行为，只能说是剩饭赘瘤。因为它们是令人厌恶的东西，所以有道的人决不这样做。"
+    },
+    {
+      "previousPassage": 103,
+      "heading": "道经 · 第二十五章",
+      "original": "有物混成，先天地生，寂兮寥兮，独立而不改，周行而不殆，可以为天地母。",
+      "translation": "有一个东西混然而成，在天地形成以前就已经存在。听不到它的声音也看不见它的形体，寂静而空虚，不依靠任何外力而独立长存永不停息，循环运行而永不衰竭，可以作为万物的根本。"
+    },
+    {
+      "previousPassage": 104,
+      "heading": "",
+      "original": "吾不知其名，强字之曰道，强为之名曰大。",
+      "translation": "我不知道它的名字，所以勉强把它叫做 道 ，再勉强给它起个名字叫做 大 。"
+    },
+    {
+      "previousPassage": 106,
+      "heading": "",
+      "original": "故道大，天大，地大，人亦大。",
+      "translation": "所以说道大、天大、地大、人也大。"
+    },
+    {
+      "previousPassage": 107,
+      "heading": "",
+      "original": "域中有四大，而人居其一焉。",
+      "translation": "天地间有这四大，而人只不过是其中的一个。"
+    },
+    {
+      "previousPassage": 110,
+      "heading": "",
+      "original": "是以君子终日行不离輜重，虽有荣观，燕处超然，奈何万乘之主，而以身轻天下？",
+      "translation": "因此君子终日行走，不离开载装行李的车辆，即使有奢华的享受，他也漠然处之，从不沉溺其中。为什么有万乘之车的大国君主，还轻率躁动以治天下呢？"
+    },
+    {
+      "previousPassage": 111,
+      "heading": "",
+      "original": "轻则失根，躁则失君。",
+      "translation": "轻率就会失去根本；急躁就会丧失主导。"
+    },
+    {
+      "previousPassage": 112,
+      "heading": "道经 · 第二十七章",
+      "original": "善行，无辙跡；善言，无瑕谪；善数，不用筹策；善闭，无关楗而不可开；善结，无绳约而不可解。",
+      "translation": "善于行走的，不会留下痕迹；善于言谈的，不会在言语上留下任何破绽；善于计数的，不用筹码也能计算；善于闭守的人，没有门闩别人也无法把它打开；善于捆缚的人，不用绳结别人也无法解开。"
+    },
+    {
+      "previousPassage": 123,
+      "heading": "",
+      "original": "为天下谷，常德乃足，复归于朴。",
+      "translation": "甘愿做天下的川谷，永恒的德才能充足，而回复到自然本初的纯真状态。"
+    },
+    {
+      "previousPassage": 126,
+      "heading": "",
+      "original": "天下神器，不可为也，不可执也。为者败之，执者失之。",
+      "translation": "天下的人民是神圣的，不能够违背他们的意愿和本性而加以强力统治，否则用强力统治天下，就一定会失败；强力把持天下，就一定会失去天下。"
+    },
+    {
+      "previousPassage": 128,
+      "heading": "",
+      "original": "夫物或行或随；或嘘或吹；或强或羸；或载或隳。",
+      "translation": "世人秉性不一，有的前行有的后随；有的气缓，有的气急；有的刚强，有的羸弱；有的安定，有的危险。"
+    },
+    {
+      "previousPassage": 133,
+      "heading": "",
+      "original": "善者果而已，不敢以取强。",
+      "translation": "善于用兵的人，只要达到用兵的目的也就可以了，并不以兵力强大而逞强好斗。"
+    },
+    {
+      "previousPassage": 136,
+      "heading": "道经 · 第三十一章",
+      "original": "夫兵者，不祥之器，物或恶之，故有道者不处。",
+      "translation": "兵器啊，是不祥的东西，人们都厌恶它，所以有 道 的人绝不用它解决问题。"
+    },
+    {
+      "previousPassage": 139,
+      "heading": "",
+      "original": "夫乐杀人者，则不可得志于天下矣。",
+      "translation": "凡是喜欢杀人的人，就不可能得志于天下。"
+    },
+    {
+      "previousPassage": 141,
+      "heading": "",
+      "original": "杀人之眾，以悲哀泣之，战胜以丧礼处之。",
+      "translation": "战争中杀人众多，要用哀痛的心情参加，打了胜仗，也要以丧礼的仪式去对待战死的人。"
+    },
+    {
+      "previousPassage": 146,
+      "heading": "",
+      "original": "始制有名，名亦既有，夫亦将知止，知止可以不殆。",
+      "translation": "治理天下就要建立一种管理体制，制定各种制度确定各种名分，任命各级官长办事。"
+    },
+    {
+      "previousPassage": 153,
+      "heading": "",
+      "original": "万物恃之以生而不辞，功成而不有。",
+      "translation": "万物依靠它生长而不推辞，成就了功业而不占有名誉。"
+    },
+    {
+      "previousPassage": 156,
+      "heading": "道经 · 第三十五章",
+      "original": "执大象，天下往。往而不害，安平泰。",
+      "translation": "谁掌握了 道 ，天下的人们便会归顺他，并且不互相妨害，于是大家就和平而安泰、宁静，不会勾心斗角。"
+    },
+    {
+      "previousPassage": 159,
+      "heading": "道经 · 第三十六章",
+      "original": "将欲歙之，必固张之；将欲弱之，必固强之；将欲废之，必固兴之；将欲取之，必固与之。",
+      "translation": "想要收拢它，必先扩张它；想要削弱它，必先强固它；想要废去它，必先兴盛它；想要夺取它，必先给予它。"
+    },
+    {
+      "previousPassage": 165,
+      "heading": "",
+      "original": "镇之以无名之朴，夫将不欲。",
+      "translation": "用道的真朴来征服它，就不会产生贪欲之心了。"
+    },
+    {
+      "previousPassage": 168,
+      "heading": "",
+      "original": "上德无为而无以为；下德无为而有以为。",
+      "translation": "有着上等 德 的人 无为 出于无意，所以无所不为。下等 德 的人， 无为 出于有意，所以无所作为。"
+    },
+    {
+      "previousPassage": 175,
+      "heading": "德经 · 第三十九章",
+      "original": "昔之得一者，天得一以清；地得一以宁；神得一以灵；谷得一以盈，万物得一以生；侯王得一以为天下正。",
+      "translation": "往昔曾得到过道的：天得到道而清明；地得到道而安宁稳定；神得到道而灵验有效；河谷得到道而充盈有生机；万物得到道而生长；君王诸侯得到道而成为天下的首领，使天下安定。"
+    },
+    {
+      "previousPassage": 176,
+      "heading": "",
+      "original": "其致之也，谓天无以清，将恐裂；地无以宁，将恐废；神无以灵，将恐歇；谷无以盈，将恐竭；万物无以生，将恐灭；侯王无以正，将恐蹶。",
+      "translation": "这就可以推论出其结论，道乃是天地万物运行的规律，如果天不遵循道以得清明，恐怕会崩裂；地不遵循道而不得安宁稳定，恐怕要塌陷；神不能遵循道而显灵，恐怕就要消失；河谷不能保持流水，恐怕要干涸；万物不能遵循规律保持生长，恐怕就会灭绝；君王诸侯不能遵循事物发展的规律使天下安定，政权恐怕就会被推翻。"
+    },
+    {
+      "previousPassage": 178,
+      "heading": "",
+      "original": "是以侯王自谓孤、寡、不穀。此非以贱为本邪？",
+      "translation": "因此王侯们自称为 孤 、 寡 、 不谷 ，这不就是以贱为根本吗？"
+    },
+    {
+      "previousPassage": 179,
+      "heading": "",
+      "original": "非乎？",
+      "translation": "难道不是这样吗？"
+    },
+    {
+      "previousPassage": 180,
+      "heading": "",
+      "original": "故至誉无誉。",
+      "translation": "所以最高的荣誉无须赞美称誉。"
+    },
+    {
+      "previousPassage": 181,
+      "heading": "",
+      "original": "是故不欲琭琭如玉，珞珞如石。",
+      "translation": "所以有道的人君不应追求美玉般的尊贵华丽，而应像石头那样朴质坚忍、不张扬。"
+    },
+    {
+      "previousPassage": 186,
+      "heading": "",
+      "original": "上德若谷，大白若辱，广德若不足，建德若偷，质真若渝；大方无隅；大器免成；大音希声；大象无形；道隐无名。",
+      "translation": "崇高的德好似低矮的山谷；最洁白的东西，反而含有污垢；广大的德好似有不足之处；刚健的德好似怠惰；质朴而纯真好像混浊未开。最方正的东西，反而没有棱角；最大的器具，反而最后完成；最大的声响，反而听来无声无息；最大的形象，反而没有形状。道幽隐而没有名称，无名无声。"
+    },
+    {
+      "previousPassage": 187,
+      "heading": "",
+      "original": "夫唯道，善始且善成。",
+      "translation": "只有道使万物善始善终，而万物自始至终也离不开道。"
+    },
+    {
+      "previousPassage": 201,
+      "heading": "",
+      "original": "故知足不辱，知止不殆，可以长久。",
+      "translation": "所以说，人懂得满足，就不会受到屈辱；懂得适可而止，就不会遇见危险；这样才可以保持住长久的平安。"
+    },
+    {
+      "previousPassage": 204,
+      "heading": "",
+      "original": "大直若屈，大巧若拙，大辩若讷。",
+      "translation": "最笔直的东西，看起来好像是弯曲的；最灵巧的东西，好似最笨拙的；最卓越的辩才，好似不善言辞一样。"
+    },
+    {
+      "previousPassage": 210,
+      "heading": "德经 · 第四十七章",
+      "original": "不出户，知天下；不窥牖，见天道。",
+      "translation": "了解大道的人不出门户，就能够推知天下的事理；不看一眼窗外，就可以了解大自然运行的规律。"
+    },
+    {
+      "previousPassage": 212,
+      "heading": "",
+      "original": "是以圣人不行而知，不见而明，不为而成。",
+      "translation": "所以，有 道 的圣人不出行却能够推知事理，不用窥探就能明了 天道 ，不去妄加施为就能够有所成就。"
+    },
+    {
+      "previousPassage": 214,
+      "heading": "",
+      "original": "无为而无不为。",
+      "translation": "如果能够做到无为，即不妄为，任何事情都可以有所作为。"
+    },
+    {
+      "previousPassage": 219,
+      "heading": "",
+      "original": "圣人在天下，歙歙焉，為天下浑其心，百姓皆注其耳目，圣人皆孩之。",
+      "translation": "有道的圣人治理天下时，收敛自己的私欲偏见，使天下的心思归于浑朴。民众都是注重耳喻目染，所以圣人要以对待孩童的方式对待之。"
+    },
+    {
+      "previousPassage": 221,
+      "heading": "",
+      "original": "生之徒，十有三；死之徒，十有三；人之生，动之于死地，亦十有三。",
+      "translation": "长寿的人有十分之三；短命而亡的人有十分之三；本来可以活得长久些，却自己走向死亡的，也占十分之三。"
+    },
+    {
+      "previousPassage": 222,
+      "heading": "",
+      "original": "夫何故？",
+      "translation": "这是什么原因呢呢？"
+    },
+    {
+      "previousPassage": 224,
+      "heading": "",
+      "original": "盖闻善摄生者，路行不遇兕虎，入军不被甲兵；兕无所投其角，虎无所用其爪，兵无所容其刃。",
+      "translation": "听说善于养护自己生命的人，在陆地上行走，不会遇到凶恶的犀牛和猛虎，在战争中也不会受到伤害。犀牛没处用它的角，猛虎没处用它的爪，士兵没处用他的刀，这是什么原因？"
+    },
+    {
+      "previousPassage": 229,
+      "heading": "",
+      "original": "故道生之，德畜之；长之育之，亭之毒之养之覆之。",
+      "translation": "因而，道生长万物，德养育万物，使万物生长发展，成熟结果，使其受到抚养、保护。"
+    },
+    {
+      "previousPassage": 230,
+      "heading": "",
+      "original": "生而不有，为而不恃，长而不宰。",
+      "translation": "它产生了万物却不据为已有，养育了万物却不自恃其功，导引了万物而不做万物的主宰。"
+    },
+    {
+      "previousPassage": 231,
+      "heading": "",
+      "original": "是谓玄德。",
+      "translation": "就称作自然无为最高深的德性。"
+    },
+    {
+      "previousPassage": 236,
+      "heading": "",
+      "original": "用其光，复归其明，无遗身殃；是为袭常。",
+      "translation": "运用外在的智慧的光 返照内在的 明 。不会给自己带来灾难，这就叫做万世不绝的 常道 。"
+    },
+    {
+      "previousPassage": 238,
+      "heading": "",
+      "original": "大道甚夷，而人好径。",
+      "translation": "大道虽然平坦，但有的人就喜欢舍弃大道走小路。"
+    },
+    {
+      "previousPassage": 239,
+      "heading": "",
+      "original": "朝甚除，田甚芜，仓甚虚；服文采，带利剑，厌饮食，财货有餘；是为盗夸。",
+      "translation": "朝廷已腐败不堪，农田也已经荒芜，仓库十分空虚，而人君仍穿着锦绣华服，佩带着锋利的宝剑，饱餐精美的饮食，搜刮侵吞着财务，这就是盗魁贼首其所作所为实在是不合天道啊！"
+    },
+    {
+      "previousPassage": 241,
+      "heading": "",
+      "original": "修之于身，其德乃真；修之于家，其德乃余；修之于乡，其德乃长；修之于邦，其德乃丰；修之于天下，其德乃普。",
+      "translation": "如果子孙能够遵循、守持这个道理，那么祖祖孙孙就不会断绝。把这个道理付诸自身，他的德就会是真实纯正的；把这个道理付诸自家，他的德就会是丰盈有余的；把这个道理付诸自乡，他的德就会受到尊崇；把这个道理付诸一国，他的德就会丰盛硕大；把这个道理付诸天下，他的德就会无限普及。"
+    },
+    {
+      "previousPassage": 242,
+      "heading": "",
+      "original": "故以身观身，以家观家，以乡观乡，以邦观邦，以天下观天下。",
+      "translation": "所以以自身的修身之道来观察他人，以自家观察他家，以自乡观察他乡，以自己的国家观察其他的国家，以自己的天下观察别人的天下。"
+    },
+    {
+      "previousPassage": 243,
+      "heading": "",
+      "original": "吾何以知天下之然哉？以此。",
+      "translation": "我怎么会知道天下的情况之所以如此呢？"
+    },
+    {
+      "previousPassage": 245,
+      "heading": "",
+      "original": "蜂虿虺蛇不螫，攫鸟猛兽不搏。骨弱筋柔而握固，未知牝牡之合而朘作，精之至也。",
+      "translation": "即使是蜂蚁蛇蝎这类毒虫，也不会螫他；即使是虎豹这样的猛兽，也不会用爪子伤害他；即使是鹰雕这样的猛禽，也不会扑击他。"
+    },
+    {
+      "previousPassage": 250,
+      "heading": "",
+      "original": "塞其兑，闭其门；挫其锐，解其纷；和其光，同其尘，是谓玄同。",
+      "translation": "能描述出来的道理的人，还是没有了解大道之变化无穷的本质。"
+    },
+    {
+      "previousPassage": 254,
+      "heading": "",
+      "original": "以此：天下多忌讳，而民弥贫；民多利器，国家滋昏；人多伎巧，奇物滋起；法令滋彰，盗贼多有。",
+      "translation": "根据就在这里：天下的禁忌越多，而老百姓就越容易陷于贫穷；人民的锐利武器越多，国家就越容易陷于混乱；人们的技巧越多，邪风怪事就越容易发生；法令越是森严，触犯法律的人越是不断地增加。"
+    },
+    {
+      "previousPassage": 257,
+      "heading": "",
+      "original": "祸兮福所倚；福兮祸所伏。",
+      "translation": "灾祸啊，幸福依傍在它的里面；幸福啊，灾祸藏伏在它的里面。"
+    },
+    {
+      "previousPassage": 259,
+      "heading": "",
+      "original": "其无正邪？",
+      "translation": "它们并没有一个确定的标准。"
+    },
+    {
+      "previousPassage": 262,
+      "heading": "",
+      "original": "是以圣人方而不割，廉而不刿，直而不肆，光而不耀。",
+      "translation": "所以有道的圣人方正而不生硬，锐利而不伤人，直率而不放肆，光亮而不耀眼刺人。"
+    },
+    {
+      "previousPassage": 264,
+      "heading": "",
+      "original": "夫为嗇，是谓早服；早服谓之重积德；重积德则无不克；无不克则莫知其极；莫知其极，可以有国；有国之母，可以长久；是谓深根固柢，长生久视之道。",
+      "translation": "爱惜精力，万事才能早做准备。早作准备，就是不断地积 德 ；不断地积 德 ，就没有什么不能攻克。没有什么不能攻克，那就无法估量他的力量。具备了这种无法估量的力量，就可以担负治理国家的重任。有了治理国家的原则和道理，国家就可以长久维持。这就是国家深根固柢，长生久视的道理。"
+    },
+    {
+      "previousPassage": 270,
+      "heading": "德经 · 第六十一章",
+      "original": "大邦者下流，天下之牝，天下之交也。",
+      "translation": "治理大国要像居于江河下游那样，使天下百川河流交汇在这里，处在天下雌柔的位置。"
+    },
+    {
+      "previousPassage": 272,
+      "heading": "",
+      "original": "故大邦以下小邦，则取小邦；小邦以下大邦，则取大邦。",
+      "translation": "所以，大国对小国谦下忍让，就可以取得小国的信任和依赖；小国对大国谦下忍让，也能取得大国的信任和支持。"
+    },
+    {
+      "previousPassage": 274,
+      "heading": "",
+      "original": "大邦不过欲兼畜人，小邦不过欲入事人。",
+      "translation": "大国不要过分想统治小国，小国不要过分想顺从大国。"
+    },
+    {
+      "previousPassage": 275,
+      "heading": "",
+      "original": "夫两者各得所欲，大者宜为下。",
+      "translation": "这样大国小国都可以达到各自的愿望。大国应当谦让。"
+    },
+    {
+      "previousPassage": 277,
+      "heading": "",
+      "original": "美言可以市尊，美行可以加人。",
+      "translation": "美好的言词可以取得人们的尊敬，美好的行为可以使人器重。"
+    },
+    {
+      "previousPassage": 281,
+      "heading": "",
+      "original": "不曰：求以得，有罪以免邪？",
+      "translation": "不正是由于有求于它的就可以得到满足，犯了罪过的也可得到它的宽恕吗？"
+    },
+    {
+      "previousPassage": 282,
+      "heading": "",
+      "original": "故为天下贵。",
+      "translation": "就因为这个，天下人才如此珍视 道 。"
+    },
+    {
+      "previousPassage": 291,
+      "heading": "",
+      "original": "为者败之，执者失之。",
+      "translation": "妄为要失败，强行把持一定会失去。"
+    },
+    {
+      "previousPassage": 292,
+      "heading": "",
+      "original": "是以圣人无为，故无败，无执故无失。",
+      "translation": "所以圣人不枉为，所以不失败，不强行把持所以不失去。"
+    },
+    {
+      "previousPassage": 299,
+      "heading": "德经 · 第六十六章",
+      "original": "江海之所以能为百谷王者，以其善下之，故能为百谷王。",
+      "translation": "江海之所以能够成为百川河流所汇往的地方，是因为它善于处在低下的地方，所以能够成为百川之王。"
+    },
+    {
+      "previousPassage": 300,
+      "heading": "",
+      "original": "是以圣人欲上民，必以言下之；欲先民，必以身后之。",
+      "translation": "因此，圣人要领导人民，必须用言辞对人民表示谦下，要想成为人民的表率，必须把自己的利益放在人民的后面。"
+    },
+    {
+      "previousPassage": 315,
+      "heading": "",
+      "original": "是谓行无行；攘无臂；执无兵；扔无敌。祸莫大于轻敌，轻敌几丧吾宝。",
+      "translation": "这就是说，虽然有阵势，却像没有阵势可摆一样；虽然要奋臂，却像没有臂膀可举一样；虽然面临敌人，却像没有敌人可打一样；虽然有兵器，却像没有兵器可持握一样。祸患再没有比轻敌更大的了，轻敌就要丧失 三宝 。"
+    },
+    {
+      "previousPassage": 316,
+      "heading": "",
+      "original": "故抗兵相若，哀者胜矣。",
+      "translation": "所以两军相对，满怀悲愤的一方必胜。"
+    },
+    {
+      "previousPassage": 322,
+      "heading": "",
+      "original": "是以圣人被褐而怀玉。",
+      "translation": "因此有道的人总是外表穿着粗布衣服，而怀里却揣着美玉。"
+    },
+    {
+      "previousPassage": 323,
+      "heading": "德经 · 第七十一章",
+      "original": "知不知，尚矣；不知知，病也。",
+      "translation": "知道自己还有所不知，这才算是高明有见识。"
+    },
+    {
+      "previousPassage": 330,
+      "heading": "",
+      "original": "故去彼取此。",
+      "translation": "所以舍弃自见、自贵、才能获得自知、自爱。"
+    },
+    {
+      "previousPassage": 346,
+      "heading": "",
+      "original": "是以兵强则灭，木强则折。",
+      "translation": "因此，用兵逞强就会遭到灭亡，树木粗壮就会遭到砍伐。"
+    },
+    {
+      "previousPassage": 348,
+      "heading": "德经 · 第七十七章",
+      "original": "天之道，其犹张弓欤？",
+      "translation": "自然的规律，它不是和弯弓射箭所显示的道理一样吗？"
+    },
+    {
+      "previousPassage": 353,
+      "heading": "",
+      "original": "是以圣人为而不恃，功成而不处，其不欲见贤邪。",
+      "translation": "只有有道的人才可以做到。因此，圣人就可以从中有所作为而不占有，有所成就而不居功，他是不愿意显示自己的贤能。"
+    },
+    {
+      "previousPassage": 354,
+      "heading": "德经 · 第七十八章",
+      "original": "天下莫柔弱於水，而攻坚强者莫之能胜，以其无以易之。",
+      "translation": "天下间再没有什么东西比水更柔弱了，但是它无坚不摧，没有什么能够胜过它，替代它。"
+    },
+    {
+      "previousPassage": 356,
+      "heading": "",
+      "original": "是以圣人云：正言若反。",
+      "translation": "正面的话好像在反说一样。"
+    },
+    {
+      "previousPassage": 358,
+      "heading": "",
+      "original": "是以圣人执左契，不责于人。",
+      "translation": "因此，有道的圣人保存借据的存根，但并不以此强迫别人偿还债务。"
+    },
+    {
+      "previousPassage": 359,
+      "heading": "",
+      "original": "故有德司契，无德司彻。天道无亲，常与善人。",
+      "translation": "有德的人就像持有借据的人那样宽容不索取，没有德的人就像掌管税收的人那样苛刻刁诈。"
+    },
+    {
+      "previousPassage": 363,
+      "heading": "",
+      "original": "至治之极。甘其食，美其服，安其居，乐其俗，邻国相望，鸡犬之声相闻，民至老死不相往来。",
+      "translation": "人们以他们所吃的食物为甘美，以他们所穿的衣服为美好，以他们所住的房子为安适，以他们的风俗为快乐。邻国之间相互可以望见，鸡犬之声相互可以听见，而邻国之间的老百姓到老到死也不相互来往。"
+    }
+  ],
+  "sunzi-bingfa": [
+    {
+      "previousPassage": 1,
+      "heading": "",
+      "original": "故经之以五事，校之以计，而索其情：一曰道，二曰天，三曰地，四曰将、五曰法。",
+      "translation": "因此要从五个方面进行认真的比较分析，从而了解敌我双方的真实情况，来预测战争胜负的可能性：一是道，二是天时，三是战场的地利，四是将领，五是严谨的军法。"
+    },
+    {
+      "previousPassage": 2,
+      "heading": "",
+      "original": "道者，令民与上同意也，故可与之死，可与之生，而不畏危也。",
+      "translation": "所谓 道 ，就是从政治上使民众与君主的思想一致，这样，民众就能与君主同生死共患难，不会惧怕危险。"
+    },
+    {
+      "previousPassage": 4,
+      "heading": "",
+      "original": "地者，远近、险易、广狭、死生也。",
+      "translation": "所谓 地 ，就是指行程的远近、地势的险峻或平易，战地的广狭，是死地还是生地等。"
+    },
+    {
+      "previousPassage": 8,
+      "heading": "",
+      "original": "故校之以计，而索其情，曰：主孰有道？",
+      "translation": "因而，还要通过比较双方的具体条件来探究战争胜负的情形。这些条件是：双方哪一方的君主是有道明君，能得民心？"
+    },
+    {
+      "previousPassage": 19,
+      "heading": "",
+      "original": "故能而示之不能，用而示之不用，近而示之远，远而示之近；利而诱之，乱而取之，实而备之，强而避之，怒而挠之，卑而骄之，逸而劳之，亲而离之。攻其无备，出其不意。",
+      "translation": "用兵之道在于千变万化、出其不意。所以，明明能征善战，却向敌人装作软弱无能；本来准备用兵，却伪装不准备打仗；要攻打近处的目标，却给敌人造成攻击远处的假象；要攻打远处的目标，相反却伪装作要在近处攻击；敌人贪心就用小利来引诱他上当；敌人混乱就乘机攻取他；敌人实力雄厚就要谨慎防备；敌人强大就暂时避开其锋芒；敌人容易冲动发怒，就设法挑逗他，使其失去理智；对于小心谨慎的敌人，要千方百计骄纵他，使其丧失警惕；敌人安逸就设法骚扰他，搞得他疲劳不堪；内部团结的敌人，要设法离间他，让他分裂。"
+    },
+    {
+      "previousPassage": 25,
+      "heading": "",
+      "original": "其用战也胜，久则钝兵挫锐，攻城则力屈，久暴师则国用不足。",
+      "translation": "所以，军队作战就要力争快速胜利，如果长久僵持，兵锋折损、锐气被挫，攻城就力竭，长期在外作战还必然导致国家财用不足。"
+    },
+    {
+      "previousPassage": 32,
+      "heading": "",
+      "original": "力屈财殚，中原内虚于家，百姓之费，十去其七；公家之费，破军罢马，甲胄矢弩，戟楯蔽橹，丘牛大车，十去其六。",
+      "translation": "民力耗尽，财物枯竭，国内财政空虚，百姓的资财耗去了十分之七。国家的资财，由于战车破损了，战马疲病了，盔甲、矢弩、矛盾、牛、车之类的损失，耗去了十分之六。"
+    },
+    {
+      "previousPassage": 37,
+      "heading": "",
+      "original": "故知兵之将，生民之司命，国家安危之主也。",
+      "translation": "真正懂得用兵之道、深知用兵利害的将帅，掌握着民众的生死，主宰着国家的安危。"
+    },
+    {
+      "previousPassage": 38,
+      "heading": "谋攻篇",
+      "original": "孙子曰：夫用兵之法，全国为上，破国次之，全军为上，破军次之；全旅为上，破旅次之；全卒为上，破卒次之；全伍为上，破伍次之。",
+      "translation": "孙子说：大凡用兵的原则，使敌举国不战而降是上策，经过交战击破敌国使之降服就次一等；使敌国全军不战而降是上策，武力击破而取胜就次一等；使敌人全旅不战而降是上策，击破敌旅而取胜就次一等；使敌全卒不战而降是上策，击破敌卒使之降服就次一等；使敌全伍不战而降是上策，击破敌伍而取胜就次一等。"
+    },
+    {
+      "previousPassage": 42,
+      "heading": "",
+      "original": "修橹轒辒，具器械，三月而后成，距堙，又三月而后已。",
+      "translation": "为了攻城，修造蔽橹、轒辒，准备各种攻城器械，需要花费三个月时间；堆积攻城的土山，又需要三个月的时间。"
+    },
+    {
+      "previousPassage": 43,
+      "heading": "",
+      "original": "将不胜其忿而蚁附之，杀士卒三分之一而城不拔者，此攻之灾也。",
+      "translation": "这时，将帅们已经非常焦躁忿怒，驱赶着士兵像蚂蚁一样去爬梯攻城，士卒伤亡三分之一而城还不能攻下，这便是攻城带来的灾害啊！"
+    },
+    {
+      "previousPassage": 46,
+      "heading": "",
+      "original": "故用兵之法，十则围之，五则攻之，倍则分之，敌则能战之，少则能逃之，不若则能避之。故小敌之坚，大敌之擒也。",
+      "translation": "兵力弱小如果顽固硬拼，就势必会被强大的敌人俘获。"
+    },
+    {
+      "previousPassage": 49,
+      "heading": "",
+      "original": "故君之所以患于军者三：不知军之不可以进而谓之进，不知军之不可以退而谓之退，是谓 縻军 ；不知三军之事，而同三军之政者，则军士惑矣；不知三军之权，而同三军之任，则军士疑矣。",
+      "translation": "君主对军事行动造成危害的情况有三个方面：不懂得军队不能前进而命令他们前进，不懂得军队不能后退而命令他们后退，这叫束缚军队；不懂军中事务却干涉军中行政管理，就会使军中将士产生迷惑；不懂军中权谋之变而去干涉军队的指挥，就会使军中将士产生疑虑。"
+    },
+    {
+      "previousPassage": 53,
+      "heading": "",
+      "original": "故曰：知彼知己者，百战不殆；不知彼而知己，一胜一负，不知彼，不知己，每战必殆。",
+      "translation": "所以说：对敌人的情况和自己的情况都有透彻的了解，作战就不会失败；不了解敌人但了解自己的情况，胜负的机率各一半；既不了解敌人又不了解自己的，每战必败。"
+    },
+    {
+      "previousPassage": 75,
+      "heading": "",
+      "original": "死而更生，四时是也。声不过五，五声之变，不可胜听也；色不过五，五色之变，不可胜观也；味不过五，五味之变，不可胜尝也；战势不过奇正，奇正之变，不可胜穷也。",
+      "translation": "宫、商、角、徵、羽不过五个音阶，但五个音阶的组合变化却是无穷无尽；青、赤、黄、白、黑不过五种色，但五种颜色调和绘成的画图之美是观赏不完的；酸、甜、苦、辣、咸不过五味，但五种味道的组合变化，却是品尝不完。战争中作战的方法不过 奇 、 正 两种，但 奇 、 正 的组合变化，却是无穷无尽。"
+    },
+    {
+      "previousPassage": 79,
+      "heading": "",
+      "original": "势如扩弩，节如发机。",
+      "translation": "险峻的态势如同满弓待发的弩，短促的节奏如同触发的弩机。"
+    },
+    {
+      "previousPassage": 80,
+      "heading": "",
+      "original": "纷纷纭纭，斗乱而不可乱；浑浑沌沌，形圆而不可败。",
+      "translation": "旌旗纷纷，人马纭纭，双方混战，战场上事态万端，但自己的指挥、组织、阵脚不能乱；浑沌不清，必须把队伍部署得四面八方都能应付自如，使敌人无隙可乘，无法败我。"
+    },
+    {
+      "previousPassage": 83,
+      "heading": "",
+      "original": "能使敌人自至者，利之也；能使敌人不得至者，害之也，故敌佚能劳之，饱能饥之，安能动之。",
+      "translation": "能使敌人自动进入我方预定区域，是以小利引诱的结果；能使敌人不能到达其预定地域的，是因为给敌人制造困难，设法使它别有顾忌而阻止了它的行动。"
+    },
+    {
+      "previousPassage": 94,
+      "heading": "",
+      "original": "不知战地，不知战日，则左不能救右，右不能救左，前不能救后，后不能救前，而况远者数十里，近者数里乎？",
+      "translation": "如果不能预料交战的地点，也不能能预料交战的日期，仓促遇敌，则会致使左翼难救右翼，右翼也难救左翼；前军难救后军，后军难救前军，更何况各路军队远的相隔数十里，近的也有数里呢？"
+    },
+    {
+      "previousPassage": 96,
+      "heading": "",
+      "original": "故曰：胜可为也。",
+      "translation": "所以说，胜利是可以争取到的。"
+    },
+    {
+      "previousPassage": 101,
+      "heading": "",
+      "original": "夫兵形象水，水之形，避高而趋下，兵之形，避实而击虚。",
+      "translation": "所以说，用兵的规律像水的流动，水避开高处而向低处奔流，用兵的规律是避开敌军的主力或者防守牢固之处，而攻击其薄弱的地方。"
+    },
+    {
+      "previousPassage": 102,
+      "heading": "",
+      "original": "水因地而制流，兵因敌而制胜。",
+      "translation": "水因地势的高低而决定流向，作战则根据敌情而采用不同的制胜之策。"
+    },
+    {
+      "previousPassage": 103,
+      "heading": "",
+      "original": "故兵无常势，水无常形，能因敌变化而取胜者，谓之神。",
+      "translation": "所以，用兵作战没有固定不变的方式方法，就像水流没有固定的形态一样；能依据敌情变化而取胜的，就称得上用兵如神了。"
+    },
+    {
+      "previousPassage": 107,
+      "heading": "",
+      "original": "故迂其途，而诱之以利，后人发，先人至，此知迂直之计者也。军争为利，军争为危。",
+      "translation": "所以，由于我们迂回前进，又用利益来诱惑敌人，使敌人不知我意欲何去，因而后于敌人发动，却先于敌人到达目的地。能这么做，就是知道迂直之计的人。 军争 既有有利的一面，也有不利的一面。"
+    },
+    {
+      "previousPassage": 109,
+      "heading": "",
+      "original": "是故卷甲而趋，日夜不处，倍道兼行，百里而争利，则擒三将军，劲者先，疲者后，其法十一而至；五十里而争利，则蹶上将军，其法半至；三十里而争利，则三分之二至。",
+      "translation": "卷甲急进，白天黑夜不休息地急行军，若奔赴百里，一意争利，则三将的将领会成为敌之俘虏。士卒身强力壮者先到，疲弱者滞后掉队，这种做法只有十分之一兵力能到位；强行军五十里去争利，则前军将领会受挫折，而军士一般仅有一半如期到达；强行军三十里去争利，则士卒也仅能有三分之二到位。"
+    },
+    {
+      "previousPassage": 111,
+      "heading": "",
+      "original": "故不知诸侯之谋者，不能豫交；不知山林、险阻、沮泽之形者，不能行军；不用乡导者，不能得地利。",
+      "translation": "所以说不了解诸侯各国的图谋，就不要轻易与他们打交道；不知道山林、险阻和沼泽的地形分布，不能行军作战；不使用向导，就不能掌握和利用有利的地形。"
+    },
+    {
+      "previousPassage": 116,
+      "heading": "",
+      "original": "《军政》曰： 言不相闻，故为之金鼓；视不相见，故为之旌旗。",
+      "translation": "《军政》说： 战场上说话指挥，听不清或听不见，所以设置了金鼓；用手势来指挥，看不清或看不见，所以用旌旗。"
+    },
+    {
+      "previousPassage": 125,
+      "heading": "",
+      "original": "无邀正正之旗，勿击堂堂之阵，此治变者也。故用兵之法，高陵勿向，背丘勿逆，佯北勿从，锐卒勿攻，饵兵勿食，归师勿遏，围师遗阙，穷寇勿迫，此用兵之法也。",
+      "translation": "用就近进入战场的部队来等待长途奔袭的敌军，用休整良好的部队对付仓促疲劳的敌军；饱食的部队对付饥饿的部队，这就是从体力上制伏、战胜敌人的办法。"
+    },
+    {
+      "previousPassage": 126,
+      "heading": "九变篇",
+      "original": "孙子曰：凡用兵之法，将受命于君，合军聚众。圮地无舍，衢地交合，绝地无留，围地则谋，死地则战，途有所不由，军有所不击，城有所不攻，地有所不争，君命有所不受。",
+      "translation": "孙子说：用兵的原则，将帅接受国君的命令，召集民众组建军队，出征后遇到山林险阻、沼泽水洼等难以通行的 圮地 ，慎勿驻扎；在几国交界、四通八达的 衢地 ，则注意结交邻国诸侯；在难以生存的地区千万不可停留；在四周有险阻容易被包围的地区要设法避免，误入死地则须坚决作战。有的道路不要走，有的敌军可以不去阻击，有些城池可以不去攻占，有的地域可以不去争夺，甚至君主的某些不合理的命令也可以不接受。"
+    },
+    {
+      "previousPassage": 127,
+      "heading": "",
+      "original": "故将通于九变之利者，知用兵矣；将不通九变之利，虽知地形，不能得地之利矣；治兵不知九变之术，虽知五利，不能得而用之矣。",
+      "translation": "所以将帅精通 九变 的具体运用，就算是真正懂得用兵了；将帅不精通 九变 的具体运用，就算熟悉地形，也不能发挥其有利作用。将帅指挥作战如果不懂 九变 的方法，即使知道五种地形的利与弊，也不能充分发挥部队的战斗力。"
+    },
+    {
+      "previousPassage": 131,
+      "heading": "",
+      "original": "故将有五危，必死可杀，必生可虏，忿速可侮，廉洁可辱，爱民可烦。",
+      "translation": "所以，将领有五种致命的弱点：蛮干死拼，可能招致杀身之祸；贪生怕死，则可能被敌军俘；性情急躁易怒，可能受敌轻侮而失去理智；过分廉洁好名，矜于名节，可能会被羞辱引发冲动；爱民过甚，受不了敌方的扰民行动而不能采取相应的对敌行动。"
+    },
+    {
+      "previousPassage": 143,
+      "heading": "",
+      "original": "凡地有绝涧、天井、天牢、天罗、天陷、天隙，必亟去之，勿近也。吾远之，敌近之；吾迎之，敌背之。",
+      "translation": "凡是遇到两山险峻且有湍急水流流淌其间的地方；四周高，中间低洼，形状像井的地方；三面绝壁，没有撤退、逃跑路线，易进难出的地方；林深草荗，形状像网，往来困难的地方；地势低洼，沼泽连绵，泥泞易陷的地方；地形狭窄，不易通过，有如缝隙的地方等地形，一定要迅速离开，也不要接近。"
+    },
+    {
+      "previousPassage": 144,
+      "heading": "",
+      "original": "军行有险阻、潢井、葭苇、山林、蘙荟者，必谨覆索之，此伏奸之所处也。",
+      "translation": "行军时，一定要远离这些地形，同时设法让自己的敌人靠近这类地形；最好的办法是，自己面向这些地形，而让敌人背靠着它。"
+    },
+    {
+      "previousPassage": 147,
+      "heading": "",
+      "original": "辞卑而益备者，进也；辞强而进驱者，退也；轻车先出居其侧者，陈也；无约而请和者，谋也；奔走而陈兵车者，期也；半进半退者，诱也。",
+      "translation": "敌人派来的使者措辞谦恭却正在加紧战备的，是准备进攻；使者措辞强硬而摆出前进姿态的，是准备撤退；敌人的轻车先出动，部署在两翼的，是在布兵列阵；敌人尚未受挫而主动请求讲和的，是另有阴谋；敌方急速奔走并展开兵车的，是期求与我交战；敌军半进半退的，可能是伪装混乱来引诱我。"
+    },
+    {
+      "previousPassage": 148,
+      "heading": "",
+      "original": "杖而立者，饥也；汲而先饮者，渴也；见利而不进者，劳也；鸟集者，虚也；夜呼者，恐也；军扰者，将不重也；旌旗动者，乱也；吏怒者，倦也；粟马肉食，军无悬缻，不返其舍者，穷寇也；谆谆翕翕，徐与人言者，失众也；数赏者，窘也；数罚者，困也；先暴而后畏其众者，不精之至也；来委谢者，欲休息也。",
+      "translation": "敌人拄着武器站立，是饥饿难忍；敌人从井里打水而抢着先喝的，是干渴难耐；敌人见利而不前进的，是由于疲劳过度。敌方营寨上有飞鸟聚集，说明营寨已空置无人；敌营夜间有人惊呼的，是恐慌的表现；敌营纷扰无秩序的，是其将帅没有威严；敌营旌旗摇动不整，是由于军纪不严队伍混乱；敌人军官吏急躁易怒，是由于敌军过度疲倦。敌人杀马吃肉，是由于缺粮；炊具悬置不用，士兵不回营房休息的，是要拼死的穷寇；敌兵聚集一起私下低声议论，是其将领不得众心；再三犒赏士卒的。说明敌军已没有别的办法；一再重罚部属的，是敌军陷于困境；将帅先对士卒凶暴后又畏惧士卒的，说明其太不精明了；敌人借故派使者来谈判的，是想休兵息战。"
+    },
+    {
+      "previousPassage": 150,
+      "heading": "",
+      "original": "兵非益多也，惟无武进，足以并力、料敌、取人而已。夫惟无虑而易敌者，必擒于人。",
+      "translation": "打仗并不是兵力愈多愈好，只要不轻视敌人贸然进攻，并能集中兵力，掌握好敌情，取得部下的信任和支持，也就足以战胜敌人了。那种既没有深谋远虑，又自负轻敌的人，必定会被敌人俘虏。"
+    },
+    {
+      "previousPassage": 153,
+      "heading": "",
+      "original": "令素行以教其民，则民服；令不素行以教其民，则民不服。",
+      "translation": "平素能认真执行命令、教育士卒，士卒就能养成服从的习惯；如果平时法令得不到贯彻执行，士卒就会养成不服从法令的习惯。"
+    },
+    {
+      "previousPassage": 155,
+      "heading": "地形篇",
+      "original": "孙子曰：地形有通者，有挂者，有支者，有隘者，有险者，有远者。",
+      "translation": "孙子说：地形有 通 、 挂 、 支 、 隘 、 险 、 远 六类。"
+    },
+    {
+      "previousPassage": 170,
+      "heading": "",
+      "original": "故进不求名，退不避罪，唯人是保，而利合于主，国之宝也。",
+      "translation": "作为一个将帅，应该进不贪求战胜的功名，退不回避罪责，只求保全百姓，符合国家利益，这样的将帅才算是国家最宝贵的财富。"
+    },
+    {
+      "previousPassage": 171,
+      "heading": "",
+      "original": "视卒如婴儿，故可与之赴深溪；视卒如爱子，故可与之俱死。",
+      "translation": "将帅对士卒能像对待婴儿一样体贴，士卒就会随他去冲锋陷阵；将帅对士卒能像对待自己的 爱子 一样，士卒就会随他同生共死。"
+    },
+    {
+      "previousPassage": 175,
+      "heading": "",
+      "original": "故曰：知彼知己，胜乃不殆；知天知地，胜乃不穷。",
+      "translation": "所以说：了解敌方，了解我方，就能必胜不败；了解天时，了解地利，胜利就不可穷尽了。"
+    },
+    {
+      "previousPassage": 176,
+      "heading": "九地篇",
+      "original": "孙子曰：用兵之法，有散地，有轻地，有争地，有交地，有衢地，有重地，有圮地，有围地，有死地。",
+      "translation": "孙子说：按用兵的原则，战地可分为散地、轻地、争地、交地、衢地、重地、圮地、围地、死地等九类。"
+    },
+    {
+      "previousPassage": 177,
+      "heading": "",
+      "original": "诸侯自战其地，为散地。入人之地不深者，为轻地。我得则利，彼得亦利者，为争地。我可以往，彼可以来者，为交地。诸侯之地三属，先至而得天下之众者，为衢地。入人之地深，背城邑多者，为重地。行山林、险阻、沮泽，凡难行之道者，为圮地。所由入者隘，所从归者迂，彼寡可以击吾之众者，为围地。疾战则存，不疾战则亡者，为死地。",
+      "translation": "诸侯在自己的领地上与敌开战，其部众遇着危急情况很容易逃散，所以称散地；军队进入敌境不深的地区作战，因为距离本土不远，在危急关头可以轻易返回，所以称轻地；我方抢先占据，就对我方有利；敌人抢先占领，就对敌人有利，敌我双方互相争夺，所以称争地；我方可以去，敌人也可以来，地势平坦，交通方便的地区，叫做交地；敌我双方同其他诸侯国接壤的地区，先到达就可以与诸侯结交，取得大多数国家的支持，所以称衢地；军队深入敌境，越过许多城邑，就会面临严峻的形势，所以称重地；军队在山林、险阻、沼泽地带行动，凡是难以通行的地方，就叫做圮地；我方进入的道路狭隘，退出的道路迂远，敌人以少数兵力能打败我方众多兵力的地区，叫做围地；军队迅速奋战就能够生存，不迅速奋战就会被消灭的地区，叫做死地。"
+    },
+    {
+      "previousPassage": 180,
+      "heading": "",
+      "original": "合于利而动，不合于利而止。",
+      "translation": "即使在这样的条件下，也要坚持有利就行动，不利就停止的原则。"
+    },
+    {
+      "previousPassage": 189,
+      "heading": "",
+      "original": "令发之日，士卒坐者涕沾襟。偃卧者涕交颐。投之无所往者，诸、刿之勇也。",
+      "translation": "当作战命令下达的时候，士卒们坐着的泪水沾湿了衣襟，躺着的士卒泪流满面，但一旦将他们置于无路可走的绝境，他们就会像专诸、曹刿一样勇敢了。"
+    },
+    {
+      "previousPassage": 194,
+      "heading": "",
+      "original": "是故方马埋轮，未足恃也；齐勇若一，政之道也；刚柔皆得，地之理也。",
+      "translation": "因此，用系住马匹、埋起车轮的办法来稳定军队，那是靠不住的。要使全军整齐一致，奋勇杀敌，在于组织指挥得法；要使强弱都能各尽其力，在于恰当地利用地形。"
+    },
+    {
+      "previousPassage": 206,
+      "heading": "",
+      "original": "是故不知诸侯之谋者，不能预交；不知山林、险阻、沮泽之形者，不能行军；不用乡导者，不能得地利。",
+      "translation": "不了解列国诸侯作战计谋，就不能与之结交；不熟悉山林、险阻、沼泽等地形情况，就不能行军作战；不用当地人做向导，就不能得到地形之利。"
+    },
+    {
+      "previousPassage": 209,
+      "heading": "",
+      "original": "是故不争天下之交，不养天下之权，信己之私，威加于敌，故其城可拔，其国可隳。",
+      "translation": "因此，没有必要去争着同天下诸侯结交，也用不着在各诸侯国里培植自己的势力，只要能施展自己的战略意图，把兵威施加在敌人头上，就可以拔取敌人的城邑，摧毁敌人的国都。"
+    },
+    {
+      "previousPassage": 214,
+      "heading": "",
+      "original": "故为兵之事，在于顺详敌之意，并敌一向，千里杀将，此谓巧能成事者也。",
+      "translation": "所以，指挥作战，在于假装顺从敌人意图，一旦发现有可乘之机，便集中兵力指向敌人一点。这样，即使长驱千里，也可擒杀敌将。这便是通常说的机智能成就大事。"
+    },
+    {
+      "previousPassage": 226,
+      "heading": "",
+      "original": "火发兵静者，待而勿攻，极其火力，可从而从之，不可从而止。",
+      "translation": "如果敌人内部火已烧起，但敌军仍然保持镇静的，要观察等待，不要马上进攻；等火势烧到最旺的时候，再根据具体情况作出决策，可以进攻就发起进攻，不可以进攻就停止。"
+    },
+    {
+      "previousPassage": 238,
+      "heading": "",
+      "original": "故明君慎之，良将警之，此安国全军之道也。",
+      "translation": "所以明智的国君要慎重对待战争，贤良的将帅应该小心警惕贸然作战，这都是安定国家保全军队的根本原则！"
+    },
+    {
+      "previousPassage": 243,
+      "heading": "",
+      "original": "故用间有五：有因间，有内间，有反间，有死间，有生间。",
+      "translation": "使用间谍有五种：有因间，有内间，有反间，有死间，有生间。"
+    },
+    {
+      "previousPassage": 245,
+      "heading": "",
+      "original": "因间者，因其乡人而用之。",
+      "translation": "所谓因间，是指利用敌国乡里的普通人做间谍。"
+    },
+    {
+      "previousPassage": 252,
+      "heading": "",
+      "original": "微哉！",
+      "translation": "微妙啊！"
+    },
+    {
+      "previousPassage": 253,
+      "heading": "",
+      "original": "微哉！",
+      "translation": "微妙啊！"
+    },
+    {
+      "previousPassage": 262,
+      "heading": "",
+      "original": "故惟明君贤将，能以上智为间者，必成大功。",
+      "translation": "所以，明智的国君、贤能的将帅，能用极有智谋的人做间谍，一定能成就大的功业。"
+    }
+  ],
+  "guiguzi": [
+    {
+      "previousPassage": 1,
+      "heading": "",
+      "original": "观阴阳之开阖以命物，知存亡之门户，筹策万类之终始，达人心之理，见变化之眹焉，而守司其门户。",
+      "translation": "他们通过观察阴阳两类现象的变化来对事物作出判断，并进一步了解事物生存和死亡的途径。计算和预测事物的发生过程，通晓人们思想变化的关键，发现世上事物、人事的发展征兆，从而把握事物发展变化的关键。"
+    },
+    {
+      "previousPassage": 5,
+      "heading": "",
+      "original": "夫贤不肖、智愚、勇怯有差，乃可捭，乃可阖；乃可进，乃可退；乃可贱，乃可贵，无为以牧之。",
+      "translation": "世人中有贤良与不肖者，有识之士与愚黯之辈，有勇敢者和怯懦者；有仁人君子及苟且小人总之，人们的品行和素质是千差万别的。"
+    },
+    {
+      "previousPassage": 11,
+      "heading": "",
+      "original": "故捭者，或捭而出之，或捭而内之；阖者，或阖而取之，或阖而去之。",
+      "translation": "因此，对人使用捭阖之术时，或开导他帮他引出决策，或启发他吐露决策以便纳为己用；或抑制他以便于我们顺利起用，或拒斥他弃而不用。"
+    },
+    {
+      "previousPassage": 18,
+      "heading": "",
+      "original": "志意、喜欲、思虑、智谋，此皆由门户出入，故关之以捭阖，制之以出入。",
+      "translation": "人的志向与意愿，喜好与欲求，思念和焦虑，智慧和谋略，都是由口这个门户出入从而表露出来的。所以，应该用捭阖之术来把守自己的口，用开闭之法来调控自己的言谈。"
+    },
+    {
+      "previousPassage": 19,
+      "heading": "",
+      "original": "捭之者，开也，言也，阳也；阖之者，闭也，默也，阴也。",
+      "translation": "使用捭术，就是让对方开口，让对方说话，这就是阳之道；使用阖术，就是让对方闭口，让对方沉默，这就是阴之道。"
+    },
+    {
+      "previousPassage": 29,
+      "heading": "",
+      "original": "以阳动者，德相生也；以阴静者，形相成也。",
+      "translation": "所有的裨益或损害、离去与接近、背叛和复归，都是阴阳之道的行为表现，可用阴阳之道加以掌控和驾驭。"
+    },
+    {
+      "previousPassage": 30,
+      "heading": "",
+      "original": "以阳求阴，苞以德也；以阴结阳，施以力也；阴阳相求，由捭阖也。",
+      "translation": "阳以动为特征，故主要表现为进取；阴以静止为特征，故主要表现为闭藏。阳动必然显现出来，阴止必然潜藏进去。"
+    },
+    {
+      "previousPassage": 33,
+      "heading": "",
+      "original": "反以观往，覆以验来；反以知古，覆以知今；反以知彼，覆以知己。",
+      "translation": "通过对大道的掌握运用，我们可以回顾历史，展望未来；反观过去，检验现在；熟悉这类事物，了解那类事物。"
+    },
+    {
+      "previousPassage": 34,
+      "heading": "",
+      "original": "动静虚实之理，不合来今，反古而求之。事有反而得覆者，圣人之意也，不可不察。",
+      "translation": "动静、虚实的原则，如果在未来和今天都得不到应用，那就要到过去的历史中去考察前人的经验。事有反而得覆者，圣人之意也，不可不察。"
+    },
+    {
+      "previousPassage": 35,
+      "heading": "",
+      "original": "人言者，动也；己默者，静也。",
+      "translation": "别人在侃侃而谈，是动；自己沉默听辞，是静。"
+    },
+    {
+      "previousPassage": 41,
+      "heading": "",
+      "original": "若张置网而取兽也，多张其会而司之。",
+      "translation": "这就像张开网捕野兽一样，要多设一些网来等待野兽落入。"
+    },
+    {
+      "previousPassage": 43,
+      "heading": "",
+      "original": "常持其网驱之，其言无比，乃为之变，以象动之，以报其心，见其情，随而牧之。",
+      "translation": "但是，如果经常拿着 网 去追逐对方，其言辞就不再有平常的规范，这时就要变换方法，用 法象 来使对手感动，进而考察对方的思想，使其暴露出实情，进而控制对手。"
+    },
+    {
+      "previousPassage": 46,
+      "heading": "",
+      "original": "古善反听者，乃变鬼神以得其情。",
+      "translation": "古代善于从反面听别人言论的人，可以改变鬼神，从而刺探到实情。"
+    },
+    {
+      "previousPassage": 50,
+      "heading": "",
+      "original": "欲闻其声反默，欲张反敛，欲高反下，欲取反与。",
+      "translation": "想要讲话，反而先沉默；想要敞开，反而先收敛；想要升高，反而先下降；想要获取，反而先给予。"
+    },
+    {
+      "previousPassage": 54,
+      "heading": "",
+      "original": "以反求复，观其所托。",
+      "translation": "用逆反心理来追索其过去的精神寄托。"
+    },
+    {
+      "previousPassage": 56,
+      "heading": "",
+      "original": "若探人而居其内，量其能射其意也。符应不失，如腾蛇之所指，若羿之引矢。",
+      "translation": "就像刺探敌情而深居敌境一般，要首先估计敌人的能力，其次再摸清敌人的意图，像验合符契一样可靠，像螣蛇一样迅速，像后羿张弓射箭一样准确。"
+    },
+    {
+      "previousPassage": 58,
+      "heading": "",
+      "original": "其相知也，若比目之鱼。其伺言也，若声之与响；见其形也，若光之与影也；其察言也，不失若磁石之取针，舌之取燔骨。",
+      "translation": "这样，我们了解别人，就像比目鱼相并而行那样一丝不差；我们窥探别人的言辞，就像声音与回响那样应声而得；别人自己现出形意，就像光和影子那样光一亮影子就出现。用这种方法去探查别人的言辞，就会像磁石吸取铁针那样可以不失厘毫地掌握到他的真情实意，又像舌头舔取烤烂了的骨头肉那样可以轻易地一探即得。"
+    },
+    {
+      "previousPassage": 60,
+      "heading": "",
+      "original": "如阴与阳，如阳与阴；如圆与方，如方与圆。",
+      "translation": "就像阴变阳，又像阳转阴、像圆变方，又像方转圆一样自如。"
+    },
+    {
+      "previousPassage": 63,
+      "heading": "",
+      "original": "己不先定，牧人不正，事用不巧，是谓 忘情失道 ；己审先定以牧人，策而无形容，莫见其门，是谓 天神 。",
+      "translation": "如果自己不事先确定策略，统帅别人就没有规范，做事没有智术，就是忘情失道了。我们运用这种方法，按照预先制定的考察别人的准则去考察其决策、计划，就会无形无容，让对方摸不透、抓不着我们的门路，而觉得我们像天神那样已经达到难测难知的至高境界。"
+    },
+    {
+      "previousPassage": 65,
+      "heading": "",
+      "original": "事皆有内楗，素结本始。",
+      "translation": "有的投奔君主却不被起用，有的在离开以后却被四处诏求。"
+    },
+    {
+      "previousPassage": 66,
+      "heading": "",
+      "original": "或结以道德，或结以党友，或结以财货，或结以采色。",
+      "translation": "有的天天都能到君主眼前却得不到信任和任用，有的君主遥闻其名便朝思暮想他的到来。"
+    },
+    {
+      "previousPassage": 68,
+      "heading": "",
+      "original": "若蚨母之从子也；出无间，入无朕。独往独来，莫之能止。内者，进说辞也。",
+      "translation": "只要摸准了君主的心意，并善于迎合其意，那么想入仕就能入仕，想出世就能出世；想亲近君主就能亲近，想让君主疏远就能疏远；想投奔君主就能投奔，想离去就离去；想被诏求就被诏求，想被思念就能被君主思念。"
+    },
+    {
+      "previousPassage": 69,
+      "heading": "",
+      "original": "楗者，楗所谋也。欲说者务隐度，计事者务循顺。",
+      "translation": "就好像母蜘蛛率领小蜘蛛一样，出来时不留洞痕，进去时不留标记，独自前往，独自返回，谁也没法阻止它。所谓 内 就是进献说辞让君主接纳；所谓 揵 就是进献计策。"
+    },
+    {
+      "previousPassage": 70,
+      "heading": "",
+      "original": "阴虑可否，明言得失，以御其志。方来应时，以和其谋。",
+      "translation": "想要说服他人，就必须要暗中揣度对方的心意；度量、策划事情，务必要循沿顺畅的途径。暗中分析做的决策是否符合时宜，公开严明决策的所得所失，以邀宠于君心。"
+    },
+    {
+      "previousPassage": 71,
+      "heading": "",
+      "original": "详思来楗，往应时当也。",
+      "translation": "我们的决策必须既合乎时宜，又合于君意。详细地思考后再来进言，以适应形势。"
+    },
+    {
+      "previousPassage": 74,
+      "heading": "",
+      "original": "以变求内者，若管取楗。",
+      "translation": "用善于变化来被采纳，就像以门管来接纳门楗一样顺当。"
+    },
+    {
+      "previousPassage": 80,
+      "heading": "",
+      "original": "故远而亲者，有阴德也。近而疏者，志不合也。就而不用者，策不得也。去而反求者，事中来也。日进前而不御者，施不合也。遥闻声而相思者，合于谋待决事也。",
+      "translation": "所以说，与君主相距很远却被亲近的人，是因为能与君主心意暗合；距离君主很近却反被疏远的人，是因为与君主志趣不投；就职上任而不被重用的人，是因为他的决策不得君心；革职离去而能再被诏求的人，是因为他和主张被后来的现实证明是可行的，合乎君意的；每天都能出入君主面前，却不被信任的人，是因为他的主张不得君心；距离遥远只要能听到声音就被思念的人，是因为其主张与决策都与君主相合，君主正等他参加决断大事。"
+    },
+    {
+      "previousPassage": 82,
+      "heading": "",
+      "original": "得其情乃制其术，此用可出可入，可楗可开。故圣人立事，以此先知而楗万物。",
+      "translation": "只有充分了解对方的真实情况与意图，再依据实际情况确定方法，这样去推行自己的主张，就可以出去，又可以进来；既可以进谏君主，坚持己见，又可以放弃自己的主张，随机应变。所以，圣智之士行事成大业，都是凭着预先全面把握信息而驾驭、控制世间万物。"
+    },
+    {
+      "previousPassage": 83,
+      "heading": "",
+      "original": "由夫道德仁义，礼乐忠信计谋，先取诗书，混说损益，议论去就。",
+      "translation": "进而顺合道德、仁义、礼乐、忠信、计谋的种种规范。"
+    },
+    {
+      "previousPassage": 85,
+      "heading": "",
+      "original": "外内者，必明道数。揣策来事，见疑决之。策无失计，立功建德，治名入产业，曰楗而内合。",
+      "translation": "处理内外大事必须明确理论和方法，要预测未来的事情，就要善于在各种疑难面前临机决断，在运用策略时要不失算，不断建立功业和积累德政。善于管理人民，使他们从事生产事业，这叫做 巩固内部团结 。"
+    },
+    {
+      "previousPassage": 86,
+      "heading": "",
+      "original": "上暗不治，下乱不窹，楗而反之。内自得而外不留，说而飞之，若命自来，己迎而御之。",
+      "translation": "如果上层昏庸不理国家政务，下层纷乱不明为臣事理，各执己见，事事抵触，还自鸣得意；不接受外面的新思想，还自吹自擂。"
+    },
+    {
+      "previousPassage": 92,
+      "heading": "",
+      "original": "巇者，罅也。罅者，涧也。涧者，成大隙也。",
+      "translation": "微隙不管，就会发展成小缝；小缝不治，就会发展成中缝；中缝不堵，就会发展成大裂缝。"
+    },
+    {
+      "previousPassage": 93,
+      "heading": "",
+      "original": "巇始有朕，可抵而塞，可抵而却，可抵而息，可抵而匿，可抵而得，此谓抵巇之理也。",
+      "translation": "微缝刚刚出现时，会有征兆可寻，可以治理、堵塞它，可以慢慢击退它，可以使之平息，可以让其逐渐泯灭，甚至可以去旧用新、趁机用适当的途径取而代之。这就是抵巇之术的基本原理。"
+    },
+    {
+      "previousPassage": 94,
+      "heading": "",
+      "original": "事之危也，圣人知之，独保其用；因化说事，通达计谋，以识细微。",
+      "translation": "当事物出现危机之初，只有圣人才能够察觉，而且能凭着自己的力量，知道它的功用，按着事物的变化来说明整理，了解各种计谋，以找到产生微隙的原因。"
+    },
+    {
+      "previousPassage": 98,
+      "heading": "",
+      "original": "天下纷错，上无明主，公侯无道德，则小人谗贼，贤人不用，圣人鼠匿，贪利诈伪者作，君臣相惑，土崩瓦解而相伐射，父子离散，乖乱反目，是谓萌牙戏罅。",
+      "translation": "天下动乱不止，国家还没有贤明的君主，官吏们不讲仁德。小人谗言妄为，贤良的人才不被信用，圣人逃匿躲藏起来，一些贪图利禄，奸诈虚伪的人飞黄腾达，君主和大臣之间互相怀疑，君臣关系土崩瓦解，互相征伐，父子离散，骨肉反目，就叫做 轻微的裂痕 。"
+    },
+    {
+      "previousPassage": 99,
+      "heading": "",
+      "original": "圣人见萌牙戏罅，则抵之以法。",
+      "translation": "当圣人看到轻微的裂痕时，就设法治理。"
+    },
+    {
+      "previousPassage": 103,
+      "heading": "",
+      "original": "自天地之合离终始，必有戏隙，不可不察也。",
+      "translation": "自从天地之间有了 合离 、 终始 以来，万事万物在发展变化的过程当中就必然会出现缝隙，这是我们不可不研究的。"
+    },
+    {
+      "previousPassage": 108,
+      "heading": "",
+      "original": "立势而制事，必先察同异之计，别是非之语，见内外之辞，知有无之术；决安危之计，定亲疏之事；然后乃权量之。",
+      "translation": "要造成一种声势，使事情获得成功，就得先观察人们相同和不同之处，区别议论的是与非，了解对内对外的各种进言，掌握其真假，决定事关安危的计谋，确定与谁亲近和与谁疏远。然后再看看这样做的利弊得失。"
+    },
+    {
+      "previousPassage": 110,
+      "heading": "",
+      "original": "引钩钳之辞，飞而钳之。",
+      "translation": "借用引诱使对方说出真情，然后通过恭维来钳住对手。"
+    },
+    {
+      "previousPassage": 111,
+      "heading": "",
+      "original": "钩钳之语，其说辞也，乍同乍异。",
+      "translation": "钩钳之语是一种游说辞令，其特点是忽同忽异。"
+    },
+    {
+      "previousPassage": 113,
+      "heading": "",
+      "original": "其用或积财货、琦玮、珠玉、白璧、采邑以事之，或量能立势以钩之，或伺候见涧而钳之，其事用抵巇。",
+      "translation": "想要重用某些人时，可先赏赐财物、珠宝、玉石、白璧和封地，以便对他们试探；或者通过衡量其才能创造气氛，来吸引他们；或者通过寻找机会来控制对方，在这个过程中要运用抵之术。"
+    },
+    {
+      "previousPassage": 114,
+      "heading": "",
+      "original": "将欲用之于天下，必度权量能，见天时之盛衰，制地形之广狭，阻险之难易，人民货财之多少，诸侯之交孰亲孰疏，孰爱孰憎，心意之虑怀，审其意，知其所好恶，乃就说其所重，以飞钳之辞钩其所好，以钳求之。",
+      "translation": "运用 飞箝术 来治理天下，就必须考量人的权谋和才干，明察各种势力的兴亡盛衰，掌握地形的宽窄和山川险阻的难易，以及各国人口数量和经济状况，诸侯间交往中谁与谁亲密，谁与谁疏远，谁与谁友好，谁与谁相恶。要详细考察对方的愿望和想法，了解他们的好恶，然后从对方最看重的地方加以游说，先用 飞 的方法诱出对方爱好之所在。最后再用 钳 的方法控制住对方。"
+    },
+    {
+      "previousPassage": 115,
+      "heading": "",
+      "original": "用之于人，则量智能、权材力、料气势，为之枢机以迎之随之，以钳和之，以意宜之，此飞钳之缀也。",
+      "translation": "运用 飞钳术 游说他人，就要揣摩对方的智慧和才能，权衡对方的实力，估量对方的势气，然后以此为突破口与对方周旋，进而争取以 飞钳 之术达成妥协，有意识地适应对方。这就是妙用 飞箝 以控制他人的手段。"
+    },
+    {
+      "previousPassage": 116,
+      "heading": "",
+      "original": "用于人，则空往而实来，缀而不失，以究其辞。",
+      "translation": "运用 飞钳术 游说他人，就要用华美的辞藻套出对方的实情，保持联系，勿使失误，以便考究游说的辞令。"
+    },
+    {
+      "previousPassage": 117,
+      "heading": "",
+      "original": "可钳而纵，可钳而横；可引而东，可引而西；可引而南，可引而北；可引而反，可引而覆。",
+      "translation": "这样就可以把握关键实现合纵，也可以实现连横；也可以引而向东，也可以引而向西；可以引而向南，也可以引而向北；可以引而返还，也可以引而复去。"
+    },
+    {
+      "previousPassage": 121,
+      "heading": "",
+      "original": "是以圣人居天地之间，立身、御世、施教、扬声、明名也；必因事物之会，观天时之宜，因知所多所少，以此先知之，与之转化。",
+      "translation": "凡是计谋不可能同时忠于两个对立物，必然违背某一方的意愿。合乎这一方的意愿，就要违背另一方的意愿；违背另一方的意愿，才可能合乎这一方的意愿。这就是 忤合 之术。"
+    },
+    {
+      "previousPassage": 122,
+      "heading": "",
+      "original": "世无常贵，事无常师；圣人无常与，无不与；无所听，无不听；成于事而合于计谋，与之为主。合于彼而离于此，计谋不两忠，必有反忤；反于是，忤于彼；忤于此，反于彼，其术也。用之于天下，必量天下而与之；用之于国，必量国而与之；用之于家，必量家而与之；用之于身，必量身材气势而与之；大小进退，其用一也。",
+      "translation": "如果把这种 忤合 之术运用到天下，必然要把全天下都放在忤合之中；如果把这种 忤合 之术用到某个国家，就必然要把整个国家放在忤合之中；如果把这种 忤合 之术运用到某个家庭，就必然要把整个家庭都放在忤合之中；如果把这种 忤合 之术用到某一个人，就必然要把这个人的才能气势都放在忤合之中。总之，无论把这种 忤合 之术用在大的范围，还是用在小的范围，其功用是相同的。"
+    },
+    {
+      "previousPassage": 123,
+      "heading": "",
+      "original": "必先谋虑计定，而后行之以忤合之术。",
+      "translation": "因此，无论在何时何地都要进行谋划、分析，计算准确了以后再实行 忤合 之术。"
+    },
+    {
+      "previousPassage": 124,
+      "heading": "",
+      "original": "古之善背向者，乃协四海，包诸侯忤合之地而化转之，然后求合。",
+      "translation": "古代那些善于通过背离一方、趋向一主而横行天下的人。常常掌握四海之内的各种力量，掌控诸侯，驱之于忤合之地，因循形势而设法化转，然后使之改变方向，与贤君明主相契合。"
+    },
+    {
+      "previousPassage": 125,
+      "heading": "",
+      "original": "故伊尹五就汤，五就桀，而不能所明，然后合于汤。",
+      "translation": "过去伊尹五次投靠商汤，五次投靠夏桀，不能昭明其志，最终受用于汤。"
+    },
+    {
+      "previousPassage": 127,
+      "heading": "",
+      "original": "非至圣达奥，不能御世；非劳心苦思，不能原事；不悉心见情，不能成名；材质不惠，不能用兵；忠实无实，不能知人；故忤合之道，己必自度材能知睿，量长短远近孰不知，乃可以进，乃可以退，乃可以纵，乃可以横。",
+      "translation": "对于一个纵横家来说，如果没有高尚的品德，超人的智慧，不可能通晓深层的规律，就不可能驾驭天下；如果不肯用心苦苦思考，就不可能揭示事物的本来面目；如果不会全神贯注地考察事物的实际情况，就不可能功成名就；如果才能、胆量都不足，就不能统兵作战；如果只是愚忠呆实而无真知灼见，就不可能有察人之明。所以， 忤合 的规律是：要首先自我估量聪明才智，然后度量他人的优劣长短，分析在远近范围之内还比不上谁。只有在这样知己知彼以后，才能随心所欲，可以前进，可以后退；可以合纵，可以连横。"
+    },
+    {
+      "previousPassage": 129,
+      "heading": "",
+      "original": "量权不审，不少强弱轻重之称；揣情不审，不知隐匿变化之动静。",
+      "translation": "如果不能周密切实地审时度势，权衡利害，就不会知道诸侯国的强弱情况。如果不能周密地揣度形势，便不知道个中隐蔽的情况的发展变化。什么叫权衡得失呢？"
+    },
+    {
+      "previousPassage": 130,
+      "heading": "",
+      "original": "何谓量权？曰： 度于大小，谋于众寡。称货财有无，料人民多少、饶乏，有余不足几何？",
+      "translation": "就是能准确揣测大与小，明察多与少，衡量财货有与无，预测百姓众与寡，丰足与贫乏，不足与有余各有多少？"
+    },
+    {
+      "previousPassage": 132,
+      "heading": "",
+      "original": "揆群臣之亲疏，孰贤、孰不肖？与宾客之智慧孰少、孰多？",
+      "translation": "在君臣亲疏关系中，要知道哪些人贤德，哪些人不正派；在谋士与宾客中，哪个足智多谋，哪个是平庸之才。"
+    },
+    {
+      "previousPassage": 133,
+      "heading": "",
+      "original": "观天时之祸福，孰吉、孰凶？诸候之亲孰用、孰不用？百姓之心去就变化，孰安、孰危？孰好、孰憎？",
+      "translation": "考察命运的福祸时，什么是吉利的，什么是凶险的；与诸侯交谊中，谁是可以效力的，谁是不能效力的；在判断老百姓的心理趋向时，哪种是平安的，哪种是具有危险的，什么是老百姓喜好的，什么是老百姓厌恶的；不顺从者，哪些要审察，哪些可相契。"
+    },
+    {
+      "previousPassage": 134,
+      "heading": "",
+      "original": "反侧孰辨？",
+      "translation": "以此明察百姓心理变化的趋势。"
+    },
+    {
+      "previousPassage": 135,
+      "heading": "",
+      "original": "能知此者，是谓量权。",
+      "translation": "在准确地把握上述事态发展变化之后，才能称为审时度势，权衡利弊得失。"
+    },
+    {
+      "previousPassage": 136,
+      "heading": "",
+      "original": "揣情者，必以其甚喜之时，往而极其欲也，其有欲也，不能隐其情；必以其甚惧之时，往而极其恶也，具有恶也，不能隐其情：情欲必知其变。",
+      "translation": "揣摩人情，游说人主的谋士，应在对方最高兴的时候去游说，要使其愿望极度膨胀。"
+    },
+    {
+      "previousPassage": 138,
+      "heading": "",
+      "original": "夫情变于内者，形见于外；故常必以其见者，而知其隐者；此所谓测深揣情。",
+      "translation": "倘若对方有所厌恶的事，此时也不会隐瞒其真实情况。对方在有欲求的时候，常会反映在他们外在神态变化之中。"
+    },
+    {
+      "previousPassage": 139,
+      "heading": "",
+      "original": "故计国事者，则当审量权；说人主，则当审揣情；谋虑情欲必出于此。",
+      "translation": "如果对方有所感动，却不显露在外部神态中，可先不要着急，不要与他直面地讨论，可与他说一些另外他能熟悉的东西，说一些使他感到亲近的事情，就可以知道他安身立命不露神色的依据。"
+    },
+    {
+      "previousPassage": 141,
+      "heading": "",
+      "original": "故虽有先王之道、圣智之谋，非揣情，隐匿无所索之。此谋之本也，而说之法也。常有事于人，人莫能先。",
+      "translation": "策划、谋略、探察人的欲求，均同此理。揣情之术，可以使人富贵，也可以使人贫贱；可以使人有重权，也可以使人微不足道；可以使人受益，也可使人受害；可以使人成功，也可以使人失败；这些都是揣情之术产生的后果。"
+    },
+    {
+      "previousPassage": 142,
+      "heading": "",
+      "original": "先事而至，此最难为。故曰 揣情最难守司 。",
+      "translation": "所以，即使有贤明君王的大德，有上智之人的聪慧，若无忖度时势，探人心理的揣情之术，面对着隐藏了真实情况的事实，也依然不能识破它。"
+    },
+    {
+      "previousPassage": 143,
+      "heading": "",
+      "original": "言必时其谋虑，故观蜎飞蠕动，无不有利害，可以生事变。",
+      "translation": "由此可知，揣情之术是策划事物的基本条件，游说人主的基本法则。事情发生在人们面前，往往人们难以事先预料。"
+    },
+    {
+      "previousPassage": 148,
+      "heading": "",
+      "original": "微摩之以其索欲，测而探之，内符必应；其索应也，必有为之。",
+      "translation": "适当地去 摩 时，要根据对方欲望投其所好进行测探，其内情就会通过外部形象反映出来。内在的感情要表现出来，必然要有所作为，这就是 摩 的作用。"
+    },
+    {
+      "previousPassage": 149,
+      "heading": "",
+      "original": "故微而去之，是谓塞窌匿端，隐貌逃情，而人不知，故能成其事而无患。",
+      "translation": "在 揣摩 之后，要有意识的保持微妙的距离，像把地窖盖上一样隐藏起来，消除痕迹，伪装外表，掩饰真情，使人无法知道是谁办成的这件事。这样，既实现了目的，又不会留祸患。"
+    },
+    {
+      "previousPassage": 150,
+      "heading": "",
+      "original": "摩之在此，符之在彼，从而用之，事无不可。",
+      "translation": "在此处 揣摩 对方，而要在另一处，观察对方表现，顺应事物规律，根据对方的内情而采取行动，就没有办不成的事情。"
+    },
+    {
+      "previousPassage": 153,
+      "heading": "",
+      "original": "圣人谋之于阴，故曰神；成之于阳，故曰明，所谓主事日成者，积德也，而民安之，不知其所以利。",
+      "translation": "圣人谋划什么行动总是在暗中进行的，所以被称为 神 ，而办事成功都显现在光天化日之下，所以被称为 明 。"
+    },
+    {
+      "previousPassage": 155,
+      "heading": "",
+      "original": "其摩者，有以平，有以正；有以喜，有以怒；有以名，有以行；有以廉，有以信；有以利，有以卑。平者，静也。正者，宜也。",
+      "translation": "那些主持军队而日益压倒敌人的统帅，坚持不懈的与敌军对抗，却不去争城夺地，消耗人力物力，老百姓也不知道为何敌国拜服，也不知道什么是恐惧。为此，普天下都称 谋之于阴，成之于阳 的军事策略为 神明 。揣摩试探他人的方法，有用和平进攻的，有用正义征服的，有用娱乐麻痹的，有用愤怒激励的，有用名望威吓的，有用行为逼迫的，有用廉洁感化的，有用信誉说服的，有用利害诱惑的，有用谦卑争取的。"
+    },
+    {
+      "previousPassage": 156,
+      "heading": "",
+      "original": "喜者，悦也。怒者，动也。名者，发也。行者，成也。廉者，洁也。信者，期也。利者，求也。卑者，谄也。",
+      "translation": "和平就是宁静，正义就是刚直，娱乐就是喜悦，愤怒就是威吓，名望就是声誉，行为就是实施，廉洁就是干净，信誉就是清明，利益就是求取，谦卑就是谄媚。"
+    },
+    {
+      "previousPassage": 157,
+      "heading": "",
+      "original": "故圣人所以独用者，众人皆有之；然无成功者，其用之非也。",
+      "translation": "所以，圣人所施用的 摩 之术，平常人也都可以具有，然而没有能运用成功的，那是因为他们运用不当。"
+    },
+    {
+      "previousPassage": 158,
+      "heading": "",
+      "original": "故谋莫难于周密，说莫难于悉听，事莫难于必成；此三者唯圣人然后能任之。",
+      "translation": "所以说，出谋划策最困难的是考虑周到严密，游说对方最困难的是让对方接受主张，做事情最困难的是确保成功。这三方面只有圣人经过深思熟虑才能做到。"
+    },
+    {
+      "previousPassage": 160,
+      "heading": "",
+      "original": "说者听，必合于情；故曰：情合者听。",
+      "translation": "进行游说的人必须动之以情晓之以理，双方感情相合才会听取。"
+    },
+    {
+      "previousPassage": 161,
+      "heading": "",
+      "original": "故物归类；抱薪趋火，燥者先燃；平地注水，湿者先濡；此物类相应，于事誓犹是也。",
+      "translation": "世界上万事万物都有各自的规律。就好像抱着柴草走向烈火，干燥的柴草就首先着火燃烧；往平地倒水，低湿的地方首先注入水流。这些都是与事物的性质相适应的。以此类推，其他事物也是这样的。"
+    },
+    {
+      "previousPassage": 167,
+      "heading": "",
+      "original": "成义者，明之也；明之者，符验也。",
+      "translation": "具有正义与真理价值的言论，必须要阐明真伪；而阐明真伪，就是要验证是否正确。"
+    },
+    {
+      "previousPassage": 169,
+      "heading": "",
+      "original": "佞言者，谄而于忠：谀言者，博而于智；平言者，决而于勇；戚言者，权而于信；静言者，反而于胜。",
+      "translation": "说着一些奸佞之话的人，是为了取悦于对方以求忠诚。说着奉承话的人，会因吹捧对方显示自己聪慧多智。说着一些平实之话的人，由于果决而显得勇敢。说忧戚话的人，由于握着权，而显得有信用，而说稳重话的人，却由于能反抗而胜利。"
+    },
+    {
+      "previousPassage": 170,
+      "heading": "",
+      "original": "先意承欲者，谄也；繁种文辞者，博也；策选进谋者，权也。",
+      "translation": "用华美的词藻来鼓吹欲望者，就是谄媚。用夸大与吹嘘来进献谋略，博取上司欢心的人，就是揽权者。"
+    },
+    {
+      "previousPassage": 171,
+      "heading": "",
+      "original": "纵舍不疑者，决也；先分不足而窒非者，反也。",
+      "translation": "前后进退而不犹疑者，就是果决的人。自已不对而又指责他人过错的就是反抗者。"
+    },
+    {
+      "previousPassage": 172,
+      "heading": "",
+      "original": "故口者机关也，所以关闭情意也。",
+      "translation": "一般说来， 口 是人体的机关。用它来封锁、宣传信息。"
+    },
+    {
+      "previousPassage": 173,
+      "heading": "",
+      "original": "耳目者，心之佐助也，所以窥间见奸邪。",
+      "translation": "耳目，就是心的辅助，可以用来窥察间隙发现奸邪。"
+    },
+    {
+      "previousPassage": 175,
+      "heading": "",
+      "original": "故繁言而不乱，翱翔而不迷，变易而不危者，观要得理。",
+      "translation": "一般说来，虽有繁琐的语言却并不纷乱，纵横驰骋却不迷惑，虽有局势的变化并不危险，就是要抓住事物要领，看清事物本质。"
+    },
+    {
+      "previousPassage": 177,
+      "heading": "",
+      "original": "物有不通者，故不事也。",
+      "translation": "有些行不通的事，就不要办。"
+    },
+    {
+      "previousPassage": 179,
+      "heading": "",
+      "original": "言有讳忌也。",
+      "translation": "说的是讲话是有忌讳的。"
+    },
+    {
+      "previousPassage": 185,
+      "heading": "",
+      "original": "故禽兽知用其所长，而谈者知用其所用也。",
+      "translation": "连动物禽兽都知道发扬自己的长处，游说之士更应该懂得发挥自己的长处。"
+    },
+    {
+      "previousPassage": 187,
+      "heading": "",
+      "original": "故曰： 病者，感衰气而不神也；怨者，肠绝而无主也；忧者，闭塞而不泄也；怒者，妄动而不治也；喜者，宣散而无要也。",
+      "translation": "一般地说来，病态之言是中气衰弱，说话没精神。幽怨之言是伤心痛苦，心神无主。忧郁之言是心情郁结，不能畅言，愤怒之言是轻举妄动，不能控制自己的话。所谓喜悦之言是说话自由散漫，没有重点。"
+    },
+    {
+      "previousPassage": 189,
+      "heading": "",
+      "original": "故与智者言，依于博；与拙者言，依于辩；与辩者言，依于要；与贵者言，依于势；与富者言，依于高；与贫者言，依于利；与贱者言，依于谦；与勇者言，依于敢；与过者言，依于锐，此其术也，而人常反之。",
+      "translation": "所以与智者谈话，就要以渊博为原则，与拙者说话，要以强辩为原则；与善辩的人谈话，要以简要为原则；与高贵的人谈话，要以鼓吹气势为原则；与富人谈话，要以高雅潇洒为原则；与穷人谈话，要以利害为原则；与卑贱者谈话，要以谦恭为原则；与勇敢的人谈话，要以果敢为原则；与上进者谈话，要以锐意进取为原则，这些都是与人谈话的原则。"
+    },
+    {
+      "previousPassage": 193,
+      "heading": "",
+      "original": "终日变，而不失其主，故智贵不妄，听贵聪，智贵明，辞贵奇。",
+      "translation": "故就智者而言重要的是要不乱不虚，听话善辨真伪，聪颖则善断是非，出言要变化莫测。"
+    },
+    {
+      "previousPassage": 194,
+      "heading": "鬼谷子 · 谋篇",
+      "original": "为人凡谋有道，必得其所因，以求其情。审得其情，乃立三仪。",
+      "translation": "对于一个人来说，凡是筹划计谋都要遵循一定的规律，并要掌握规律背后的依据，这样才能得到实情。根据研究，来确定 三仪 。"
+    },
+    {
+      "previousPassage": 197,
+      "heading": "",
+      "original": "奇不知其所拥，始于古之所从。",
+      "translation": "而奇计是所向无敌的，从古到今都是如此。"
+    },
+    {
+      "previousPassage": 198,
+      "heading": "",
+      "original": "故郑人之取玉也，必载司南之车，为其不惑也。",
+      "translation": "所以郑国人入山采玉时，都要带上指南针，这是为了不迷失方向。"
+    },
+    {
+      "previousPassage": 200,
+      "heading": "",
+      "original": "故同情而俱相亲者，其俱成者也；同欲而相疏者，其偏成者也；同恶而相亲者，其俱害者也；同恶而相疏者，其偏害者也。",
+      "translation": "所以，众人同心协力谋划事业，就会关系亲密，共同获得利益。凡是关系疏远的，事后只能有部分人得利；凡是同时被人憎恶而互相亲近的人，共同受到损害；凡是恶习相同而关系疏远的，一定是部分人先受到损害。"
+    },
+    {
+      "previousPassage": 201,
+      "heading": "",
+      "original": "故相益则亲，相损则疏，其数行也，此所以察同异之分，其类一也。",
+      "translation": "所以，如果能互相带来利益，就要密切关系，如果相互牵连地造成损害，就要疏远关系。这都是有定数的事情，也是所以要考察异同的原因。凡是这类事情都是一样的道理。"
+    },
+    {
+      "previousPassage": 202,
+      "heading": "",
+      "original": "故墙坏于其隙，木毁于其节，斯盖其分也。",
+      "translation": "所以，墙壁坍塌是因为缝隙的存在，树木毁坏是因为树木有节疤，因为缝隙和节疤都是它们的分界之处。"
+    },
+    {
+      "previousPassage": 203,
+      "heading": "",
+      "original": "故变生事，事生谋，谋生计，计生议，议生说，说生进，进生退，退生制，因以制于事。",
+      "translation": "因此，事情的突变都由于事物自身的渐变引起的，而事物又生谋略，谋略生于计划，计划生义议论，议认生于游说，游说生于进取，进取生于退却，退却生于控制，事物由此得以控制。"
+    },
+    {
+      "previousPassage": 204,
+      "heading": "",
+      "original": "故万事一道，而百度一数也。",
+      "translation": "可见各种事物的道理是一致的，不论反复多少次也都是有定数的。"
+    },
+    {
+      "previousPassage": 205,
+      "heading": "",
+      "original": "夫仁人轻货，不可诱以利，可使出费；勇士轻难，不可惧以患，可使据危；智者达于数，明于理，不可欺以诚，可示以道理，可使立功；是三才也。",
+      "translation": "一般来说，那些仁人君子必然轻视财货，所以不能用金钱来诱惑他们，反而可以让他们提供财务；勇敢的壮士自然会轻视危难，所以不能用祸患来恐吓他们，可以让他们扼守险要；一个有智慧的人，通达礼教，明于事理，不可假装诚信去欺骗他们，反而可以给他们进清理事理，让他们建功立业。这就是所谓会仁人，勇士、智者的 三才 。"
+    },
+    {
+      "previousPassage": 207,
+      "heading": "",
+      "original": "故为强者积于弱也；为直者积于曲；有余者积于不足也；此其道术行也。",
+      "translation": "所以强大是由微弱积累而成；直壮是由弯曲积累而成；有余是由于不足积累而成。这就是因为 道数 得到了实行。"
+    },
+    {
+      "previousPassage": 208,
+      "heading": "",
+      "original": "故外亲而内疏者说内，内亲而外疏者说外。",
+      "translation": "对那些外表亲近而内心疏远的人，要从内心入手游说，用真诚来打动；对那些内心亲近而外表疏远的人，要从外部入手游说，以求表里如一。"
+    },
+    {
+      "previousPassage": 211,
+      "heading": "",
+      "original": "计谋之用，公不如私，私不如结，结而无隙者也。",
+      "translation": "至于计谋的运用，公开进行不如私下谋划，私下谋划不如结党，结党可使双方的关系亲密无间。"
+    },
+    {
+      "previousPassage": 212,
+      "heading": "",
+      "original": "正不如奇，奇流而不止者也。",
+      "translation": "循规蹈矩不如出奇制胜，奇策实行起来可以无往不胜。"
+    },
+    {
+      "previousPassage": 216,
+      "heading": "",
+      "original": "人之有好也，学而顺之；人之有恶也，避而讳之，故阴道而阳取之也。",
+      "translation": "如果对方有某种爱好，就要学习相关的东西以迎合他的兴趣；如果对方厌恶什么，就要加以避讳，以免引起反感。"
+    },
+    {
+      "previousPassage": 217,
+      "heading": "",
+      "original": "故去之者纵之，纵之者乘之。",
+      "translation": "所以，要进行隐密的谋划和公开的夺取。"
+    },
+    {
+      "previousPassage": 224,
+      "heading": "",
+      "original": "既用见可，择事而为之，所以自为也；见不可，择事而为之，所以为人也。",
+      "translation": "在施展智谋和才干之后，如果证明是可行的，就要选择相应的时机来实行，这是为自己；如果发现是不可行的，也要选择相应的时机来实行，这是为别人。"
+    },
+    {
+      "previousPassage": 225,
+      "heading": "",
+      "original": "故先王之道阴，言有之曰： 天地之化，在高与深；圣人之道，在隐与匿。非独忠、信、仁、义也，中正而已矣。",
+      "translation": "所以古代的先王所推行的大道是属于 阴 的，古语说 天地的造化在于高与深，圣人的治道在于陷与匿，并不是单纯讲求仁慈、义理、忠庆、信守，不过是在维护不偏不倚的正道而已 。"
+    },
+    {
+      "previousPassage": 226,
+      "heading": "",
+      "original": "道理达于此义者，则可与语。由能得此，则可与谷远近之义。",
+      "translation": "如果能彻底认清这种道理的真义，就可以与人交谈，假如双方谈得很投机，就可以发展长远的和目前的关系。"
+    },
+    {
+      "previousPassage": 228,
+      "heading": "",
+      "original": "善其用福，恶其用患；善至于诱也，终无惑偏。",
+      "translation": "一般说来，人们都希望遇到有利的事，不希望碰上祸患和被骗诱，希望最终能排除疑惑。"
+    },
+    {
+      "previousPassage": 230,
+      "heading": "",
+      "original": "若有利于善者，隐托于恶，则不受矣，致疏远。",
+      "translation": "任何决断本来都应有利于决断者的，但是如果在其中隐含着不利的因素，那么决断者也就不会接受，双方的关系也就会疏远。"
+    },
+    {
+      "previousPassage": 232,
+      "heading": "",
+      "original": "圣人所以能成其事者有五：有以阳德之者，有以阴贼之者，有以信诚之者，有以蔽匿之者，有以平素之者。",
+      "translation": "圣人所以能完成大业，作出正确的判断，主要有五个途径：有用阳道来感人的；有用阴道来惩治的；有用信义来教化的；有用爱心来庇护的；有用廉洁来净化的。"
+    },
+    {
+      "previousPassage": 234,
+      "heading": "",
+      "original": "于事度之往事，验之来事，参之平素，可则决之。",
+      "translation": "推测以往的事，验证未来的事，再参考日常的事，如果可以，就作出决断。"
+    },
+    {
+      "previousPassage": 235,
+      "heading": "",
+      "original": "王公大人之事也，危而美名者，可则决之；不用费力而易成者，可则决之；用力犯勤苦，然不得已而为之者，可贵则决之；去患者，可贵则决之；从福者，可则决之。",
+      "translation": "王公大臣的事，崇高而享有美名的，如果可以就作出决断；不用费力轻易可获成功的事，如果可以就作出决断，费力气又辛苦，但不得不做的，如果可以就作出决断；能消除忧患的，如果可以就作出决断；能实现幸福的，如果可以就作出决断。"
+    },
+    {
+      "previousPassage": 239,
+      "heading": "",
+      "original": "右主位。",
+      "translation": "以上所说指君主要善于保住君位。"
+    },
+    {
+      "previousPassage": 241,
+      "heading": "",
+      "original": "以天下之目视者，则无不见；以天下之耳听者，则无不闻；以天下之心思虑者，则无不知；辐辏并进，则明不可塞。",
+      "translation": "君主如果能用天下人的眼睛去观看，就不会有什么看不见的；如果用天下人的耳朵去听，就不会有什么听不到的；如果用天下人的心去思考，就不会有什么不知道的。如果天下人都像车辐条集辏于毂上一样，齐主协力，就可明察一切，无可阻塞。"
+    },
+    {
+      "previousPassage": 242,
+      "heading": "",
+      "original": "右主明。",
+      "translation": "以上指君主要圣明。"
+    },
+    {
+      "previousPassage": 244,
+      "heading": "",
+      "original": "高山仰之可极，深渊度之可测，神明之德术正静，其莫之极。",
+      "translation": "如果能听信人言，就使自己有了一层保护，如果拒绝别人进言就使自己受到了封闭。高山仰望可看到顶，深渊计量可测到底，而神明的心境既正派又深觉，是无法测到底的。"
+    },
+    {
+      "previousPassage": 245,
+      "heading": "",
+      "original": "右主德。",
+      "translation": "以上虚纳谏。"
+    },
+    {
+      "previousPassage": 247,
+      "heading": "",
+      "original": "赏赐贵信，必验而目之所闻见，其所不闻见者，莫不谙化矣。",
+      "translation": "处罚与赏赐的信誉和坚决，应验证于臣民所见所闻的事情，这样对于那些没有亲眼看到的和亲耳听到的人也有潜移默化的作用。"
+    },
+    {
+      "previousPassage": 249,
+      "heading": "",
+      "original": "右主赏。",
+      "translation": "以上讲君主施行赏罚。"
+    },
+    {
+      "previousPassage": 251,
+      "heading": "",
+      "original": "右主问。",
+      "translation": "以上所讲指君主要善于发问。"
+    },
+    {
+      "previousPassage": 252,
+      "heading": "",
+      "original": "心为九窍之始，君为五官之长。",
+      "translation": "心是九窍的统帅，君是五官的首长。"
+    },
+    {
+      "previousPassage": 256,
+      "heading": "",
+      "original": "因之循理，故能长久。",
+      "translation": "遵循事物只见的规律，才能使国家长治久安。"
+    },
+    {
+      "previousPassage": 257,
+      "heading": "",
+      "original": "右主因。",
+      "translation": "以上是讲要遵规循理。"
+    },
+    {
+      "previousPassage": 258,
+      "heading": "",
+      "original": "人主不可不周；人主不周，则群臣生乱，家于其无常也，内外不通，安知所闻，开闭不善，不见原也。",
+      "translation": "作为君主必须广泛了解外界事物，如果不通情达理，那么就容易发生骚乱。世间鸦雀无声是不正常的，君主与外界没有交流，怎么能知道世界的变化。开放和封闭不适当，就无法发现事物的根源。"
+    },
+    {
+      "previousPassage": 259,
+      "heading": "",
+      "original": "右主周。",
+      "translation": "以上讲的是君主要形事情周密。"
+    },
+    {
+      "previousPassage": 261,
+      "heading": "",
+      "original": "明知千里之外，隐微之中，是谓洞天下奸，莫不谙变更。",
+      "translation": "弄清千里之外的事物，在隐微中看出事情的端倪，辨明天下奸邪，使其不得不暗自改变。"
+    },
+    {
+      "previousPassage": 262,
+      "heading": "",
+      "original": "右主恭。循名而为贵，安而完，名实相生，反相为情，故曰名当则生于实，实生于理，理生于名实之德，德生于和，和生于当。",
+      "translation": "名分与实际相符就能得以治理，不相符则易产生动乱。名分产生于实际，实际产生于意愿，意愿产生于分析，分析产生于智慧，智慧则产生于适当。"
+    },
+    {
+      "previousPassage": 263,
+      "heading": "",
+      "original": "右主名。",
+      "translation": "以上讲名实相符。"
+    },
+    {
+      "previousPassage": 265,
+      "heading": "",
+      "original": "道者，天地之始，一其纪也，物之所造，天之所生，包容无形化气，先天地而成，莫见其形，莫知其名，谓之神灵。",
+      "translation": "道包容着无形的化育之气，在天地产生前便形成了。没有谁能看到它，没有谁能叫出它的名称，只好叫它做 神灵 。"
+    },
+    {
+      "previousPassage": 270,
+      "heading": "",
+      "original": "生受之天，谓之真人；真人者，与天为一。",
+      "translation": "直接从上天获得本性的人，叫做真人。真人是与上天结成一体而掌握道的人。"
+    },
+    {
+      "previousPassage": 275,
+      "heading": "",
+      "original": "化有五气者，志也、思也、神也、心也、德也；神其一长也。",
+      "translation": "这便叫做 化 ，即合符造化的精妙境界。五脏精气达到了化的境界，便产生志向、思想、精神、道德，精神是统一管理这四者的。"
+    },
+    {
+      "previousPassage": 276,
+      "heading": "",
+      "original": "静和者养气，养气得其和。四者不衰，四边威势无不为，存而舍之，是谓神化归于身，谓之真人。",
+      "translation": "宁静平和便可以养气，养气便可以使得志向、思想、精神、道德四者获得和谐，永不衰败，向四方散发威势。什么事都可以办到，长存不散，这便叫做一身达到了神化的境界，这种人便叫真人。"
+    },
+    {
+      "previousPassage": 277,
+      "heading": "",
+      "original": "真人者，同天而合道，执一而养产万类，怀天心，施德养，无为以包志虑、思意，而行威势者也。",
+      "translation": "真人，是跟天与道合一的，他能够坚守 一 ，而且产生并养育万物怀着上天之心施行道德他是用无为之道指导思想而发出威势的人。"
+    },
+    {
+      "previousPassage": 282,
+      "heading": "",
+      "original": "故心气一则欲不徨，欲不徨则志意不衰，志意不衰则思理达矣。",
+      "translation": "所以心神专一，欲望便无隙可乘；欲望无隙可乘，志向意愿便不会衰弱；志向意愿不衰弱，思路便会畅达。"
+    },
+    {
+      "previousPassage": 283,
+      "heading": "",
+      "original": "理达则和通，和通则乱气不烦于胸中，故内以养志，外以知人。",
+      "translation": "思路畅达，和气便流通；和气流通，烦闷之气便不会在胸中烦乱。所以，对内要培养志气，对外要了解人。"
+    },
+    {
+      "previousPassage": 284,
+      "heading": "",
+      "original": "养志则心通矣，知人则识分明矣。",
+      "translation": "培养志气就会心思畅通，了解别人就会职责明确。"
+    },
+    {
+      "previousPassage": 286,
+      "heading": "",
+      "original": "知人气盛衰，而养其志气，察其所安，以知其所能。",
+      "translation": "了解他的五气盛衰情形，才能观察他的养志情况，然后弄清他内心想做的事情，了解他的才能体现在哪些方面。"
+    },
+    {
+      "previousPassage": 288,
+      "heading": "",
+      "original": "志意不实，则应对不猛；应对不猛，则志失而心气虚；志失而心气虚，则丧其神矣；神丧，则仿佛；仿佛，则参会不一。",
+      "translation": "丧失志向和心气衰弱，说明他的精神颓丧了。精神颓丧，便会恍惚不清；神志恍惚不清，就不可能专一地探求、领会事理。由此可见，培养志向的重要。"
+    },
+    {
+      "previousPassage": 291,
+      "heading": "",
+      "original": "心欲安静，虑欲深远；心安静则神策生，虑深远则计谋成；神策生则志不可乱，计谋成则功不可间。",
+      "translation": "思想充实，产生于气的思考活动。"
+    },
+    {
+      "previousPassage": 292,
+      "heading": "",
+      "original": "意虑定则心遂安，心遂安则所行不错，神自得矣。",
+      "translation": "内心要保持安静，思考要深谋远虑。内心安静，精神便会爽朗充沛；思考深谋远虑，谋划事情便能周详。"
+    },
+    {
+      "previousPassage": 293,
+      "heading": "",
+      "original": "得则凝。识气寄，奸邪得而倚之，诈谋得而惑之；言无由心矣。",
+      "translation": "精神爽朗充沛，志向就不可能扰乱；谋划周详，事业的成功便没有了阻碍。"
+    },
+    {
+      "previousPassage": 294,
+      "heading": "",
+      "original": "固信心术守真一而不化，待人意率之交会，听之候也。",
+      "translation": "思想坚定，心里便顺畅；内心平静，他所作的一切便不会有差错。精神便自得其所，便会专一集中。"
+    },
+    {
+      "previousPassage": 295,
+      "heading": "",
+      "original": "寄谋者，存亡之枢机。虑不会，则听不审矣。",
+      "translation": "如果思想活动不安定而游离在外，奸邪之徒便可凭借这种状况干坏事，欺诈阴谋便可乘机迷惑自己，于是说出话来便不会经过心的仔细思考。所以，要使心术真诚。"
+    },
+    {
+      "previousPassage": 296,
+      "heading": "",
+      "original": "候之不得，寄谋失矣。",
+      "translation": "必须坚守专一之道而不改变，等待别人开诚相见。"
+    },
+    {
+      "previousPassage": 298,
+      "heading": "",
+      "original": "故寄谋之虑，务在实意；实意必从心术始。",
+      "translation": "计谋是关系国家成败的关键。如果思想不交融，听到的情况便不周详；接受的东西不恰当，计谋就会发生失误。"
+    },
+    {
+      "previousPassage": 310,
+      "heading": "",
+      "original": "将欲动变，必先养志以视间。",
+      "translation": "自己要活动变化，一定先要培养志向、隐蔽意图，从而观察对方的间隙，把握住时机。"
+    },
+    {
+      "previousPassage": 312,
+      "heading": "",
+      "original": "故神存兵亡，乃为知形势。",
+      "translation": "所以，能够 神存兵亡 ，即精神专注而进击之势毫不表现出来，那便是大有可为的形势。"
+    },
+    {
+      "previousPassage": 321,
+      "heading": "",
+      "original": "势败者，不可神肃察也。",
+      "translation": "威势衰败，往往是因为不能够集中精神去审察事物结果。"
+    },
+    {
+      "previousPassage": 322,
+      "heading": "本经阴符七术 · 转圆法猛兽",
+      "original": "转圆者，无穷之计也。",
+      "translation": "运用计谋要像转动圆的事物，就像是效法猛兽的动作。"
+    },
+    {
+      "previousPassage": 323,
+      "heading": "",
+      "original": "无穷者，必有圣人之心，以原不测之智；以不测之智而通心术，而神道混沌为一。",
+      "translation": "所谓要像圆珠那样运转自如，便是指计谋层出不穷，没有尽头。要能使计谋无穷运转，必须要有圣人的胸怀，才可以探究不可估量的智慧，以这种不可估量的智慧来通晓心术。自然之道是神妙莫测的，处于一种混沌的统一状态。"
+    },
+    {
+      "previousPassage": 324,
+      "heading": "",
+      "original": "以变论万类，说意无穷。",
+      "translation": "运用变化的观点来讨论万事万物，所阐明的道理是无穷无尽的。"
+    },
+    {
+      "previousPassage": 326,
+      "heading": "",
+      "original": "故圣人怀此，用转圆而求其合。",
+      "translation": "所以，圣人根据这种情况以运用智谋，像圆珠运转，以求计谋与事物状况相吻合。"
+    },
+    {
+      "previousPassage": 327,
+      "heading": "",
+      "original": "故与造化者为始，动作无不包大道，以观神明之域。",
+      "translation": "他发扬自然造化之道，谋略开始后的一切举动无不包容自然造化之道，从而能观察研究神妙莫测的领域。"
+    },
+    {
+      "previousPassage": 332,
+      "heading": "",
+      "original": "皆见其会，乃为要结以接其说也。",
+      "translation": "看清事物症结所在，进而把握问题的关键，找到游说他人的办法。"
+    },
+    {
+      "previousPassage": 333,
+      "heading": "本经阴符七术 · 损兑法灵蓍",
+      "original": "损兑者，几危之决也。",
+      "translation": "减损杂念、心神专一是判断事物隐微征兆的方法。"
+    },
+    {
+      "previousPassage": 335,
+      "heading": "",
+      "original": "故圣人以无为待有德，言察辞，合于事。",
+      "translation": "所以，圣人用顺应自然的无为之道来对待所获得的情况，观察言辞要与事功相结合。"
+    },
+    {
+      "previousPassage": 336,
+      "heading": "",
+      "original": "悦者，知之也。",
+      "translation": "心神专一，是为了了解事物；减少杂念，是为了坚决行动。"
+    },
+    {
+      "previousPassage": 342,
+      "heading": "",
+      "original": "用分威散势之权，以见其兑，威其机危，乃为之决。",
+      "translation": "发现对方的用心，了解隐微的征兆，然后再作出最后的判断。"
+    },
+    {
+      "previousPassage": 343,
+      "heading": "",
+      "original": "故善损兑者，譬若决水于千仞之堤，转圆石于万仞之谷。",
+      "translation": "总之，善于使用损兑法的人，处理事情就像在千仞高的堤上掘开洪水，在万仞高的溪谷中转动圆石一样。"
+    },
+    {
+      "previousPassage": 345,
+      "heading": "持枢 · 持枢",
+      "original": "持枢，谓春生、夏长、秋收、冬藏，天之正也，不可干而逆之。",
+      "translation": "持枢，就是掌握行动的关键，控制事物的规律。比如春季耕种、夏季生长、秋季收获、冬季储藏乃天地运行的自然规律。"
+    },
+    {
+      "previousPassage": 346,
+      "heading": "",
+      "original": "逆之者，虽成必败。故人君亦有天枢，生养成藏，亦复不可干而逆之，逆之虽盛必衰。",
+      "translation": "不可悖反这一自然规律，如果逆行逆施，违反自然规律，即使获得成功，最终也会失败。由此而知，君主也有他必须遵循的客观规律。"
+    },
+    {
+      "previousPassage": 349,
+      "heading": "",
+      "original": "救拘执穷者，不忘恩也。",
+      "translation": "如果他们救助了那些拘捕在牢房的人，那些被救者，是不会忘记其恩德的。"
+    },
+    {
+      "previousPassage": 350,
+      "heading": "",
+      "original": "能言者，俦善博惠，施德者，依道；而救拘执者，养使小人。",
+      "translation": "能言之士，能行善而广施恩惠，有德之人，按照一定的道义准则去救助那些被拘押的人，被拘押的人一旦被救，就会感恩而听命了。"
+    },
+    {
+      "previousPassage": 351,
+      "heading": "",
+      "original": "盖士，当世异时，或当因免阗坑，或当伐害能言，或当破德为雄，或当抑拘成罪，或当戚戚自善，或当败败自立。",
+      "translation": "一些士人，生不逢时，在乱世里侥幸免遭兵乱；有的因善辩而受残害；有的起义成为英雄，更遭受陷害；有的恪守善道；有的虽遭失败，却自强自立。"
+    },
+    {
+      "previousPassage": 353,
+      "heading": "",
+      "original": "是以见形为容，象体为貌，闻声和音，解仇斗郄，缀去却语，摄心守义。",
+      "translation": "控制他人者掌握主动权，而一旦被他人控制，就会失掉许多机遇。 中经 之道就是关于 见形为容，象体为貌，闻声和音，解仇斗郄，缀去却语，摄心守义 的原则探讨。"
+    },
+    {
+      "previousPassage": 356,
+      "heading": "",
+      "original": "有守之人，目不视非、耳不听邪，言必《诗》、《书》，行不僻淫，以道为形，以德为容，貌庄色温，不可象貌而得也，如是隐情塞郄而去之。",
+      "translation": "伪狡者，仅凭他们的形容和外貌就能够辨识他们；而恪守道德的有为之人，他们不看违背礼节的事，耳朵不听邪恶之言，他们谈论的都是《诗经》《尚书》之类，他们没有乖僻淫乱行为。他们以道为外貌，以德为容颜，相貌端庄神色温和，不能光从外表来辨识他们。常常是隐名埋姓而回避人世。"
+    },
+    {
+      "previousPassage": 357,
+      "heading": "",
+      "original": "闻声和音 ，谓声气不同，则恩爱不接。",
+      "translation": "闻声和音 ，听到声音是否与之相合，也是一种方法。"
+    },
+    {
+      "previousPassage": 359,
+      "heading": "",
+      "original": "能为四声主，其唯宫乎？",
+      "translation": "就如同在五音中，商与角两种声音不相和，徵与羽不般配一样。"
+    },
+    {
+      "previousPassage": 360,
+      "heading": "",
+      "original": "故音不和则不悲，是以声散、伤、丑、害者，言必逆于耳也。",
+      "translation": "能成为四声的主音唯有宫声而已。所以说，音声不和谐，悲伤韵律是不会产生的，散、伤、丑、害都是不和之音，如果把它表现出来一定是很难入耳的。"
+    },
+    {
+      "previousPassage": 362,
+      "heading": "",
+      "original": "解仇斗郄 ，谓解赢微之仇。斗郄者，斗强也。",
+      "translation": "所谓 解仇斗郄 ，就是解决矛盾。 解仇 是调解两个弱小者的不和； 斗郄 则是当两个强大的国家不和时，使他们相争的策略。"
+    },
+    {
+      "previousPassage": 363,
+      "heading": "",
+      "original": "强郄既斗，称胜者，高其功，盛其势。",
+      "translation": "强大敌手相斗时，得胜的一方，夸大其功业，虚张声势。"
+    },
+    {
+      "previousPassage": 365,
+      "heading": "",
+      "original": "故胜盅，闻其功势，苟进而不知退。",
+      "translation": "所以，得胜者，一听到人们称赞他的威势，就会轻敌而贸然进攻。"
+    },
+    {
+      "previousPassage": 366,
+      "heading": "",
+      "original": "弱者闻哀其负，见其伤则强大力倍，死为是也。",
+      "translation": "而失败者，听到有人同情他的不幸时，反而会努力支撑，拼死抵抗。"
+    },
+    {
+      "previousPassage": 367,
+      "heading": "",
+      "original": "郄无极大，御无强大，则皆可胁而并。",
+      "translation": "敌人虽然强大，往往有弱点，对方虽说有防御，而实际力量并不一定强大。我方是可以用强大的兵势胁迫对方，让他们服从，吞并其国家。"
+    },
+    {
+      "previousPassage": 369,
+      "heading": "",
+      "original": "故接贞信者，称其行、厉其志，言可为可复，会之期喜，以他人之庶，引验以结往，明款款而去之。",
+      "translation": "所以遇到忠贞信义的人，一定要称颂他的德行，鼓励他再接再厉。表示可以再度合作，后会有期，对方一定会很高兴。以他人之幸运，去引验他往日的光荣，即使款款而去，也必定十分留恋于我们。"
+    },
+    {
+      "previousPassage": 371,
+      "heading": "",
+      "original": "故言多必有数短之处，议其短验之。",
+      "translation": "因为人话说的太多，就一定会有过失。要议论他的过失，并加以验证。"
+    },
+    {
+      "previousPassage": 372,
+      "heading": "",
+      "original": "动以忌讳，示以时禁，其人因以怀惧，然后结以安其心，收语尽藏而却之，无见己之所不能于多方之人。",
+      "translation": "要经常揭他忌讳的短处，并证明它是触犯了时政所禁止的。这样他就会畏惧，真诚地安抚他恐惧的心向他表明自己没有恶意，让他安心。对以前说过的话，也不再说了，暗中则藏起这些证据，秘不示人。"
+    },
+    {
+      "previousPassage": 373,
+      "heading": "",
+      "original": "摄心 者，谓逢好学伎术者，则为之称远。",
+      "translation": "而且，还要叮嘱他不要再把这些过失暴露给有见识的人。"
+    },
+    {
+      "previousPassage": 374,
+      "heading": "",
+      "original": "方验之，敬以奇怪，人系其心于己。效之于人，验去，乱其前，吾归诚于己。",
+      "translation": "摄心 的方法是，遇到那些好学且技艺高超的人，应该四处宣扬，为他扩大影响，然后验证他的本领，让远近的人都尊敬他，并惊叹他的奇才异能，别人则将会与自己拉近关系。"
+    },
+    {
+      "previousPassage": 376,
+      "heading": "",
+      "original": "喜以自所不见之事，终可以观漫澜之命，使有后会。 守义 者，谓守以人义。",
+      "translation": "遇到沉于酒色的人，就要用音乐感动他们，并以酒色会致人于死，要忧余命无多，以此，教谕他们，让他们高兴地看到见所未见的事，最终认识到遥远的未来，使命之重大，使之觉得将会与我后会有期。"
+    },
+    {
+      "previousPassage": 377,
+      "heading": "",
+      "original": "探心在内以合也。探心深得其主也。",
+      "translation": "守义 的方法说的是，自己坚持仁义之道，并用仁义探察人心，使对方从心底里广行仁义。"
+    },
+    {
+      "previousPassage": 378,
+      "heading": "",
+      "original": "从外制内，事有系由而随也。",
+      "translation": "通过仁义之道，从外到内控制人心，由此就能无往而不胜。"
+    },
+    {
+      "previousPassage": 379,
+      "heading": "",
+      "original": "故小人比人则左道，而用之至能败家辱国。",
+      "translation": "而小人对待人，则用旁门左道，用此则就会家破国亡。"
+    }
+  ],
+  "qijing-shisanpian": [
+    {
+      "previousPassage": 26,
+      "heading": "",
+      "original": "与其恋子以求生，不若弃子而取势，与其无势而强行，不若因之而自补。",
+      "translation": "与其舍不得丢子而求活，不如丢子而取得大局的优势。与其漫无目标地勉强行棋，不如顺其自然地自行补救。"
+    },
+    {
+      "previousPassage": 31,
+      "heading": "",
+      "original": "凡敌无事而自补者，有侵袭之意也。弃小而不救者，有图大之心也。",
+      "translation": "凡是对手无缘无故地自行补救时，就表明他意在进犯突袭；放弃局部的棋子不救时，就表明他意在争夺大局的优势。"
+    },
+    {
+      "previousPassage": 48,
+      "heading": "",
+      "original": "自始至终，着着求先。",
+      "translation": "自始至终，着着求先。"
+    },
+    {
+      "previousPassage": 84,
+      "heading": "",
+      "original": "有冲，有斡，有绰，有约，有飞，有关，有札，有粘，有顶，有尖，有觑，有门，有打，有断，有行，有捺，有立，有点，有聚，有跷，有夹，有拶，有避，有刺，有勒，有扑，有征，有劫，有持，有杀，有松，有盘。",
+      "translation": "有冲，有斡，有绰，有约，有飞，有关，有札，有粘，有顶，有尖，有觑，有门，有打，有断，有行，有立，有捺，有点，不征，有劫，有持，有杀，有松，有盘。"
+    },
+    {
+      "previousPassage": 108,
+      "heading": "",
+      "original": "皆筹为溢，停路为芇。",
+      "translation": "全是筹嫌多余，停路则属于和棋。"
+    }
+  ],
+  "sanzijing": [
+    {
+      "previousPassage": 3,
+      "heading": "",
+      "original": "昔孟母，择邻处。",
+      "translation": "为了使人不变坏，最重要的方法就是要专心致志地去教育孩子。"
+    },
+    {
+      "previousPassage": 12,
+      "heading": "",
+      "original": "香九龄，能温席。孝于亲，所当执。融四岁，能让梨，悌于长，宜先知。",
+      "translation": "一个人首先要学的是孝敬父母和友爱兄弟的道理，接下来是学习看到和听到的知识。并且要知道基本的算术，认识文字，阅读文学。"
+    },
+    {
+      "previousPassage": 13,
+      "heading": "",
+      "original": "首孝悌，次见闻。知某数，识某文。一而十，十而百。百而千，千而万。",
+      "translation": "我国采用十进位算术方法：一到十是基本的数字，然后十个十是一百，十个一百是一千，十个一千是一万一直变化下去。"
+    },
+    {
+      "previousPassage": 16,
+      "heading": "",
+      "original": "三纲者，君臣义。父子亲，夫妇顺。曰春夏，曰秋冬。",
+      "translation": "什么是 三纲 ？ 三纲 是人与人之间关系应该遵守的三个行为准则，就是君王与臣子的言行要合乎义理，父母子女之间相亲相爱，夫妻之间和顺相处。春、夏、秋、冬叫做四季。"
+    },
+    {
+      "previousPassage": 20,
+      "heading": "",
+      "original": "此五行，本乎数。十干者，甲至癸。",
+      "translation": "太阳运行的轨道叫 黄道 ，在地球中央有一条假想的与地轴垂直的大圆圈，这就是赤道。"
+    },
+    {
+      "previousPassage": 21,
+      "heading": "",
+      "original": "十二支，子至亥。曰黄道，日所躔。曰赤道，当中权。赤道下，温暖极。",
+      "translation": "在赤道地区，温度最高，气候特别炎热，从赤道向南北两个方向，气温逐渐变低。"
+    },
+    {
+      "previousPassage": 22,
+      "heading": "",
+      "original": "我中华，在东北。",
+      "translation": "中国是地处地球的东北边。"
+    },
+    {
+      "previousPassage": 23,
+      "heading": "",
+      "original": "寒燠均，霜露改。右高原，左大海。",
+      "translation": "中国气候冷暖匀称而有霜露。右边是高原，左边是大海。"
+    },
+    {
+      "previousPassage": 24,
+      "heading": "",
+      "original": "曰江河，曰淮济。此四渎，水之纪。",
+      "translation": "中国直接流入大海的有长江、黄河、淮河和济水，这四条大河是中国河流的代表。"
+    },
+    {
+      "previousPassage": 25,
+      "heading": "",
+      "original": "曰岱华，嵩恒衡。此五岳，山之名。",
+      "translation": "中国的五大名山，称为 五岳 ，就是东岳泰山、西岳华山、中岳嵩山、南岳衡山、北岳恒山，这五座山是中国大山的代表。"
+    },
+    {
+      "previousPassage": 26,
+      "heading": "",
+      "original": "古九州，今改制，称行省，三十五。",
+      "translation": "中国汉时以辖九州统管全国，现为省，总共三十五个。"
+    },
+    {
+      "previousPassage": 27,
+      "heading": "",
+      "original": "曰士农，曰工商。此四民，国之良。",
+      "translation": "知识分子、农民、工人和商人，是国家不可缺少的栋梁，称为四民，这是社会重要的组成部分。"
+    },
+    {
+      "previousPassage": 28,
+      "heading": "",
+      "original": "曰仁义，礼智信。此五常，不容紊。地所生，有草木。",
+      "translation": "如果所有的人都能以仁、义、礼、智、信这五种不变的法则作为处事做人的标准，社会就会永葆祥和，所以每个人都应遵守，不可怠慢疏忽。"
+    },
+    {
+      "previousPassage": 29,
+      "heading": "",
+      "original": "此植物，遍水陆。有虫鱼，有鸟兽。",
+      "translation": "除了人类，在地球上还有花草树木，这些属于植物，在陆地上和水里到处都有。"
+    },
+    {
+      "previousPassage": 30,
+      "heading": "",
+      "original": "此动物，能飞走。稻粱菽，麦黍稷。",
+      "translation": "虫、鱼、鸟、兽属于动物，这些动物有的能在天空中飞，有的能在陆地上走，有的能在水里游。"
+    },
+    {
+      "previousPassage": 34,
+      "heading": "",
+      "original": "爱恶欲，七情俱。",
+      "translation": "后来被人们渐渐驯化后，才成为人类日常生活的必需品。"
+    },
+    {
+      "previousPassage": 35,
+      "heading": "",
+      "original": "青赤黄，及黑白。此五色，目所识。",
+      "translation": "高兴叫做喜，生气叫做怒，伤心叫做哀，害怕叫做惧，心里喜欢叫爱，讨厌叫恶，内心很贪恋叫做欲，合起来叫七情。"
+    },
+    {
+      "previousPassage": 36,
+      "heading": "",
+      "original": "酸苦甘，及辛咸。此五味，口所含。膻焦香，及腥朽。",
+      "translation": "鼻子可以闻出东西的气味，气味主要有五种，即羊膻味、烧焦味、香味、鱼腥味和腐朽味。"
+    },
+    {
+      "previousPassage": 37,
+      "heading": "",
+      "original": "此五臭，鼻所嗅。匏土革，木石金。丝与竹，乃八音。",
+      "translation": "中国古代人把制造乐器的材料，分为八种，即匏瓜、黏土、皮革、木块、石头、金属、丝线与竹子，称为 八音 。"
+    },
+    {
+      "previousPassage": 38,
+      "heading": "",
+      "original": "曰平上，曰去入。",
+      "translation": "中国古代把说话声音的声调分为平、上、去、入四种。"
+    },
+    {
+      "previousPassage": 39,
+      "heading": "",
+      "original": "此四声，宜调协。",
+      "translation": "四声的运用必须和谐，听起来才能使人舒畅。"
+    },
+    {
+      "previousPassage": 41,
+      "heading": "",
+      "original": "自子孙，至玄曾。",
+      "translation": "由自己的儿子、孙子再接下去，就是曾孙和玄孙。"
+    },
+    {
+      "previousPassage": 42,
+      "heading": "",
+      "original": "乃九族，人之伦。父子恩，夫妇从。兄则友，弟则恭。长幼序，友与朋。君则敬，臣则忠。此十义，人所同。当师叙，勿违背。",
+      "translation": "前面提到的十义：父慈、子孝、夫和、妻顺、兄友、弟恭、朋信、友义、君敬、臣忠，这是人人都应遵守的，千万不能违背。"
+    },
+    {
+      "previousPassage": 43,
+      "heading": "",
+      "original": "斩齐衰，大小功。至缌麻，五服终。",
+      "translation": "斩衰、齐衰、大功、小功和缌麻，这是中国古代亲族中不同的人死去时穿的五种孝服。"
+    },
+    {
+      "previousPassage": 44,
+      "heading": "",
+      "original": "礼乐射，御书数。古六艺，今不具。",
+      "translation": "礼法、音乐、射箭、驾车、书法和算数是古代读书人必须学习的六种技艺，这六种技艺到现已经没有人能同时具备了。"
+    },
+    {
+      "previousPassage": 45,
+      "heading": "",
+      "original": "惟书学，人共遵。",
+      "translation": "在六艺中，只有书法现今社会还是每个人都推崇的。"
+    },
+    {
+      "previousPassage": 46,
+      "heading": "",
+      "original": "既识字，讲说文。有古文，大小篆。隶草继，不可乱。",
+      "translation": "中国的文字发展经历了古文、大篆、小篆、隶书、草书，这一定要认清楚，不可搞混乱了。"
+    },
+    {
+      "previousPassage": 47,
+      "heading": "",
+      "original": "若广学，惧其繁。但略说，能知原。",
+      "translation": "假如想广泛地学习知识，实在是不容易的事，也无从下手，但如能做大体研究，还是能了解到许多基本的道理。"
+    },
+    {
+      "previousPassage": 60,
+      "heading": "",
+      "original": "我周公，作周礼。著六官，存治体。",
+      "translation": "周公著作了《周礼》，其中记载着当时六宫的官制以及国家的组成情况。"
+    },
+    {
+      "previousPassage": 65,
+      "heading": "",
+      "original": "五子者，有荀扬。文中子，及老庄。",
+      "translation": "子书繁杂，必须选择比较重要的来读，并且要记住每件事的本末因果。五子是指荀子、扬子、文中子、老子和庄子。"
+    },
+    {
+      "previousPassage": 67,
+      "heading": "",
+      "original": "考世系，知终始。自羲农，至黄帝。",
+      "translation": "经书和子书读熟了以后，再读史书、读史时必须要考究各朝各代的世系，明白他们盛衰的原因，才能从历史中记取教训。"
+    },
+    {
+      "previousPassage": 68,
+      "heading": "",
+      "original": "号三皇，居上世。唐有虞，号二帝。相揖逊，称盛世。",
+      "translation": "自伏羲氏、神农氏到黄帝，这三位上古时代的帝王都能勤政爱民、非常伟大，因此后人尊称他们为 三皇 。"
+    },
+    {
+      "previousPassage": 80,
+      "heading": "",
+      "original": "魏蜀吴，争汉鼎。",
+      "translation": "汉朝的帝位传了两百多年，到了孝平帝时，就被王莽篡夺了。"
+    },
+    {
+      "previousPassage": 90,
+      "heading": "",
+      "original": "炎宋兴，受周禅。十八传，南北混。辽与金，皆称帝。元灭金，绝宋世。",
+      "translation": "北方的辽人、金人和蒙古人都建立了国家，自称皇帝，最后蒙古人灭了金朝和宋朝，建立了元朝，重又统一了中国。"
+    },
+    {
+      "previousPassage": 91,
+      "heading": "",
+      "original": "舆图广，超前代。",
+      "translation": "元朝的疆域很广大，所统治的领土，超过了以前的每一个朝代。"
+    },
+    {
+      "previousPassage": 92,
+      "heading": "",
+      "original": "九十年，国祚废。",
+      "translation": "然而它只维持了短短九十年，就被农民起义推翻了。"
+    },
+    {
+      "previousPassage": 93,
+      "heading": "",
+      "original": "太祖兴，国大明。号洪武，都金陵。",
+      "translation": "元朝末年，明太祖朱元璋起义，最后推翻元朝统治，统一全国，建立大明，年号洪武，定都在金陵。"
+    },
+    {
+      "previousPassage": 94,
+      "heading": "",
+      "original": "迨成祖，迁燕京。",
+      "translation": "到明成祖即位后，把国都由金陵迁到北方的燕京。"
+    },
+    {
+      "previousPassage": 95,
+      "heading": "",
+      "original": "十六世，至崇祯。",
+      "translation": "明朝共传了十六个皇帝，直到崇祯皇帝为止，明朝就灭亡了。"
+    },
+    {
+      "previousPassage": 96,
+      "heading": "",
+      "original": "权阉肆，寇如林。李闯出，神器焚。",
+      "translation": "明朝末年，宦官专权，天下大乱，老百姓纷纷起义，以闯王李自成为首的起义军攻破北京，迫使崇祯皇帝自杀，明朝最后灭亡。"
+    },
+    {
+      "previousPassage": 97,
+      "heading": "",
+      "original": "清世祖，膺景命。靖四方，克大定。由康雍，历乾嘉，民安富，治绩夸。",
+      "translation": "清军入关后，清世祖顺治皇帝在北京登上帝座，平定了各地的混乱局面，使得老百姓可以重新安定地生活。"
+    },
+    {
+      "previousPassage": 98,
+      "heading": "",
+      "original": "道咸间，变乱起，始英法，扰都鄙。",
+      "translation": "顺治皇帝以后，分别是康熙、雍正、乾隆和嘉庆四位皇帝，在此期间，天下太平，人民生活比较安定，国家也比较强盛。"
+    },
+    {
+      "previousPassage": 99,
+      "heading": "",
+      "original": "同光后，宣统弱，传九帝，满清殁。革命兴，废帝制，立宪法，建民国。",
+      "translation": "孙中山领导的辛亥革命，推翻了清朝政府的统治，废除了帝制，建立了宪法，成立了中华民国政府，孙中山任临时大总统。"
+    },
+    {
+      "previousPassage": 100,
+      "heading": "",
+      "original": "古今史，全在兹。",
+      "translation": "三皇五帝到建立民国的古今历史，全都列在此处了。"
+    },
+    {
+      "previousPassage": 101,
+      "heading": "",
+      "original": "载治乱，知兴衰。史虽繁，读有次。",
+      "translation": "通过对历史的学习，可以了解各朝各代的治乱兴衰，领悟到许多有益的东西。"
+    },
+    {
+      "previousPassage": 102,
+      "heading": "",
+      "original": "史记一，汉书二。后汉三，国志四。",
+      "translation": "中国的历史书虽然纷繁、复杂，但在读的时候应该有次序：先读《史记》，然后读《汉书》。"
+    },
+    {
+      "previousPassage": 103,
+      "heading": "",
+      "original": "兼证经，参通鉴。读史者，考实录。",
+      "translation": "第三读《后汉书》，第四读《三国志》，读的同时，还要参照经书，参考《资治通鉴》，这样就可以更好地了解历史的治乱兴衰了。"
+    },
+    {
+      "previousPassage": 111,
+      "heading": "",
+      "original": "如负薪，如挂角。",
+      "translation": "两人都很穷，买不起书，但还不忘勤奋读书。"
+    },
+    {
+      "previousPassage": 112,
+      "heading": "",
+      "original": "身虽劳，犹苦卓。",
+      "translation": "东汉的孙敬读书时把自己的头发拴在屋梁上，以免打瞌睡。"
+    },
+    {
+      "previousPassage": 113,
+      "heading": "",
+      "original": "苏老泉，二十七。始发奋，读书籍。",
+      "translation": "战国时苏秦读书每到疲倦时就用锥子刺大腿，他们不用别人督促而自觉勤奋苦读。"
+    },
+    {
+      "previousPassage": 117,
+      "heading": "",
+      "original": "莹八岁，能咏诗。",
+      "translation": "北齐一个叫祖莹的人，八岁就能吟诗。"
+    },
+    {
+      "previousPassage": 122,
+      "heading": "",
+      "original": "唐刘晏，方七岁。举神童，作正字。",
+      "translation": "唐玄宗时，有个叫刘晏的孩子，才七岁，就被推举为神童，并且做了负责刊正文字的官。"
+    },
+    {
+      "previousPassage": 123,
+      "heading": "",
+      "original": "彼虽幼，身已仕。有为者，亦若是。",
+      "translation": "刘晏虽然年纪小，但却已经做官，担当国家给他的重任，要想成为一个有用的人，只要勤奋好学，也可以和刘晏一样名扬后世。"
+    },
+    {
+      "previousPassage": 126,
+      "heading": "",
+      "original": "人不学，不如物。幼而学，壮而行。",
+      "translation": "人要是不懂得学习，以自己的知识、技能来实现自己的价值，连动物都不如。"
+    },
+    {
+      "previousPassage": 128,
+      "heading": "",
+      "original": "光于前，裕于后。人遗子，金满赢。",
+      "translation": "如果你为人民做出应有的贡献，人民就会赞扬你，而父母也可以得到荣耀，给祖先增添了光彩，也给下代留下了好的榜样。"
+    },
+    {
+      "previousPassage": 129,
+      "heading": "",
+      "original": "我教子，唯一经。勤有功，戏无益。",
+      "translation": "勤奋上进的人都会有好的收获，而只顾贪玩，浪费了大好时光是一定要后悔的。"
+    },
+    {
+      "previousPassage": 130,
+      "heading": "",
+      "original": "戒之哉，宜勉力。",
+      "translation": "要时刻提醒自己，勉励自己好好学习。"
+    }
+  ],
+  "qianziwen": [
+    {
+      "previousPassage": 3,
+      "heading": "",
+      "original": "闰余成岁，律吕调阳。云腾致雨，露结为霜。",
+      "translation": "积累数年的闰余并成一个月，放在闰年里；古人还用六律六吕来确定一年当中的二十四节气。水蒸气向上升腾遇冷就形成雨；露水碰上寒夜，很快就凝结为霜。"
+    },
+    {
+      "previousPassage": 4,
+      "heading": "",
+      "original": "金生丽水，玉出昆冈。",
+      "translation": "黄金产自金沙江底，玉石出自昆仑山岗。"
+    },
+    {
+      "previousPassage": 6,
+      "heading": "",
+      "original": "果珍李柰，菜重芥姜。",
+      "translation": "所有水果中，最珍贵的是李子和柰子，所有蔬菜中最重要的是芥和姜。"
+    },
+    {
+      "previousPassage": 13,
+      "heading": "",
+      "original": "遐迩一体，率宾归王。",
+      "translation": "这些君王爱抚、体恤老百姓，使得四方各族人都归附向往。"
+    },
+    {
+      "previousPassage": 14,
+      "heading": "",
+      "original": "鸣凤在竹，白驹食场。",
+      "translation": "凤凰在竹林中欢快地鸣唱，小白马在草场上悠闲自在地吃草。"
+    },
+    {
+      "previousPassage": 17,
+      "heading": "",
+      "original": "女慕贞洁，男效才良。",
+      "translation": "女子要仰慕那些持身严谨的贞妇洁女，男子要效仿那些才德兼备的贤人。"
+    },
+    {
+      "previousPassage": 19,
+      "heading": "",
+      "original": "罔谈彼短，靡恃己长。信使可覆，器欲难量。墨悲丝染，诗赞羔羊。",
+      "translation": "墨子为白丝染色不褪而悲泣，《诗经》里的《羔羊》篇，因赞颂羔羊能始终保持洁白如一而传颂四海。"
+    },
+    {
+      "previousPassage": 24,
+      "heading": "",
+      "original": "尺璧非宝，寸阴是竞。",
+      "translation": "一尺长的璧玉算不上宝贵，一寸短的光阴却值得珍惜。"
+    },
+    {
+      "previousPassage": 27,
+      "heading": "",
+      "original": "临深履薄，夙兴温凊。似兰斯馨，如松之盛。",
+      "translation": "侍奉君王要如面临深渊或踩在薄冰上一样小心谨慎；侍奉父母要早起晚睡，让父母冬暖夏凉。能这样去做，德行就同兰花一样馨香，同松柏一样茂盛。"
+    },
+    {
+      "previousPassage": 28,
+      "heading": "",
+      "original": "川流不息，渊澄取映。",
+      "translation": "还能延及子孙，像大河川流不息；影响世人，像碧潭清澄照人。"
+    },
+    {
+      "previousPassage": 44,
+      "heading": "",
+      "original": "坚持雅操，好爵自縻。",
+      "translation": "坚定地保持着高尚的情操，好的职位自然会为你所有。"
+    },
+    {
+      "previousPassage": 46,
+      "heading": "",
+      "original": "背邙面洛，浮渭据泾。",
+      "translation": "洛阳北靠邙山，面临洛水；西京长安北横渭水，远据泾河。"
+    },
+    {
+      "previousPassage": 49,
+      "heading": "",
+      "original": "丙舍旁启，甲帐对楹。",
+      "translation": "正殿两边的配殿从侧面开启，豪华的帐幕对着高高的楹柱。"
+    },
+    {
+      "previousPassage": 54,
+      "heading": "",
+      "original": "杜稿钟隶，漆书壁经。府罗将相，路侠槐卿。",
+      "translation": "书殿中有杜度草书的手稿、钟繇的隶书的真迹，有从汲县魏安厘王冢中发现掘出来的漆写古书，以及汉代鲁恭王在曲阜孔庙墙壁内发现的古文经书。"
+    },
+    {
+      "previousPassage": 62,
+      "heading": "",
+      "original": "绮回汉惠，说感武丁。",
+      "translation": "汉惠帝做太子时靠绮里季才幸免废黜，商君武丁感梦而得贤相傅说。"
+    },
+    {
+      "previousPassage": 70,
+      "heading": "",
+      "original": "岳宗泰岱，禅主云亭。",
+      "translation": "五岳以泰山为尊，历代帝王都在云山和亭山主持禅礼。"
+    },
+    {
+      "previousPassage": 72,
+      "heading": "",
+      "original": "昆池碣石，钜野洞庭。",
+      "translation": "赏池赴昆明滇池，观海临河北碣石，看泽去山东钜野，望湖上湖南洞庭。"
+    },
+    {
+      "previousPassage": 73,
+      "heading": "",
+      "original": "旷远绵邈，岩岫杳冥。",
+      "translation": "江河源远流长，湖海宽广无边。"
+    },
+    {
+      "previousPassage": 78,
+      "heading": "",
+      "original": "庶几中庸，劳谦谨敕。",
+      "translation": "做人要尽可能合乎中庸的标准，勤奋、谦逊、谨慎，懂得规劝告诫自己。"
+    },
+    {
+      "previousPassage": 79,
+      "heading": "",
+      "original": "聆音察理，鉴貌辨色。",
+      "translation": "听别人说话，要仔细审察是否合理；看别人面孔，要小心辨析他的脸色。"
+    },
+    {
+      "previousPassage": 82,
+      "heading": "",
+      "original": "殆辱近耻，林皋幸即。",
+      "translation": "知道有危险耻辱的事快要发生，还不如归隐山林为好。"
+    },
+    {
+      "previousPassage": 83,
+      "heading": "",
+      "original": "两疏见机，解组谁逼。",
+      "translation": "汉代的疏广、疏受预见到危患的苗头就告老还乡，哪里有谁逼迫他们辞去官职？"
+    },
+    {
+      "previousPassage": 84,
+      "heading": "",
+      "original": "索居闲处，沉默寂寥。",
+      "translation": "离群独居，悠闲度日，整天不用多费唇舌，清静无为岂不是好事。"
+    },
+    {
+      "previousPassage": 87,
+      "heading": "",
+      "original": "枇杷晚翠，梧桐早凋。",
+      "translation": "池里的荷花开得光彩烂灼，园中的草木刚刚抽出嫩芽。"
+    },
+    {
+      "previousPassage": 88,
+      "heading": "",
+      "original": "陈根委翳，落叶飘摇。",
+      "translation": "枇杷到了冬天叶子还是苍翠欲滴，梧桐刚刚交秋就早早地凋谢了。"
+    },
+    {
+      "previousPassage": 90,
+      "heading": "",
+      "original": "易輶攸畏，属耳垣墙。",
+      "translation": "寒秋时节，远游的鲲鹏独自高飞，直冲布满彩霞的云霄。"
+    },
+    {
+      "previousPassage": 91,
+      "heading": "",
+      "original": "具膳餐饭，适口充肠。",
+      "translation": "汉代王充在街市上沉迷留恋于读书，眼睛注视的都是书袋和书箱。"
+    },
+    {
+      "previousPassage": 92,
+      "heading": "",
+      "original": "饱饫烹宰，饥厌糟糠。",
+      "translation": "说话最怕旁若无人，毫无禁忌；要留心隔着墙壁有人在贴耳偷听。"
+    },
+    {
+      "previousPassage": 95,
+      "heading": "",
+      "original": "纨扇圆絜，银烛炜煌。",
+      "translation": "亲属、朋友会面要盛情款待，老人、小孩的食物应和自己不同。"
+    },
+    {
+      "previousPassage": 96,
+      "heading": "",
+      "original": "昼眠夕寐，蓝笋象床。",
+      "translation": "小妾婢女要管理好家务，尽心恭敬地服待好主人。"
+    },
+    {
+      "previousPassage": 97,
+      "heading": "",
+      "original": "弦歌酒宴，接杯举觞。",
+      "translation": "绢制的团扇像满月一样又白又圆，银色的烛台上烛火辉煌。"
+    },
+    {
+      "previousPassage": 100,
+      "heading": "",
+      "original": "稽颡再拜，悚惧恐惶。笺牒简要，顾答审详。",
+      "translation": "情不自禁地手舞足蹈，真是又快乐又安康。"
+    },
+    {
+      "previousPassage": 104,
+      "heading": "",
+      "original": "布射僚丸，嵇琴阮啸。",
+      "translation": "身上有了污垢，就想洗澡，好比手上拿着烫的东西就希望有风把它吹凉。"
+    }
+  ],
+  "dizigui": [
+    {
+      "previousPassage": 1,
+      "heading": "",
+      "original": "首孝悌，次谨信。",
+      "translation": "日常生活中，首先要孝顺父母，友爱兄弟姐妹。"
+    },
+    {
+      "previousPassage": 62,
+      "heading": "",
+      "original": "借人物，及时还。人借物，有勿悭。",
+      "translation": "借用他人的物品用完了要立刻归还；别人借用你的东西，如果有，一定不要吝啬。"
+    },
+    {
+      "previousPassage": 79,
+      "heading": "",
+      "original": "倘掩饰，增一辜。",
+      "translation": "如果不但不认错，还要去掩饰，那就是错上加错了。"
+    }
+  ],
+  "xinjing": [
+    {
+      "previousPassage": 0,
+      "heading": "心经",
+      "original": "观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。舍利子，色不异空，空不异色，色即是空，空即是色，受想行识亦复如是。",
+      "translation": "能够自由自在地观察自身佛性之奥秘的觉者，在运用大智慧深入研究生命是如何到达光辉彼岸的过程时，真实地看到，构成宇宙万事万物的五种因素原本具有可变的空态性质，没有不可变的实体，一切痛苦灾难，都能被这一空态度脱而化解掉。舍利子呀！所有的物质和空是没有区别的，空和物质本质没有不同；物质本身就是空，空就是物质的本身。人的受想行识也是这样。"
+    },
+    {
+      "previousPassage": 2,
+      "heading": "",
+      "original": "是故空中无色，无受想行识，无眼耳鼻舌身意，无色声香味触法，无眼界乃至无意识界，无无明亦无无明尽，乃至无老死，亦无老死尽，无苦集灭道，无智亦无得，以无所得故。菩提萨埵，依般若波罗蜜多故，心无挂碍；无挂碍故，无有恐怖，远离颠倒梦想，究竟涅槃。",
+      "translation": "世间万物都是缘生而聚的，都是空性的。所以没有产生，也不会消散，不会被污染，也就没有洗净，不会增加，也没有减少。因此，在物质性空的理念之下，没有感受、思想、行动、意识、意念，没有作为认知的六种官能以及这六种官能对一切可以成为思想对象的事物的想象。"
+    }
+  ]
+}

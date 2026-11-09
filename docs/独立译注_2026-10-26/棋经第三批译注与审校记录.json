@@ -1,0 +1,848 @@
+[
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 18,
+    "original": "由此觀之，勝負見矣。”",
+    "translation": "由此看来，胜负的趋向就可以分辨了。",
+    "notes": "承接上一段兵法引语，说明事前筹算对于判断胜负的意义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "original": "權輿者，弈棋布置，務守綱格。先於四隅分定勢子，然後拆二斜飛，下勢子一等。立二可以拆三，立三可以拆四，與勢子相望可以拆五。近不必比，遠不必乖。此皆古人之論，後學之規，舍此改作，未之或知。詩曰﹕“靡不有初，鮮克有終。”",
+    "translation": "所谓开端，就是布置棋局时，务必把握基本的格局。先在四个角安排好形成局势的棋子，再采用拆二、斜飞等方法，按层次布置。立二可以拆三，立三可以拆四；有棋子遥相照应时，可以拆五。靠近，不必紧挨；离远，也不应彼此脱节。这都是前人的经验，也是后学可以遵循的准则。离开这些另作安排，结果如何，就不能凭这些经验预知了。《诗》说：“没有谁不肯开始，能够坚持到最后的却很少。”",
+    "notes": "“权舆”指事物的开端，这里指开局。“拆二”“立二”等为棋形和间距的旧称；“下势子一等”句读及具体所指待校，译文只保留分层布置的意思，不把它编成定式。古代开局法的历史背景与现代规则不同，不宜机械照搬。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 20,
+    "original": "博弈之道，貴乎謹嚴。",
+    "translation": "下棋的要领，贵在谨慎而严密。",
+    "notes": "“谨严”兼指思考周全与落子严整，并非一味退守。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 21,
+    "original": "高者在腹，下者在邊，中者佔角，此棋家之常然。",
+    "translation": "水平高的着眼于中腹，低的沿边经营，居中的占取角地；这是棋家常说的一种分别。",
+    "notes": "这是作者所述的古代棋理评价。“高、中、下”不是现代棋力等级，也不能据此推断任何局面都应先争中腹。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 22,
+    "original": "法曰﹕寧輸數子，勿失一先。",
+    "translation": "棋法说：宁肯损失几颗棋子，也不要丢掉一步主动。",
+    "notes": "“先”指先手和主动权。此句强调全局价值，不表示每次弃子换先都合算。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 23,
+    "original": "有先而後，有後而先。",
+    "translation": "有的棋表面抢先，实际却落了后手；有的棋表面退后，实际反而争到了主动。",
+    "notes": "须从后续变化和全局收益判断先后，不能只按落子的次序判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 24,
+    "original": "擊左則視右，攻後則瞻前。",
+    "translation": "攻击左边时，要留意右边；进攻后方时，要照看前方。",
+    "notes": "用前后左右的对举提醒棋手：局部攻势应与其他方向的安危一并考虑。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 25,
+    "original": "兩生勿斷，皆活勿連。",
+    "translation": "对方两块棋若都能自行做活，就不要徒劳地去切断；自己的两块棋若都已活稳，就不必再花一手把它们连起来。",
+    "notes": "“两生”“皆活”着眼于两块棋各自能够生存。分断和连接是否有用，仍须结合具体棋形，不能只看形式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 26,
+    "original": "闊不可太疏，密不可太促。",
+    "translation": "布得宽，不要疏到彼此无法照应；下得密，也不要挤到过分局促。",
+    "notes": "“疏”“促”是在衡量棋子间的有效距离，强调配合而非平均排布。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 28,
+    "original": "彼眾我寡，先謀其生。",
+    "translation": "对方棋子多而己方少时，先要设法保住自己的生存。",
+    "notes": "“众寡”首先指局部力量对比，不只是全盘棋子的总数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 29,
+    "original": "我眾彼寡，務張其勢。",
+    "translation": "己方力量多而对方少时，应当着力扩展自己的势力。",
+    "notes": "“张其势”指把优势转化为有效的控制和进攻，不能等同于盲目追杀。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 30,
+    "original": "善勝者不爭，善陣者不戰。善戰者不敗，善敗者不亂。",
+    "translation": "善于取得胜利的人，不在每处争强；善于布阵的人，能使交战没有必要；善于作战的人，能够避免失败；善于处理败局的人，也不至于失去章法。",
+    "notes": "四层说法分别谈取胜、布势、交战和败局处置。“不争”“不战”是强调经营与判断，不是放弃必要的攻防。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 31,
+    "original": "夫棋始以正合，終以奇勝。必也，四顧其地，牢不可破，方可出人不意，掩人不備。",
+    "translation": "下棋，起初要用稳妥的常法与对手交锋，最后再凭出人意料的变化取胜。一定要先顾全各处，使自己的阵势坚固、难以攻破，然后才可以趁对方没有预料、没有准备时出击。",
+    "notes": "“正”“奇”是常法与变法的配合。文意把自身稳固作为发动奇招的前提。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 33,
+    "original": "隨手而下者，無謀之人也。",
+    "translation": "只凭顺手便落子，是没有筹划的表现。",
+    "notes": "“随手”指未加思索的机械应手，不是指行棋速度本身。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 34,
+    "original": "不思而應者，取敗之道也。",
+    "translation": "不经思考就回应，是走向失败的做法。",
+    "notes": "即使对手的一手看似需要立即回应，也应先判断是否真有必要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 35,
+    "original": "詩云﹕“惴惴小心，如臨於谷。”",
+    "translation": "《诗》说：“心中戒惧，小心谨慎，如同站在深谷旁边。”",
+    "notes": "“惴惴”形容戒惧不安。这里借诗句强调临局警觉，并非提倡畏缩。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 36,
+    "original": "夫弈棋，緒多則勢分，勢分則難救。",
+    "translation": "下棋时，头绪铺得太多，力量就会分散；力量分散，各处便难以兼顾救应。",
+    "notes": "“绪”可理解为需要分别经营、照顾的线索和局部；并非棋块数量越少就一定越好。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 37,
+    "original": "投棋勿逼，逼則使彼實而我虛。",
+    "translation": "投子布局，不要一味逼近对手；逼得不当，反会使对方走得坚实，自己却留下空虚。",
+    "notes": "逼攻若帮助对方顺势补强而自身未得实利，便有“彼实我虚”的危险。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 38,
+    "original": "虛則易攻，實則難破。",
+    "translation": "空虚的阵势容易遭到攻击，坚实的阵势则难以攻破。",
+    "notes": "“虚”“实”指棋形与力量是否充足，不是盘面有没有空点。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 39,
+    "original": "臨時變通，宜勿執一。《",
+    "translation": "应当随着当时的局面灵活变化，不要拘守一种办法。",
+    "notes": "本段末书名号与下一段连读；原文分段保持。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 40,
+    "original": "傳》曰﹕“見可而進，知難而退。”",
+    "translation": "《传》说：“看到可行的机会便前进，知道有难以克服的阻碍便退让。”",
+    "notes": "“可”“难”都要经过判断；退让有时是保存力量的选择。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 42,
+    "original": "夫智者見於未萌，愚者暗於成事。",
+    "translation": "明智的人，在事情还没有萌发时就能看出端倪；愚昧的人，事情已经形成了还看不明白。",
+    "notes": "“未萌”与“成事”相对，强调预察和认识局势的能力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 43,
+    "original": "故知己之害而圖彼之利者，勝。",
+    "translation": "所以，知道自身的隐患，又能筹察对方的有利之处，便有获胜的条件。",
+    "notes": "“图彼之利”有释读余地；本稿取筹察对方优势之意，不擅改底本文字为“害”，也不解成替对方谋利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 44,
+    "original": "知可以戰不可以戰者，勝。",
+    "translation": "能判断什么时候可以交战、什么时候不宜交战，便有获胜的条件。",
+    "notes": "判断是否应战，比逢攻必接更重要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 45,
+    "original": "識眾寡之用者，勝。",
+    "translation": "懂得力量多与少应当怎样运用，便有获胜的条件。",
+    "notes": "人数、子力的多寡须与位置和配合一起考虑，不能只作数量比较。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 46,
+    "original": "以虞待不虞者，勝。",
+    "translation": "自己有准备，去应对没有准备的对手，便有获胜的条件。",
+    "notes": "“虞”在此指预先考虑、防备。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 47,
+    "original": "以逸待勞者，勝。不戰而屈人者，勝。《",
+    "translation": "以从容充足的力量，应对疲于奔命的对手，便有获胜的条件；不必交战就能使对手屈服，也能取得胜利。",
+    "notes": "“逸”“劳”借用兵家语言，在棋局中可理解为形势从容与被迫奔忙的对比。末尾书名号接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 48,
+    "original": "老子》曰﹕“自知者明。”",
+    "translation": "《老子》说：“能够了解自己，才算明察。”",
+    "notes": "“自知”不仅是估量棋力，也包括认识自己的薄弱处和判断偏差。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 49,
+    "original": "夫弈棋布勢，務相接連。",
+    "translation": "下棋布置阵势，务必让各处能够相互联络、彼此接应。",
+    "notes": "“接连”重在有效联系，并不是要求每颗棋子都直接连在一起。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 51,
+    "original": "臨局離爭，雌雄未決，毫厘不可以差焉。",
+    "translation": "面对棋局展开争夺，胜负还没有定下来时，哪怕极小的差错也不应放过。",
+    "notes": "“离争”字样待校；这里依全句译为临局争夺，不据疑字扩写专门术语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 52,
+    "original": "局勢已贏，專精求生。局勢已弱，銳意侵綽。",
+    "translation": "全局已经领先，就应专心把棋走稳、确保生存；局势已经落后，就应积极寻找侵入和争取变化的机会。",
+    "notes": "领先时减小风险，落后时寻求机会，是本句的相对策略；“侵绰”的具体古棋术含义不在这里强定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 53,
+    "original": "沿邊而走，雖得其生者，敗。",
+    "translation": "只顾沿边逃跑，即使那块棋活了，整局仍可能失败。",
+    "notes": "译文用“可能”说明这是棋理上的警告：局部做活未必补得回全局损失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 54,
+    "original": "弱而不伏者，愈屈。",
+    "translation": "势弱却不肯暂时退让，处境只会更加困窘。",
+    "notes": "“伏”在此取低伏、退让之意，不是认输。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 55,
+    "original": "躁而求勝者，多敗。",
+    "translation": "急躁地追求取胜，往往反而失败。",
+    "notes": "“躁”指判断受求胜心催迫，失去稳健。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 56,
+    "original": "兩勢相違，先蹙其外。",
+    "translation": "两方阵势彼此相抗时，先从外侧加以逼压。",
+    "notes": "“相违”与“蹙其外”须结合具体局面理解，不能作为所有接触战的固定次序。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 57,
+    "original": "勢孤援寡，則勿走。機危陣潰，則勿下。",
+    "translation": "棋势孤单、缺少援助，就不要硬把它逃出去；时机危险、阵势已经溃散，就不要继续强行落子。",
+    "notes": "这里告诫不要对无望的局部投入更多棋子，并非任何孤棋都该放弃。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 58,
+    "original": "是故棋有不走之走，不下之下。",
+    "translation": "因此，棋中有一种走法，是不去逃；也有一种应对，是不在那一处继续下。",
+    "notes": "“不走之走”“不下之下”强调弃取和脱先也属于决策，不是围棋规则中的特殊着法名称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 59,
+    "original": "誤人者多方，成功者一路而已。能審局者多勝。《",
+    "translation": "使人出错的途径有很多，而成事所需的合适道路却很有限。能够审清全局的人，往往取胜。",
+    "notes": "“一路而已”是强调正确决策难得的修辞，不必解释成每个局面数学上只有唯一好手。段末书名号接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 60,
+    "original": "易》曰﹕“窮則變，變則通，通則久。”",
+    "translation": "《易》说：“走到穷尽处，就要改变；改变才能通达，通达才能长久。”",
+    "notes": "此处借引语说明局面受阻时需要调整，不能把变招本身视为必然有利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 61,
+    "original": "人生而靜，其情難見；感物而動，然後可辨。",
+    "translation": "人在安静、尚未受到触动时，内在的情性不容易看见；受到外物触动而有所反应之后，才可以分辨。",
+    "notes": "这是作者观察人的方法，接着移用于对局心理，不作为现代心理学定律。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 62,
+    "original": "推之於棋，勝敗可得而先驗。",
+    "translation": "把这个道理用于观察下棋的人，就能预先察看一些影响胜败的征象。",
+    "notes": "“先验”在此是事先察验，不是哲学术语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 63,
+    "original": "持重而廉者多得，輕易而貪者多喪。",
+    "translation": "稳重而不贪取的人，往往有所收获；轻率而贪得的人，往往有所损失。",
+    "notes": "“廉”在这里与“贪”相对，侧重节制取利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 64,
+    "original": "不爭而自保者多勝，務殺而不顧者多敗。",
+    "translation": "不逞一时之争、能够保全自己的人，往往取胜；一心杀棋而不顾其他的人，往往失败。",
+    "notes": "取胜与杀死对方某块棋并非同一件事。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 65,
+    "original": "因敗而思者，其勢進；戰勝而驕者，其勢退。",
+    "translation": "失败以后能够反省，水平就会进步；获胜以后变得骄傲，水平就会退步。",
+    "notes": "“其势”在这里随论人之语译出进退趋势，不限于当盘棋的盘面。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 66,
+    "original": "求己弊不求人之弊者，益；攻其敵而不知敵之攻己者，損。",
+    "translation": "肯查找自己的弊病，而不只盯着别人的弊病，便能受益；只顾攻击对手，却不知道对手也在攻击自己，就会受损。",
+    "notes": "前半谈自省，后半谈攻守兼察，两个层次不可混成单纯防守。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 67,
+    "original": "目凝一局者，其思周；心役他事者，其慮散。",
+    "translation": "目光专注于当前棋局，思考就周密；心思被别的事情牵走，筹虑就会涣散。",
+    "notes": "“目凝”是凝神注视，“心役”指心神被其他事情役使。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 68,
+    "original": "行遠而正者吉，機淺而詐者凶。",
+    "translation": "谋划长远而行事端正，结果就有利；机心浅薄、只想使诈，结果就危险。",
+    "notes": "“吉”“凶”表明作者的价值判断与经验判断，不等同于可保证的胜率。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 69,
+    "original": "能畏敵者強，謂人莫己若者亡。",
+    "translation": "能够敬畏、重视对手的人，才强健有力；认定谁都不如自己的人，会招致失败。",
+    "notes": "“畏敌”指认真对待对手，并非未战先怯。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 70,
+    "original": "意旁通者高，心執一者卑。語默有常，使敵難量。",
+    "translation": "思路能够旁通变化，境界就高；内心拘守一种想法，境界就低。说话与沉默保持常态，会使对手难以揣测。",
+    "notes": "“旁通”指举一反三、通晓变化；后句涉及临局情绪和意图的管理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 71,
+    "original": "動靜無度，招人所惡。《",
+    "translation": "举动和静处都没有分寸，就会引起他人的厌恶。",
+    "notes": "“动静”泛指对局中的言行举止，段末书名号接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 72,
+    "original": "詩》云﹕“他人之心，予時度之。”",
+    "translation": "《诗》说：“别人的心思，我能加以揣度。”",
+    "notes": "“时”在这句古语中不按现代“时间”理解；此处借诗句归结对人情的观察。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 73,
+    "original": "或曰﹕“棋以變詐為務，劫殺為名，豈非詭道耶？”",
+    "translation": "有人说：“围棋把变化和欺诈当作本领，又有劫、杀这些名称，难道不是诡诈之术吗？”",
+    "notes": "这是作者设定的问难，不是本篇最终结论。“劫”“杀”同时是棋术名称，不可直接据名称判断棋手品行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 75,
+    "original": "其是之謂歟？",
+    "translation": "这说的，不正是这个道理吗？",
+    "notes": "承接上一段“正而不谲”，归结不靠盘外欺诈、以正当棋艺竞争的主张。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 76,
+    "original": "凡棋有益之而損者，有損之而益者。有侵而利者，有侵而害者。有宜左投者，有宜右投者。有先著者，有後著者。有緊避者，有慢行者。",
+    "translation": "棋局中，有时增加一些反而造成损失，有时减去一些反而获得好处；有的侵入有利，有的侵入有害；有时宜向左落子，有时宜向右落子；有的手段应先下，有的应后下；有时应紧迫地避让，有时可以从容行棋。",
+    "notes": "这一组对举强调同类着法的利弊取决于条件。“益”“损”不能仅按棋子颗数来算。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 77,
+    "original": "粘子勿前，棄子思後。",
+    "translation": "粘连棋子，不要只看眼前；考虑弃子，要想到后续。",
+    "notes": "“粘子勿前”句意未完全确定，本稿暂依前后相对取“不局限眼前”之意；不能据此认定为特定粘法的棋形规则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 78,
+    "original": "有始近而終遠者，有始少而終多者。",
+    "translation": "有的开头看似近，最终却变得远；有的起初所得少，最后收获却多。",
+    "notes": "“近远”“少多”都是提醒兼看变化结果，不能只按第一手的表象定得失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 79,
+    "original": "欲強外先攻內，欲實東先擊西。",
+    "translation": "想增强外侧，先向内侧施压；想巩固东边，先去攻击西边。",
+    "notes": "通过攻一处、利另一处的联动说明间接取势；不是任何局面都可照用的方位口诀。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 80,
+    "original": "路虛而無眼，則先覷。無害於他棋，則做劫。",
+    "translation": "对方的阵地空虚、又没有眼位时，可以先用觑来探其弱点；若不会牵连危害其他棋块，就可以考虑做劫。",
+    "notes": "“觑”是利用连接薄处迫使对方应对的手段。劫争是否有利还取决于劫材、价值等，本文只列出一项前提。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 81,
+    "original": "饒路則宜疏，受路則勿戰。",
+    "translation": "让路给对方时，布局宜舒展；接受让路时，不宜急于交战。",
+    "notes": "“饶路”“受路”属于古代让棋语境，具体制度和本句适用条件待校，不把“路”直接换算成现代贴目或让子数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 82,
+    "original": "擇地而侵，無礙而進。",
+    "translation": "先选好可以立足的地方再侵入，确认没有阻碍再推进。",
+    "notes": "“择地”要求考虑侵入后的根据和退路，不只寻找一个空点。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 83,
+    "original": "此皆棋家之幽微也，不可不知也。《",
+    "translation": "这些都是下棋时细微而深隐的道理，不能不了解。",
+    "notes": "本段总结前述因局而异的取舍，末尾书名号与下一段连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 84,
+    "original": "易》曰﹕“非天下之至精，其孰能與於此。”",
+    "translation": "《易》说：“若不是天下最精微的本领，谁能参与到这样的境界呢？”",
+    "notes": "“与”在此作参与、达到相应境界解，不作给予解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 85,
+    "original": "夫弈棋者，凡下一子，皆有定名。",
+    "translation": "下棋时，每一种落子的手法，都有一定的名称。",
+    "notes": "本篇重在以名称辨识棋形和手段，不是给每个盘面交叉点命名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 86,
+    "original": "棋之形勢、死生、存亡，因名而可見。",
+    "translation": "棋势如何形成，棋块能否做活、能否保存，都可以借这些名称加以辨认。",
+    "notes": "名称帮助描述局面，并不代替实际计算。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 88,
+    "original": "圍棋之名，三十有二，圍棋之人，意在可周。臨局變化，遠近縱橫，吾不得而知也。",
+    "translation": "这些围棋名称共有三十二个，是要让下棋的人能够周全地理解运用。至于临局时远近纵横的种种变化，就不是我能够一一尽述的了。",
+    "notes": "承接上一段的三十二名；“意在可周”文字有释读余地，本稿按掌握名称以求周备理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 89,
+    "original": "用倖取勝，難逃此名。《",
+    "translation": "即使侥幸取得胜利，所用的手段也难以脱离这些名称。",
+    "notes": "“此名”暂承接本篇的棋术名目理解，句意待结合版本再校；不是把侥幸本身解释成一种正式棋名。段末书名号接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 90,
+    "original": "傳》曰﹕“必也，正名乎棋！”",
+    "translation": "《传》说：“要紧的，应当是把棋的名称辨明吧！”",
+    "notes": "本句带有借用“正名”观念来谈围棋的语气，不把整句当作古代经典中的逐字原引。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "original": "夫圍棋之品有九。一曰入神，二曰坐照，三曰具體，四曰通幽，五曰用智，六曰小巧，七曰斗力，八曰若愚，九曰守拙。",
+    "translation": "围棋的品级分为九等：第一入神，第二坐照，第三具体，第四通幽，第五用智，第六小巧，第七斗力，第八若愚，第九守拙。",
+    "notes": "九品名称是本书的历史品第，自上而下排列，不能直接对应现代段位。“具体”等古语也不能只套用今天的日常词义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 92,
+    "original": "九品之外不可勝計，未能入格，今不複云。《",
+    "translation": "九品以外的人多得数不清，还未进入这些品级，这里就不再逐一说了。",
+    "notes": "“入格”指进入这套品评标准，段末书名号接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 93,
+    "original": "傳》曰﹕“生而知之者，上也；學而知之者，次也；困而學之又其次也。”",
+    "translation": "《传》说：“生来就能明白的，是上等；经过学习才明白的，次一等；遇到困难才去学习的，又次一等。”",
+    "notes": "这里引述的是认识、学习的层次，用来比拟棋艺品第，不表示围棋水平已由天资决定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 94,
+    "original": "夫棋邊不如角，角不如腹。",
+    "translation": "论棋盘上的经营，边上不如角上，角上又不如中腹。",
+    "notes": "这是本段自身的比较说法，和现代常见的开局取地口诀不同；它可能涉及势力、发展空间等评价，不应改成自己熟悉的口诀，也不宜脱离时代与局面套用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 95,
+    "original": "約輕於捺，捺輕於避。",
+    "translation": "约的作用比捺轻，捺的作用又比避轻。",
+    "notes": "“约”“捺”“避”是古棋手段名称，“轻”的具体比较标准待考。译文保留原有次序，不臆定为价值、力度或落子优先级。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 96,
+    "original": "夾有虛實，打有情偽。",
+    "translation": "夹击有实招，也有虚招；打吃有真正的用意，也有佯作的手段。",
+    "notes": "“情伪”指真实意图与佯动，不是说合法打吃本身涉及作弊。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 97,
+    "original": "逢綽多約，遇拶多粘。",
+    "translation": "遇到绰的手段，常用约来应对；遇到拶的逼迫，常用粘来应对。",
+    "notes": "古称“绰”“约”“拶”的确切棋形须结合棋图考释，本稿只译出应对关系，不凭现代词义构造棋图。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 98,
+    "original": "大眼可贏小眼，斜行不如正行。",
+    "translation": "大眼可以胜过小眼，斜着行进不如正着行进。",
+    "notes": "这是作者所列的棋形经验。“大眼”不等于任何大空，“正行”也不能直接推出斜行一律不好；具体适用条件未在此句展开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 99,
+    "original": "兩關對直則先覷，前途有礙則勿徵。",
+    "translation": "双方的关正面相对时，可以先用觑；征子的前路有阻碍时，就不要继续征。",
+    "notes": "“征”对应现代通常写作“征子”的连续追吃手段；前方若有接应子，征路就可能不利。“关”的具体棋形须结合局面。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 100,
+    "original": "施行未成，不可先動。",
+    "translation": "计划中的安排还没有完成，不要过早发动。",
+    "notes": "“施行未成”指布局、手段的准备尚未成就，不是围棋规则的禁止落子条款。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 101,
+    "original": "角盤曲四，局終乃亡。",
+    "translation": "角上盘曲成四的棋形，到终局时就不能存活。",
+    "notes": "“角盘曲四”属于古代死活棋形表述。现代规则对相关局面有具体处理差异，不把本句作为跨规则通用裁判结论，也不在没有棋图时认定所有角部四点形。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 102,
+    "original": "直四扳六，皆是活棋，花聚透點，多無生路。",
+    "translation": "直四、扳六，都是可以活的形；棋子像花一样聚集而被从中点入的，多半难有活路。",
+    "notes": "“直四”“扳六”“花聚”是棋形名称，须配合图形、外部气与对方应手判断；本句不能代替完整死活分析。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 103,
+    "original": "十字不可先紐，勢子在心，勿打角圖。",
+    "translation": "十字相交的局面，不要抢先扭动；关键的棋子在中央时，不要只顾攻击角部的形。",
+    "notes": "“纽”“势子”“角图”的具体所指待校，本稿保留中央与角部、先动与不先动的关系，不虚构特定定式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 104,
+    "original": "弈不欲數，數則怠，怠則不精。弈不欲疏，疏則忘，忘則多失。",
+    "translation": "下棋不要过于频繁：太频繁容易懈怠，懈怠就难以精进；也不要间隔太久：太疏远容易忘却，忘却就容易失误。",
+    "notes": "前一“数”读作表示频繁的古义，与“疏”相对；此处只释词义，不新增程序读音数据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 105,
+    "original": "勝不言，敗不語。振廉讓之風者，君子也；起忿怒之色者，小人也。",
+    "translation": "赢了不夸说，输了不抱怨。能显出廉洁谦让风度的，是君子；显出愤怒怨怼神色的，是小人。",
+    "notes": "“胜不言，败不语”依后文的礼让主题译出，重点是胜败态度，并非要求对局后绝不交谈。“君子”“小人”为作者的道德品评。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 106,
+    "original": "高者無亢，卑者無怯。",
+    "translation": "居于高位或占有优势，不要骄亢；居于低位或处于劣势，也不要胆怯。",
+    "notes": "“高”“卑”在本句兼有地位、态势的意味，不能直接当成现代段位称呼。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 107,
+    "original": "氣和而韻舒者，喜其將勝也。心動而色變者，憂其將敗也。",
+    "translation": "气息平和、神态舒展，是为将要获胜而欣喜；内心不安、脸色变化，是担心将要失败。",
+    "notes": "这是作者据神态观察心理的经验说法，不足以凭表情断定实际胜负。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 108,
+    "original": "赧莫赧於易，恥莫恥於盜。妙莫妙於用松，昏莫昏於複劫。",
+    "translation": "最令人羞惭的，莫过于暗中换子；最可耻的，莫过于偷取棋子。巧妙之处，在于善用松的手段；糊涂之处，在于重复劫争。",
+    "notes": "“易”“盗”依作弊语境暂释为换子、偷子；“松”“复劫”的确切古义仍待考。不可未经棋图和规则核对，便把“复劫”解释为所有再次劫争都错误。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 109,
+    "original": "凡棋直行三則改，方聚四則非。",
+    "translation": "棋子连续直排到三个时，就应考虑改变方向；四颗棋子挤成方块，是不合宜的形。",
+    "notes": "本句是对效率和形状的经验提醒，不表示任何连续三子或四子方形都必然坏。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 110,
+    "original": "勝而路多，名曰贏局；敗而無路，名曰輸籌。",
+    "translation": "获胜而所得的路数较多，叫作赢局；失败而没有所得路数，叫作输筹。",
+    "notes": "“路”“筹”涉及古代计胜、计筹制度，和现代数子、数目规则不可直接互换。“无路”的具体制度含义仍需连同下文考释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 112,
+    "original": "打籌不得過三，淘子不限其數。",
+    "translation": "打筹，不得超过三个；淘子，则不限制其数目。",
+    "notes": "“打筹”“淘子”属于古代计筹、结算语汇。原文没有交代完整程序，暂保留名目，不把“三”任意解释成现代胜目或让子。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 113,
+    "original": "劫有金井、轆轤，有無休之勢，有交遞之圖。弈棋者不可不知也。",
+    "translation": "劫有金井、辘轳等名称，也有无休止的态势和相互交替的棋形。下棋的人，不能不了解这些。",
+    "notes": "这是古代劫形分类，不与现代某一套循环劫规则强行一一对应；“金井”“辘轳”需棋图才能作准确说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 114,
+    "original": "凡棋有敵手，有半先，有先兩，有桃花五，有北斗七。",
+    "translation": "对局有水平相当的敌手，也有半先、先两、桃花五、北斗七等不同安排。",
+    "notes": "这些名称涉及古代先后手、让棋的安排。“桃花五”“北斗七”保留古称，不在缺少规则和棋图时强行规定具体摆子位置。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 115,
+    "original": "夫棋者有無之相生，遠近之相成，強弱之相形，利害之相傾，不可不察也。",
+    "translation": "下棋时，有与无相互生成，远与近相互成就，强与弱互相显现，利与害相互牵动，不能不仔细辨察。",
+    "notes": "借成对的概念说明局势中的相互依存、转化关系，不能把每对概念割裂来看。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 116,
+    "original": "是以安而不泰，存而不驕。",
+    "translation": "所以，局势安稳时也不要松懈过度，能够保存时也不要骄傲。",
+    "notes": "“泰”在这里依上下文取安逸自满之意，与适度安稳有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 117,
+    "original": "安而泰則危，存而驕則亡。《",
+    "translation": "安稳之后便放松警惕，就会陷入危险；保存下来便自高自大，就会走向败亡。",
+    "notes": "承接上句对骄逸的告诫，末尾书名号与下一段连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 118,
+    "original": "易》曰﹕“君子安而不忘危，存而不忘亡。”",
+    "translation": "《易》说：“君子在安定时不忘危险，在保存时不忘败亡。”",
+    "notes": "以居安思危收束全书；用来提醒持续判断形势，不是预言安定一定导致危险。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  }
+]

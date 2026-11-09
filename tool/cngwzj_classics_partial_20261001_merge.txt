@@ -1,0 +1,1 @@
+candidate_rows=1248 existing_rows=74475 added_rows=1240 added_chars=19455 conflicts=0

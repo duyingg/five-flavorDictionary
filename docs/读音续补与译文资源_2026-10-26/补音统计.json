@@ -1,0 +1,18 @@
+{
+  "evidenceCharactersQueried": 52,
+  "singleReadingsAccepted": 50,
+  "supplementedPositions": 932,
+  "remainingPositions": 3833,
+  "books": {
+    "论语": 106,
+    "大学": 7,
+    "中庸": 16,
+    "三字经": 14,
+    "千字文": 2,
+    "孙子兵法": 53,
+    "棋经十三篇": 426,
+    "易传": 93,
+    "老子": 79,
+    "鬼谷子": 136
+  }
+}

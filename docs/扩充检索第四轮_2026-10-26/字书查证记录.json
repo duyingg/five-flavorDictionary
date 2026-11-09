@@ -1,0 +1,525 @@
+[
+  {
+    "character": "未",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%9C%AA",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "局",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%B1%80",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "善",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%96%84",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "周",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%91%A8",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "常",
+    "pinyin": "cháng",
+    "url": "https://www.zdic.net/hans/%E5%B8%B8",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "我",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%88%91",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "柔",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%9F%94",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "志",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%BF%97",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "雖",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%9B%96",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "算",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E7%AE%97",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "寡",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%AF%A1",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "機",
+    "pinyin": "jī",
+    "url": "https://www.zdic.net/hans/%E6%A9%9F",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "損",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%90%8D",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "詐",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%A9%90",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "劫",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%8A%AB",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "品",
+    "pinyin": "pǐn",
+    "url": "https://www.zdic.net/hans/%E5%93%81",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "病",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E7%97%85",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "鬬",
+    "pinyin": "",
+    "url": "https://www.zdic.net/hans/%E9%AC%AC",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "仁",
+    "pinyin": "rén",
+    "url": "https://www.zdic.net/hans/%E4%BB%81",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "新",
+    "pinyin": "xīn",
+    "url": "https://www.zdic.net/hans/%E6%96%B0",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "禮",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E7%A6%AE",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "改",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%94%B9",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "馬",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%A6%AC",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "持",
+    "pinyin": "chí",
+    "url": "https://www.zdic.net/hans/%E6%8C%81",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "寳",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%AF%B3",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "負",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%B2%A0",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "順",
+    "pinyin": "shùn",
+    "url": "https://www.zdic.net/hans/%E9%A0%86",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "日",
+    "pinyin": "rì",
+    "url": "https://www.zdic.net/hans/%E6%97%A5",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "右",
+    "pinyin": "yòu",
+    "url": "https://www.zdic.net/hans/%E5%8F%B3",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "眾",
+    "pinyin": "zhòng",
+    "url": "https://www.zdic.net/hans/%E7%9C%BE",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "始",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%A7%8B",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "手",
+    "pinyin": "shǒu",
+    "url": "https://www.zdic.net/hans/%E6%89%8B",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "虛",
+    "pinyin": "xū",
+    "url": "https://www.zdic.net/hans/%E8%99%9B",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "進",
+    "pinyin": "jìn",
+    "url": "https://www.zdic.net/hans/%E9%80%B2",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "退",
+    "pinyin": "tuì",
+    "url": "https://www.zdic.net/hans/%E9%80%80",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "走",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%B5%B0",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "久",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E4%B9%85",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "形",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%BD%A2",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "聚",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%81%9A",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "直",
+    "pinyin": "zhí",
+    "url": "https://www.zdic.net/hans/%E7%9B%B4",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "輔",
+    "pinyin": "fǔ",
+    "url": "https://www.zdic.net/hans/%E8%BC%94",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "剛",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%89%9B",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "威",
+    "pinyin": "wēi",
+    "url": "https://www.zdic.net/hans/%E5%A8%81",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "美",
+    "pinyin": "měi",
+    "url": "https://www.zdic.net/hans/%E7%BE%8E",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "保",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E4%BF%9D",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "禱",
+    "pinyin": "dǎo",
+    "url": "https://www.zdic.net/hans/%E7%A6%B1",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "顏",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%A1%8F",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "富",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%AF%8C",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "帝",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%B8%9D",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "及",
+    "pinyin": "jí",
+    "url": "https://www.zdic.net/hans/%E5%8F%8A",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "陽",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%99%BD",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "堅",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%A0%85",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "恥",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%81%A5",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "布",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%B8%83",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "貴",
+    "pinyin": "guì",
+    "url": "https://www.zdic.net/hans/%E8%B2%B4",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "木",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%9C%A8",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "陣",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%99%A3",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "陷",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%99%B7",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "犯",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E7%8A%AF",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "今",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E4%BB%8A",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "定",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%AE%9A",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "棄",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%A3%84",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "愚",
+    "pinyin": "yú",
+    "url": "https://www.zdic.net/hans/%E6%84%9A",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "贏",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%B4%8F",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "弱",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%BC%B1",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "躁",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%BA%81",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "益",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E7%9B%8A",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "凶",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%87%B6",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "辭",
+    "pinyin": "cí",
+    "url": "https://www.zdic.net/hans/%E8%BE%AD",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "避",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%81%BF",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "覷",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%A6%B7",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "死",
+    "pinyin": "sǐ",
+    "url": "https://www.zdic.net/hans/%E6%AD%BB",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "門",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E9%96%80",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "圍",
+    "pinyin": "",
+    "url": "https://www.zdic.net/hans/%E5%9C%8D",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "入",
+    "pinyin": "rù",
+    "url": "https://www.zdic.net/hans/%E5%85%A5",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "巧",
+    "pinyin": "qiǎo",
+    "url": "https://www.zdic.net/hans/%E5%B7%A7",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "命",
+    "pinyin": "mìng",
+    "url": "https://www.zdic.net/hans/%E5%91%BD",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "佑",
+    "pinyin": "yòu",
+    "url": "https://www.zdic.net/hans/%E4%BD%91",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "斲",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%96%B2",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "謟",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E8%AC%9F",
+    "error": "Fatal error: http 429 Too Many Requests: Some(\"{\\\"detail\\\":\\\"Rate limit exceeded\\\"}\")"
+  },
+  {
+    "character": "疎",
+    "pinyin": "shū",
+    "url": "https://www.zdic.net/hans/%E7%96%8E",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  }
+]

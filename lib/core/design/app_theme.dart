@@ -1,6 +1,6 @@
+import '../../features/domain/appearance.dart';
 import 'package:flutter/material.dart';
 
-import '../../features/domain/models.dart';
 import '../platform/platform_fonts.dart';
 
 abstract final class AppColors {

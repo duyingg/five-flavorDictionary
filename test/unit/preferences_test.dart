@@ -1,16 +1,91 @@
+import 'package:wuwei_dictionary/features/domain/sentence_note.dart';
+import 'package:wuwei_dictionary/features/domain/script.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content.dart';
+import 'package:wuwei_dictionary/features/domain/appearance.dart';
+import 'package:wuwei_dictionary/features/domain/app_settings.dart';
+import 'package:wuwei_dictionary/features/data/codecs/sentence_note_codec.dart';
+import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wuwei_dictionary/core/design/app_theme.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/preferences_store.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:wuwei_dictionary/features/data/preferences_record_storage.dart';
+import 'package:wuwei_dictionary/features/data/settings/settings_manifest.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
+  test('皮肤导入失败保留重试机会，成功后才登记完成', () async {
+    var attempts = 0;
+    final store = PreferencesStore(loadBundledSkins: () async {
+      if (++attempts == 1) throw StateError('temporary failure');
+      return [];
+    });
+    await store.initializeSettings();
+    final prefs = await SharedPreferences.getInstance();
+    expect(
+        (await SettingsManifest.record.read(PreferencesRecordStorage(prefs)))
+            ?.value
+            .bundledSkinsSeeded,
+        isNot(true));
+    await store.initializeSettings();
+    expect(
+        (await SettingsManifest.record.read(PreferencesRecordStorage(prefs)))
+            ?.value
+            .bundledSkinsSeeded,
+        isTrue);
+    await store.initializeSettings();
+    expect(attempts, 2);
+  });
+
+  test('未知枚举和错误类型设置仅回退对应字段', () async {
+    SharedPreferences.setMockInitialValues({
+      PreferencesKeys.bundledSkinsSeeded: true,
+      PreferencesKeys.dailyType: 'removed-type',
+      PreferencesKeys.fontScale: 'future-size',
+      PreferencesKeys.scriptDisplay: 'old-script',
+      PreferencesKeys.keepHistory: 'false',
+      PreferencesKeys.sidebarWidth: 'wide',
+      PreferencesKeys.maxCharacterLevel: 'three',
+      PreferencesKeys.showPinyin: false,
+    });
+    final store = PreferencesStore();
+    await store.initializeSettings();
+    final loaded = await store.loadSettings();
+    expect(loaded.dailyContentType, DailyContentType.character);
+    expect(loaded.fontScale, AppFontScale.standard);
+    expect(loaded.scriptDisplay, ScriptDisplay.simplified);
+    expect(loaded.keepSearchHistory, isTrue);
+    expect(loaded.sidebarWidth, 68);
+    expect(loaded.maxCharacterLevel, 3);
+    expect(loaded.showPinyin, isFalse);
+  });
+
+  test('单条损坏造句不会隐藏其他记录且读取不覆盖原始数据', () async {
+    final note = SentenceNote(
+        id: 'saved', character: '学', content: '学习', createdAt: DateTime(2026));
+    final source = jsonEncode([
+      SentenceNoteCodec.encode(note),
+      {'id': 'broken'},
+      SentenceNoteCodec.encode(note)
+    ]);
+    SharedPreferences.setMockInitialValues(
+        {PreferencesKeys.sentenceNotes: source});
+    expect(await PreferencesStore().loadSentenceNotes(), hasLength(2));
+    expect(
+        (await SharedPreferences.getInstance())
+            .getString(PreferencesKeys.sentenceNotes),
+        source);
+  });
+
   test('首次启动登记五个随应用提供的皮肤', () async {
-    final loaded = await PreferencesStore().loadSettings();
+    final store = PreferencesStore();
+    await store.initializeSettings();
+    final loaded = await store.loadSettings();
     final prefs = await SharedPreferences.getInstance();
 
     expect(loaded.skin, AppSkin.parchment);
@@ -20,7 +95,11 @@ void main() {
       containsAll(<String>['丹阙鎏金', '华章正红', '鎏金墨玉·锦纹', '青篁晨露', '松月夜读']),
     );
     expect(loaded.importedSkins, hasLength(5));
-    expect(prefs.getBool(PreferencesKeys.bundledSkinsSeeded), isTrue);
+    expect(
+        (await SettingsManifest.record.read(PreferencesRecordStorage(prefs)))
+            ?.value
+            .bundledSkinsSeeded,
+        isTrue);
   });
 
   test('默认皮肤导入不会覆盖已有皮肤选择', () async {
@@ -28,7 +107,9 @@ void main() {
       PreferencesKeys.skin: AppSkin.jade.name,
     });
 
-    final loaded = await PreferencesStore().loadSettings();
+    final store = PreferencesStore();
+    await store.initializeSettings();
+    final loaded = await store.loadSettings();
 
     expect(loaded.skin, AppSkin.jade);
     expect(loaded.importedSkin, isNull);
@@ -69,6 +150,7 @@ void main() {
       showUnicode: false,
       showStrokeOrder: false,
     ));
+    await store.initializeSettings();
     final loaded = await store.loadSettings();
     expect(loaded.globalHanLookupEnabled, isFalse);
     expect(loaded.leftHanded, isTrue);

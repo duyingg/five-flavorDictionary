@@ -1,7 +1,7 @@
 name: wuwei_dictionary
 description: 五味字典——离线中文单字典、汉字学习与传统文化应用
 publish_to: "none"
-version: 1.1.0+37
+version: 1.1.0+51
 environment:
   sdk: ">=3.4.0 <4.0.0"
 
@@ -54,8 +54,17 @@ flutter:
     - assets/data/daily_content.json
     - assets/data/culture_items_v2.json
     - assets/data/culture_passages/
+    - assets/data/culture_annotations/
+    - assets/data/rhyme_books/
+    - assets/data/rhyme_books/pingshui/
+    - assets/data/rhyme_books/cilin/
+    - assets/data/rhyme_books/zhongyuan/
+    - assets/data/rhyme_books/shiyun/
+    - assets/data/rhyme_books/yunfu/
+    - assets/data/rhyme_books/tongyun/
     - assets/data/poetry_standard_index.wvi
     - assets/data/poetry_items_full.wvp
+    - assets/data/poetry_vocabulary/
     - Aatime/makemeahanzi-master/svgs/
     - Aatime/makemeahanzi-master/COPYING
     - Aatime/makemeahanzi-master/LGPL

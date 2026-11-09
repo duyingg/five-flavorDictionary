@@ -2,7 +2,8 @@ import 'package:characters/characters.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import 'dictionary_repository.dart';
+import '../../core/async/async_resource.dart';
+import '../domain/dictionary_repository.dart';
 import 'han_script_converter.dart';
 
 class ContextualPinyinRepository {
@@ -10,13 +11,13 @@ class ContextualPinyinRepository {
       : _bundle = bundle ?? rootBundle;
 
   final AssetBundle _bundle;
-  Future<_ContextualPinyinData>? _loading;
+  final _resource = AsyncResource<_ContextualPinyinData>();
 
   Future<List<String>> resolve(
     String text,
     DictionaryRepository dictionary,
   ) async {
-    final data = await (_loading ??= _load());
+    final data = await _resource.load(_load);
     final characters = text.characters.toList(growable: false);
     final exactMatchCharacters =
         data.converter.toSimplified(text).characters.toList(growable: false);
@@ -33,12 +34,15 @@ class ContextualPinyinRepository {
 
   Future<_ContextualPinyinData> _load() async {
     final values = await Future.wait([
-      _bundle.loadString('assets/data/online_annotated_pinyin.tsv'),
-      _bundle.loadString('assets/data/verified_classic_pinyin_20260929.tsv'),
-      _bundle.loadString('assets/data/tongjia_context_pinyin.tsv'),
-      _bundle.loadString('assets/data/phrase_pinyin.txt'),
+      _bundle.loadString('assets/data/online_annotated_pinyin.tsv',
+          cache: false),
+      _bundle.loadString('assets/data/verified_classic_pinyin_20260929.tsv',
+          cache: false),
+      _bundle.loadString('assets/data/tongjia_context_pinyin.tsv',
+          cache: false),
+      _bundle.loadString('assets/data/phrase_pinyin.txt', cache: false),
     ]);
-    final converter = await HanScriptConverter.load();
+    final converter = await HanScriptConverter.load(bundle: _bundle);
     return compute(
       _decodeContextualPinyinData,
       (values[0], values[1], values[2], values[3], converter),

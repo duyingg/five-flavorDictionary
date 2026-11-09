@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-lunyu",
+  "title": "论语",
+  "passages": 1170,
+  "annotatedPassages": 1170,
+  "headwords": 1010,
+  "selectedSenses": 1157,
+  "references": 1592,
+  "originalTranslationAndPinyinAssetSha256": "89851cca49595731100cbb9c9dacbb28fa09d30c0138679f396d05b532649492",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

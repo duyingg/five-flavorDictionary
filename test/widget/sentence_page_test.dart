@@ -1,13 +1,15 @@
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wuwei_dictionary/app/app_routes.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/app/daily_content_providers.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_repository.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/dictionary/dictionary_pages.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
 import 'package:wuwei_dictionary/features/learning/learning_pages.dart';
 
 ChineseEntry _entry(String character, int level) => ChineseEntry(

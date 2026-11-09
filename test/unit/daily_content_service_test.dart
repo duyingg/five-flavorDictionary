@@ -1,9 +1,14 @@
+import 'package:wuwei_dictionary/features/domain/script.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/app/daily_content_providers.dart';
+import 'package:wuwei_dictionary/features/data/daily_content_repository.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content_service.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
+import 'package:wuwei_dictionary/features/data/word_repository.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

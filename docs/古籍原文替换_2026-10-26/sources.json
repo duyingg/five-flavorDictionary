@@ -1,0 +1,822 @@
+{
+  "論語/全覽": {
+    "title": "論語/全覽",
+    "revision": 1082965,
+    "url": "https://zh.wikisource.org/wiki/%E8%AB%96%E8%AA%9E/%E5%85%A8%E8%A6%BD",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=1082965",
+    "snapshotSha256": "31914757deb5c72b5398ee118fa0348520bc6a3791e868f64850523cee276359",
+    "wikitextSha256": "a75538f324b21492b4e10e5cc5dced4457962105a8d8f4acf140bdf145e6496f",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "禮記/大學": {
+    "title": "禮記/大學",
+    "revision": 11117454,
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E5%A4%A7%E5%AD%B8",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=11117454",
+    "snapshotSha256": "2db6bb6705f7bdef61b30e87ad7aa7443c5a12813ed6b83a6a5eafff214addf7",
+    "wikitextSha256": "ba4b8fa66779d64bb39cbc60570b6ff97dc7c5debdfb928fffaeeeef609f04c7",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "禮記/中庸": {
+    "title": "禮記/中庸",
+    "revision": 11117440,
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E4%B8%AD%E5%BA%B8",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=11117440",
+    "snapshotSha256": "c56e641949f0804099ed6f1734e6e357b833934edac3ae25dfccf7ed8897cb4e",
+    "wikitextSha256": "a896b355406e91f40d592b06a74ab30206fb82b12a7875b3df8cd014f97d155d",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/乾": {
+    "title": "周易/乾",
+    "revision": 2404991,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%B9%BE",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2404991",
+    "snapshotSha256": "ad1b970888a3441d31299e5328ea7906421c2818e4fae17c7d84f9f30bd8be89",
+    "wikitextSha256": "e8b8c4a93f7e1f86e00e83635a12423da0e134ec463ea21837f6a41b41661156",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/坤": {
+    "title": "周易/坤",
+    "revision": 2404999,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%A4",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2404999",
+    "snapshotSha256": "5d028817254b286bee55b696112fc9bd12cad5acb0f7b584320d54a8a3d7feb6",
+    "wikitextSha256": "a229442f54886cd2b21b1b6ab19cb377c4c59e5fcd8ac6b75f44b846459ca881",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/屯": {
+    "title": "周易/屯",
+    "revision": 10643482,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B1%AF",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10643482",
+    "snapshotSha256": "d8c6c01695726bf411c1fb64edc7ad6c77197882b7b16cbcf9906152e885da8f",
+    "wikitextSha256": "46e879adeb27dcbf7d8b7d0763fddf786025ad617ea3dccf364195467e8c4096",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/蒙": {
+    "title": "周易/蒙",
+    "revision": 10645379,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%92%99",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645379",
+    "snapshotSha256": "d8875d9f87659fe736eeaed27151d042fa400e5e5ac0a8588d5c3efba190d234",
+    "wikitextSha256": "82968b32bb6552880209f9578ada9d2e30beadcc1fd2c59ee7d331c48dc9ea7b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/需": {
+    "title": "周易/需",
+    "revision": 10643261,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9C%80",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10643261",
+    "snapshotSha256": "ba18809d06f50d83811cdea474a2377d00ba8fb25f109c624635ddc744a7ea77",
+    "wikitextSha256": "ccff1d03f4da5a90b388b3ec308fef5aa49ad588ad480be8627d633a3ad5bac3",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/訟": {
+    "title": "周易/訟",
+    "revision": 10645409,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A8%9F",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645409",
+    "snapshotSha256": "89c4acaac4b27bad9853c6efd4bcb2c1f68ce5377790a51da4a53fa20416a69a",
+    "wikitextSha256": "8c6b14ac0b22d80ed48dd164132905c4dbdec9b3dda633744271e4bef064ee81",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/師": {
+    "title": "周易/師",
+    "revision": 2405011,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B8%AB",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2405011",
+    "snapshotSha256": "4fcc4d760a2c70e120be5cfa8b254c2ea5a6f5e71f491faa1a4adab5eac924c2",
+    "wikitextSha256": "131b206cbc0995b1adfdab9560e66d7843fd85e3172bb4e9f89bb37e4665c1f9",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/比": {
+    "title": "周易/比",
+    "revision": 10645543,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%AF%94",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645543",
+    "snapshotSha256": "62f9ef3f2269b0541af948ef8e7b82f6a728b98eaeed1bfc6aaf260b048a3318",
+    "wikitextSha256": "c722de4c7a95194e064b0c39c40c4712af8f007bf2186bc0d4f207e1fb0406e0",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/小畜": {
+    "title": "周易/小畜",
+    "revision": 10645530,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B0%8F%E7%95%9C",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645530",
+    "snapshotSha256": "3f34682b86a2c2dfd5aeadea6b838df8b5f7b32ccc1cc1a6a400f63a8221d8b6",
+    "wikitextSha256": "6e1e827c09da249c5391f31c860080fd05657107b62c7e109c31a038349aebb9",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/履": {
+    "title": "周易/履",
+    "revision": 10647513,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B1%A5",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647513",
+    "snapshotSha256": "9c2111c2602c6a4b3c4bf813dc8acfabad262def5e7ebf2a24f3dfd842e0d589",
+    "wikitextSha256": "4cba3bd1b9e4d13bb34a71531611e37bebb7801d8e783c86870912540453cd49",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/泰": {
+    "title": "周易/泰",
+    "revision": 2106138,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%B3%B0",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2106138",
+    "snapshotSha256": "22e563517ac26ea0436c5a8c5aa19f1316f85206926281c9d78881ee929e700e",
+    "wikitextSha256": "ecd49dba63369af09ab717293badc4b5823106b89c25ee5ebed44466817616e7",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/否": {
+    "title": "周易/否",
+    "revision": 10645603,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%90%A6",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645603",
+    "snapshotSha256": "f9c2ff828757818864e17b291871b8f38125765079563acb1d46dbd39981cde9",
+    "wikitextSha256": "40db949fcb2f204562ec6ba5377425cbc4261c46cc04e0748fdf399d5bb56fef",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/同人": {
+    "title": "周易/同人",
+    "revision": 10645635,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%90%8C%E4%BA%BA",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645635",
+    "snapshotSha256": "95f20d481d46141658251df788248e8ec1b88e6b9b8c00a8c4e720488d8e2a06",
+    "wikitextSha256": "c60417d5fd75abf7a958e368c092afadb2357e0d1af69085a1abe990c05a3d37",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/大有": {
+    "title": "周易/大有",
+    "revision": 10645712,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E6%9C%89",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645712",
+    "snapshotSha256": "67868c7c9f3476ddd89fa7833953004ce82d1a83c4f9f3be6a261f6e02081b73",
+    "wikitextSha256": "3c4fdab8bfd0a57bfe53c483c5ad32a308d58094167a8dbb52b16c8c4c26ef0c",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/謙": {
+    "title": "周易/謙",
+    "revision": 2106142,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%AC%99",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2106142",
+    "snapshotSha256": "66a10726d6c58fb4977c2be8a0f8b0e66cce0cd632aaa5aef4435be07e453cf6",
+    "wikitextSha256": "2ffb3b0269b10fe966f76b4dd96b49503733677215fa6b9df7414a0a903d3700",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/豫": {
+    "title": "周易/豫",
+    "revision": 10645735,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B1%AB",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645735",
+    "snapshotSha256": "fec438ef03c593e5cbfcdce1b2a77264869087faaaf789d0bf0a61cbd2248e0b",
+    "wikitextSha256": "65bf434245ce44f90a7034ebef4159cd64b85f7cdb099c7f52e8820215bbfe5b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/隨": {
+    "title": "周易/隨",
+    "revision": 10645020,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9A%A8",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645020",
+    "snapshotSha256": "d7d4e346c8b201808a361d7a67b678961064ab8d6cb76193ed1dfaaf07118647",
+    "wikitextSha256": "af3531608314476f887b4c8adc97ccf6c2ca09abf5718d4643be598cdda4a8d0",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/蠱": {
+    "title": "周易/蠱",
+    "revision": 2106145,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A0%B1",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2106145",
+    "snapshotSha256": "cbc29f16c403f8c4ae995b273bed6104e14d5bab035eab3d522fe4a8aab807c7",
+    "wikitextSha256": "b823e1f7c186f7ae3ea27e22955595a873311c8c8f1c00a1b09d00f887df6a5a",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/臨": {
+    "title": "周易/臨",
+    "revision": 2106146,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%87%A8",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2106146",
+    "snapshotSha256": "2c5ad76a053da869ad38de5c1525080c92e7c65dc0d80e6c5f86122c58bf9d5a",
+    "wikitextSha256": "beadffbfc5356c83e7068507a7446efbe4c175eeec1c3845ec634e288f3217cc",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/觀": {
+    "title": "周易/觀",
+    "revision": 10645159,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A7%80",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645159",
+    "snapshotSha256": "40ed2e347d133eef76c549b9148bd0330650310acea344a8904ef70bd1b739c4",
+    "wikitextSha256": "73da70d9f76cf58dc6ff2ca031e27125ef50b80fca221ffdf082e28fe044de6e",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/噬嗑": {
+    "title": "周易/噬嗑",
+    "revision": 10645753,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%99%AC%E5%97%91",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645753",
+    "snapshotSha256": "0c3352fef119267f06ba92f8067140cc4bec9eca4bc6813f0b92f70e6e120c91",
+    "wikitextSha256": "cbfa0c3f32152b3c31c91624dddc4abd7b8217b7121507fecb8a68d7dc68ecee",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/賁": {
+    "title": "周易/賁",
+    "revision": 2405035,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B3%81",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2405035",
+    "snapshotSha256": "4c43d365d64b7bd5a9e2365473cbf56a0fed198ea6523df87ef91522e0a5458a",
+    "wikitextSha256": "f7418a0d3805c366e3afc6e9c7fb32c0c1da7883bf714cbe6235fe477365773c",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/剝": {
+    "title": "周易/剝",
+    "revision": 10645800,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%89%9D",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645800",
+    "snapshotSha256": "fd261b9629f73e779f521933cd21e722f966fa6a9e922bef721db46ea159bbe9",
+    "wikitextSha256": "641e20b6320b0c6d6bce4b0856297382547a9ae0f5b4da7ea219944208773090",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/復": {
+    "title": "周易/復",
+    "revision": 10643037,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%BE%A9",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10643037",
+    "snapshotSha256": "daa928f11d066e4b6f0d8e6c9b35f43db9f59158a59957ad81819763899fa43a",
+    "wikitextSha256": "f798cd72e1c558fb9bcd640ee52ba089ca7b0f6f5be3e26c804c8a7733a17b5a",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/无妄": {
+    "title": "周易/无妄",
+    "revision": 10645038,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%97%A0%E5%A6%84",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645038",
+    "snapshotSha256": "80f81ce4a1ce4826f882d45a67c0c35be27f559eebc7dc63f2afa86a6a3330fb",
+    "wikitextSha256": "c11bc5a60fde2c199374195527cee4102ef5e5b755b7cb2bb44454eec95fd310",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/大畜": {
+    "title": "周易/大畜",
+    "revision": 10646304,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E7%95%9C",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646304",
+    "snapshotSha256": "235e95288ce10f4ea3b55303d19037b1d2f36a75f42a67edbf8e2a2b9bcf9bdc",
+    "wikitextSha256": "5cfe64d4db6fea5edd781f4ee13b6465e27d62e1cb1ee777121b158700bbfeaa",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/頤": {
+    "title": "周易/頤",
+    "revision": 10643091,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%A0%A4",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10643091",
+    "snapshotSha256": "eafe2d6c637ae2e1683632d88618846401312f05c7e1f7d62e20d8c187df4d35",
+    "wikitextSha256": "d356ddc403ae8a2923c8805df8854b44b65eaa39c430b41a7924ea55593f320a",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/大過": {
+    "title": "周易/大過",
+    "revision": 10645184,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E9%81%8E",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645184",
+    "snapshotSha256": "5f5986a73bccdeb827ced37f7e0459f7946aab6bac8ae3acf3699b6e2a6e3158",
+    "wikitextSha256": "1249e5a4ebb965dc31392541cf4f2b2892361c3b7a147eea0d79d7050778490f",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/坎": {
+    "title": "周易/坎",
+    "revision": 10646381,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9D%8E",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646381",
+    "snapshotSha256": "b019c050b2468e2b25f03e5a0f480e7eb921993754d9182311d06297644853f8",
+    "wikitextSha256": "67649ec92aad923c487b99d0eadb244f47fd81ac9ec1fc41c991cae52fe8c980",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/離": {
+    "title": "周易/離",
+    "revision": 10646424,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9B%A2",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646424",
+    "snapshotSha256": "3c3c76e2cf5b39e389a4bf049383d95baef75aa1f9e581d50dea060aff020191",
+    "wikitextSha256": "441acca23398f8f80692371d6f6210c53ee2d945f3f77df0f649b2eb9da02ec9",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/咸": {
+    "title": "周易/咸",
+    "revision": 10646450,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%92%B8",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646450",
+    "snapshotSha256": "db3932ac02cd258102bebc65226799343e1755a7988d69d5e9db3996deaa79a3",
+    "wikitextSha256": "fb35b42cf24d00ebc1532456ea7832c2d30f99fa52ba76c778451aa31a8d85ff",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/恆": {
+    "title": "周易/恆",
+    "revision": 10646486,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%81%86",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646486",
+    "snapshotSha256": "c282022f294bcdcf2a254508cf32b1c1757519c75590ca216998b2b2e264c331",
+    "wikitextSha256": "e9c83f30c75539487013066246e4f8cbf27bde372ec46b4e47c609e0622b67bc",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/遯": {
+    "title": "周易/遯",
+    "revision": 10645108,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%81%AF",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645108",
+    "snapshotSha256": "13ab79da7f82d4a579201e9a99ac4fc8b25f442f5fd8a18f8ecb721ba53fcc28",
+    "wikitextSha256": "2676bbe35fe01a331f62ce09665031ce05435a5b8f9bc2bb49a4ae761c0751fb",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/大壯": {
+    "title": "周易/大壯",
+    "revision": 10646529,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%A7%E5%A3%AF",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646529",
+    "snapshotSha256": "f949708a185b52c3cd3d52b77adce167517800c929c26444366c94ead0754870",
+    "wikitextSha256": "cddc93eed027f6a988901d305169ec51ba9b38c783b14488de6f1b141aec868b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/晉": {
+    "title": "周易/晉",
+    "revision": 10646579,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%99%89",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646579",
+    "snapshotSha256": "a10359f80a876fe3c0bf66c023e0e7da031760595b692cad1cde78c609497563",
+    "wikitextSha256": "7322474e504b7919ee7f29188f90aade0c384a2e5f4570de3eea3c8cbb083354",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/明夷": {
+    "title": "周易/明夷",
+    "revision": 10644507,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%98%8E%E5%A4%B7",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10644507",
+    "snapshotSha256": "9002ff0652f5d8c43e747090f424732c89307c8830c06a9839f826a2feea9f1c",
+    "wikitextSha256": "4d341536c62fa6e76cf02602e433eaff9a377efc8ed19258b85ae6ada8aea0ab",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/家人": {
+    "title": "周易/家人",
+    "revision": 2405005,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%AE%B6%E4%BA%BA",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2405005",
+    "snapshotSha256": "98c2a28d45d84d8605cac4f23eb21134eae8028985a7858dbd88100a00ce5305",
+    "wikitextSha256": "0179c8e76f2ef04ee811c1acf142f707d29083fe324de7c4cd086ceb47f79c99",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/睽": {
+    "title": "周易/睽",
+    "revision": 10646622,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%9D%BD",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646622",
+    "snapshotSha256": "2c9441dc3aad26da00aa326a94c80c2d35201b2791f4fb1a69059e1d79dea487",
+    "wikitextSha256": "e992371a0dc8ee58aba5f44f8ede6205712dbdad25edb7c030a1dcf12f067706",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/蹇": {
+    "title": "周易/蹇",
+    "revision": 2405036,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B9%87",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2405036",
+    "snapshotSha256": "77757f644d9efad04b7ae7217dded9fefd28fb97b74eb5e6386e4f3b4d8a1ddf",
+    "wikitextSha256": "4fca7850987f383c2a66b195c5c35c5f39be0c41877c5607013d6a9858d7066b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/解": {
+    "title": "周易/解",
+    "revision": 10646666,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%A7%A3",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646666",
+    "snapshotSha256": "0ebcb3c687c37691d43bff2354c90aebcea2b2d7300b0992567357c1b820b639",
+    "wikitextSha256": "46fd421e644b9e766810bc08b912d61b680d17a3b5a420311d5bf75289a831f2",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/損": {
+    "title": "周易/損",
+    "revision": 10646704,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%90%8D",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646704",
+    "snapshotSha256": "50d31575ebecc5b7a25e657bcdeeef4e814595aed13312610fcd071248fc0c1b",
+    "wikitextSha256": "35cd31fa7274be23f261cdbeedea2764f755f2b9216e187ebd7cb19f104e7cea",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/益": {
+    "title": "周易/益",
+    "revision": 10646726,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%9B%8A",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646726",
+    "snapshotSha256": "8be35a01563301e2187c6631e62a702eee4d989ee1b8eb640009bc7151759dfb",
+    "wikitextSha256": "b6b667ee48181cb28e9ba3a96f5e9f209d30a5a50396594c55b5260b5cb29aee",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/夬": {
+    "title": "周易/夬",
+    "revision": 2405003,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A4%AC",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2405003",
+    "snapshotSha256": "5d9811388deba6d227cc58c686ecd11f2619d24c9c7454ce055cc1b4eb18afad",
+    "wikitextSha256": "1dbda1e9e07a19fe4ff04491bf7f99b3b9c501702773972d647745c2c5f4b0aa",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/姤": {
+    "title": "周易/姤",
+    "revision": 10646826,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%A7%A4",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646826",
+    "snapshotSha256": "1f4e89dbb7f95e14fd41f8e50f83f0f6456e54452430194f3262060e7f6ef191",
+    "wikitextSha256": "6b32ae120b58931145ddff8085f5c56e45f7c52c3a1cb6a5c6a49d3b358819e3",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/萃": {
+    "title": "周易/萃",
+    "revision": 10647546,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%90%83",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647546",
+    "snapshotSha256": "a928441d70432a467d1b89d247be045ad0a2294e91f6ee53be9ace4cd7f8981b",
+    "wikitextSha256": "f353e767fdeeca38561dfe43a34c587366154bad4ab6e5899924045b28da1c14",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/升": {
+    "title": "周易/升",
+    "revision": 10646879,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%8D%87",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10646879",
+    "snapshotSha256": "8b53db7ebc5a5c5797835c5cd5b0dac0a482023d008cc6111531feddc20b7f75",
+    "wikitextSha256": "443fb95dd115611d330e6ff8c5e71cde43295b15c5004bd1e2e7ecdf4754f742",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/困": {
+    "title": "周易/困",
+    "revision": 10647032,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%9B%B0",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647032",
+    "snapshotSha256": "1133abea4b0567daa54e009a69686df8476d308993c1b9865b1b90aa11847c76",
+    "wikitextSha256": "cc243ac371a6fa4df22160bc14f1d5ce8802849a778522758ec24b87fa562b8b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/井": {
+    "title": "周易/井",
+    "revision": 10645240,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%BA%95",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645240",
+    "snapshotSha256": "42311384ea840f7cd2f5e18a2da9b5c15cc950e8a40e49a1860cdb68a399ef57",
+    "wikitextSha256": "1ab27335076e1c166642c60b9f31789337a7da0c66ec4e3d9f28632786ff0914",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/革": {
+    "title": "周易/革",
+    "revision": 10643173,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9D%A9",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10643173",
+    "snapshotSha256": "5cd811f0858a063199e95eb14b8bdbdf55e21f3db32e3ff0b7e15435a49c4369",
+    "wikitextSha256": "095de39170ac0e2407fbebd131f3957b08f13d1aeea25eed4f331aa672fde643",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/鼎": {
+    "title": "周易/鼎",
+    "revision": 10647086,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%BC%8E",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647086",
+    "snapshotSha256": "3579008ca9241e08b44bf38d14a57974045e1f70acf1f738aa2f8a56fa247a0a",
+    "wikitextSha256": "f42593c252a3f9a3c5f3e0005959c887acb653016eef0b887bf51c129b841fa8",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/震": {
+    "title": "周易/震",
+    "revision": 10644930,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E9%9C%87",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10644930",
+    "snapshotSha256": "6e0324e9c4171739e7a4392fbd22d1971d7ce8fb5af8797008c2197ac20f0b67",
+    "wikitextSha256": "a91ae3f5544413961abcc2d134f79310de1f7bab2c81f7f29a42d309a75ad26a",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/艮": {
+    "title": "周易/艮",
+    "revision": 10647135,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%89%AE",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647135",
+    "snapshotSha256": "617efef58ad5b2bb28cc3d4c9991e6f69affcf0af97577d9aca08e9fd537b97b",
+    "wikitextSha256": "58c8311a879b6c5e764365d0beb1c946ae2a2e63784e1e1d6a946f387a0379ee",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/漸": {
+    "title": "周易/漸",
+    "revision": 2560535,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%BC%B8",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2560535",
+    "snapshotSha256": "81dd63cdf8bd79c0d86dcbb6cf0c4f286ddf9f06a06565841cb1d011a0483c95",
+    "wikitextSha256": "46da172e6576ba774f6c61741a2d566014f5e5fc90c1065251cb80ccd89b28d7",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/歸妹": {
+    "title": "周易/歸妹",
+    "revision": 10647182,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%AD%B8%E5%A6%B9",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647182",
+    "snapshotSha256": "ba214aea648d66060acefe404890ff1abc3042e367a299246e61d63ead507db3",
+    "wikitextSha256": "3b875fda93e1388dd9359d5185626e56e542344e07efe0659b02512595c992fd",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/豐": {
+    "title": "周易/豐",
+    "revision": 10645290,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E8%B1%90",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10645290",
+    "snapshotSha256": "c85395568bada77d6d2ba2748482b5eda9fdfb13c3f64798f20d977017f190eb",
+    "wikitextSha256": "decc267b9a05f7779a16ca01bc00fce9bff4e650fd3b1195d0f97d91297df302",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/旅": {
+    "title": "周易/旅",
+    "revision": 10647234,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%97%85",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647234",
+    "snapshotSha256": "b869928cd604a10e9ee4b068ceb7bb0993962d5b38907606f523ceb485c1a88a",
+    "wikitextSha256": "3e8aed4bcd7651b4afde4fbfa7451fd15d632ad313d8760c1dda7d3d3c49e819",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/巽": {
+    "title": "周易/巽",
+    "revision": 10644966,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B7%BD",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10644966",
+    "snapshotSha256": "7ea4c1edd467e74ddeeeb923149441ef3baa1008e263058d97af10ebc2b37352",
+    "wikitextSha256": "99a815af7cfac36d8d46784002467f6e70babf49e7fe4bb930976d0e78dc066c",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/兌": {
+    "title": "周易/兌",
+    "revision": 2404993,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%85%8C",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2404993",
+    "snapshotSha256": "6fa59b732cf4fd52b4f9a5635ef4d3cfbf7e7caaf4e016013f25694bbf8989cb",
+    "wikitextSha256": "0ecebe0d070dcd3cdf07019a3f1d578cbcd4d1bb441c48b8536bb596e3e49850",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/渙": {
+    "title": "周易/渙",
+    "revision": 10647580,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%B8%99",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647580",
+    "snapshotSha256": "1034009d2269f9668472f96bdfc32e73b7427c9ab7779fdd4776d28d7aec13f0",
+    "wikitextSha256": "9c8c9b4298fa8429c00ece4a08821a83f9a5692f9bba09eb26cd2e180850c76e",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/節": {
+    "title": "周易/節",
+    "revision": 2405027,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E7%AF%80",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2405027",
+    "snapshotSha256": "ad4ec295a4bbdab5b0d20d433c22389320cc950b84aac308980c0b6cd07185d9",
+    "wikitextSha256": "a017661595c6358621214894a41885648d4e2fe71af0d43ebd9f7b3f66517bcf",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/中孚": {
+    "title": "周易/中孚",
+    "revision": 10647425,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E4%B8%AD%E5%AD%9A",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647425",
+    "snapshotSha256": "b05c6ed97acea6d8c2b6c0942ea9874404640c23f03deb4c8ced45e251646d86",
+    "wikitextSha256": "9048c101757a1c3a0f5e7ec3d79e0fa22ba121babbf7fc083b8a48e1a0514e2b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/小過": {
+    "title": "周易/小過",
+    "revision": 10643238,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E5%B0%8F%E9%81%8E",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10643238",
+    "snapshotSha256": "8508ad854b1878e585983703774259b10050bd6392becbd05c47cfd3aecc5a8e",
+    "wikitextSha256": "899bcfc5e793f63761f01098bc6997cbec4c71be84f183f763c553e69075f1cd",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/既濟": {
+    "title": "周易/既濟",
+    "revision": 2572417,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%97%A2%E6%BF%9F",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2572417",
+    "snapshotSha256": "bbfbe1486f4ced38817173c5f924b9d834c834269b4ee9a1b7d4e9c8674669aa",
+    "wikitextSha256": "e9099522d8013177a9316c8fc499a10b80d50edd18b3401cbd79b2d31ab58d78",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "周易/未濟": {
+    "title": "周易/未濟",
+    "revision": 10647450,
+    "url": "https://zh.wikisource.org/wiki/%E5%91%A8%E6%98%93/%E6%9C%AA%E6%BF%9F",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10647450",
+    "snapshotSha256": "c02ee662cbf830366cda7c580d83278e92c6899a7659414dd395345d1d3a3f8f",
+    "wikitextSha256": "9dcd6ad074f7d0633872e3e83665e86bd3d2bc19a3ae23cb4ff0eb044e2b4a83",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "易傳/繫辭上": {
+    "title": "易傳/繫辭上",
+    "revision": 2611140,
+    "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8A",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2611140",
+    "snapshotSha256": "64fb588f2570510a0c25f785282c0196c9bd6c772ace601ab6402c523b878cf5",
+    "wikitextSha256": "9508017c95ea4c05b246d51343a2bc469a8c14d18df1c804396c29852c0dec61",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "易傳/繫辭下": {
+    "title": "易傳/繫辭下",
+    "revision": 2611136,
+    "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E7%B9%AB%E8%BE%AD%E4%B8%8B",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2611136",
+    "snapshotSha256": "c936a5df6e819db1b2e1c0f50fd1eb2542928ce241842e0182713ab5e94c8406",
+    "wikitextSha256": "15c150d7c7c32ddd0cb859bdb01dd54d22d3e5fe9658ce65c93d6e7c5580b652",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "易傳/說卦": {
+    "title": "易傳/說卦",
+    "revision": 2614055,
+    "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E8%AA%AA%E5%8D%A6",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2614055",
+    "snapshotSha256": "c63a07e1a3e13090371a152c39858e0aacf90487bc1e306ed2cd4fa7a692d7a9",
+    "wikitextSha256": "7da093e48ca915aa517c914541b9cf49f3d1b5afc5a10b70ae5fba460d0faab5",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "易傳/序卦": {
+    "title": "易傳/序卦",
+    "revision": 2611127,
+    "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E5%BA%8F%E5%8D%A6",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2611127",
+    "snapshotSha256": "ac9181a40e79bdb93b560fc0ac1e70ef413dc954e8823031809d1f32d7754d3c",
+    "wikitextSha256": "ef7cf749e2ec0f36a49d95160e88d5bc0411f4ef10689c2b193065cb103c6bc1",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "易傳/雜卦": {
+    "title": "易傳/雜卦",
+    "revision": 2611129,
+    "url": "https://zh.wikisource.org/wiki/%E6%98%93%E5%82%B3/%E9%9B%9C%E5%8D%A6",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2611129",
+    "snapshotSha256": "187e16e55d65e3fc7c684053f52a2f7a684728d15efc1adb44819f11494f7a7a",
+    "wikitextSha256": "103297014c4250878a8248cc21c17b32a42e3e55fda21f3103862de50fcd55cb",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "道德經 (王弼本)": {
+    "title": "道德經 (王弼本)",
+    "revision": 2354026,
+    "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2354026",
+    "snapshotSha256": "460c5f7a934ebae5773e1174015342346bcbed0ea22b48df680192ed9284629b",
+    "wikitextSha256": "4827e5a84b37fdeaa99706b7505b3719b5eb40e2da8e7b8a0a499944051af611",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "孫子兵法": {
+    "title": "孫子兵法",
+    "revision": 7906064,
+    "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=7906064",
+    "snapshotSha256": "a4f8f859734cf53e680f2931343b90acbf6e513e5a5c1d60733f616ae97c7eb6",
+    "wikitextSha256": "b64a959ee36b213f9fdb863f37629928a56da7bfc3e7c5b89739aa468354e08e",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "鬼谷子/卷01": {
+    "title": "鬼谷子/卷01",
+    "revision": 2276561,
+    "url": "https://zh.wikisource.org/wiki/%E9%AC%BC%E8%B0%B7%E5%AD%90/%E5%8D%B701",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2276561",
+    "snapshotSha256": "8b7be58e3bc99d6fbee6bc53258ee9a055a1b5adc43ad8309b961de4d7322bb6",
+    "wikitextSha256": "d894ddd43295abf92a19107ef91d3d4e33ada688d0083726ab46f092a13e94da",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "鬼谷子/卷02": {
+    "title": "鬼谷子/卷02",
+    "revision": 2276562,
+    "url": "https://zh.wikisource.org/wiki/%E9%AC%BC%E8%B0%B7%E5%AD%90/%E5%8D%B702",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2276562",
+    "snapshotSha256": "3ca984d57ef49aff739399fa475ce9fbdd0f9d82d1d8db9b14ffb74a3e1c71f9",
+    "wikitextSha256": "41d74471d80f3366e6357329d018a7b84b4f4bc28b9afcd64382a32ddd46c80b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "鬼谷子/卷03": {
+    "title": "鬼谷子/卷03",
+    "revision": 2276563,
+    "url": "https://zh.wikisource.org/wiki/%E9%AC%BC%E8%B0%B7%E5%AD%90/%E5%8D%B703",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2276563",
+    "snapshotSha256": "0e18301066960354a9bfd1cdb8916cceaef85a111b86a50263e3af656861f13c",
+    "wikitextSha256": "f43d8097411c9e740e1dac34f9a0bcec1e17204ac6d1e6626eed017598202c8c",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "棋經": {
+    "title": "棋經",
+    "revision": 2285048,
+    "url": "https://zh.wikisource.org/wiki/%E6%A3%8B%E7%B6%93",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2285048",
+    "snapshotSha256": "ec2d1df7ef5ee58ece0ed64cbdff889e80bdf17ee98ffac488d6b67959825484",
+    "wikitextSha256": "f3dee952c76b9836a394f3f21d02c4ecb8e5681938909f4775e331bcee5e965b",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "新刊三字經": {
+    "title": "新刊三字經",
+    "revision": 10344699,
+    "url": "https://zh.wikisource.org/wiki/%E6%96%B0%E5%88%8A%E4%B8%89%E5%AD%97%E7%B6%93",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=10344699",
+    "snapshotSha256": "22bd0bc46a86a20021d12884505b0116c6e3d18090f97aa68e1eb90eed354774",
+    "wikitextSha256": "c9659b47c98d20996be9e3f1f5fb3422028a7dd6743213323a6be7318bf3cc7c",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "千字文": {
+    "title": "千字文",
+    "revision": 5752664,
+    "url": "https://zh.wikisource.org/wiki/%E5%8D%83%E5%AD%97%E6%96%87",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=5752664",
+    "snapshotSha256": "5e820da849df908f3f9d5e37a7d3f88371c03b7fbef830cda947ac64ee57b8ae",
+    "wikitextSha256": "b5f6ff31eaafce354674db8316ece6e24ee7a1d80f427ac2f2e94cc55f8bc98d",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "弟子規": {
+    "title": "弟子規",
+    "revision": 2282482,
+    "url": "https://zh.wikisource.org/wiki/%E5%BC%9F%E5%AD%90%E8%A6%8F",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2282482",
+    "snapshotSha256": "0e2bebdcd60c601ed52495e8129fffab5e236dca1933bcbdd533c3aebb323a04",
+    "wikitextSha256": "b4e41c7b37db145460d4ecef09f7371b1c7b9c9f97c598565db248b4003057d1",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  },
+  "般若波羅蜜多心經 (玄奘)": {
+    "title": "般若波羅蜜多心經 (玄奘)",
+    "revision": 2569173,
+    "url": "https://zh.wikisource.org/wiki/%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E5%A4%9A%E5%BF%83%E7%B6%93_%28%E7%8E%84%E5%A5%98%29",
+    "revisionUrl": "https://zh.wikisource.org/w/index.php?oldid=2569173",
+    "snapshotSha256": "1f2ae1e31014b2157585459d26c5cc4584171715a41e1b840f7aafe8cf668dca",
+    "wikitextSha256": "6d4a5948b190d83262f5152c4a3ca0ffbc83db5f4f37e9bad2f0e04044a25ba6",
+    "license": "Public-domain ancient text; Wikisource editorial contributions CC BY-SA 4.0",
+    "date": "2026-10-26"
+  }
+}

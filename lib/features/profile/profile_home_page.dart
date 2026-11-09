@@ -1,14 +1,14 @@
+import '../domain/app_settings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/app_version.dart';
 import '../../core/design/app_theme.dart';
 import '../../core/widgets/common_widgets.dart';
 import '../../core/widgets/skin_widgets.dart';
-import '../domain/models.dart';
 
 class ProfilePage extends ConsumerWidget {
   const ProfilePage({super.key});

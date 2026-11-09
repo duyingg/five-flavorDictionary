@@ -1,0 +1,2736 @@
+[
+  {
+    "original": "夫萬物之數，從一而起。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "數",
+        "referenceId": "ref-5d003837435784bc",
+        "senseId": "sense-7c2e099966f880d2",
+        "senseNumber": 2,
+        "text": "“数”〔义项2〕：数字、数量及其推演关系。古代数术、象数论还以数说明天地时令和事物秩序，与单纯计算某一物品的件数有别。"
+      }
+    ]
+  },
+  {
+    "original": "局之路，三百六十有一。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "路",
+        "referenceId": "ref-91d1fe42729f3582",
+        "senseId": "sense-f90654a72e0f2b81",
+        "senseNumber": 1,
+        "text": "“路”〔义项1〕：棋盘纵横线的交叉点，亦可用于计数所占的棋路。古代棋书的路数、计胜办法须按制度辨别，不总等于现代统一的目数。"
+      }
+    ]
+  },
+  {
+    "original": "一者，生數之主，據其極而運四方也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "一",
+        "referenceId": "ref-fb0ce838026a121d",
+        "senseId": "sense-36a7d249666cb9e6",
+        "senseNumber": 3,
+        "text": "“一”〔义项3〕：数的起点、本原，古代数术与哲学论述常以一说明众数的生发。它是思想史中的概念义，不只是表示一个物体。"
+      },
+      {
+        "start": 3,
+        "end": 5,
+        "term": "生數",
+        "referenceId": "ref-d01b87ae2a074ed6",
+        "senseId": "sense-e47172d619c41de5",
+        "senseNumber": 1,
+        "text": "“生数”〔义项1〕：产生、推演诸数的起始之数或生成关系。不同象数体系还有专指一至五等数目的“生数”，具体体系应另行区分。"
+      }
+    ]
+  },
+  {
+    "original": "三百六十，以象周天之數。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "象",
+        "referenceId": "ref-4756520fee660cff",
+        "senseId": "sense-6f47f4428b7329ea",
+        "senseNumber": 1,
+        "text": "“象”〔义项1〕：以某种形象象征、比拟另一事物，古代象数、礼制和易学论述常用，作动词。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "周天",
+        "referenceId": "ref-ae6a0d2bdd4a5eff",
+        "senseId": "sense-0ddd4e2686f288fb",
+        "senseNumber": 1,
+        "text": "“周天”〔义项1〕：天体绕行的一整周或天空一周的范围，古代历算按自身的度数体系表示；诗文也可用作周而复始的天象意象。"
+      }
+    ]
+  },
+  {
+    "original": "分而為四，以象四時。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "象",
+        "referenceId": "ref-f7c14d48c6836168",
+        "senseId": "sense-6f47f4428b7329ea",
+        "senseNumber": 1,
+        "text": "“象”〔义项1〕：以某种形象象征、比拟另一事物，古代象数、礼制和易学论述常用，作动词。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "四時",
+        "referenceId": "ref-ed4f79cb24380f78",
+        "senseId": "sense-130397d7901d76c8",
+        "senseNumber": 1,
+        "text": "“四时”〔义项1〕：春、夏、秋、冬四季的合称，古代农事、礼仪和天文记述常按四时安排。"
+      }
+    ]
+  },
+  {
+    "original": "隅各九十路，以象其日。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "隅",
+        "referenceId": "ref-be719c150ab00745",
+        "senseId": "sense-89acfe1c9308b8a6",
+        "senseNumber": 1,
+        "text": "“隅”〔义项1〕：角落、边角，可用于房屋、地域或棋盘的角部；与整体方位的四方不是同一概念。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "路",
+        "referenceId": "ref-bed7787303fb1ef5",
+        "senseId": "sense-f90654a72e0f2b81",
+        "senseNumber": 1,
+        "text": "“路”〔义项1〕：棋盘纵横线的交叉点，亦可用于计数所占的棋路。古代棋书的路数、计胜办法须按制度辨别，不总等于现代统一的目数。"
+      }
+    ]
+  },
+  {
+    "original": "外周七二路，以象其候。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "候",
+        "referenceId": "ref-d38bb755df400cea",
+        "senseId": "sense-328ed46e1f4195a3",
+        "senseNumber": 1,
+        "text": "“候”〔义项1〕：古代划分时令的小单位，常以五日为一候、三候为一气，一年列七十二候；候应描述季节性物候。"
+      }
+    ]
+  },
+  {
+    "original": "枯棋三百六十，白黑相半，以法陰陽。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "枯棋",
+        "referenceId": "ref-c218e557ee90bc71",
+        "senseId": "sense-c1af190d53963022",
+        "senseNumber": 1,
+        "text": "“枯棋”〔义项1〕：棋子的古代称呼，围棋文献可将其与棋盘、棋局相对称说。它不表示已经判死的某块棋。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "法",
+        "referenceId": "ref-759ae2ac7aa3884c",
+        "senseId": "sense-111dc19c8c1862fe",
+        "senseNumber": 1,
+        "text": "“法”〔义项1〕：以……为榜样，仿效、取法。用作动词，与法律、法度的名词义不同。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "陰",
+        "referenceId": "ref-90bdb547b1dbcb61",
+        "senseId": "sense-ec3988cb7efe055a",
+        "senseNumber": 1,
+        "text": "“阴阳”〔义项1〕：古代解释事物相对属性及其变化关系的概念，如明暗、动静、开合等。各家具体对应有别，不能把所有用法限定为两种固定实物。"
+      },
+      {
+        "start": 17,
+        "end": 17,
+        "text": "【文献校记】“枯棋”在其他古代围棋文献中也有见用，可释棋子；不再仅因字面生僻就断为讹字。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "局之線道，謂之枰。線道之間，謂之罫。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "枰",
+        "referenceId": "ref-ce0e0f280383ffb8",
+        "senseId": "sense-e5e7e1b1fab20eaa",
+        "senseNumber": 1,
+        "text": "“枰”〔义项1〕：棋盘，古代围棋诗文常用，也可由棋盘借称一局对弈。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "罫",
+        "referenceId": "ref-61a74c16ee11a19f",
+        "senseId": "sense-8476f9cc92bf0329",
+        "senseNumber": 1,
+        "text": "“罫”〔义项1〕：棋盘纵横线之间形成的方格，与线的交叉点所称的“路”有别，古代棋形叙述可据此定位。"
+      }
+    ]
+  },
+  {
+    "original": "局方而靜，棋圓而動。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "局",
+        "referenceId": "ref-6064a819ae07acd9",
+        "senseId": "sense-5134be44320a4272",
+        "senseNumber": 1,
+        "text": "“局”〔义项1〕：棋盘，下棋所用的盘面器具，古代常称方局，与落在其上的棋子相对；与一场对弈过程的量称不同。"
+      }
+    ]
+  },
+  {
+    "original": "自古及今，弈者無同局。《",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "弈",
+        "referenceId": "ref-de2901a635105987",
+        "senseId": "sense-3dc859e89bd4666c",
+        "senseNumber": 1,
+        "text": "“弈”〔义项1〕：下围棋，古代也写作奕、碁等相关字形；与泛指所有棋类、博戏的现代用法不能完全重合。"
+      },
+      {
+        "start": 12,
+        "end": 12,
+        "text": "【文献校记】段末书名号与下一段相连，是现用底本的分段状态，不另造不完整书名的通用词条。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "傳》曰﹕“日日新。”",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "日新",
+        "referenceId": "ref-4a2e12f84d5458e9",
+        "senseId": "sense-3b46fa290d03dd48",
+        "senseNumber": 1,
+        "text": "“日新”〔义项1〕：逐日更新、不断改进。传统修养文献以日日更新比喻德行与学习的持续进展。"
+      }
+    ]
+  },
+  {
+    "original": "故宜用意深而存慮精，以求其勝負之由，則至其所未至矣。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "存慮",
+        "referenceId": "ref-a0c7e4ee80115279",
+        "senseId": "sense-eca140acc711a1c5",
+        "senseNumber": 1,
+        "text": "“存虑”〔义项1〕：存心考虑、保有周密的思虑。“存”有持存之义，“虑”是思考、审察。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "由",
+        "referenceId": "ref-7b79b3590cf9f632",
+        "senseId": "sense-7e6be4e9c5bf8f65",
+        "senseNumber": 1,
+        "text": "“由”〔义项1〕：缘由、原因或所从来的途径；与依照、经过等介词或动词用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "棋者，以正合其勢，以權製其敵。故計定於內而勢成於外。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "正",
+        "referenceId": "ref-1424cc4c67582efc",
+        "senseId": "sense-8a7534dba93ebd0d",
+        "senseNumber": 2,
+        "text": "“正”〔义项2〕：常规的、正面的部署与方法，与出其不意的“奇”或因时变通的“权”相对；它不直接等于棋盘中的正向行走。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "權",
+        "referenceId": "ref-d3339f0d5d4f3b92",
+        "senseId": "sense-cee47abf70ac912e",
+        "senseNumber": 1,
+        "text": "“权”〔义项1〕：衡量具体情势而作适当变通，古代伦理、政治与兵棋论述均可用；由秤锤、权衡轻重的意义引申。"
+      }
+    ]
+  },
+  {
+    "original": "戰未合而算勝者，得算多也。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "合",
+        "referenceId": "ref-1a0f5fbda090cd67",
+        "senseId": "sense-9c0406c12bc1c835",
+        "senseNumber": 1,
+        "text": "“合”〔义项1〕：双方接触、交战，兵事叙述中的动词义，与合适、合并等用法区分。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "算",
+        "referenceId": "ref-132758582c28bf05",
+        "senseId": "sense-33a451a5e47c1f1f",
+        "senseNumber": 1,
+        "text": "“算”〔义项1〕：事先筹划、比较条件、计算利弊，古代兵法与棋论常用；可以包括形势判断，不限于机械计数。"
+      }
+    ]
+  },
+  {
+    "original": "算不勝者，得算少也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "算",
+        "referenceId": "ref-cf89dc2a254af0d2",
+        "senseId": "sense-33a451a5e47c1f1f",
+        "senseNumber": 1,
+        "text": "“算”〔义项1〕：事先筹划、比较条件、计算利弊，古代兵法与棋论常用；可以包括形势判断，不限于机械计数。"
+      }
+    ]
+  },
+  {
+    "original": "戰已合而不知勝負者，無算也。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "合",
+        "referenceId": "ref-17655591703e0a38",
+        "senseId": "sense-9c0406c12bc1c835",
+        "senseNumber": 1,
+        "text": "“合”〔义项1〕：双方接触、交战，兵事叙述中的动词义，与合适、合并等用法区分。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "算",
+        "referenceId": "ref-3548fb7dba3e20c4",
+        "senseId": "sense-33a451a5e47c1f1f",
+        "senseNumber": 1,
+        "text": "“算”〔义项1〕：事先筹划、比较条件、计算利弊，古代兵法与棋论常用；可以包括形势判断，不限于机械计数。"
+      }
+    ]
+  },
+  {
+    "original": "兵法曰﹕“多算勝，少算不勝，而況於無算乎？",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "算",
+        "referenceId": "ref-a3cd158fc32c8059",
+        "senseId": "sense-33a451a5e47c1f1f",
+        "senseNumber": 1,
+        "text": "“算”〔义项1〕：事先筹划、比较条件、计算利弊，古代兵法与棋论常用；可以包括形势判断，不限于机械计数。"
+      }
+    ]
+  },
+  {
+    "original": "由此觀之，勝負見矣。”",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "見",
+        "referenceId": "ref-881bffd7ed87281c",
+        "senseId": "sense-6b7797e252199dbf",
+        "senseNumber": 1,
+        "text": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "權輿者，弈棋布置，務守綱格。先於四隅分定勢子，然後拆二斜飛，下勢子一等。立二可以拆三，立三可以拆四，與勢子相望可以拆五。近不必比，遠不必乖。此皆古人之論，後學之規，舍此改作，未之或知。詩曰﹕“靡不有初，鮮克有終。”",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "權輿",
+        "referenceId": "ref-813160c5b6a26ed4",
+        "senseId": "sense-e729f4df5fa58996",
+        "senseNumber": 1,
+        "text": "“权舆”〔义项1〕：开始、开端，古文可用于事业、制度或布局的起始阶段，不按权力与车舆分别拆译。"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "term": "勢子",
+        "referenceId": "ref-2675d927fdf35052",
+        "senseId": "sense-3d1e8e1d2efd5aa9",
+        "senseNumber": 1,
+        "text": "“势子”〔义项1〕：形成基本格局、作为布势依托的棋子，古代开局与座子制度下也可涉及预先安置的子。具体数量、位置因时代、图谱而异。"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "term": "拆",
+        "referenceId": "ref-7ab0bc6f377fa594",
+        "senseId": "sense-bc92bcfea95c3c1c",
+        "senseNumber": 1,
+        "text": "“拆”〔义项1〕：在已有棋子的适当间隔处再布一子，以展开一边、形成呼应；古代“拆二”“拆三”等用数目称间距，须按所用棋图坐标理解。"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "term": "飛",
+        "referenceId": "ref-4b80d3276ec644e9",
+        "senseId": "sense-c3d6148be16f785a",
+        "senseNumber": 1,
+        "text": "“飞”〔义项1〕：沿斜向并留有间隔落子，使前后棋子相呼应，分小飞、大飞等。它描述落子的相对位置，不是让已落定的棋子移动。"
+      },
+      {
+        "start": 63,
+        "end": 64,
+        "term": "比",
+        "referenceId": "ref-d3f526ae4306b445",
+        "senseId": "sense-10de77d5ba640569",
+        "senseNumber": 1,
+        "text": "“比”〔义项1〕：靠近、相邻，古代可用来描述人与物的距离；与比较、结党等用法分义。"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "term": "乖",
+        "referenceId": "ref-dbed245a10042b5a",
+        "senseId": "sense-628f1a7c1bbee8cd",
+        "senseNumber": 1,
+        "text": "“乖”〔义项1〕：背离、疏离或彼此不相应，古代形势论述可用来描述缺乏联系的状态。"
+      }
+    ]
+  },
+  {
+    "original": "博弈之道，貴乎謹嚴。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "博弈",
+        "referenceId": "ref-a43ba85844641549",
+        "senseId": "sense-86d60fef19f4e3b0",
+        "senseNumber": 1,
+        "text": "“博弈”〔义项1〕：博戏与围棋的合称，也可泛指下棋等活动。“博”原与六博等博戏相联系，“弈”指围棋，不能把所有古代博弈都当作现代同一种棋。"
+      }
+    ]
+  },
+  {
+    "original": "高者在腹，下者在邊，中者佔角，此棋家之常然。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "腹",
+        "referenceId": "ref-3dd860653f19cb0a",
+        "senseId": "sense-20b7951b13e7b626",
+        "senseNumber": 1,
+        "text": "“腹”〔义项1〕：棋盘中央及其周围区域，与边、角相对。其范围是棋局分析中的相对区分，不是固定的一块行政式分区。"
+      }
+    ]
+  },
+  {
+    "original": "法曰﹕寧輸數子，勿失一先。",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 12,
+        "term": "先",
+        "referenceId": "ref-5dc07126253e7124",
+        "senseId": "sense-d7dd2e04e220c55c",
+        "senseNumber": 1,
+        "text": "“先”〔义项1〕：使对方需要回应、自己保有选择方向的主动利益，古棋论也可泛指先机；与单纯按次序先落子有别。"
+      }
+    ]
+  },
+  {
+    "original": "有先而後，有後而先。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "先",
+        "referenceId": "ref-bce515865307c35e",
+        "senseId": "sense-d7dd2e04e220c55c",
+        "senseNumber": 1,
+        "text": "“先”〔义项1〕：使对方需要回应、自己保有选择方向的主动利益，古棋论也可泛指先机；与单纯按次序先落子有别。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "後",
+        "referenceId": "ref-bd1e625af62a0865",
+        "senseId": "sense-a812f0eaf129c7b1",
+        "senseNumber": 1,
+        "text": "“后”〔义项1〕：在局部或整体上受对方先手牵制、需作回应的状态，常与先相对；不等于落子的时间必定在后。"
+      }
+    ]
+  },
+  {
+    "original": "擊左則視右，攻後則瞻前。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "瞻",
+        "referenceId": "ref-ccc90fd25b442934",
+        "senseId": "sense-aece9a418c7f56c0",
+        "senseNumber": 1,
+        "text": "“瞻”〔义项1〕：向前或向上看，也可泛指观看、仰望。词义常带有专注或敬重的色彩。"
+      }
+    ]
+  },
+  {
+    "original": "兩生勿斷，皆活勿連。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "生",
+        "referenceId": "ref-054fe1af1fd6bb87",
+        "senseId": "sense-9568eb0db266f3e5",
+        "senseNumber": 1,
+        "text": "“生”〔义项1〕：棋块能够在局面中存活、不被必然提尽的状态，通常与眼形、外部气和相互关系有关。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "斷",
+        "referenceId": "ref-cd5bd7676844430c",
+        "senseId": "sense-5b8b72f30d5678bd",
+        "senseNumber": 1,
+        "text": "“断”〔义项1〕：隔断对方棋子的联系，使其分成不能直接相接的部分，是围棋基本手段之一。"
+      }
+    ]
+  },
+  {
+    "original": "闊不可太疏，密不可太促。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "促",
+        "referenceId": "ref-403c0051b86f32ce",
+        "senseId": "sense-dd8a3aa6c3810d2f",
+        "senseNumber": 1,
+        "text": "“促”〔义项1〕：距离过近、局面逼仄，可用于棋子排布、地域或行事的空间；与催促的动词义有别。"
+      }
+    ]
+  },
+  {
+    "original": "與其戀子以求生，不若棄子而取勢，與其無事而強行，不若因之而自補。",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 15,
+        "term": "勢",
+        "referenceId": "ref-d532ffef51028f83",
+        "senseId": "sense-8f4a89eadc15b399",
+        "senseNumber": 1,
+        "text": "“势”〔义项1〕：棋子之间形成的联系、控制范围与发展潜力，既涉及局部强弱，也涉及全局配合，不只看现已围得多少地。"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "term": "補",
+        "referenceId": "ref-b54aa9918ee0891b",
+        "senseId": "sense-f88d0f7043d61e35",
+        "senseNumber": 1,
+        "text": "“补”〔义项1〕：加子修补己方弱点，使连接、眼形或整体力量稳固，常见“自补”“补棋”等说法。"
+      }
+    ]
+  },
+  {
+    "original": "彼眾我寡，先謀其生。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "眾",
+        "referenceId": "ref-738132f8477eda75",
+        "senseId": "sense-ff10ec1e3f5100d2",
+        "senseNumber": 1,
+        "text": "“众寡”〔义项1〕：数量、力量的多与少，军事、棋局中常用于比较双方局部或整体的实力。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "生",
+        "referenceId": "ref-b872306902252825",
+        "senseId": "sense-9568eb0db266f3e5",
+        "senseNumber": 1,
+        "text": "“生”〔义项1〕：棋块能够在局面中存活、不被必然提尽的状态，通常与眼形、外部气和相互关系有关。"
+      }
+    ]
+  },
+  {
+    "original": "我眾彼寡，務張其勢。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "勢",
+        "referenceId": "ref-dd0867e8698992b4",
+        "senseId": "sense-8f4a89eadc15b399",
+        "senseNumber": 1,
+        "text": "“势”〔义项1〕：棋子之间形成的联系、控制范围与发展潜力，既涉及局部强弱，也涉及全局配合，不只看现已围得多少地。"
+      }
+    ]
+  },
+  {
+    "original": "善勝者不爭，善陣者不戰。善戰者不敗，善敗者不亂。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "陣",
+        "referenceId": "ref-581df412b57d22ae",
+        "senseId": "sense-c8c04e6e9227831e",
+        "senseNumber": 1,
+        "text": "“阵”〔义项1〕：排列、布置队伍或子力，古代兵棋论中可用作动词；与已经排成的阵形名词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "夫棋始以正合，終以奇勝。必也，四顧其地，牢不可破，方可出人不意，掩人不備。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "正",
+        "referenceId": "ref-e4cb1556d9a202cb",
+        "senseId": "sense-8a7534dba93ebd0d",
+        "senseNumber": 2,
+        "text": "“正”〔义项2〕：常规的、正面的部署与方法，与出其不意的“奇”或因时变通的“权”相对；它不直接等于棋盘中的正向行走。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "奇",
+        "referenceId": "ref-aa9af522c06f09fd",
+        "senseId": "sense-556eed1170d4fee6",
+        "senseNumber": 1,
+        "text": "“奇”〔义项1〕：出于常规之外、使对方难以预料的部署或手段，古代常与“正”相配说明用兵、行棋。"
+      }
+    ]
+  },
+  {
+    "original": "凡敵無事而自補者，有侵襲之意也。棄小而不就者，有圖大之心也。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "補",
+        "referenceId": "ref-cd598ba70bdf26f6",
+        "senseId": "sense-f88d0f7043d61e35",
+        "senseNumber": 1,
+        "text": "“补”〔义项1〕：加子修补己方弱点，使连接、眼形或整体力量稳固，常见“自补”“补棋”等说法。"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "term": "就",
+        "referenceId": "ref-09b7a39582e0f4e8",
+        "senseId": "sense-9fe8982ea86177fd",
+        "senseNumber": 2,
+        "text": "“就”〔义项2〕：趋向、取得或接受某个目标，古文可用于就利、就近等关系；与向人请教的趋近义相关而有侧重。"
+      }
+    ]
+  },
+  {
+    "original": "隨手而下者，無謀之人也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "隨手",
+        "referenceId": "ref-1580f5dfdd2adc0f",
+        "senseId": "sense-dc4e647a21bab084",
+        "senseNumber": 1,
+        "text": "“随手”〔义项1〕：未经充分审察便顺着局部变化落子，古棋论多以此批评机械应对；它指决策方式，不单指速度快。"
+      }
+    ]
+  },
+  {
+    "original": "不思而應者，取敗之道也。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "應",
+        "referenceId": "ref-408a090d70397e27",
+        "senseId": "sense-c000b6432b181d9f",
+        "senseNumber": 2,
+        "text": "“应”〔义项2〕：响应别人的行动、作出相应处理，兵棋论中可指应战、应手等；与说话应声的用法区分。"
+      }
+    ]
+  },
+  {
+    "original": "詩云﹕“惴惴小心，如臨於谷。”",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "惴惴",
+        "referenceId": "ref-82a2c65b49933fd8",
+        "senseId": "sense-ae75e8beba7c57c3",
+        "senseNumber": 1,
+        "text": "“惴惴”〔义项1〕：忧惧、戒惧不安的样子，叠用加强小心、惕惧的情状。"
+      }
+    ]
+  },
+  {
+    "original": "夫弈棋，緒多則勢分，勢分則難救。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "緒",
+        "referenceId": "ref-cb6b546008e7d714",
+        "senseId": "sense-144d079feb331f18",
+        "senseNumber": 2,
+        "text": "“绪”〔义项2〕：线索、分头展开的事项，古代棋论可用来指需要分别照顾的局部；与世系、功业的端绪义相联系。"
+      }
+    ]
+  },
+  {
+    "original": "投棋勿逼，逼則使彼實而我虛。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "逼",
+        "referenceId": "ref-1cdddef6610ca3e6",
+        "senseId": "sense-a370174c9208a1de",
+        "senseNumber": 1,
+        "text": "“逼”〔义项1〕：迫近、压迫，使对方活动余地缩小，古代可用于军事、棋局及一般空间关系。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "實",
+        "referenceId": "ref-f1c1970efd81c377",
+        "senseId": "sense-1bd880a3dfe7a5fa",
+        "senseNumber": 1,
+        "text": "“实”〔义项1〕：连接、力量、根据等较为充足而稳固的棋形状态，与薄弱、易受攻的虚相对。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "虛",
+        "referenceId": "ref-9a0e9e08b65d54fd",
+        "senseId": "sense-b66f5b152426cf70",
+        "senseNumber": 2,
+        "text": "“虚”〔义项2〕：棋形、力量或根据不足，容易受攻或被利用的状态；不只是盘面上空着没有棋子。"
+      }
+    ]
+  },
+  {
+    "original": "虛則易攻，實則難破。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "虛",
+        "referenceId": "ref-9ce24b34a4b38181",
+        "senseId": "sense-b66f5b152426cf70",
+        "senseNumber": 2,
+        "text": "“虚”〔义项2〕：棋形、力量或根据不足，容易受攻或被利用的状态；不只是盘面上空着没有棋子。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "實",
+        "referenceId": "ref-b1b234865629d624",
+        "senseId": "sense-1bd880a3dfe7a5fa",
+        "senseNumber": 1,
+        "text": "“实”〔义项1〕：连接、力量、根据等较为充足而稳固的棋形状态，与薄弱、易受攻的虚相对。"
+      }
+    ]
+  },
+  {
+    "original": "臨時變通，宜勿執一。《",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "執一",
+        "referenceId": "ref-9886ecd532b2642d",
+        "senseId": "sense-83f74d20f957a51d",
+        "senseNumber": 1,
+        "text": "“执一”〔义项1〕：拘执一种原则、做法而不知变通。“一”表示一端，并非哲学中所有“一”的共同义项。"
+      }
+    ]
+  },
+  {
+    "original": "傳》曰﹕“見可而進，知難而退。”",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "進",
+        "referenceId": "ref-d6dc995f6f60b95a",
+        "senseId": "sense-98623fb6c96c5d6b",
+        "senseNumber": 1,
+        "text": "“进”〔义项1〕：前进、向某方向行动，古代可用于行军、行事及取舍判断，与呈献物品的用法不同。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "退",
+        "referenceId": "ref-c81c6112cf68c6ea",
+        "senseId": "sense-31b9576bf3e751d6",
+        "senseNumber": 2,
+        "text": "“退”〔义项2〕：向后退、退却或暂时退出，古代兵棋论述可用于保存力量、调整局势；与罢黜他人的使动用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "又曰：「執中無權，猶執一也。」",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "權",
+        "referenceId": "ref-9b23a4c7463b8332",
+        "senseId": "sense-cee47abf70ac912e",
+        "senseNumber": 1,
+        "text": "“权”〔义项1〕：衡量具体情势而作适当变通，古代伦理、政治与兵棋论述均可用；由秤锤、权衡轻重的意义引申。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "執一",
+        "referenceId": "ref-edb9427245cb2b7f",
+        "senseId": "sense-83f74d20f957a51d",
+        "senseNumber": 1,
+        "text": "“执一”〔义项1〕：拘执一种原则、做法而不知变通。“一”表示一端，并非哲学中所有“一”的共同义项。"
+      }
+    ]
+  },
+  {
+    "original": "夫智者見於未萌，愚者暗於成事。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "萌",
+        "referenceId": "ref-1032b25711c9fa5a",
+        "senseId": "sense-4c4726e39f9b4421",
+        "senseNumber": 1,
+        "text": "“萌”〔义项1〕：草木初芽，引申为事情刚发生、尚未明显展开的端绪。"
+      }
+    ]
+  },
+  {
+    "original": "故知己之害而圖彼之利者，勝。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "圖",
+        "referenceId": "ref-d0b490707ed4e9a7",
+        "senseId": "sense-1c11f86fb2a87aaa",
+        "senseNumber": 1,
+        "text": "“图”〔义项1〕：筹划、谋取、审察后作打算，古文中可带利益、局势等作宾语；与图画的名词义分开。"
+      },
+      {
+        "start": 14,
+        "end": 14,
+        "text": "【文献校记】“图彼之利”保留现字，具体是审察对方有利处还是另有传写问题，仍需版本比勘。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "知可以戰不可以戰者，勝。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "戰",
+        "referenceId": "ref-fb598b5538db9a83",
+        "senseId": "sense-091bff56feedfd1b",
+        "senseNumber": 1,
+        "text": "“战”〔义项1〕：交战、与对方争胜，古代围棋论常借用兵语表达局部接触、攻防；它并不指实际兵器作战。"
+      }
+    ]
+  },
+  {
+    "original": "識眾寡之用者，勝。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "眾",
+        "referenceId": "ref-b493ee801f00d9d0",
+        "senseId": "sense-ff10ec1e3f5100d2",
+        "senseNumber": 1,
+        "text": "“众寡”〔义项1〕：数量、力量的多与少，军事、棋局中常用于比较双方局部或整体的实力。"
+      }
+    ]
+  },
+  {
+    "original": "以虞待不虞者，勝。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "虞",
+        "referenceId": "ref-a866722d5d9f5593",
+        "senseId": "sense-6ef66d2134f2bc52",
+        "senseNumber": 1,
+        "text": "“虞”〔义项1〕：预料、考虑并加以防备，兵法中“有虞”“不虞”分别表示有准备、没有准备。"
+      }
+    ]
+  },
+  {
+    "original": "以逸待勞者，勝。不戰而屈人者，勝。《",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "逸",
+        "referenceId": "ref-68a03723ce302241",
+        "senseId": "sense-d16b963dbe8f5c0e",
+        "senseNumber": 2,
+        "text": "“逸”〔义项2〕：力量保存充足、处境从容，常与劳疲相对，兵法可用来描述较有余裕的一方。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "屈",
+        "referenceId": "ref-d55c90e99dc44f08",
+        "senseId": "sense-1e7029ad6b93b9fc",
+        "senseNumber": 1,
+        "text": "“屈”〔义项1〕：使对方屈服、受制，古代兵事论述中常用作使动，与弯曲的形状义相关而有别。"
+      }
+    ]
+  },
+  {
+    "original": "老子》曰﹕“自知者明。”",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "自知",
+        "referenceId": "ref-2f948df789302d5e",
+        "senseId": "sense-ca3e45475a232930",
+        "senseNumber": 1,
+        "text": "“自知”〔义项1〕：了解自身的能力、处境与局限，古代修养、兵棋论述常用，与只凭外在评价认识自己相对。"
+      }
+    ]
+  },
+  {
+    "original": "夫弈棋布勢，務相接連。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "勢",
+        "referenceId": "ref-26a82632448d2c8a",
+        "senseId": "sense-8f4a89eadc15b399",
+        "senseNumber": 1,
+        "text": "“势”〔义项1〕：棋子之间形成的联系、控制范围与发展潜力，既涉及局部强弱，也涉及全局配合，不只看现已围得多少地。"
+      }
+    ]
+  },
+  {
+    "original": "自始至終，著著求先。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "著",
+        "referenceId": "ref-42fa320d86ced7e8",
+        "senseId": "sense-453d3ed04c695d4d",
+        "senseNumber": 2,
+        "text": "“著”〔义项2〕：落下一子的行动或一步棋，也写作“着”。古代可重复为“著著”，表示每一手。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "先",
+        "referenceId": "ref-bf34f7063328ea56",
+        "senseId": "sense-d7dd2e04e220c55c",
+        "senseNumber": 1,
+        "text": "“先”〔义项1〕：使对方需要回应、自己保有选择方向的主动利益，古棋论也可泛指先机；与单纯按次序先落子有别。"
+      }
+    ]
+  },
+  {
+    "original": "臨局離爭，雌雄未決，毫厘不可以差焉。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "雌雄",
+        "referenceId": "ref-c851237a6229e6a6",
+        "senseId": "sense-1e68aef175df301c",
+        "senseNumber": 1,
+        "text": "“雌雄”〔义项1〕：本指鸟兽的雌与雄，古代争胜叙述中可借指双方胜负、强弱，不是棋子性别的区分。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "毫厘",
+        "referenceId": "ref-6ecb3a9ba36618ef",
+        "senseId": "sense-f41d9583952404d3",
+        "senseNumber": 1,
+        "text": "“毫厘”〔义项1〕：毫与厘是微小长度单位，合用比喻极小的差别；古代诗文常用来强调判断、动作的精细。"
+      },
+      {
+        "start": 18,
+        "end": 18,
+        "text": "【文献校记】“离争”的字形、句读待核，不作为已确认的独立棋术名称。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "局勢已贏，專精求生。局勢已弱，銳意侵綽。",
+    "annotations": [
+      {
+        "start": 18,
+        "end": 19,
+        "term": "綽",
+        "referenceId": "ref-d511c86902a93802",
+        "senseId": "sense-97bb648a6e8b88ca",
+        "senseNumber": 1,
+        "text": "“绰”〔义项1〕：斜向侵取、压迫对方棋路的手段，古注又联系沿边侵取、在敌子头上斜尖等形态。它不一定与现代某一个定式名称逐一相同。"
+      }
+    ]
+  },
+  {
+    "original": "沿邊而走，雖得其生者，敗。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "走",
+        "referenceId": "ref-2b85b8be0a8f6433",
+        "senseId": "sense-872629b52d5f0842",
+        "senseNumber": 2,
+        "text": "“走”〔义项2〕：行棋、出动一块棋以求生存或发展，古代棋论中的专门用法，与日常步行、奔跑不同。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "生",
+        "referenceId": "ref-8c950836d95f53b8",
+        "senseId": "sense-9568eb0db266f3e5",
+        "senseNumber": 1,
+        "text": "“生”〔义项1〕：棋块能够在局面中存活、不被必然提尽的状态，通常与眼形、外部气和相互关系有关。"
+      }
+    ]
+  },
+  {
+    "original": "弱而不伏者，愈屈。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "伏",
+        "referenceId": "ref-fe893ed71057fef5",
+        "senseId": "sense-8531754d26c8871e",
+        "senseNumber": 1,
+        "text": "“伏”〔义项1〕：低伏、退让，表示受压时采取收敛姿态；与潜伏、认罪等其他用法应分开。"
+      }
+    ]
+  },
+  {
+    "original": "躁而求勝者，多敗。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "躁",
+        "referenceId": "ref-b8ee01d33797b7dc",
+        "senseId": "sense-0f6848472b68115f",
+        "senseNumber": 1,
+        "text": "“躁”〔义项1〕：急躁、不安静，形容行为受急迫情绪推动，古代修养、兵棋论中常与稳重相对。"
+      }
+    ]
+  },
+  {
+    "original": "兩勢相違，先蹙其外。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "蹙",
+        "referenceId": "ref-4ce8b90d05306349",
+        "senseId": "sense-42fe19debaf923f0",
+        "senseNumber": 1,
+        "text": "“蹙”〔义项1〕：迫近、压缩，使对方空间或行动余地缩小；由皱缩、困迫的形象引申。"
+      }
+    ]
+  },
+  {
+    "original": "勢孤援寡，則勿走。機危陣潰，則勿下。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "援",
+        "referenceId": "ref-a2d9381ea7895624",
+        "senseId": "sense-d337bb63ae1eeb0e",
+        "senseNumber": 2,
+        "text": "“援”〔义项2〕：援助、接应，兵棋论可指外部力量相互支持；与攀附的用法分开。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "走",
+        "referenceId": "ref-f6b0ac7fc6977bd1",
+        "senseId": "sense-872629b52d5f0842",
+        "senseNumber": 2,
+        "text": "“走”〔义项2〕：行棋、出动一块棋以求生存或发展，古代棋论中的专门用法，与日常步行、奔跑不同。"
+      }
+    ]
+  },
+  {
+    "original": "是故棋有不走之走，不下之下。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "走",
+        "referenceId": "ref-9e7bc7c5213ef62d",
+        "senseId": "sense-872629b52d5f0842",
+        "senseNumber": 2,
+        "text": "“走”〔义项2〕：行棋、出动一块棋以求生存或发展，古代棋论中的专门用法，与日常步行、奔跑不同。"
+      }
+    ]
+  },
+  {
+    "original": "誤人者多方，成功者一路而已。能審局者多勝。《",
+    "annotations": [
+      {
+        "start": 15,
+        "end": 17,
+        "term": "審局",
+        "referenceId": "ref-6b988256de5d17a5",
+        "senseId": "sense-92dd5adc79dfecd8",
+        "senseNumber": 1,
+        "text": "“审局”〔义项1〕：审察全局强弱、死活、得失与发展，强调把局部变化放到整体中衡量。"
+      }
+    ]
+  },
+  {
+    "original": "易》曰﹕“窮則變，變則通，通則久。”",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "窮",
+        "referenceId": "ref-c6b9653768f05f01",
+        "senseId": "sense-a288e30643214814",
+        "senseNumber": 2,
+        "text": "“穷”〔义项2〕：处于困顿、道路不通的境地，与穷尽的动词义相关而不相同。"
+      }
+    ]
+  },
+  {
+    "original": "人生而靜，其情難見；感物而動，然後可辨。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 12,
+        "term": "感物",
+        "referenceId": "ref-c71ff88331b54d51",
+        "senseId": "sense-f67d16ca76a1905c",
+        "senseNumber": 1,
+        "text": "“感物”〔义项1〕：受到外界事物触发而产生情感、行动，古代礼乐、心性论常用来说明内外相感的关系。"
+      }
+    ]
+  },
+  {
+    "original": "推之於棋，勝敗可得而先驗。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 12,
+        "term": "先驗",
+        "referenceId": "ref-b59be49a25a7bd88",
+        "senseId": "sense-9368750be9e6a325",
+        "senseNumber": 1,
+        "text": "“先验”〔义项1〕：预先观察、检验或判断，古代经验论述可取此义；与近现代哲学“先于经验”的专门概念不同。"
+      }
+    ]
+  },
+  {
+    "original": "持重而廉者多得，輕易而貪者多喪。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "持重",
+        "referenceId": "ref-1e8727e2ebbd00f1",
+        "senseId": "sense-ae8c693d9c3c48bc",
+        "senseNumber": 1,
+        "text": "“持重”〔义项1〕：行事慎重、稳健，不轻率发作，古代论人、论战时常用。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "廉",
+        "referenceId": "ref-36a2fbc8a8c5e1d6",
+        "senseId": "sense-c60bfa8b9f21fdce",
+        "senseNumber": 1,
+        "text": "“廉”〔义项1〕：有分寸、不贪取，古代可用于利益取舍和行事态度；与廉洁不受财物的道德义有联系而侧重不同。"
+      }
+    ]
+  },
+  {
+    "original": "不爭而自保者多勝，務殺而不顧者多敗。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "殺",
+        "referenceId": "ref-eb6ffd5f3380f105",
+        "senseId": "sense-607435f3dd3287aa",
+        "senseNumber": 2,
+        "text": "“杀”〔义项2〕：通过包围、紧气等使对方棋子被提去，古棋注常按周围子数举例；与人物伤害意义的杀分开。"
+      }
+    ]
+  },
+  {
+    "original": "因敗而思者，其勢進；戰勝而驕者，其勢退。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "勢",
+        "referenceId": "ref-7104e477da955b4a",
+        "senseId": "sense-8f4a89eadc15b399",
+        "senseNumber": 1,
+        "text": "“势”〔义项1〕：棋子之间形成的联系、控制范围与发展潜力，既涉及局部强弱，也涉及全局配合，不只看现已围得多少地。"
+      }
+    ]
+  },
+  {
+    "original": "求己弊不求人之弊者，益；攻其敵而不知敵之攻己者，損。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "弊",
+        "referenceId": "ref-f3a3e116e9d1b0b6",
+        "senseId": "sense-69b67044779e6666",
+        "senseNumber": 1,
+        "text": "“弊”〔义项1〕：弊病、缺点、可以被利用的漏洞，兵棋论中可指自身或对手的弱点。"
+      }
+    ]
+  },
+  {
+    "original": "目凝一局者，其思周；心役他事者，其慮散。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "凝",
+        "referenceId": "ref-969225d01f69cb39",
+        "senseId": "sense-f8797627a6e16d5b",
+        "senseNumber": 2,
+        "text": "“凝”〔义项2〕：凝聚心神、专注不散，可用于目光、心思等；由凝聚、静止的意义引申。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "役",
+        "referenceId": "ref-09a6cd94d0a780ae",
+        "senseId": "sense-6bcef6f1752d5a4a",
+        "senseNumber": 1,
+        "text": "“役”〔义项1〕：役使、支配，古文可用来形容心神被外事牵制，与服役的身份用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "行遠而正者吉，機淺而詐者凶。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "機",
+        "referenceId": "ref-699c1ac647d5bcf7",
+        "senseId": "sense-46222819aa2659fe",
+        "senseNumber": 2,
+        "text": "“机”〔义项2〕：谋虑、心机，指对事情的筹划与判断；与机械机关、事物枢纽等义相联系而有不同侧重。"
+      }
+    ]
+  },
+  {
+    "original": "能畏敵者強，謂人莫己若者亡。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "畏",
+        "referenceId": "ref-2a30e0add7ce7a39",
+        "senseId": "sense-777af13d5d7251e1",
+        "senseNumber": 2,
+        "text": "“畏”〔义项2〕：敬惧、戒备，表示认真对待可能的威胁而不轻忽，与使别人畏惧的使动用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "意旁通者高，心執一者卑。語默有常，使敵難量。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "旁通",
+        "referenceId": "ref-dba961d505402486",
+        "senseId": "sense-e4cc9daf69dbf331",
+        "senseNumber": 1,
+        "text": "“旁通”〔义项1〕：由一事通晓相关事物、触类而通，形容认识不局限于一个方向。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "執一",
+        "referenceId": "ref-de879a7ea99f050d",
+        "senseId": "sense-83f74d20f957a51d",
+        "senseNumber": 1,
+        "text": "“执一”〔义项1〕：拘执一种原则、做法而不知变通。“一”表示一端，并非哲学中所有“一”的共同义项。"
+      }
+    ]
+  },
+  {
+    "original": "動靜無度，招人所惡。《",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "惡",
+        "referenceId": "ref-1cda5914950f6fd9",
+        "senseId": "sense-812d8dbc5f7368a9",
+        "senseNumber": 1,
+        "text": "“恶”〔义项1〕：憎恶、厌弃，作动词；与表示坏、恶劣的形容词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "詩》云﹕“他人之心，予時度之。”",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "予",
+        "referenceId": "ref-ea0e9f7bdebdece3",
+        "senseId": "sense-0fbe89c77b1ea55e",
+        "senseNumber": 1,
+        "text": "“予”〔义项1〕：第一人称代词，我。古代诗文及引语中常用作自称。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "時",
+        "referenceId": "ref-ff0b1c7420cea8ca",
+        "senseId": "sense-5d029cbba15d16c6",
+        "senseNumber": 1,
+        "text": "“时”〔义项1〕：古代诗语中可通“是”，表示此、这个；与表示时日、时机的名词用法分开。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "度",
+        "referenceId": "ref-3ecb5d494c4369a5",
+        "senseId": "sense-283baf82fdf12cc2",
+        "senseNumber": 1,
+        "text": "“度”〔义项1〕：推测、估量，古代可用于人的心意、事物尺度或形势；与制度、次数等名词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "或曰﹕“棋以變詐為務，劫殺為名，豈非詭道耶？”",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 12,
+        "term": "劫",
+        "referenceId": "ref-c0b454350be89645",
+        "senseId": "sense-2c58f8b6fc509288",
+        "senseNumber": 1,
+        "text": "“劫”〔义项1〕：双方可能反复提取同一处棋子的争夺关系。劫争通常需要在别处寻找迫使对方应手的机会再回争，古代各类劫形、规则的安排须按图谱与制度区分。"
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "term": "詭道",
+        "referenceId": "ref-8b60af798b233217",
+        "senseId": "sense-ae38a526f5e8521d",
+        "senseNumber": 1,
+        "text": "“诡道”〔义项1〕：出奇、隐蔽意图、使对手判断失误的方法。古代兵法中用于对敌策略的讨论，不等同于一般交往中的同一行为评价。"
+      }
+    ]
+  },
+  {
+    "original": "予曰﹕“不然。”《易》云﹕“師出以律，否藏凶。”兵本不尚詐，謀言詭行者，乃戰國縱橫之說。棋雖小道，實與兵合。故棋之品甚繁，而弈之者不一。得品之下者，舉無思慮，動則變詐。或用手以影其勢，或發言以泄其機。得品之上者，則異於是。皆沉思而遠慮，因形而用權。神游局內，意在子先。圖勝於無朕，滅行於未然。豈假言辭喋喋，手勢翩翩者哉？《傳》曰﹕“正而不譎。”",
+    "annotations": [
+      {
+        "start": 122,
+        "end": 123,
+        "term": "權",
+        "referenceId": "ref-225bf77c52df4094",
+        "senseId": "sense-cee47abf70ac912e",
+        "senseNumber": 1,
+        "text": "“权”〔义项1〕：衡量具体情势而作适当变通，古代伦理、政治与兵棋论述均可用；由秤锤、权衡轻重的意义引申。"
+      },
+      {
+        "start": 138,
+        "end": 139,
+        "term": "朕",
+        "referenceId": "ref-2b13e1383bd8f37c",
+        "senseId": "sense-d0e795b49d11d83a",
+        "senseNumber": 1,
+        "text": "“朕”〔义项1〕：迹象、征兆，古代可用于事物尚未明显显露时的端绪；与帝王第一人称自称的用法分开。"
+      },
+      {
+        "start": 150,
+        "end": 152,
+        "term": "喋喋",
+        "referenceId": "ref-0d46da86380b5ed5",
+        "senseId": "sense-94ae709fa4115ede",
+        "senseNumber": 1,
+        "text": "“喋喋”〔义项1〕：连续多言、说话不止的样子，古代常用来形容言辞繁复。"
+      },
+      {
+        "start": 155,
+        "end": 157,
+        "term": "翩翩",
+        "referenceId": "ref-4ee99b325479f0d6",
+        "senseId": "sense-651cc08bb4ba52a2",
+        "senseNumber": 1,
+        "text": "“翩翩”〔义项1〕：动作轻快、连续变化的样子，可用于衣服、姿态和手势；与单纯赞美风度的用法须按搭配区分。"
+      },
+      {
+        "start": 169,
+        "end": 170,
+        "term": "譎",
+        "referenceId": "ref-13b07a38cf036eb1",
+        "senseId": "sense-53257ba14ba3546e",
+        "senseNumber": 1,
+        "text": "“谲”〔义项1〕：诡诈、变化而不直，古代可用于言语和行事方法；与奇特、怪异等用法分开。"
+      },
+      {
+        "start": 172,
+        "end": 172,
+        "text": "【文献校记】“否藏凶”“灭行”等字样与相关易经、棋论传本需进一步比勘，保留原字；未以通用释义掩盖异文。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "其是之謂歟？",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 4,
+        "term": "是之謂",
+        "referenceId": "ref-b247cea00086ab70",
+        "senseId": "sense-34f3aa79612ce3db",
+        "senseNumber": 1,
+        "text": "“此之谓”〔义项1〕：“谓此”的倒置形式，即说的就是这个。“之”帮助构成宾语前置，不按领属的“的”理解。"
+      }
+    ]
+  },
+  {
+    "original": "凡棋有益之而損者，有損之而益者。有侵而利者，有侵而害者。有宜左投者，有宜右投者。有先著者，有後著者。有緊避者，有慢行者。",
+    "annotations": [
+      {
+        "start": 42,
+        "end": 43,
+        "term": "著",
+        "referenceId": "ref-c6d5ffd324b77091",
+        "senseId": "sense-453d3ed04c695d4d",
+        "senseNumber": 2,
+        "text": "“著”〔义项2〕：落下一子的行动或一步棋，也写作“着”。古代可重复为“著著”，表示每一手。"
+      }
+    ]
+  },
+  {
+    "original": "粘子勿前，棄子思後。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "粘",
+        "referenceId": "ref-57c70ec8b8017a24",
+        "senseId": "sense-011185f37ab08a5e",
+        "senseNumber": 1,
+        "text": "“粘”〔义项1〕：连接己方棋子，使本可被分断的联系变得完整，古书也用来说明应对拶逼时的补接。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】“粘子勿前”的训释需要棋图、版本支持；连接棋子的通用义与这一处口诀的选解分开记录。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "有始近而終遠者，有始少而終多者。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "終",
+        "referenceId": "ref-db975b45f4e94e12",
+        "senseId": "sense-5b39631c41c333ce",
+        "senseNumber": 1,
+        "text": "“终”〔义项1〕：结束、最终，古代可与始相对，描述事情从开始到完成的时序。"
+      }
+    ]
+  },
+  {
+    "original": "欲強外先攻內，欲實東先擊西。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "實",
+        "referenceId": "ref-9b67c8507f6d5af0",
+        "senseId": "sense-1bd880a3dfe7a5fa",
+        "senseNumber": 1,
+        "text": "“实”〔义项1〕：连接、力量、根据等较为充足而稳固的棋形状态，与薄弱、易受攻的虚相对。"
+      }
+    ]
+  },
+  {
+    "original": "路虛而無眼，則先覷。無害於他棋，則做劫。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "眼",
+        "referenceId": "ref-e005e97cc625c0a9",
+        "senseId": "sense-68e9e146fed42ad6",
+        "senseNumber": 1,
+        "text": "“眼”〔义项1〕：己方棋子所围的内部空处，作为生存条件时须区分真眼、假眼及其与外部气的关系；古代棋书又有大眼、小眼等称谓。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "覷",
+        "referenceId": "ref-0c9f5be20bdacd59",
+        "senseId": "sense-b587133812c1a5c4",
+        "senseNumber": 1,
+        "text": "“觑”〔义项1〕：在对方连接薄处落子，表示将要冲断、分隔，常迫使对方补接。古书又称望，并有软觑等变化。"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "term": "劫",
+        "referenceId": "ref-9be9474b4513d85f",
+        "senseId": "sense-2c58f8b6fc509288",
+        "senseNumber": 1,
+        "text": "“劫”〔义项1〕：双方可能反复提取同一处棋子的争夺关系。劫争通常需要在别处寻找迫使对方应手的机会再回争，古代各类劫形、规则的安排须按图谱与制度区分。"
+      }
+    ]
+  },
+  {
+    "original": "饒路則宜疏，受路則勿戰。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "饒路",
+        "referenceId": "ref-bcf810adad74047f",
+        "senseId": "sense-dc51e423e358c5b1",
+        "senseNumber": 1,
+        "text": "“饶路”〔义项1〕：古代让棋安排中，由较强一方让出先手、子力或棋路利益的说法。路数与具体结算制度相关，不能不加区别地换算为现代贴目。"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "term": "受路",
+        "referenceId": "ref-9351987d6fe5be11",
+        "senseId": "sense-8a3aa5ae5987eb7c",
+        "senseNumber": 1,
+        "text": "“受路”〔义项1〕：接受对方让出的先手、子力或棋路利益，属于古代让棋制度，与饶路相对；具体数量与安排须据当时棋制。"
+      }
+    ]
+  },
+  {
+    "original": "擇地而侵，無礙而進。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "侵",
+        "referenceId": "ref-6c8fccb916b02f55",
+        "senseId": "sense-025c3a931fbdeca6",
+        "senseNumber": 1,
+        "text": "“侵”〔义项1〕：进入对方的地域、势力范围，围棋中可指侵入对方模样或地域以求生、减空等；与单纯沿外侧接近的手段有所区别。"
+      }
+    ]
+  },
+  {
+    "original": "此皆棋家之幽微也，不可不知也。《",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "幽微",
+        "referenceId": "ref-6c611e07a633155a",
+        "senseId": "sense-9062ed8c9732ad02",
+        "senseNumber": 1,
+        "text": "“幽微”〔义项1〕：深细而不易直接察见，可用于道理、变化和局势中的细微关系。"
+      }
+    ]
+  },
+  {
+    "original": "易》曰﹕“非天下之至精，其孰能與於此。”",
+    "annotations": [
+      {
+        "start": 15,
+        "end": 16,
+        "term": "與",
+        "referenceId": "ref-78093ad530fb1c3b",
+        "senseId": "sense-e7dc5070827e48e5",
+        "senseNumber": 2,
+        "text": "“与”〔义项2〕：参与、能够加入某项活动。与给予、赞许及句末语气词的用法应分义。"
+      }
+    ]
+  },
+  {
+    "original": "夫弈棋者，凡下一子，皆有定名。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "弈",
+        "referenceId": "ref-04b1f0f132e0f64a",
+        "senseId": "sense-3dc859e89bd4666c",
+        "senseNumber": 1,
+        "text": "“弈”〔义项1〕：下围棋，古代也写作奕、碁等相关字形；与泛指所有棋类、博戏的现代用法不能完全重合。"
+      }
+    ]
+  },
+  {
+    "original": "棋之形勢、死生、存亡，因名而可見。",
+    "annotations": [
+      {
+        "start": 15,
+        "end": 16,
+        "term": "見",
+        "referenceId": "ref-46fa006e2fd4520c",
+        "senseId": "sense-6b7797e252199dbf",
+        "senseNumber": 1,
+        "text": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "有沖，有斡，有綽，有約，有飛，有關，有劄，有粘，有頂，有尖，有覷，有門，有打，有斷，有行，有捺，有立，有點，有聚，有蹺，有夾，有拶，有避，有刺，有勒，有撲，有徵，有劫，有持，有殺，有松，有槃。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "沖",
+        "referenceId": "ref-260658168d83be72",
+        "senseId": "sense-96a85cf4ef58d66e",
+        "senseNumber": 1,
+        "text": "“冲”〔义项1〕：从对方的关隘、连接要处直接突入，利用其间空处破坏联络或形成后续攻防，古棋书也写作衝、沖等形。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "斡",
+        "referenceId": "ref-dbc716306380ff0f",
+        "senseId": "sense-bc8d36e83bcf7dfc",
+        "senseNumber": 2,
+        "text": "“斡”〔义项2〕：把棋子探入对方的关隘、空隙，以干扰其联系的手段。古注联系虚探入关、投入关中间隔等形态，须与具体棋图对读。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "綽",
+        "referenceId": "ref-a1319d6ee14a4bca",
+        "senseId": "sense-97bb648a6e8b88ca",
+        "senseNumber": 1,
+        "text": "“绰”〔义项1〕：斜向侵取、压迫对方棋路的手段，古注又联系沿边侵取、在敌子头上斜尖等形态。它不一定与现代某一个定式名称逐一相同。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "約",
+        "referenceId": "ref-3d902f977fb69f25",
+        "senseId": "sense-b82ee147db6ad316",
+        "senseNumber": 1,
+        "text": "“约”〔义项1〕：拦阻对方侵入、遮断其发展路线的手段，古注有当、斜拦其头等解释，与一般约束、约定的义项分开。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "飛",
+        "referenceId": "ref-a0f24b0de5aea56c",
+        "senseId": "sense-c3d6148be16f785a",
+        "senseNumber": 1,
+        "text": "“飞”〔义项1〕：沿斜向并留有间隔落子，使前后棋子相呼应，分小飞、大飞等。它描述落子的相对位置，不是让已落定的棋子移动。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "關",
+        "referenceId": "ref-ba43425eeb4b930c",
+        "senseId": "sense-2a594f4f52594ac5",
+        "senseNumber": 1,
+        "text": "“关”〔义项1〕：棋子在同一路线上隔空相对、形成联络的形状，古书分单关、双关等。命名、间隔与具体强弱须和所用棋图一致。"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "term": "粘",
+        "referenceId": "ref-bff644ed159300b0",
+        "senseId": "sense-011185f37ab08a5e",
+        "senseNumber": 1,
+        "text": "“粘”〔义项1〕：连接己方棋子，使本可被分断的联系变得完整，古书也用来说明应对拶逼时的补接。"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "term": "頂",
+        "referenceId": "ref-32dee6c91d5b519a",
+        "senseId": "sense-1037d8f3973d84c2",
+        "senseNumber": 1,
+        "text": "“顶”〔义项1〕：己方子在同一路线上直接迎着对方子头部落下，形成相顶、压迫或阻止伸展的关系。"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "term": "尖",
+        "referenceId": "ref-52a72e3b8d77b7f1",
+        "senseId": "sense-6f26dbc6aea4ba28",
+        "senseNumber": 1,
+        "text": "“尖”〔义项1〕：沿斜向紧邻已有棋子落下一子，形成斜角相应的关系；与隔开空路的飞有所区别。"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "term": "覷",
+        "referenceId": "ref-6ddc51c909f5f38a",
+        "senseId": "sense-b587133812c1a5c4",
+        "senseNumber": 1,
+        "text": "“觑”〔义项1〕：在对方连接薄处落子，表示将要冲断、分隔，常迫使对方补接。古书又称望，并有软觑等变化。"
+      },
+      {
+        "start": 34,
+        "end": 35,
+        "term": "門",
+        "referenceId": "ref-8be8a7c4e0dafaeb",
+        "senseId": "sense-5c87c3a96282af7f",
+        "senseNumber": 1,
+        "text": "“门”〔义项1〕：以相隔的子封住对方通路、限制其出逃的棋形手段，古书有紧门、宽门等名称，具体位置关系需结合棋图。"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "term": "打",
+        "referenceId": "ref-4af0e22e50bb3288",
+        "senseId": "sense-1e764249bee70887",
+        "senseNumber": 1,
+        "text": "“打”〔义项1〕：对敌子施加直接提取、分断的威胁，古棋书也分虚打、实打；古今术语外延可能有差别，不能只据打字理解为违规动作。"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "term": "斷",
+        "referenceId": "ref-ddfd202175c3d0fc",
+        "senseId": "sense-5b8b72f30d5678bd",
+        "senseNumber": 1,
+        "text": "“断”〔义项1〕：隔断对方棋子的联系，使其分成不能直接相接的部分，是围棋基本手段之一。"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "term": "行",
+        "referenceId": "ref-2079b9d39af1d6bd",
+        "senseId": "sense-199cfa3a66cb5283",
+        "senseNumber": 3,
+        "text": "“行”〔义项3〕：接续已有棋子向前落子，使联系继续伸展。古棋书分紧行、慢行等，与日常行走、施行的义项不同。"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "term": "捺",
+        "referenceId": "ref-1e76fcff5e9350f3",
+        "senseId": "sense-f4315ae78d21fe78",
+        "senseNumber": 1,
+        "text": "“捺”〔义项1〕：从上面向下按压、兜住对方行进之子的手段，取按捺的形象，与自下向上抄出的蹺相对。"
+      },
+      {
+        "start": 49,
+        "end": 50,
+        "term": "立",
+        "referenceId": "ref-399ceba5882c4c89",
+        "senseId": "sense-95d3aa9895d75a12",
+        "senseNumber": 1,
+        "text": "“立”〔义项1〕：沿边接续己子，在同一直线上落下一子，古书也有慢立、冷立等称谓；与站立的日常义分开。"
+      },
+      {
+        "start": 52,
+        "end": 53,
+        "term": "點",
+        "referenceId": "ref-eda9403e44eb0fe1",
+        "senseId": "sense-2122d47b4057d19c",
+        "senseNumber": 1,
+        "text": "“点”〔义项1〕：在对方眼位或己方要点落下一子，用以破眼、做活或改变局部形状，具体作用由棋形决定。"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "term": "聚",
+        "referenceId": "ref-99266b406d033753",
+        "senseId": "sense-eba2ffef18d63c08",
+        "senseNumber": 1,
+        "text": "“聚”〔义项1〕：把若干子聚集、填入内部，以形成可点杀等变化的棋形或手段，古书有聚三、聚四、聚五、聚六等名目，并非聚得越多一定越好。"
+      },
+      {
+        "start": 58,
+        "end": 59,
+        "term": "蹺",
+        "referenceId": "ref-9ed104ed1727a476",
+        "senseId": "sense-b4626493b94f42c1",
+        "senseNumber": 1,
+        "text": "“蹺”〔义项1〕：受对方压迫时从下面斜向、向上抄出以求取势的手段，古注对其与跳、上扳的关系有不同辨析，不一律等同普通跳子。"
+      },
+      {
+        "start": 61,
+        "end": 62,
+        "term": "夾",
+        "referenceId": "ref-0b036ea23220f02b",
+        "senseId": "sense-1e3869ad560cb9bd",
+        "senseNumber": 1,
+        "text": "“夹”〔义项1〕：从两侧夹住、限制对方棋子，古书分实夹、虚夹等；具体间距、对象与作用须按棋图判断。"
+      },
+      {
+        "start": 64,
+        "end": 65,
+        "term": "拶",
+        "referenceId": "ref-d46625cb5947be36",
+        "senseId": "sense-b69d2fedc2f3a469",
+        "senseNumber": 1,
+        "text": "“拶”〔义项1〕：逼迫、紧促敌子，使对方需要补粘或作其他回应，古注以逼拶、接续逼迫等解释其义。"
+      },
+      {
+        "start": 70,
+        "end": 71,
+        "term": "刺",
+        "referenceId": "ref-7c807f5a27a1fcee",
+        "senseId": "sense-8b210731e4035e76",
+        "senseNumber": 1,
+        "text": "“刺”〔义项1〕：在可穿透的要路、眼位等处紧逼一子，截断或破坏对方联系、眼形，古注取戈戟刺入的比喻。"
+      },
+      {
+        "start": 73,
+        "end": 74,
+        "term": "勒",
+        "referenceId": "ref-19da1d73ae3e572b",
+        "senseId": "sense-c7b0e4c7f5ad4b44",
+        "senseNumber": 2,
+        "text": "“勒”〔义项2〕：从关节点束住、倒赶对方，使其要路或成眼空间受到限制，与一般顺向追赶有不同的形势关系。"
+      },
+      {
+        "start": 76,
+        "end": 77,
+        "term": "撲",
+        "referenceId": "ref-c4a16f82c5fbee27",
+        "senseId": "sense-3401ffb9b90311f1",
+        "senseNumber": 1,
+        "text": "“扑”〔义项1〕：把一子投入对方局部空处或虎口，迫使应对、破坏眼形或形成后续变化，常可包含舍弃所投之子的取舍。"
+      },
+      {
+        "start": 79,
+        "end": 80,
+        "term": "徵",
+        "referenceId": "ref-d5f57a280f2daf54",
+        "senseId": "sense-6f6df7a3a1298bb7",
+        "senseNumber": 1,
+        "text": "“征”〔义项1〕：沿一连串强制应手连续追赶、提取敌子的手段，古书也称纽等。征路上有无接应子是判断能否成功的重要条件。"
+      },
+      {
+        "start": 82,
+        "end": 83,
+        "term": "劫",
+        "referenceId": "ref-7c4ae5e0a3037975",
+        "senseId": "sense-2c58f8b6fc509288",
+        "senseNumber": 1,
+        "text": "“劫”〔义项1〕：双方可能反复提取同一处棋子的争夺关系。劫争通常需要在别处寻找迫使对方应手的机会再回争，古代各类劫形、规则的安排须按图谱与制度区分。"
+      },
+      {
+        "start": 85,
+        "end": 86,
+        "term": "持",
+        "referenceId": "ref-bd8652cffc52e4ed",
+        "senseId": "sense-5c85e966b6232905",
+        "senseNumber": 1,
+        "text": "“持”〔义项1〕：双方棋块相互牵制，都不能先动手吃掉对方而能相持共存的一类关系。古书列无眼、有劫、各一眼等不同形态，具体成立条件需看棋图。"
+      },
+      {
+        "start": 88,
+        "end": 89,
+        "term": "殺",
+        "referenceId": "ref-d4682640271aeffd",
+        "senseId": "sense-607435f3dd3287aa",
+        "senseNumber": 2,
+        "text": "“杀”〔义项2〕：通过包围、紧气等使对方棋子被提去，古棋注常按周围子数举例；与人物伤害意义的杀分开。"
+      },
+      {
+        "start": 91,
+        "end": 92,
+        "term": "松",
+        "referenceId": "ref-f005ab00e876de57",
+        "senseId": "sense-07b861ab312a3352",
+        "senseNumber": 1,
+        "text": "“松”〔义项1〕：宽纵而不逼，古注以疏而不漏、玲珑通达形容其棋形效果。名称关涉棋子的松紧与通路，不是单指随意放松注意力。"
+      },
+      {
+        "start": 94,
+        "end": 95,
+        "term": "槃",
+        "referenceId": "ref-2bc0a7423a1eab2d",
+        "senseId": "sense-aec1e0e4dd286c93",
+        "senseNumber": 1,
+        "text": "“槃”〔义项1〕：与盘相通，古注可指两块棋相隔时沿边渡过、使之连接，或描述盘绕相逼的关系，具体范围在不同棋注中有差别。"
+      },
+      {
+        "start": 96,
+        "end": 96,
+        "text": "【文献校记】三十二名中的“劄”“避”与其他棋注的刂、㠔等字形存在对应问题，未把它们无条件合为同一个通用术语。其余可辨名目据古代棋注分别立义，具体形态仍待图谱核校。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "圍棋之名，三十有二，圍棋之人，意在可周。臨局變化，遠近縱橫，吾不得而知也。",
+    "annotations": [
+      {
+        "start": 18,
+        "end": 19,
+        "term": "周",
+        "referenceId": "ref-78638e0f7e0da4a0",
+        "senseId": "sense-b88d45a99aee38cb",
+        "senseNumber": 1,
+        "text": "“周”〔义项1〕：周全、完备，指考虑或安排没有明显遗漏；与环绕一周、周朝等用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "用倖取勝，難逃此名。《",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "倖",
+        "referenceId": "ref-03f492aed02b25dc",
+        "senseId": "sense-f59c75df9479de37",
+        "senseNumber": 1,
+        "text": "“幸”〔义项1〕：偶然得利、希望凭偶然机会取得有利结果，古书亦写作倖；与庆幸、宠幸等义分开。"
+      }
+    ]
+  },
+  {
+    "original": "傳》曰﹕“必也，正名乎棋！”",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "正名",
+        "referenceId": "ref-d54ccc9709e4928a",
+        "senseId": "sense-7bca980cc2291743",
+        "senseNumber": 1,
+        "text": "“正名”〔义项1〕：使名称与实际对象、身份职责相符的主张，是古代儒家论政、论言的重要概念，后也用于术语规范等讨论。"
+      }
+    ]
+  },
+  {
+    "original": "夫圍棋之品有九。一曰入神，二曰坐照，三曰具體，四曰通幽，五曰用智，六曰小巧，七曰斗力，八曰若愚，九曰守拙。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "品",
+        "referenceId": "ref-c31c0fdf94a6c919",
+        "senseId": "sense-21e9a9700edcf56e",
+        "senseNumber": 1,
+        "text": "“品”〔义项1〕：品级、等级、评价次第，古代技艺论述可据此区分表现或能力层次。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "入神",
+        "referenceId": "ref-f2e74ca81797404c",
+        "senseId": "sense-a2d5621387e33842",
+        "senseNumber": 1,
+        "text": "“入神”〔义项1〕：古代围棋九品中的第一品名称，取棋艺达到神妙境地之意，是历史品评用语，不表示实际具有神异能力。"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "term": "坐照",
+        "referenceId": "ref-2791a90de57f00b0",
+        "senseId": "sense-7aa80b8bed7e5994",
+        "senseNumber": 1,
+        "text": "“坐照”〔义项1〕：古代围棋九品中的第二品名称，词面有静坐而明照、洞察之意，古书用以称述高层次棋艺。"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "term": "具體",
+        "referenceId": "ref-360fde8f39a4026f",
+        "senseId": "sense-6c77cf368a4ddf10",
+        "senseNumber": 1,
+        "text": "“具体”〔义项1〕：古代围棋九品中的第三品名称。“具”有具备义，“体”有整体、格局义，与现代表示明确、详尽的“具体”用法不同。"
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "term": "通幽",
+        "referenceId": "ref-38b1ef55f029608c",
+        "senseId": "sense-988c21a282739f0d",
+        "senseNumber": 1,
+        "text": "“通幽”〔义项1〕：古代围棋九品中的第四品名称，取能通晓幽微变化之意，属于历史技艺评等。"
+      },
+      {
+        "start": 30,
+        "end": 32,
+        "term": "用智",
+        "referenceId": "ref-e4fd0259c78f8160",
+        "senseId": "sense-7854a9704fe2cb13",
+        "senseNumber": 1,
+        "text": "“用智”〔义项1〕：古代围棋九品中的第五品名称，取能够运用智虑应局之意，不能仅凭一般用智二字便认定为棋艺称号。"
+      },
+      {
+        "start": 35,
+        "end": 37,
+        "term": "小巧",
+        "referenceId": "ref-28d4661d918f7c14",
+        "senseId": "sense-24225eba8d9f3257",
+        "senseNumber": 1,
+        "text": "“小巧”〔义项1〕：古代围棋九品中的第六品名称，取擅长局部巧妙手段之意，与器物体量小巧的通常用法分开。"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "term": "斗力",
+        "referenceId": "ref-39b31f973abfc1ce",
+        "senseId": "sense-4acd6589251232a2",
+        "senseNumber": 1,
+        "text": "“斗力”〔义项1〕：古代围棋九品中的第七品名称，联系侧重直接交战、比拼力量的棋艺表现。"
+      },
+      {
+        "start": 45,
+        "end": 47,
+        "term": "若愚",
+        "referenceId": "ref-500ce18d426c440f",
+        "senseId": "sense-5a133f69e9ac84f7",
+        "senseNumber": 1,
+        "text": "“若愚”〔义项1〕：古代围棋九品中的第八品名称，词面为看似愚拙；与哲学、文学中“大智若愚”的泛用赞语不是同一专名。"
+      },
+      {
+        "start": 50,
+        "end": 52,
+        "term": "守拙",
+        "referenceId": "ref-8aae3fba98b4ac30",
+        "senseId": "sense-a2745439c1478901",
+        "senseNumber": 1,
+        "text": "“守拙”〔义项1〕：古代围棋九品中的第九品名称，取守其朴拙、尚未通于变化之意，是棋书中的历史等级用语。"
+      }
+    ]
+  },
+  {
+    "original": "九品之外不可勝計，未能入格，今不複云。《",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 13,
+        "term": "格",
+        "referenceId": "ref-5a0c521f4a04418c",
+        "senseId": "sense-743dc12b7c13a8db",
+        "senseNumber": 2,
+        "text": "“格”〔义项2〕：标准、规格，古代论艺可用于评价是否达到某一层次；与到来、格拒等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "傳》曰﹕“生而知之者，上也；學而知之者，次也；困而學之又其次也。”",
+    "annotations": [
+      {
+        "start": 23,
+        "end": 24,
+        "term": "困",
+        "referenceId": "ref-b9048f750483b573",
+        "senseId": "sense-a15f236a7519d70b",
+        "senseNumber": 1,
+        "text": "“困”〔义项1〕：困惑、遭遇理解上的阻碍，因而意识到需要求知。与贫困、被围困等用法应分开。"
+      }
+    ]
+  },
+  {
+    "original": "夫棋邊不如角，角不如腹。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "腹",
+        "referenceId": "ref-d2d2bef427d0b519",
+        "senseId": "sense-20b7951b13e7b626",
+        "senseNumber": 1,
+        "text": "“腹”〔义项1〕：棋盘中央及其周围区域，与边、角相对。其范围是棋局分析中的相对区分，不是固定的一块行政式分区。"
+      }
+    ]
+  },
+  {
+    "original": "約輕於捺，捺輕於避。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "約",
+        "referenceId": "ref-285c247cb0bdc87b",
+        "senseId": "sense-b82ee147db6ad316",
+        "senseNumber": 1,
+        "text": "“约”〔义项1〕：拦阻对方侵入、遮断其发展路线的手段，古注有当、斜拦其头等解释，与一般约束、约定的义项分开。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "捺",
+        "referenceId": "ref-59946948d6febaba",
+        "senseId": "sense-f4315ae78d21fe78",
+        "senseNumber": 1,
+        "text": "“捺”〔义项1〕：从上面向下按压、兜住对方行进之子的手段，取按捺的形象，与自下向上抄出的蹺相对。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】现用“避”字与古注所见嶭、㠔等形不同，未按现代“躲避”义强译为一种确定棋形。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "夾有虛實，打有情偽。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "夾",
+        "referenceId": "ref-ac47b13a65180d34",
+        "senseId": "sense-1e3869ad560cb9bd",
+        "senseNumber": 1,
+        "text": "“夹”〔义项1〕：从两侧夹住、限制对方棋子，古书分实夹、虚夹等；具体间距、对象与作用须按棋图判断。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "打",
+        "referenceId": "ref-0d38720541a6c8c5",
+        "senseId": "sense-1e764249bee70887",
+        "senseNumber": 1,
+        "text": "“打”〔义项1〕：对敌子施加直接提取、分断的威胁，古棋书也分虚打、实打；古今术语外延可能有差别，不能只据打字理解为违规动作。"
+      }
+    ]
+  },
+  {
+    "original": "逢綽多約，遇拶多粘。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "綽",
+        "referenceId": "ref-85f1288d967c9142",
+        "senseId": "sense-97bb648a6e8b88ca",
+        "senseNumber": 1,
+        "text": "“绰”〔义项1〕：斜向侵取、压迫对方棋路的手段，古注又联系沿边侵取、在敌子头上斜尖等形态。它不一定与现代某一个定式名称逐一相同。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "約",
+        "referenceId": "ref-afeeb94e9db300c6",
+        "senseId": "sense-b82ee147db6ad316",
+        "senseNumber": 1,
+        "text": "“约”〔义项1〕：拦阻对方侵入、遮断其发展路线的手段，古注有当、斜拦其头等解释，与一般约束、约定的义项分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "拶",
+        "referenceId": "ref-a901fe9923a9dca0",
+        "senseId": "sense-b69d2fedc2f3a469",
+        "senseNumber": 1,
+        "text": "“拶”〔义项1〕：逼迫、紧促敌子，使对方需要补粘或作其他回应，古注以逼拶、接续逼迫等解释其义。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "粘",
+        "referenceId": "ref-7a214af9d94689bf",
+        "senseId": "sense-011185f37ab08a5e",
+        "senseNumber": 1,
+        "text": "“粘”〔义项1〕：连接己方棋子，使本可被分断的联系变得完整，古书也用来说明应对拶逼时的补接。"
+      }
+    ]
+  },
+  {
+    "original": "大眼可贏小眼，斜行不如正行。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "大眼",
+        "referenceId": "ref-f0ab807eedcf34bf",
+        "senseId": "sense-abf00652e8696b24",
+        "senseNumber": 1,
+        "text": "“大眼”〔义项1〕：围成的眼地范围较大、内部棋路较多的眼形。古注在双方各无双眼而相围时讨论其与小眼的攻杀关系，不是把任何大块实地都称为大眼。"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "小眼",
+        "referenceId": "ref-0bc34648b53d4654",
+        "senseId": "sense-193fbfa9a38102bd",
+        "senseNumber": 1,
+        "text": "“小眼”〔义项1〕：围成的眼地范围较小、内部棋路较少的眼形，古代常与大眼对举讨论相围时的死活。大小为相对概念，仍需区分真假眼与外部气。"
+      }
+    ]
+  },
+  {
+    "original": "兩關對直則先覷，前途有礙則勿徵。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "關",
+        "referenceId": "ref-93b39f87192d5cdc",
+        "senseId": "sense-2a594f4f52594ac5",
+        "senseNumber": 1,
+        "text": "“关”〔义项1〕：棋子在同一路线上隔空相对、形成联络的形状，古书分单关、双关等。命名、间隔与具体强弱须和所用棋图一致。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "覷",
+        "referenceId": "ref-1785f2e96acc377e",
+        "senseId": "sense-b587133812c1a5c4",
+        "senseNumber": 1,
+        "text": "“觑”〔义项1〕：在对方连接薄处落子，表示将要冲断、分隔，常迫使对方补接。古书又称望，并有软觑等变化。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "徵",
+        "referenceId": "ref-04adf69b0d8ffe2f",
+        "senseId": "sense-6f6df7a3a1298bb7",
+        "senseNumber": 1,
+        "text": "“征”〔义项1〕：沿一连串强制应手连续追赶、提取敌子的手段，古书也称纽等。征路上有无接应子是判断能否成功的重要条件。"
+      }
+    ]
+  },
+  {
+    "original": "施行未成，不可先動。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "行",
+        "referenceId": "ref-3699eff302386174",
+        "senseId": "sense-4d00380718fd51cf",
+        "senseNumber": 1,
+        "text": "“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "角盤曲四，局終乃亡。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "角盤曲四",
+        "referenceId": "ref-fc3fdbca0f6081a5",
+        "senseId": "sense-a779f17e512ae0a5",
+        "senseNumber": 1,
+        "text": "“角盘曲四”〔义项1〕：角部曲折成四点眼位的一类棋形名称，古棋书常在局终死活中讨论。其判定还涉及劫争、外部气及所用规则，不能只凭名称还原完整棋图。"
+      }
+    ]
+  },
+  {
+    "original": "直四扳六，皆是活棋，花聚透點，多無生路。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "直四",
+        "referenceId": "ref-fdc2a1107af4b44f",
+        "senseId": "sense-d68e14e935123f9b",
+        "senseNumber": 1,
+        "text": "“直四”〔义项1〕：内部空点成直线四点的眼形名称，古代死活口诀将其列为活形；具体眼位须与外壁连接等条件合看。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "扳六",
+        "referenceId": "ref-c7bd9b696088b40e",
+        "senseId": "sense-681463057f6829f1",
+        "senseNumber": 1,
+        "text": "“扳六”〔义项1〕：亦见板六等写法，传统死活口诀中的六点眼形名称。完整眼形与外壁可被刺断、透点的形状需分别判断。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "花聚",
+        "referenceId": "ref-90f51b9169421010",
+        "senseId": "sense-3de23dfb6ee6e532",
+        "senseNumber": 1,
+        "text": "“花聚”〔义项1〕：古代对聚子、眼形的一类称呼，与聚三、聚四等名目相联系，常涉及对内部要点的点杀；名称本身不提供全部棋图条件。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "點",
+        "referenceId": "ref-bef74207ae5f0dd8",
+        "senseId": "sense-2122d47b4057d19c",
+        "senseNumber": 1,
+        "text": "“点”〔义项1〕：在对方眼位或己方要点落下一子，用以破眼、做活或改变局部形状，具体作用由棋形决定。"
+      }
+    ]
+  },
+  {
+    "original": "十字不可先紐，勢子在心，勿打角圖。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "勢子",
+        "referenceId": "ref-ee967f3039084106",
+        "senseId": "sense-3d1e8e1d2efd5aa9",
+        "senseNumber": 1,
+        "text": "“势子”〔义项1〕：形成基本格局、作为布势依托的棋子，古代开局与座子制度下也可涉及预先安置的子。具体数量、位置因时代、图谱而异。"
+      },
+      {
+        "start": 17,
+        "end": 17,
+        "text": "【文献校记】“十字”“紐”“角圖”的特定形状、口诀对象需要棋图说明，未仅凭字面编造定式。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "弈不欲數，數則怠，怠則不精。弈不欲疏，疏則忘，忘則多失。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "數",
+        "referenceId": "ref-df19971b4272ed2f",
+        "senseId": "sense-17d997d2e586e885",
+        "senseNumber": 3,
+        "text": "“数”〔义项3〕：频繁、次数过密，古文可与稀疏相对；与计算数字的动词义及数目名词义不同。"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "term": "疏",
+        "referenceId": "ref-cdd83318db24a363",
+        "senseId": "sense-86cb85cec53a656a",
+        "senseNumber": 1,
+        "text": "“疏”〔义项1〕：稀少、间隔较长，古文可用于行为频率；与棋子排布松疏的空间义有关而不完全相同。"
+      }
+    ]
+  },
+  {
+    "original": "勝不言，敗不語。振廉讓之風者，君子也；起忿怒之色者，小人也。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 11,
+        "term": "廉讓",
+        "referenceId": "ref-5db1d4ccd1ba63cc",
+        "senseId": "sense-b1f171dd65d1c07f",
+        "senseNumber": 1,
+        "text": "“廉让”〔义项1〕：不贪取而能谦让，古代论人、论艺中可用于称述处事风度。"
+      }
+    ]
+  },
+  {
+    "original": "高者無亢，卑者無怯。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "亢",
+        "referenceId": "ref-df62784a5f49a483",
+        "senseId": "sense-23a95dfb065a5008",
+        "senseNumber": 1,
+        "text": "“亢”〔义项1〕：过高、自高，形容态度或势头过盛；与单纯处于高位不同。"
+      }
+    ]
+  },
+  {
+    "original": "氣和而韻舒者，喜其將勝也。心動而色變者，憂其將敗也。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "舒",
+        "referenceId": "ref-54bee42394274b5e",
+        "senseId": "sense-74b42bcea2141a6f",
+        "senseNumber": 1,
+        "text": "“舒”〔义项1〕：舒缓、从容、不急迫；形容用度时也可指有节制、不急于耗尽。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "色",
+        "referenceId": "ref-5625466a065bf13a",
+        "senseId": "sense-96535b8ed16828ce",
+        "senseNumber": 1,
+        "text": "“色”〔义项1〕：面色、神情、外在表情；与泛指颜色或男女容貌之美的用法有交集而侧重点不同。"
+      }
+    ]
+  },
+  {
+    "original": "赧莫赧於易，恥莫恥於盜。妙莫妙於用松，昏莫昏於複劫。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "赧",
+        "referenceId": "ref-78dd17c4fc609e25",
+        "senseId": "sense-cde5ebdef6a3dd55",
+        "senseNumber": 1,
+        "text": "“赧”〔义项1〕：羞惭而脸红，也可泛指惭愧的情状。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "易",
+        "referenceId": "ref-fda6d1523860a39b",
+        "senseId": "sense-826eb4abaddfc953",
+        "senseNumber": 3,
+        "text": "“易”〔义项3〕：古代棋品论述中可取私自调换、移动棋子的意思，与盗子等行为并举时属于盘外行为的称谓；具体传本训释仍须结合上下文核校。"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "term": "松",
+        "referenceId": "ref-27cc99f9f8794acd",
+        "senseId": "sense-07b861ab312a3352",
+        "senseNumber": 1,
+        "text": "“松”〔义项1〕：宽纵而不逼，古注以疏而不漏、玲珑通达形容其棋形效果。名称关涉棋子的松紧与通路，不是单指随意放松注意力。"
+      },
+      {
+        "start": 24,
+        "end": 25,
+        "term": "劫",
+        "referenceId": "ref-b551ea97c247c325",
+        "senseId": "sense-2c58f8b6fc509288",
+        "senseNumber": 1,
+        "text": "“劫”〔义项1〕：双方可能反复提取同一处棋子的争夺关系。劫争通常需要在别处寻找迫使对方应手的机会再回争，古代各类劫形、规则的安排须按图谱与制度区分。"
+      },
+      {
+        "start": 26,
+        "end": 26,
+        "text": "【文献校记】“複劫”的具体古义和作弊语境中的“易、盗”仍需核校，未把所有重复劫争一概视为错误。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "凡棋直行三則改，方聚四則非。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "行",
+        "referenceId": "ref-90567b850f99d963",
+        "senseId": "sense-199cfa3a66cb5283",
+        "senseNumber": 3,
+        "text": "“行”〔义项3〕：接续已有棋子向前落子，使联系继续伸展。古棋书分紧行、慢行等，与日常行走、施行的义项不同。"
+      }
+    ]
+  },
+  {
+    "original": "勝而路多，名曰贏局；敗而無路，名曰輸籌。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "路",
+        "referenceId": "ref-bb321f121db936ed",
+        "senseId": "sense-f90654a72e0f2b81",
+        "senseNumber": 1,
+        "text": "“路”〔义项1〕：棋盘纵横线的交叉点，亦可用于计数所占的棋路。古代棋书的路数、计胜办法须按制度辨别，不总等于现代统一的目数。"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "term": "籌",
+        "referenceId": "ref-bdd007149aaacacd",
+        "senseId": "sense-5bd7e677e6b0735b",
+        "senseNumber": 1,
+        "text": "“筹”〔义项1〕：用于记数、计胜的筹具或筹数，古代棋局结算与输赢记录常用。不同棋制的筹、路不能不经换算就当成现代统一胜目。"
+      }
+    ]
+  },
+  {
+    "original": "皆籌為溢，停路為菳（金改巾）。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "溢",
+        "referenceId": "ref-c6f3391624a5ac8f",
+        "senseId": "sense-5e67efa8abfb9e90",
+        "senseNumber": 1,
+        "text": "“溢”〔义项1〕：本为满而有余，古代棋注用来称比较棋路后多出、占优的情况，与平局相对。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "停",
+        "referenceId": "ref-283c4a4e10daf594",
+        "senseId": "sense-5f5eace58fefebcf",
+        "senseNumber": 1,
+        "text": "“停”〔义项1〕：相等、相当，古代计数、比较事物时可用；与停止动作的用法不同。"
+      },
+      {
+        "start": 8,
+        "end": 14,
+        "term": "菳（金改巾）",
+        "referenceId": "ref-97047d8d2736469a",
+        "senseId": "sense-44d51c126c429d0a",
+        "senseNumber": 1,
+        "text": "“芇”〔义项1〕：双方所得相当、不胜不负的平局，古注亦称停局；字形与含义相当之义相联系。"
+      },
+      {
+        "start": 15,
+        "end": 15,
+        "text": "【文献校记】底本“菳（金改巾）”为字形描述，依《棋诀》附古注列“芇”为候选释字；原文保持。“皆筹”的首字与完整计筹程序仍待校。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "打籌不得過三，淘子不限其數。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "打籌",
+        "referenceId": "ref-b80d69ad8449adfe",
+        "senseId": "sense-56d8c4df8c02d4b9",
+        "senseNumber": 1,
+        "text": "“打筹”〔义项1〕：古代棋局结算、计筹的一种名目，古书还规定次数。完整程序涉及当时棋制，不能据名称直接认作现代数目或贴目。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "淘子",
+        "referenceId": "ref-7f396139c2874a7c",
+        "senseId": "sense-9e760f83ee20ef27",
+        "senseNumber": 1,
+        "text": "“淘子”〔义项1〕：古代棋局结算、处理棋子的一种名目，与打筹等相连称述；具体程序需由古代棋制资料进一步核对。"
+      },
+      {
+        "start": 14,
+        "end": 14,
+        "text": "【文献校记】打筹、淘子的完整结算程序尚待考证，不把“三”直接解释为现代胜目、贴目或固定让子数。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "劫有金井、轆轤，有無休之勢，有交遞之圖。弈棋者不可不知也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "劫",
+        "referenceId": "ref-e4547c310615320c",
+        "senseId": "sense-2c58f8b6fc509288",
+        "senseNumber": 1,
+        "text": "“劫”〔义项1〕：双方可能反复提取同一处棋子的争夺关系。劫争通常需要在别处寻找迫使对方应手的机会再回争，古代各类劫形、规则的安排须按图谱与制度区分。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "金井",
+        "referenceId": "ref-89085d4e55543724",
+        "senseId": "sense-60c3cdd82a393d51",
+        "senseNumber": 1,
+        "text": "“金井”〔义项1〕：古代棋书列举的劫争棋形名称之一，常与辘轳并称。名称指图形关系，不按金制水井逐字解释，其具体循环着法需见相应棋图。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "轆轤",
+        "referenceId": "ref-9f3a6cfdf6bd3ec5",
+        "senseId": "sense-8992a3382fc26105",
+        "senseNumber": 1,
+        "text": "“辘轳”〔义项1〕：借汲水辘轳往复回转的形象称述的古代劫形，与连续、回旋的争劫关系相联系，具体图形和规则条件须据图谱核定。"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "term": "交遞",
+        "referenceId": "ref-8f3cc0f05439e57d",
+        "senseId": "sense-1228d7c344402390",
+        "senseNumber": 1,
+        "text": "“交递”〔义项1〕：相互交替、递相更换，可用于说明往复发生的动作或局势。"
+      },
+      {
+        "start": 29,
+        "end": 29,
+        "text": "【文献校记】金井、辘轳、无休等历史劫形需相应棋图才能完整说明，本轮未制造示意棋谱或指定现代循环劫判例。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "凡棋有敵手，有半先，有先兩，有桃花五，有北斗七。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 5,
+        "term": "敵手",
+        "referenceId": "ref-2823eee34ef356d5",
+        "senseId": "sense-e23ad409871547ac",
+        "senseNumber": 1,
+        "text": "“敌手”〔义项1〕：棋力相当、可以公平对弈而争先的对手。古代棋制中也用来区别需要让棋的强弱关系。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "半先",
+        "referenceId": "ref-0d32b7e10597c981",
+        "senseId": "sense-8a41a23ecc009e7c",
+        "senseNumber": 1,
+        "text": "“半先”〔义项1〕：古代让先安排，古注以三局为一周：较强者让较弱者两局先着，较弱者回让一局先着。它是棋局间的先后安排，不指半个交叉点或半目。"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "先兩",
+        "referenceId": "ref-02b134768ad907f6",
+        "senseId": "sense-dc2d84fefeb989a7",
+        "senseNumber": 1,
+        "text": "“先两”〔义项1〕：古代让棋等级，古注以两局中强方合计让出三子的安排解释。具体置子与先后次序须按当时棋制理解，不直接等同现代固定让二子。"
+      },
+      {
+        "start": 15,
+        "end": 18,
+        "term": "桃花五",
+        "referenceId": "ref-ff37c3860b874f32",
+        "senseId": "sense-9d3b9bbcd4b14c69",
+        "senseNumber": 1,
+        "text": "“桃花五”〔义项1〕：古代让棋等级，古注以两局合计强方让弱方五子说明，名称取桃花五瓣之意；不能仅由名称推定五子的固定摆放位置。"
+      },
+      {
+        "start": 20,
+        "end": 23,
+        "term": "北斗七",
+        "referenceId": "ref-34826c13d23f9007",
+        "senseId": "sense-2a1509b46bb07c92",
+        "senseNumber": 1,
+        "text": "“北斗七”〔义项1〕：古代让棋等级，古注以两局合计强方让弱方七子说明，名称取北斗魁四星、杓三星合为七星之意。"
+      }
+    ]
+  },
+  {
+    "original": "夫棋者有無之相生，遠近之相成，強弱之相形，利害之相傾，不可不察也。",
+    "annotations": [
+      {
+        "start": 18,
+        "end": 20,
+        "term": "相形",
+        "referenceId": "ref-cb8795ce07290338",
+        "senseId": "sense-d21392762d1f2d74",
+        "senseNumber": 1,
+        "text": "“相形”〔义项1〕：互相映照、由对比显出各自的性质，古代常用于强弱、长短等相对关系。"
+      }
+    ]
+  },
+  {
+    "original": "是以安而不泰，存而不驕。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "泰",
+        "referenceId": "ref-0d1ca16c96373896",
+        "senseId": "sense-b520ed25690974a0",
+        "senseNumber": 1,
+        "text": "“泰”〔义项1〕：过于安逸、骄纵自满，古代警戒文字常与安定、存续相连而作区别；与通达、安泰的中性用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "安而泰則危，存而驕則亡。《",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "泰",
+        "referenceId": "ref-ad3e6990746686cc",
+        "senseId": "sense-b520ed25690974a0",
+        "senseNumber": 1,
+        "text": "“泰”〔义项1〕：过于安逸、骄纵自满，古代警戒文字常与安定、存续相连而作区别；与通达、安泰的中性用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "易》曰﹕“君子安而不忘危，存而不忘亡。”",
+    "annotations": [
+      {
+        "start": 17,
+        "end": 18,
+        "term": "亡",
+        "referenceId": "ref-7b3d35edc101fc62",
+        "senseId": "sense-ae7c637d14438ead",
+        "senseNumber": 3,
+        "text": "“亡”〔义项3〕：灭亡、消失不存，古代可用于人、国家或事业；与逃亡、死亡及通无的用法分开。"
+      }
+    ]
+  }
+]

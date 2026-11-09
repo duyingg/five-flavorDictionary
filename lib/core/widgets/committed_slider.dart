@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 /// 拖动时只更新本地位置，松手后提交一次，避免异步持久化竞争导致滑块回跳。
@@ -20,7 +22,7 @@ class CommittedSlider extends StatefulWidget {
   final double max;
   final int divisions;
   final String Function(double value) labelBuilder;
-  final ValueChanged<double> onCommitted;
+  final FutureOr<void> Function(double) onCommitted;
   final ValueChanged<double>? onChanged;
   final List<String> tickLabels;
   final bool compact;
@@ -32,6 +34,7 @@ class CommittedSlider extends StatefulWidget {
 class _CommittedSliderState extends State<CommittedSlider> {
   late double _value = widget.value;
   var _dragging = false;
+  var _commit = 0;
 
   @override
   void didUpdateWidget(covariant CommittedSlider oldWidget) {
@@ -52,9 +55,20 @@ class _CommittedSliderState extends State<CommittedSlider> {
         setState(() => _value = value);
         widget.onChanged?.call(value);
       },
-      onChangeEnd: (value) {
+      onChangeEnd: (value) async {
         _dragging = false;
-        widget.onCommitted(value);
+        final commit = ++_commit;
+        try {
+          await widget.onCommitted(value);
+        } finally {
+          // The parent owns the committed value. A failed command must not
+          // leave its local preview looking saved. Older completions cannot
+          // rewind a newer gesture or publish into an unmounted slider.
+          if (mounted && !_dragging && commit == _commit) {
+            setState(() => _value = widget.value);
+            widget.onChanged?.call(widget.value);
+          }
+        }
       },
     );
     return Column(mainAxisSize: MainAxisSize.min, children: [

@@ -1,0 +1,470 @@
+[
+  {
+    "character": "人",
+    "pinyin": "rén",
+    "url": "https://www.zdic.net/hans/%E4%BA%BA",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音rén\nL46:   *   *   *   *   *   * 【18†基本解释】\nL53: ## 人 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "如",
+    "pinyin": "rú",
+    "url": "https://www.zdic.net/hans/%E5%A6%82",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音rú\nL44:   * 【18†基本解释】\nL51: ## 如 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "故",
+    "pinyin": "gù",
+    "url": "https://www.zdic.net/hans/%E6%95%85",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音gù\nL46:   *   * 【18†基本解释】\nL53: ## 故 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "勝",
+    "pinyin": "shèng",
+    "url": "https://www.zdic.net/hans/%E5%8B%9D",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音shèng\nL48:   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 勝 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "所",
+    "pinyin": "suǒ",
+    "url": "https://www.zdic.net/hans/%E6%89%80",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音suǒ\nL46:   *   *   *   *   * 【18†基本解释】\nL53: ## 所 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "天",
+    "pinyin": "tiān",
+    "url": "https://www.zdic.net/hans/%E5%A4%A9",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音tiān\nL46:   *   *   *   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 天 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "下",
+    "pinyin": "xià",
+    "url": "https://www.zdic.net/hans/%E4%B8%8B",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音xià\nL46:   *   *   * 【18†基本解释】\nL53: ## 下 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "多",
+    "pinyin": "duō",
+    "url": "https://www.zdic.net/hans/%E5%A4%9A",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音duō\nL46:   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 多 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "先",
+    "pinyin": "xiān",
+    "url": "https://www.zdic.net/hans/%E5%85%88",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音xiān\nL46:   *   *   * 【18†基本解释】\nL53: ## 先 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "戰",
+    "pinyin": "zhàn",
+    "url": "https://www.zdic.net/hans/%E6%88%B0",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音zhàn\nL48:   *   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 戰 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "用",
+    "pinyin": "yòng",
+    "url": "https://www.zdic.net/hans/%E7%94%A8",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音yòng\nL46:   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 用 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "生",
+    "pinyin": "shēng",
+    "url": "https://www.zdic.net/hans/%E7%94%9F",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音shēng\nL46:   *   *   *   *   *   * 【18†基本解释】\nL53: ## 生 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "此",
+    "pinyin": "cǐ",
+    "url": "https://www.zdic.net/hans/%E6%AD%A4",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音cǐ\nL46:   *   * 【18†基本解释】\nL53: ## 此 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "國",
+    "pinyin": "guó",
+    "url": "https://www.zdic.net/hans/%E5%9C%8B",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音guó\nL48:   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 國 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "未",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E6%9C%AA",
+    "status": "failed",
+    "sourceExcerpt": "",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "德",
+    "pinyin": "dé",
+    "url": "https://www.zdic.net/hans/%E5%BE%B7",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音dé\nL46:   *   *   *   *   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 德 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "君",
+    "pinyin": "jūn",
+    "url": "https://www.zdic.net/hans/%E5%90%9B",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音jūn\nL46:   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 君 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "敗",
+    "pinyin": "bài",
+    "url": "https://www.zdic.net/hans/%E6%95%97",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【10†字典拼音索引】\nL35: 拼音bài\nL48:   *   *   *   *   *   * 【16†基本解释】\nL54: ## 敗 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "局",
+    "pinyin": null,
+    "url": "https://www.zdic.net/hans/%E5%B1%80",
+    "status": "failed",
+    "sourceExcerpt": "",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "謂",
+    "pinyin": "wèi",
+    "url": "https://www.zdic.net/hans/%E8%AC%82",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音wèi\nL48:   *   *   * 【18†基本解释】\nL55: ## 謂 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "求",
+    "pinyin": "qiú",
+    "url": "https://www.zdic.net/hans/%E6%B1%82",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音qiú\nL46:   *   *   *   * 【18†基本解释】\nL53: ## 求 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "皆",
+    "pinyin": "jiē",
+    "url": "https://www.zdic.net/hans/%E7%9A%86",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音jiē\nL46:   *   *   * 【18†基本解释】\nL53: ## 皆 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "成",
+    "pinyin": "chéng",
+    "url": "https://www.zdic.net/hans/%E6%88%90",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音chéng\nL46:   *   *   * 【18†基本解释】\nL53: ## 成 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "乎",
+    "pinyin": "hū",
+    "url": "https://www.zdic.net/hans/%E4%B9%8E",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音hū\nL46:   *   *   * 【18†基本解释】\nL53: ## 乎 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "民",
+    "pinyin": "mín",
+    "url": "https://www.zdic.net/hans/%E6%B0%91",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音mín\nL46:   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 民 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "後",
+    "pinyin": "hòu",
+    "url": "https://www.zdic.net/hans/%E5%BE%8C",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音hòu\nL48:   *   *   *   *   * 【18†基本解释】\nL55: ## 後 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "存",
+    "pinyin": "cún",
+    "url": "https://www.zdic.net/hans/%E5%AD%98",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音cún\nL46:   *   *   *   * 【18†基本解释】\nL53: ## 存 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "四",
+    "pinyin": "sì",
+    "url": "https://www.zdic.net/hans/%E5%9B%9B",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音sì\nL46:   *   *   *   *   *   *   * 【18†基本解释】\nL53: ## 四 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "變",
+    "pinyin": "biàn",
+    "url": "https://www.zdic.net/hans/%E8%AE%8A",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音biàn\nL48:   *   *   *   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 變 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "小",
+    "pinyin": "xiǎo",
+    "url": "https://www.zdic.net/hans/%E5%B0%8F",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音xiǎo\nL46:   *   *   *   * 【18†基本解释】\nL53: ## 小 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "箝",
+    "pinyin": "qián",
+    "url": "https://www.zdic.net/hans/%E7%AE%9D",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音qián\nL46:   *   *   * 【18†基本解释】\nL52: ## 箝 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "五",
+    "pinyin": "wǔ",
+    "url": "https://www.zdic.net/hans/%E4%BA%94",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音wǔ\nL46:   *   *   *   * 【18†基本解释】\nL53: ## 五 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "譬",
+    "pinyin": "pì",
+    "url": "https://www.zdic.net/hans/%E8%AD%AC",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音pì\nL44:   * 【18†基本解释】\nL51: ## 譬 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "十",
+    "pinyin": "shí",
+    "url": "https://www.zdic.net/hans/%E5%8D%81",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音shí\nL46:   *   *   * 【18†基本解释】\nL53: ## 十 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "自",
+    "pinyin": "zì",
+    "url": "https://www.zdic.net/hans/%E8%87%AA",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音zì\nL46:   *   *   *   *   *   * 【18†基本解释】\nL53: ## 自 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "三",
+    "pinyin": "sān",
+    "url": "https://www.zdic.net/hans/%E4%B8%89",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音sān\nL46:   *   *   *   *   * 【18†基本解释】\nL53: ## 三 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "動",
+    "pinyin": "dòng",
+    "url": "https://www.zdic.net/hans/%E5%8B%95",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音dòng\nL48:   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 動 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "物",
+    "pinyin": "wù",
+    "url": "https://www.zdic.net/hans/%E7%89%A9",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音wù\nL46:   *   *   * 【18†基本解释】\nL53: ## 物 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "敵",
+    "pinyin": "dí",
+    "url": "https://www.zdic.net/hans/%E6%95%B5",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音dí\nL48:   *   *   *   * 【18†基本解释】\nL55: ## 敵 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "時",
+    "pinyin": "shí",
+    "url": "https://www.zdic.net/hans/%E6%99%82",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音shí\nL48:   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 時 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "弈",
+    "pinyin": "yì",
+    "url": "https://www.zdic.net/hans/%E5%BC%88",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音yì\nL46:   *   *   * 【18†基本解释】\nL53: ## 弈 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "終",
+    "pinyin": "zhōng",
+    "url": "https://www.zdic.net/hans/%E7%B5%82",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音zhōng\nL48:   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 終 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "心",
+    "pinyin": "xīn",
+    "url": "https://www.zdic.net/hans/%E5%BF%83",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音xīn\nL46:   *   *   * 【18†基本解释】\nL53: ## 心 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "易",
+    "pinyin": "yì",
+    "url": "https://www.zdic.net/hans/%E6%98%93",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音yì\nL46:   *   *   *   *   * 【18†基本解释】\nL53: ## 易 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "師",
+    "pinyin": "shī",
+    "url": "https://www.zdic.net/hans/%E5%B8%AB",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音shī\nL48:   *   *   *   *   *   *   *   *   *   *   *   *   * 【18†基本解释】\nL55: ## 師 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "吿",
+    "pinyin": "gào",
+    "url": "https://www.zdic.net/hans/%E5%90%BF",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音gào\nL46:   *   * 【18†基本解释】\nL51: ## 吿 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "徳",
+    "pinyin": "dé",
+    "url": "https://www.zdic.net/hans/%E5%BE%B3",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音dé\nL46:   *   * 【18†基本解释】\nL51: ## 徳 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "擧",
+    "pinyin": "jǔ",
+    "url": "https://www.zdic.net/hans/%E6%93%A7",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音jǔ\nL46:   *   *   * 【18†基本解释】\nL52: ## 擧 基本解释",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "者",
+    "pinyin": "zhě",
+    "url": "https://www.zdic.net/hans/%E8%80%85",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音zhě",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "曰",
+    "pinyin": "yuē",
+    "url": "https://www.zdic.net/hans/%E6%9B%B0",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音yuē",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "則",
+    "pinyin": "zé",
+    "url": "https://www.zdic.net/hans/%E5%89%87",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音zé",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  },
+  {
+    "character": "勢",
+    "pinyin": "shì",
+    "url": "https://www.zdic.net/hans/%E5%8B%A2",
+    "status": "read",
+    "sourceExcerpt": "L26:   * 【12†字典拼音索引】\nL35: 拼音shì",
+    "evidenceType": "dictionary_headword_explicit_reading",
+    "date": "2026-10-26"
+  }
+]

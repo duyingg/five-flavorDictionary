@@ -1,0 +1,51 @@
+[
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 61,
+    "notes": [
+      "将《中庸》归于孔伋，是传统著述归属说；编纂、增补与成书层次仍是文本研究问题。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 63,
+    "notes": [
+      "将《大学》归于曾子，是传统著述归属说；这里不把它写成已经确定的单人亲笔成书事实。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 74,
+    "notes": [
+      "现用底本作“著六经”，相近通行文本有“著六官”。六经与《周礼》六官不是同一概念，保留原字，暂不在通用词库中合并。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 79,
+    "notes": [
+      "“诗既亡”在传统经学叙述中常联系王者采诗、雅颂创作与政教秩序的衰息，不是说传世《诗经》全书文本消失。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 145,
+    "notes": [
+      "现用底本“昉四㱓”的“昉”所指人物尚未核定。解释可确定的“㱓＝龄”，不编造人物生平或替换为另一个神童姓名。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 153,
+    "notes": [
+      "此处“举神童、作正字”的传统解释常联系唐代刘晏幼年授正字的故事。官职的一般释义与这一人物故事分开，不把每个“正字”都匹配为刘晏。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 160,
+    "notes": [
+      "梁灏、梁颢的称名及“八十二”的登科年龄需要与史传进一步核对。保留启蒙文本的叙事，不把该年龄作为已校定史实。"
+    ]
+  }
+]

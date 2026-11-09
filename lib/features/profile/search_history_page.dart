@@ -3,8 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/widgets/common_widgets.dart';
+import '../../core/widgets/action_feedback.dart';
 
 class SearchHistoryPage extends ConsumerWidget {
   const SearchHistoryPage({super.key});
@@ -80,21 +81,33 @@ class SearchHistoryPage extends ConsumerWidget {
                   separatorBuilder: (_, __) => const Divider(height: 1),
                   itemBuilder: (context, index) => ListTile(
                     leading: CircleAvatar(
-                      child: Text(values[index].characters.first),
+                      child: Text(values[index].characters.firstOrNull ?? '—'),
                     ),
-                    title: Text(values[index]),
+                    title: Text(values[index].trim().isEmpty
+                        ? '空白历史记录'
+                        : values[index]),
                     subtitle: index == 0 ? const Text('刚刚查询过') : null,
                     trailing: const Icon(Icons.chevron_right),
-                    onTap: () => context.push(
-                      values[index].characters.length == 1
-                          ? AppRoutes.character(values[index])
-                          : AppRoutes.word(values[index]),
-                    ),
+                    onTap: values[index].trim().isEmpty
+                        ? null
+                        : () => context.push(
+                              values[index].characters.length == 1
+                                  ? AppRoutes.character(values[index])
+                                  : AppRoutes.word(values[index]),
+                            ),
                   ),
                 ),
               ),
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (_, __) => const EmptyState(title: '读取失败', message: '无法读取查询历史'),
+        error: (_, __) => Center(
+            child: TextButton(
+                onPressed: () => runWithFeedback(
+                    context,
+                    () => ref
+                        .read(searchHistoryControllerProvider.notifier)
+                        .refreshFromStorage(),
+                    failureMessage: '查询历史读取失败，请重试'),
+                child: const Text('查询历史读取失败，点击重试'))),
       ),
     );
   }

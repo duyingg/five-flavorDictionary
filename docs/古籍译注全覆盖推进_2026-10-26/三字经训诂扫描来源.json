@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-26",
+  "file": "D:\\ChatGPT\\dependence\\corpora\\classical-commentaries\\sanzijing_20261026\\CNTS_三字经训诂.pdf",
+  "bytes": 12333835,
+  "sha256": "a788648f3f17931c0bfaf5193ee0e943e3dae2bfa9b9c7d2493e71930304dd2d",
+  "commons": {
+    "pageid": 164818929,
+    "ns": 6,
+    "title": "File:CNTS-00047690771 三字經訓詁.pdf",
+    "imagerepository": "local",
+    "imageinfo": [
+      {
+        "timestamp": "2025-05-06T12:51:21Z",
+        "size": 12333835,
+        "width": 1066,
+        "height": 1439,
+        "pagecount": 101,
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/CNTS-00047690771_%E4%B8%89%E5%AD%97%E7%B6%93%E8%A8%93%E8%A9%81.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descriptionurl": "https://commons.wikimedia.org/wiki/File:CNTS-00047690771_%E4%B8%89%E5%AD%97%E7%B6%93%E8%A8%93%E8%A9%81.pdf",
+        "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=164818929",
+        "sha1": "100864223f2a062b25558c30d7f83bfd52a32697",
+        "extmetadata": {
+          "DateTime": {
+            "value": "2025-05-06 12:51:21",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "<div class=\"fn\">\n三字經訓고</div>",
+            "source": "commons-desc-page"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "PD-South Korea|Books without Wikidata item|PD-scan (PD-South Korea)|PD-old missing SDC copyright status|Books in the Digital Library of the National Library of Korea|三字經訓詁",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Artist": {
+            "value": "<div class=\"fn value\">\n서사업건훈 왕상</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:National_Digital_Library_of_Korea\" class=\"extiw\" title=\"w:en:National Digital Library of Korea\"><span title=\"Digital Library in Korea\">National Digital Library of Korea</span></a>\n</bdi>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        },
+        "mime": "application/pdf"
+      }
+    ]
+  },
+  "use": "Historical scan for transcription and collation; not installed application text"
+}

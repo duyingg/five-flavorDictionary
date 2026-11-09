@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-laozi",
+  "title": "老子",
+  "passages": 354,
+  "annotatedPassages": 354,
+  "headwords": 347,
+  "selectedSenses": 383,
+  "references": 526,
+  "originalTranslationAndPinyinAssetSha256": "882400e3706c9f588862ebe4347d83d9d4364e7940053c8399f84fc3e9fda0f5",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

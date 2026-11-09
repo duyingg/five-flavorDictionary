@@ -1,0 +1,1551 @@
+{
+  "scope": "仅与本书独立撰写前旧译比较；去标点全文相同和最长连续相同汉字。属于写后校验，不将旧译用作写作参考；不是全网或出版库重复率。",
+  "results": [
+    {
+      "passageIndex": 0,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 8,
+      "matchingOldPassageIndex": 0
+    },
+    {
+      "passageIndex": 1,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 111
+    },
+    {
+      "passageIndex": 2,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 218
+    },
+    {
+      "passageIndex": 3,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 150
+    },
+    {
+      "passageIndex": 4,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 158
+    },
+    {
+      "passageIndex": 5,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 5
+    },
+    {
+      "passageIndex": 6,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 167
+    },
+    {
+      "passageIndex": 7,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 97
+    },
+    {
+      "passageIndex": 8,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 8
+    },
+    {
+      "passageIndex": 9,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 13
+    },
+    {
+      "passageIndex": 10,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 13
+    },
+    {
+      "passageIndex": 11,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 7,
+      "matchingOldPassageIndex": 11
+    },
+    {
+      "passageIndex": 12,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 12
+    },
+    {
+      "passageIndex": 13,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 13
+    },
+    {
+      "passageIndex": 14,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 22
+    },
+    {
+      "passageIndex": 15,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 16,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 87
+    },
+    {
+      "passageIndex": 17,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 18,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 176
+    },
+    {
+      "passageIndex": 19,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 20,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 124
+    },
+    {
+      "passageIndex": 21,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 22,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 236
+    },
+    {
+      "passageIndex": 23,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 109
+    },
+    {
+      "passageIndex": 24,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 108
+    },
+    {
+      "passageIndex": 25,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 25
+    },
+    {
+      "passageIndex": 26,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 101
+    },
+    {
+      "passageIndex": 27,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 28,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 28
+    },
+    {
+      "passageIndex": 29,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 191
+    },
+    {
+      "passageIndex": 30,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 30
+    },
+    {
+      "passageIndex": 31,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 25
+    },
+    {
+      "passageIndex": 32,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 32
+    },
+    {
+      "passageIndex": 33,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 110
+    },
+    {
+      "passageIndex": 34,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 35,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 35
+    },
+    {
+      "passageIndex": 36,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 126
+    },
+    {
+      "passageIndex": 37,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 253
+    },
+    {
+      "passageIndex": 38,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 101
+    },
+    {
+      "passageIndex": 39,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 39
+    },
+    {
+      "passageIndex": 40,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 40
+    },
+    {
+      "passageIndex": 41,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 199
+    },
+    {
+      "passageIndex": 42,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 146
+    },
+    {
+      "passageIndex": 43,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 11,
+      "matchingOldPassageIndex": 43
+    },
+    {
+      "passageIndex": 44,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 45,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 155
+    },
+    {
+      "passageIndex": 46,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 0
+    },
+    {
+      "passageIndex": 47,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 47
+    },
+    {
+      "passageIndex": 48,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 221
+    },
+    {
+      "passageIndex": 49,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 49
+    },
+    {
+      "passageIndex": 50,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 97
+    },
+    {
+      "passageIndex": 51,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 137
+    },
+    {
+      "passageIndex": 52,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 234
+    },
+    {
+      "passageIndex": 53,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 54
+    },
+    {
+      "passageIndex": 54,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 88
+    },
+    {
+      "passageIndex": 55,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 55
+    },
+    {
+      "passageIndex": 56,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 53
+    },
+    {
+      "passageIndex": 57,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 57
+    },
+    {
+      "passageIndex": 58,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 134
+    },
+    {
+      "passageIndex": 59,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 59
+    },
+    {
+      "passageIndex": 60,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 60
+    },
+    {
+      "passageIndex": 61,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 62,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 188
+    },
+    {
+      "passageIndex": 63,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 249
+    },
+    {
+      "passageIndex": 64,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 215
+    },
+    {
+      "passageIndex": 65,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 65
+    },
+    {
+      "passageIndex": 66,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 191
+    },
+    {
+      "passageIndex": 67,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 67
+    },
+    {
+      "passageIndex": 68,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 250
+    },
+    {
+      "passageIndex": 69,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 121
+    },
+    {
+      "passageIndex": 70,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 70
+    },
+    {
+      "passageIndex": 71,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 72,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 72
+    },
+    {
+      "passageIndex": 73,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 73
+    },
+    {
+      "passageIndex": 74,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 73
+    },
+    {
+      "passageIndex": 75,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 75
+    },
+    {
+      "passageIndex": 76,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 141
+    },
+    {
+      "passageIndex": 77,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 188
+    },
+    {
+      "passageIndex": 78,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 245
+    },
+    {
+      "passageIndex": 79,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 188
+    },
+    {
+      "passageIndex": 80,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 233
+    },
+    {
+      "passageIndex": 81,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 88
+    },
+    {
+      "passageIndex": 82,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 213
+    },
+    {
+      "passageIndex": 83,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 249
+    },
+    {
+      "passageIndex": 84,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 85
+    },
+    {
+      "passageIndex": 85,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 109
+    },
+    {
+      "passageIndex": 86,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 86
+    },
+    {
+      "passageIndex": 87,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 90
+    },
+    {
+      "passageIndex": 88,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 91
+    },
+    {
+      "passageIndex": 89,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 249
+    },
+    {
+      "passageIndex": 90,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 141
+    },
+    {
+      "passageIndex": 91,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 248
+    },
+    {
+      "passageIndex": 92,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 192
+    },
+    {
+      "passageIndex": 93,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 93
+    },
+    {
+      "passageIndex": 94,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 55
+    },
+    {
+      "passageIndex": 95,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 221
+    },
+    {
+      "passageIndex": 96,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 97
+    },
+    {
+      "passageIndex": 97,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 97
+    },
+    {
+      "passageIndex": 98,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 98
+    },
+    {
+      "passageIndex": 99,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 100,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 100
+    },
+    {
+      "passageIndex": 101,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 101
+    },
+    {
+      "passageIndex": 102,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 102
+    },
+    {
+      "passageIndex": 103,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 104,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 213
+    },
+    {
+      "passageIndex": 105,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 106,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 106
+    },
+    {
+      "passageIndex": 107,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 231
+    },
+    {
+      "passageIndex": 108,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 108
+    },
+    {
+      "passageIndex": 109,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 230
+    },
+    {
+      "passageIndex": 110,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 138
+    },
+    {
+      "passageIndex": 111,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 111
+    },
+    {
+      "passageIndex": 112,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 251
+    },
+    {
+      "passageIndex": 113,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 113
+    },
+    {
+      "passageIndex": 114,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 9,
+      "matchingOldPassageIndex": 114
+    },
+    {
+      "passageIndex": 115,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 115
+    },
+    {
+      "passageIndex": 116,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 117,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 118,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 119,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 194
+    },
+    {
+      "passageIndex": 120,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 121,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 122,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 130
+    },
+    {
+      "passageIndex": 123,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 233
+    },
+    {
+      "passageIndex": 124,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 124
+    },
+    {
+      "passageIndex": 125,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 125
+    },
+    {
+      "passageIndex": 126,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 126
+    },
+    {
+      "passageIndex": 127,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 158
+    },
+    {
+      "passageIndex": 128,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 128
+    },
+    {
+      "passageIndex": 129,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 129
+    },
+    {
+      "passageIndex": 130,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 130
+    },
+    {
+      "passageIndex": 131,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 177
+    },
+    {
+      "passageIndex": 132,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 132
+    },
+    {
+      "passageIndex": 133,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 177
+    },
+    {
+      "passageIndex": 134,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 134
+    },
+    {
+      "passageIndex": 135,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 135
+    },
+    {
+      "passageIndex": 136,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 136
+    },
+    {
+      "passageIndex": 137,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 111
+    },
+    {
+      "passageIndex": 138,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 138
+    },
+    {
+      "passageIndex": 139,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 140
+    },
+    {
+      "passageIndex": 140,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 152
+    },
+    {
+      "passageIndex": 141,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 141
+    },
+    {
+      "passageIndex": 142,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 249
+    },
+    {
+      "passageIndex": 143,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 249
+    },
+    {
+      "passageIndex": 144,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 161
+    },
+    {
+      "passageIndex": 145,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 245
+    },
+    {
+      "passageIndex": 146,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 146
+    },
+    {
+      "passageIndex": 147,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 196
+    },
+    {
+      "passageIndex": 148,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 141
+    },
+    {
+      "passageIndex": 149,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 233
+    },
+    {
+      "passageIndex": 150,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 131
+    },
+    {
+      "passageIndex": 151,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 151
+    },
+    {
+      "passageIndex": 152,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 152
+    },
+    {
+      "passageIndex": 153,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 250
+    },
+    {
+      "passageIndex": 154,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 131
+    },
+    {
+      "passageIndex": 155,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 156,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 156
+    },
+    {
+      "passageIndex": 157,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 185
+    },
+    {
+      "passageIndex": 158,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 158
+    },
+    {
+      "passageIndex": 159,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 157
+    },
+    {
+      "passageIndex": 160,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 7,
+      "matchingOldPassageIndex": 160
+    },
+    {
+      "passageIndex": 161,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 161
+    },
+    {
+      "passageIndex": 162,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 162
+    },
+    {
+      "passageIndex": 163,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 163
+    },
+    {
+      "passageIndex": 164,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 165,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 165
+    },
+    {
+      "passageIndex": 166,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 166
+    },
+    {
+      "passageIndex": 167,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 230
+    },
+    {
+      "passageIndex": 168,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 225
+    },
+    {
+      "passageIndex": 169,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 179
+    },
+    {
+      "passageIndex": 170,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 251
+    },
+    {
+      "passageIndex": 171,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 171
+    },
+    {
+      "passageIndex": 172,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 230
+    },
+    {
+      "passageIndex": 173,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 96
+    },
+    {
+      "passageIndex": 174,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 199
+    },
+    {
+      "passageIndex": 175,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 176,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 213
+    },
+    {
+      "passageIndex": 177,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 178,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 178
+    },
+    {
+      "passageIndex": 179,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 179
+    },
+    {
+      "passageIndex": 180,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 180
+    },
+    {
+      "passageIndex": 181,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 245
+    },
+    {
+      "passageIndex": 182,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 197
+    },
+    {
+      "passageIndex": 183,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 185
+    },
+    {
+      "passageIndex": 184,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 238
+    },
+    {
+      "passageIndex": 185,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 185
+    },
+    {
+      "passageIndex": 186,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 186
+    },
+    {
+      "passageIndex": 187,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 188,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 188
+    },
+    {
+      "passageIndex": 189,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 213
+    },
+    {
+      "passageIndex": 190,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 190
+    },
+    {
+      "passageIndex": 191,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 192,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 88
+    },
+    {
+      "passageIndex": 193,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 244
+    },
+    {
+      "passageIndex": 194,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 6
+    },
+    {
+      "passageIndex": 195,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 1,
+      "matchingOldPassageIndex": 85
+    },
+    {
+      "passageIndex": 196,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 197,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 197
+    },
+    {
+      "passageIndex": 198,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 198
+    },
+    {
+      "passageIndex": 199,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 199
+    },
+    {
+      "passageIndex": 200,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 201
+    },
+    {
+      "passageIndex": 201,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 201
+    },
+    {
+      "passageIndex": 202,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 202
+    },
+    {
+      "passageIndex": 203,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 87
+    },
+    {
+      "passageIndex": 204,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 204
+    },
+    {
+      "passageIndex": 205,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 192
+    },
+    {
+      "passageIndex": 206,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 69
+    },
+    {
+      "passageIndex": 207,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 207
+    },
+    {
+      "passageIndex": 208,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 244
+    },
+    {
+      "passageIndex": 209,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 209
+    },
+    {
+      "passageIndex": 210,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 194
+    },
+    {
+      "passageIndex": 211,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 224
+    },
+    {
+      "passageIndex": 212,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 93
+    },
+    {
+      "passageIndex": 213,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 213
+    },
+    {
+      "passageIndex": 214,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 214
+    },
+    {
+      "passageIndex": 215,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 218
+    },
+    {
+      "passageIndex": 216,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 217,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 217
+    },
+    {
+      "passageIndex": 218,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 224
+    },
+    {
+      "passageIndex": 219,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 221
+    },
+    {
+      "passageIndex": 220,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 230
+    },
+    {
+      "passageIndex": 221,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 221
+    },
+    {
+      "passageIndex": 222,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 222
+    },
+    {
+      "passageIndex": 223,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 251
+    },
+    {
+      "passageIndex": 224,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 225,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 225
+    },
+    {
+      "passageIndex": 226,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 245
+    },
+    {
+      "passageIndex": 227,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 227
+    },
+    {
+      "passageIndex": 228,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 253
+    },
+    {
+      "passageIndex": 229,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 229
+    },
+    {
+      "passageIndex": 230,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 230
+    },
+    {
+      "passageIndex": 231,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 231
+    },
+    {
+      "passageIndex": 232,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 235
+    },
+    {
+      "passageIndex": 233,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 233
+    },
+    {
+      "passageIndex": 234,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 235,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 236
+    },
+    {
+      "passageIndex": 236,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 7,
+      "matchingOldPassageIndex": 236
+    },
+    {
+      "passageIndex": 237,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 251
+    },
+    {
+      "passageIndex": 238,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 239,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 256
+    },
+    {
+      "passageIndex": 240,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 240
+    },
+    {
+      "passageIndex": 241,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 6,
+      "matchingOldPassageIndex": 241
+    },
+    {
+      "passageIndex": 242,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 5,
+      "matchingOldPassageIndex": 242
+    },
+    {
+      "passageIndex": 243,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 252
+    },
+    {
+      "passageIndex": 244,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 244
+    },
+    {
+      "passageIndex": 245,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 245
+    },
+    {
+      "passageIndex": 246,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 1,
+      "matchingOldPassageIndex": 245
+    },
+    {
+      "passageIndex": 247,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 252
+    },
+    {
+      "passageIndex": 248,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 248
+    },
+    {
+      "passageIndex": 249,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 248
+    },
+    {
+      "passageIndex": 250,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 250
+    },
+    {
+      "passageIndex": 251,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 251
+    },
+    {
+      "passageIndex": 252,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 2,
+      "matchingOldPassageIndex": 252
+    },
+    {
+      "passageIndex": 253,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 253
+    },
+    {
+      "passageIndex": 254,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 254
+    },
+    {
+      "passageIndex": 255,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 3,
+      "matchingOldPassageIndex": 228
+    },
+    {
+      "passageIndex": 256,
+      "exactDuplicate": false,
+      "longestContiguousMatchingCharacters": 4,
+      "matchingOldPassageIndex": 256
+    }
+  ],
+  "originalsAndOtherProtectedFieldsUnchanged": true,
+  "notesPublished": true,
+  "indexConsistent": true,
+  "recordSha256": "34d2e2dc46789f8b732cf65a0e2ed66564692ca1408019d20981b124a77d553b"
+}

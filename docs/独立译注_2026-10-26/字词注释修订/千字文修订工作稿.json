@@ -1,0 +1,2029 @@
+[
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 0,
+    "original": "天地玄黃，宇宙洪荒。",
+    "translation": "天色幽深，大地呈黄；天地之间广大，远古之初混沌未开。",
+    "notes": "“玄黄”是古代天地的象征色，“宇宙”合空间与时间而言，“洪荒”指开辟初期，不是现代宇宙起源理论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "玄黃",
+        "definition": "是古代天地的象征色。",
+        "kind": "字词"
+      },
+      {
+        "term": "宇宙",
+        "definition": "合空间与时间而言。",
+        "kind": "字词"
+      },
+      {
+        "term": "洪荒",
+        "definition": "指开辟初期。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 1,
+    "original": "日月盈昃，辰宿列張。",
+    "translation": "月有圆缺，太阳有偏斜；星辰分列，布满天空。",
+    "notes": "“盈”主要说月满，“昃”说太阳西斜；“辰宿”是古代天象分区及星辰的统称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "盈",
+        "definition": "主要说月满。",
+        "kind": "字词"
+      },
+      {
+        "term": "昃",
+        "definition": "说太阳西斜。",
+        "kind": "字词"
+      },
+      {
+        "term": "辰宿",
+        "definition": "是古代天象分区及星辰的统称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 2,
+    "original": "寒來暑往，秋收冬藏。",
+    "translation": "寒暑往来交替，秋季收获，冬季储藏。",
+    "notes": "概括农事与季节配合，并非所有地区、作物都只在秋收冬藏。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 3,
+    "original": "閏餘成歲，律召調陽。",
+    "translation": "把历法中的余日积成闰月，用音律配合阴阳时序。",
+    "notes": "底本“律召”疑为常见“律吕”之异文或讹字；此处暂按音律释，不改字。“闰余”关乎阴阳合历调节，非每年固定另加一月。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "閏餘",
+        "definition": "关乎阴阳合历调节。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 4,
+    "original": "雲騰致雨，露結爲霜。",
+    "translation": "云气升腾而降下雨水，露气凝结而形成霜。",
+    "notes": "这是古代气象表述；按现代物理，霜通常由水汽直接凝华形成，不能将本句当作精确的相变说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 5,
+    "original": "金生麗水，玉出崐崗。",
+    "translation": "黄金产于丽水，玉石出自昆仑的山冈。",
+    "notes": "“丽水”一般释作产金的水域、地名，“崐岗”联系昆仑玉产地；古地名不直接套作今天同名字的行政区。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "麗水",
+        "definition": "一般释作产金的水域、地名。",
+        "kind": "字词"
+      },
+      {
+        "term": "崐崗",
+        "definition": "联系昆仑玉产地。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 6,
+    "original": "劍號巨闕，珠稱夜光。",
+    "translation": "宝剑中有名为巨阙的，明珠中有称为夜光的。",
+    "notes": "巨阙为古代名剑名；夜光是明珠的美称，不凭此断定珍珠会自行发光。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "巨闕",
+        "definition": "为古代名剑名。",
+        "kind": "字词"
+      },
+      {
+        "term": "夜光",
+        "definition": "是明珠的美称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 7,
+    "original": "菓珎李柰，菜重芥薑。",
+    "translation": "果品以李、柰为珍，蔬菜中看重芥和姜。",
+    "notes": "“柰”为古代果木、果实名；“菓珎”为果、珍的异体写法，保持底本。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "柰",
+        "definition": "为古代果木、果实名。",
+        "kind": "字词"
+      },
+      {
+        "term": "菓珎",
+        "definition": "为果、珍的异体写法，保持底本。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 8,
+    "original": "海鹹河淡，鱗潛羽翔。",
+    "translation": "海水咸，河水淡；有鳞的鱼潜游，有羽的鸟飞翔。",
+    "notes": "“鳞”“羽”分别借代鱼与鸟，属于概括性对举，不是对所有水体和动物的严格分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "鱗",
+        "definition": "“羽”分别借代鱼与鸟。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 9,
+    "original": "龍師火帝，鳥官人皇。",
+    "translation": "传说中的龙师、火帝、以鸟名官的古帝，以及人皇，先后开创治世。",
+    "notes": "涉及上古帝王传说；龙师常联系伏羲，火帝联系神农，鸟官联系少昊，人皇传说系统不一，不作已证实年代史。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 10,
+    "original": "始制文字，乃服衣裳。",
+    "translation": "起初创制文字，随后制作、穿用衣裳。",
+    "notes": "本句用文明起源的传统叙事概括文字与衣服制度，不是现代考古断代结论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 11,
+    "original": "推位讓國，有虞陶唐。",
+    "translation": "以推让君位、让出邦国著称的，是有虞氏舜和陶唐氏尧。",
+    "notes": "“有虞”“陶唐”分别是舜、尧的称号；禅让属于传统政治典范叙事。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "有虞",
+        "definition": "“陶唐”分别是舜、尧的称号。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 12,
+    "original": "弔民伐罪，周發殷湯。",
+    "translation": "慰问受苦的百姓，讨伐有罪的统治者，有周武王姬发和商汤。",
+    "notes": "“吊”指慰问，“发”“汤”为人名；此句是古代对商周更替的正当性解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "弔",
+        "definition": "指慰问。",
+        "kind": "字词"
+      },
+      {
+        "term": "發",
+        "definition": "“汤”为人名。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 13,
+    "original": "坐朝問道，垂拱平章。",
+    "translation": "临朝向臣下询问治道，垂衣拱手，使政事得以平允治理。",
+    "notes": "“垂拱”象征从容任贤、秩序已立，不是主张掌政者完全不办事。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "垂拱",
+        "definition": "象征从容任贤、秩序已立。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 14,
+    "original": "愛育黎首，臣伏戎羌。",
+    "translation": "爱护养育百姓，使戎、羌等族群归服。",
+    "notes": "“黎首”指百姓；后半体现古代王朝中心的政治叙事，不作为现代民族关系价值排序。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "黎首",
+        "definition": "指百姓。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 15,
+    "original": "遐迩壹體，率賓歸王。",
+    "translation": "远近各地被视作一体，纷纷归附，前来朝见君王。",
+    "notes": "“宾”取宾服、归附之意；“率”有皆、相率之意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "賓",
+        "definition": "取宾服、归附之意。",
+        "kind": "字词"
+      },
+      {
+        "term": "率",
+        "definition": "有皆、相率之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 16,
+    "original": "鳴鳳在樹，白駒食場。",
+    "translation": "凤凰在树上鸣叫，白色的马驹在场地吃草。",
+    "notes": "借瑞禽、白驹等意象呈现太平景象，不作为现实祥瑞的科学判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 17,
+    "original": "化被草木，賴及萬方。",
+    "translation": "教化遍及草木，恩惠延伸到四面八方。",
+    "notes": "“被”指覆盖、施及，“万方”泛指各地；属于德政广施的夸饰。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "被",
+        "definition": "指覆盖、施及。",
+        "kind": "字词"
+      },
+      {
+        "term": "萬方",
+        "definition": "泛指各地。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 18,
+    "original": "盖此身髮，四大五常。",
+    "translation": "说到自己的身体发肤，既由四大构成，也应遵守五常。",
+    "notes": "“四大”常指地、水、火、风的传统构成说；“五常”通常指仁、义、礼、智、信，两者不是现代生理学分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "四大",
+        "definition": "常指地、水、火、风的传统构成说。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 19,
+    "original": "恭惟鞠養，豈敢毀傷。",
+    "translation": "恭敬地想到父母的养育，怎敢轻易损伤自己。",
+    "notes": "“鞠养”指抚育；是爱惜身体的伦理劝语，不能用来责怪疾病、伤残或受害者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "鞠養",
+        "definition": "指抚育。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 20,
+    "original": "女慕貞絜，男效才良。",
+    "translation": "女子向往贞正洁净，男子效法有才干、品行好的榜样。",
+    "notes": "反映古代按性别分别设定的修养要求，现代不应把诚信、才能、良善限定于某一性别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 21,
+    "original": "知過必改，得能莫忘。",
+    "translation": "知道有错一定改正，学到有益的本领不要忘记。",
+    "notes": "“得能”依获得能力、所学理解，不是取得支配别人的权力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "得能",
+        "definition": "依获得能力、所学理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 22,
+    "original": "罔談彼短，靡恃己長。",
+    "translation": "不要总议论别人的短处，也不要倚仗自己的长处自傲。",
+    "notes": "“罔”“靡”均取否定之意；反对轻人自夸，不否定事实性的批评。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "罔",
+        "definition": "“靡”均取否定之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 23,
+    "original": "信使可覆，器欲難量。",
+    "translation": "守信要经得起核验，胸襟器量则应宽广难测。",
+    "notes": "“覆”取复核、践验之意，“器”指人的器量、才识，不是容器本身。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "覆",
+        "definition": "取复核、践验之意。",
+        "kind": "字词"
+      },
+      {
+        "term": "器",
+        "definition": "指人的器量、才识。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 24,
+    "original": "墨悲絲淬，詩讚羔羊。",
+    "translation": "墨子感伤白丝染色，《诗》赞美《羔羊》中人的品行。",
+    "notes": "染丝寓环境习染会改变人；《羔羊》是诗篇名，相关赞美须放在传统诗教解释中理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 25,
+    "original": "景行維賢，剋念作聖。",
+    "translation": "仰慕高尚的德行，效法贤者；克制杂念，努力达到圣人的境界。",
+    "notes": "“景行”取高明德行；“克念”是约束、审持意念，不等于消灭所有思想。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "景行",
+        "definition": "取高明德行。",
+        "kind": "字词"
+      },
+      {
+        "term": "剋念",
+        "definition": "是约束、审持意念。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 26,
+    "original": "德建名立，形端表正。",
+    "translation": "德行建立，名声随之确立；自身端正，外在仪表也应端正。",
+    "notes": "以形与表的相应说明内外一致，不可以容貌判断道德。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 27,
+    "original": "空谷傳聲，虛堂習聽。",
+    "translation": "空谷会传出回声，空阔的厅堂也会反复响起声音。",
+    "notes": "“习听”释读有余地，暂依声音回应、重复而闻解；用来引出言行相应之意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "習聽",
+        "definition": "释读有余地，暂依声音回应、重复而闻解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 28,
+    "original": "禍因惡積，福緣善慶。",
+    "translation": "祸患因恶行积累而来，福泽缘于善行累积。",
+    "notes": "这是传统善恶报应式劝诫，不是说现实所有灾病都由个人作恶造成。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 29,
+    "original": "尺璧非寶，寸陰是竸。",
+    "translation": "一尺大的玉璧未必最可珍贵，一寸光阴才应努力争取。",
+    "notes": "底本“竸”联系争、竞之意；以贵重玉器衬托时间可贵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 30,
+    "original": "資父事君，曰嚴與敬。",
+    "translation": "从侍奉父亲的态度推及奉事君主，讲求庄敬与尊重。",
+    "notes": "“资”取凭借、取法；把家内伦理推及君臣是古代制度观念，不直接代替现代公民义务。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "資",
+        "definition": "取凭借、取法。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 31,
+    "original": "孝當竭力，忠則盡命。",
+    "translation": "尽孝应尽自己的力量，效忠则被要求尽到生命。",
+    "notes": "“尽命”反映古代忠君伦理；现代不能据此要求个人无条件牺牲生命或服从不义命令。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "盡命",
+        "definition": "反映古代忠君伦理。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 32,
+    "original": "臨深履薄，夙興溫清。",
+    "translation": "像面对深渊、踏着薄冰那样谨慎；早起照料长辈，留心冷暖。",
+    "notes": "“温清”联系温凊侍亲的传统用语；谨慎并非要求持续处于恐惧。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "溫清",
+        "definition": "联系温凊侍亲的传统用语。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 33,
+    "original": "似蘭斯馨，如松之盛。",
+    "translation": "德行如兰草般芬芳，如松树般繁盛长青。",
+    "notes": "以兰、松比喻美德及操守，不作植物性质的严格比较。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 34,
+    "original": "川流不息，淵澄取暎。",
+    "translation": "像流水一样不断精进，像清澄的深潭一样能够映照。",
+    "notes": "“取映”取清水照物之意，借喻修养的持续和澄明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 35,
+    "original": "容止若思，言辭安定。",
+    "translation": "仪容举止应有思虑，说话应安稳笃定。",
+    "notes": "“若思”指慎重有思，不是要求装作沉思；安定不等于压低一切情绪。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "若思",
+        "definition": "指慎重有思。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 36,
+    "original": "篤初誠美，慎終宜令。",
+    "translation": "开头认真固然美好，结尾也谨慎，才算善始善终。",
+    "notes": "“令”在这里取善、美好之意，不作命令解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "令",
+        "definition": "取善、美好之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 37,
+    "original": "榮業所基，籍甚無竟。",
+    "translation": "这是成就光荣事业的根基，也使美好声誉长久流传。",
+    "notes": "“籍甚”指声名盛大；“无竟”是无止境的夸饰，不保证德行必获现实名声。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "籍甚",
+        "definition": "指声名盛大。",
+        "kind": "字词"
+      },
+      {
+        "term": "無竟",
+        "definition": "是无止境的夸饰。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 38,
+    "original": "學優登仕，攝職從政。",
+    "translation": "学问修养有了余力，可以出仕；承担职务，参与政事。",
+    "notes": "“学优”不只指考试成绩优异，“摄职”指任职、掌职。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "攝職",
+        "definition": "指任职、掌职。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 39,
+    "original": "存以甘棠，去而益詠。",
+    "translation": "人在时留下甘棠树般的惠政纪念，离去后更受人歌咏。",
+    "notes": "用召公甘棠的传统故事说明为政惠民后受怀念；不是说官员在任栽树即可证明政绩。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 40,
+    "original": "樂殊貴賤，禮別尊卑。",
+    "translation": "音乐区分贵贱等级，礼制分别尊卑身份。",
+    "notes": "古代礼乐与等级制度相连；译文呈现历史观念，不认可现代人的人格有贵贱。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 41,
+    "original": "上和下睦，夫唱婦随。",
+    "translation": "上位者与下位者和睦，丈夫倡导，妻子相随。",
+    "notes": "“夫唱妇随”反映传统性别秩序；现代伴侣应平等协商，不能据此规定妻子必须服从。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "夫唱婦随",
+        "definition": "反映传统性别秩序。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 42,
+    "original": "外受傅訓，入奉母儀。",
+    "translation": "在外接受老师的训导，回家遵循母亲的教诲。",
+    "notes": "“傅”指负责教导者，“母仪”是母亲的示范、规范。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "傅",
+        "definition": "指负责教导者。",
+        "kind": "字词"
+      },
+      {
+        "term": "母儀",
+        "definition": "是母亲的示范、规范。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 43,
+    "original": "諸姑伯叔，猶子比兒。",
+    "translation": "姑母、伯父、叔父，对待侄子应当如同自己的孩子。",
+    "notes": "“犹子”指侄辈；这句强调亲族间照顾，不把监护责任不加区分地扩张。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "猶子",
+        "definition": "指侄辈。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 44,
+    "original": "孔懷兄弟，同氣連枝。",
+    "translation": "深切关怀兄弟，如同一气所生、枝条相连。",
+    "notes": "“孔”取甚、深切，“同气连枝”以树木比喻同胞。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "孔",
+        "definition": "取甚、深切。",
+        "kind": "字词"
+      },
+      {
+        "term": "同氣連枝",
+        "definition": "以树木比喻同胞。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 45,
+    "original": "交友投分，切磨箴規。",
+    "translation": "交朋友要情意相投，并互相切磋、劝勉规正。",
+    "notes": "“分”指情分、契合；“箴规”是提醒过失，须尊重事实与边界。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "分",
+        "definition": "指情分、契合。",
+        "kind": "字词"
+      },
+      {
+        "term": "箴規",
+        "definition": "是提醒过失，须尊重事实与边界。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 46,
+    "original": "仁慈隱惻，造次弗離。",
+    "translation": "仁爱慈悲、体察他人的痛苦，即使匆忙时也不离开这些。",
+    "notes": "“隐恻”是恻隐，“造次”指仓促、急遽之际。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "隱惻",
+        "definition": "是恻隐。",
+        "kind": "字词"
+      },
+      {
+        "term": "造次",
+        "definition": "指仓促、急遽之际。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 47,
+    "original": "節義廉退，顛沛匪虧。",
+    "translation": "气节、正义、廉洁、谦退，即使颠沛困顿也不应亏失。",
+    "notes": "“匪”作非、不；表达困境中保持原则的理想。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 48,
+    "original": "性靜情逸，心動神疲。",
+    "translation": "本性安静，情思便舒适；心念躁动，精神就容易疲惫。",
+    "notes": "这是传统修养中静与躁的对比，不是将正常情绪活动一概视作有害。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 49,
+    "original": "守眞志滿，逐物意移。",
+    "translation": "守住真诚本性，志意就能充实；追逐外物，心意容易被牵走。",
+    "notes": "“物”泛指外在欲求对象，不是要求拒绝一切现实生活与物质需要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "物",
+        "definition": "泛指外在欲求对象。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 50,
+    "original": "堅持雅撡，好爵自縻。",
+    "translation": "坚持高雅正直的操守，美好的爵位便可能随之而来。",
+    "notes": "“縻”取系联、牵系；本句把美德与仕进相连，是价值期待而非现实保证。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "縻",
+        "definition": "取系联、牵系。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 51,
+    "original": "都邑華夏，東西二京。",
+    "translation": "说到华夏的都会，有东西两座京城。",
+    "notes": "通常联系洛阳、长安；这是古代都城叙述，不能直接对应当代首都。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 52,
+    "original": "背芒面洛，浮渭據涇。",
+    "translation": "一处背靠邙山、面向洛水，一处邻接渭水、依凭泾水。",
+    "notes": "前后分述洛阳、长安的地理形势；“浮渭”不作城池漂浮在水面解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 53,
+    "original": "宮殿盤鬱，樓觀飛驚。",
+    "translation": "宫殿重叠盘结、气象深广，楼台高耸，仿佛凌空飞起。",
+    "notes": "“盘郁”“飞惊”是建筑气势的修辞，并非实际飞行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "盤鬱",
+        "definition": "“飞惊”是建筑气势的修辞。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 54,
+    "original": "圖寫禽獸，畫綵仙靈。",
+    "translation": "图绘各种禽兽，又以彩画描摹仙灵。",
+    "notes": "描述宫殿装饰及传统神仙意象。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 55,
+    "original": "丙舍傍啟，甲帳對楹。",
+    "translation": "宫中的侧室从旁开启，华美的帷帐面对殿柱。",
+    "notes": "“丙舍”“甲帐”为古代宫室、帷帐名物，具体制度和布局有异说；译文取可通的大意，不虚拟平面位置。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 56,
+    "original": "肆筵設席，鼓瑟吹笙。",
+    "translation": "铺开筵席，弹瑟吹笙。",
+    "notes": "“筵”“席”原为铺设的坐具，此处连及宴饮；瑟、笙是乐器。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "筵",
+        "definition": "“席”原为铺设的坐具，此处连及宴饮。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 57,
+    "original": "升階納陛，弁轉疑星。",
+    "translation": "登上台阶进入殿堂，群臣的冠饰转动，灿若星辰。",
+    "notes": "底本“疑星”通常联系如星的比喻；“弁”指冠帽，不能按现代便服之便理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "弁",
+        "definition": "指冠帽。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 58,
+    "original": "右通廣內，左達承明。",
+    "translation": "右边通往广内，左边直达承明。",
+    "notes": "广内、承明为宫廷处所名，涉及藏书、待诏等传统解释；不把两句当作可复原全部宫城的实测图。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 59,
+    "original": "既集墳典，亦聚羣英。",
+    "translation": "既汇集古代典籍，也聚集众多才俊。",
+    "notes": "“坟典”指古代文献，不是坟墓的典礼。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "墳典",
+        "definition": "指古代文献。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 60,
+    "original": "杜稾鍾隸，漆書壁經。",
+    "translation": "有杜度的草书、钟繇的隶书，也有漆写的古书和壁中发现的经典。",
+    "notes": "“杜稾”按杜度草书理解，字样待校；“漆书”“壁经”指古书形态及发现故事，不笼统认定所有传说均已考古证实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "漆書",
+        "definition": "“壁经”指古书形态及发现故事。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 61,
+    "original": "府羅將相，路俠槐卿。",
+    "translation": "官府中分列将军宰相，路旁有三公九卿的府第。",
+    "notes": "“槐”联系三公的传统象征，“路侠”取夹道之意；不是说道路旁都是槐树便可辨官位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "槐",
+        "definition": "联系三公的传统象征。",
+        "kind": "字词"
+      },
+      {
+        "term": "路俠",
+        "definition": "取夹道之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 62,
+    "original": "戶封八縣，家給千兵。",
+    "translation": "有的人家受封八县，有的人家配给千名兵士。",
+    "notes": "以具体数量形容贵族封赏、势力，不是所有官员的普遍待遇。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 63,
+    "original": "高冠陪輦，驅轂振纓。",
+    "translation": "戴着高冠陪从君王车驾，驱车前行，冠缨随之振动。",
+    "notes": "“辇”指帝王车乘，“毂”借代车，“缨”为冠上的系带。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "輦",
+        "definition": "指帝王车乘。",
+        "kind": "字词"
+      },
+      {
+        "term": "轂",
+        "definition": "借代车。",
+        "kind": "字词"
+      },
+      {
+        "term": "纓",
+        "definition": "为冠上的系带。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 64,
+    "original": "世祿侈富，車駕肥輕。",
+    "translation": "世代享受俸禄，富裕奢盛；出行坐车，驾肥马，穿轻暖的衣裳。",
+    "notes": "“肥轻”压缩了肥马、轻裘等富贵生活意象，不作车体重量解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "肥輕",
+        "definition": "压缩了肥马、轻裘等富贵生活意象。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 65,
+    "original": "策功茂實，勒碑刻銘。",
+    "translation": "记载功业与卓著实绩，把功勋刻在碑石之上。",
+    "notes": "“策”“勒”“铭”分别涉及书录、刻写、铭记，重在功业留名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "策",
+        "definition": "“勒”“铭”分别涉及书录、刻写、铭记，重在功业留名。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 66,
+    "original": "磻溪伊尹，佐時阿衡。",
+    "translation": "有磻溪遇贤的姜尚，也有辅佐时政、被称为阿衡的伊尹。",
+    "notes": "磻溪用姜尚遇文王故事；“阿衡”是伊尹的称号，不是第三个人名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "阿衡",
+        "definition": "是伊尹的称号。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 67,
+    "original": "奄宅曲阜，微旦孰營。",
+    "translation": "后来得以居于曲阜，如果没有周公旦，谁来经营奠定呢？",
+    "notes": "“微”作若无；曲阜联系鲁国、周公的传统叙述，“奄宅”具体典故关系仍须结合史料辨读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "微",
+        "definition": "作若无。",
+        "kind": "字词"
+      },
+      {
+        "term": "奄宅",
+        "definition": "具体典故关系仍须结合史料辨读。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 68,
+    "original": "桓公匡合，濟弱扶傾。",
+    "translation": "齐桓公匡正天下、会合诸侯，救助弱小，扶持将倾覆的邦国。",
+    "notes": "这是传统对齐桓公霸业的肯定性概括，不是完整列举其政治行为。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 69,
+    "original": "綺廻漢惠，說感武丁。",
+    "translation": "绮里季等人的出现改变了汉惠帝的前途，傅说的贤才感通了商王武丁。",
+    "notes": "“绮回”用商山四皓辅太子的故事；“说”是傅说的人名，传说与史实层次应分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "說",
+        "definition": "是傅说的人名，传说与史实层次应分开。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 70,
+    "original": "俊乂密勿，多士寔寧。",
+    "translation": "俊杰贤能勤勉效力，众多士人使国家安宁。",
+    "notes": "“乂”有才德、善治之意，“密勿”指勤勉，“寔”同实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "乂",
+        "definition": "有才德、善治之意。",
+        "kind": "字词"
+      },
+      {
+        "term": "密勿",
+        "definition": "指勤勉。",
+        "kind": "字词"
+      },
+      {
+        "term": "寔",
+        "definition": "同实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 71,
+    "original": "晉楚更霸，趙魏困橫。",
+    "translation": "晋、楚轮流称霸，赵、魏困于连横的形势。",
+    "notes": "概括春秋战国政治；“困横”涉及合纵连横竞争，不应扩写成未注明的某一次战役。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "困橫",
+        "definition": "涉及合纵连横竞争。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 72,
+    "original": "假途滅虢，踐土會盟。",
+    "translation": "有晋国借道灭虢的事，也有践土会盟的事。",
+    "notes": "前者以假道牵涉虞、虢，后者为晋文公会诸侯；两例各有历史语境，不属于同一事件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 73,
+    "original": "何遵約法，韓弊煩刑。",
+    "translation": "萧何遵循简约的法度，韩非却主张严峻繁密的刑法。",
+    "notes": "“何”“韩”通常指萧何、韩非。“弊烦刑”本身带有古代评价，译文不据此概括两人全部思想。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "弊煩刑",
+        "definition": "本身带有古代评价。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 74,
+    "original": "起翦頗牧，用軍最精。",
+    "translation": "白起、王翦、廉颇、李牧，用兵都极有本领。",
+    "notes": "“起翦颇牧”是四个人名的省称，非四种兵器或阵法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "起翦頗牧",
+        "definition": "是四个人名的省称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 75,
+    "original": "宣威沙漠，馳譽丹青。",
+    "translation": "威名远播沙漠，声誉留在画像和史册之中。",
+    "notes": "“丹青”本指绘画颜料，此处借指图画、流传的记载。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "丹青",
+        "definition": "本指绘画颜料，此处借指图画、流传的记载。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 76,
+    "original": "九州禹跡，百郡秦并。",
+    "translation": "九州传说留下大禹治水的足迹，众多郡县则归于秦的统一。",
+    "notes": "“九州”是古代地域框架，“百郡”泛言众郡；不能按字面认定秦统一时恰设一百郡。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "九州",
+        "definition": "是古代地域框架。",
+        "kind": "字词"
+      },
+      {
+        "term": "百郡",
+        "definition": "泛言众郡。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 77,
+    "original": "嶽宗恆岱，禪主云亭。",
+    "translation": "名山中尊崇恒山、泰山，禅祭以云云山、亭亭山为著。",
+    "notes": "“岱”指泰山，“云亭”涉及古代封禅祭地；具体地点、制度有考证分歧，不混作现代宗教旅游说法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "岱",
+        "definition": "指泰山。",
+        "kind": "字词"
+      },
+      {
+        "term": "云亭",
+        "definition": "涉及古代封禅祭地。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 78,
+    "original": "雁門紫塞，雞田赤城。",
+    "translation": "有雁门、紫塞，也有鸡田、赤城。",
+    "notes": "均为边地、关塞或山川的古代名目；名称存在异指，不仅凭字面锁定今天同名地点。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 79,
+    "original": "昆池碣石，鉅野洞庭。",
+    "translation": "有昆明池、碣石，也有巨野、洞庭。",
+    "notes": "列举水域与山川名胜；昆池一般联系昆明池，不能直接等同云南昆明市。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 80,
+    "original": "曠遠緜邈，巖岫杳冥。",
+    "translation": "地域广阔而遥远，山岩峰岫深邃难见。",
+    "notes": "“绵邈”形容辽远，“杳冥”形容幽深、昏远。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "杳冥",
+        "definition": "形容幽深、昏远。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 81,
+    "original": "治本於農，務茲稼穡。",
+    "translation": "治理的根本在于农业，应当致力于耕种与收获。",
+    "notes": "“稼”是种植，“穑”是收获；反映古代农业社会的经济重心。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "稼",
+        "definition": "是种植。",
+        "kind": "字词"
+      },
+      {
+        "term": "穡",
+        "definition": "是收获。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 82,
+    "original": "俶載南畝，我藝黍稷。",
+    "translation": "开始在向阳的田亩劳作，我种下黍和稷。",
+    "notes": "“俶载”取开始从事之意，“艺”是种植，黍、稷为传统粮食作物；不是现代艺术之艺。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "俶載",
+        "definition": "取开始从事之意。",
+        "kind": "字词"
+      },
+      {
+        "term": "藝",
+        "definition": "是种植，黍、稷为传统粮食作物。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 83,
+    "original": "稅熟貢新，勸賞黜陟。",
+    "translation": "庄稼成熟后纳税、以新收成进贡，并按勤惰施行奖赏升降。",
+    "notes": "“劝赏黜陟”连于劝农、考绩制度；译文不凭此规定确切税率。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "勸賞黜陟",
+        "definition": "连于劝农、考绩制度。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 84,
+    "original": "孟軻敦素，史魚秉直。",
+    "translation": "孟轲崇尚质朴，史鱼坚持正直。",
+    "notes": "孟轲即孟子，史鱼为卫国大夫，以直谏见称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "孟軻",
+        "definition": "即孟子，史鱼为卫国大夫，以直谏见称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 85,
+    "original": "庶幾中庸，勞謙謹勑。",
+    "translation": "努力接近中正合宜的道路，有功劳仍谦逊，行事谨慎自勉。",
+    "notes": "“中庸”重在合宜、守常与不偏，“劳谦”是有功而谦，“勑”在此取戒慎之意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "中庸",
+        "definition": "重在合宜、守常与不偏。",
+        "kind": "字词"
+      },
+      {
+        "term": "勞謙",
+        "definition": "是有功而谦。",
+        "kind": "字词"
+      },
+      {
+        "term": "勑",
+        "definition": "取戒慎之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 86,
+    "original": "聆音察理，鑑貌辯色。",
+    "translation": "听取言语，考察其中的道理；观察面貌，辨识神色。",
+    "notes": "“辩”通辨的用法。观察神色不能代替证据，更不能凭外貌断定人格。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "辯",
+        "definition": "通辨的用法。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 87,
+    "original": "貽厥嘉猷，勉其祗植。",
+    "translation": "把良好的谋划传给后人，勉励他们恭敬地立身。",
+    "notes": "“贻”是遗留，“厥”是其，“嘉猷”是好谋划，“祗植”依敬慎树立操守理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "貽",
+        "definition": "是遗留。",
+        "kind": "字词"
+      },
+      {
+        "term": "厥",
+        "definition": "是其。",
+        "kind": "字词"
+      },
+      {
+        "term": "嘉猷",
+        "definition": "是好谋划。",
+        "kind": "字词"
+      },
+      {
+        "term": "祗植",
+        "definition": "依敬慎树立操守理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 88,
+    "original": "省躬譏誡，寵增抗極。",
+    "translation": "反省自己，留心讥评劝诫；宠遇增加时，更要防止自高到极处。",
+    "notes": "“抗极”释读有余地，本稿取警惕高亢过盛之意；不据此补出特定官场事件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "抗極",
+        "definition": "释读有余地。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 89,
+    "original": "殆辱近恥，林睾幸即。",
+    "translation": "将要受辱、接近困危时，不如及时转向山林水泽的退居生活。",
+    "notes": "“林睾”字样待校，一般联系林皋、林野水边；此句反映古代仕隐选择，不是遇难必须离职的普遍建议。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 90,
+    "original": "兩䟽見機，解組誰逼。",
+    "translation": "疏广、疏受看清时机，解下官印绶带归去，有谁强迫他们呢？",
+    "notes": "“两疏”指西汉疏广、疏受，“解组”指辞官；强调主动知退。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "解組",
+        "definition": "指辞官。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 91,
+    "original": "索居閑處，沈默寂寥。",
+    "translation": "独自闲居，沉静少言，环境清寂。",
+    "notes": "“索居”是离群独处，不一定指受困或疾病状态。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "索居",
+        "definition": "是离群独处。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 92,
+    "original": "求古尋論，散慮逍遙。",
+    "translation": "探求古代典籍、寻访论说，排遣杂虑，自在从容。",
+    "notes": "“寻论”重阅读、探讨，不是只查现成结论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "尋論",
+        "definition": "重阅读、探讨。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 93,
+    "original": "欣奏累遣，慼謝歡招。",
+    "translation": "欣喜之事到来，牵累便排遣；忧愁退去，欢悦便来临。",
+    "notes": "底本“欣奏”的“奏”暂取进、至解，“戚”指忧愁。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "慼",
+        "definition": "指忧愁。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 94,
+    "original": "渠荷的歷，園莽抽條。",
+    "translation": "池里的荷花鲜明耀眼，园中的草木抽出枝条。",
+    "notes": "“渠荷”指水中荷，“的历”形容鲜明，“莽”指丛生草木。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "渠荷",
+        "definition": "指水中荷。",
+        "kind": "字词"
+      },
+      {
+        "term": "的歷",
+        "definition": "形容鲜明。",
+        "kind": "字词"
+      },
+      {
+        "term": "莽",
+        "definition": "指丛生草木。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 95,
+    "original": "枇杷晚翠，梧桐早雕。",
+    "translation": "枇杷到晚时仍苍翠，梧桐却早早凋零。",
+    "notes": "“晚”“早”对举常绿、落叶景象，不作为所有地域固定物候日期。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "晚",
+        "definition": "“早”对举常绿、落叶景象。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 96,
+    "original": "陳根委翳，落葉飄颻。",
+    "translation": "老根盘结隐蔽，落叶随风飘摇。",
+    "notes": "“委翳”有委积、遮蔽意，描写园林秋景。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "委翳",
+        "definition": "有委积、遮蔽意，描写园林秋景。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 97,
+    "original": "游鵾獨運，凌摩絳霄。",
+    "translation": "游飞的鹍鸟独自展翅，摩近高高的云天。",
+    "notes": "“鹍”是古代鸟名；“绛霄”是高空的文学称谓，不据此确定现代物种。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "鵾",
+        "definition": "是古代鸟名。",
+        "kind": "字词"
+      },
+      {
+        "term": "絳霄",
+        "definition": "是高空的文学称谓。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 98,
+    "original": "耽讀翫市，寓目囊箱。",
+    "translation": "专心读书，连游市时也寻找书看；目光留连于装书的囊箱。",
+    "notes": "一般联系王充在市中阅书的故事；译文不把典故未明说的细节加入原意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 99,
+    "original": "易輶攸畏，屬耳垣𡓜。",
+    "translation": "即使是容易轻忽的小事也要警惕，仿佛有人贴耳在墙边听着。",
+    "notes": "“易輶”取轻易、轻小之意，“垣𡓜”为墙垣字形；整句重慎言慎行，不是断言有人监视。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "易輶",
+        "definition": "取轻易、轻小之意。",
+        "kind": "字词"
+      },
+      {
+        "term": "垣𡓜",
+        "definition": "为墙垣字形。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 100,
+    "original": "具膳飡飯，適口充腸。",
+    "translation": "备好饭菜进餐，合乎口味、足以充饥便可。",
+    "notes": "“膳”“飡”涉及饭食、进食；强调适度，不把清贫当作道德优越。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "膳",
+        "definition": "“飡”涉及饭食、进食。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 101,
+    "original": "飽飫享宰，飢厭糟糠。",
+    "translation": "丰足时享用精备的饭食，饥饿时连糟糠也能吃得满足。",
+    "notes": "“宰”联系烹调、食物，“厌”在后半取满足；饥饱影响食欲，不作鼓励以糟糠替代营养。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "宰",
+        "definition": "联系烹调、食物。",
+        "kind": "字词"
+      },
+      {
+        "term": "厭",
+        "definition": "在后半取满足。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 102,
+    "original": "親戚故舊，老少異粮。",
+    "translation": "款待亲戚旧友，要按老人、孩子的需要准备不同食物。",
+    "notes": "“异粮”重在适其所需，也反映传统礼食区别；不是按年龄贬低人格。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "異粮",
+        "definition": "重在适其所需，也反映传统礼食区别。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 103,
+    "original": "妾御績紡，侍巾帷房。",
+    "translation": "姬妾侍女纺线织布，并在内室服侍起居。",
+    "notes": "“妾御”反映古代家内等级与性别分工，现代不认可人身依附制度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 104,
+    "original": "紈扇員潔，銀燭瑋煌。",
+    "translation": "细绢做的扇子圆而洁净，银色烛台上的灯火明亮。",
+    "notes": "“员”同圆；“银烛”可指银饰烛具等华美照明意象，不是蜡烛本身由银燃烧。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "員",
+        "definition": "同圆。",
+        "kind": "字词"
+      },
+      {
+        "term": "銀燭",
+        "definition": "可指银饰烛具等华美照明意象。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 105,
+    "original": "晝眠夕寐，籃笋象床。",
+    "translation": "白天休息，夜里安睡，用竹席和装饰华美的床榻。",
+    "notes": "底本“籃笋”字样疑，通常联系“蓝笋”等席具旧名；“象床”可指象牙装饰的床，不是大象睡的床。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "象床",
+        "definition": "可指象牙装饰的床。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 106,
+    "original": "絃歌酒讌，接杯舉觴。",
+    "translation": "弹弦歌唱，饮酒宴会，接过酒杯、举杯相酬。",
+    "notes": "“觞”是酒器；描写宴乐，不作为现代饮酒建议。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "觴",
+        "definition": "是酒器。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 107,
+    "original": "矯手頓足，悅豫且康。",
+    "translation": "举起双手，踏动双脚，心情愉悦而舒畅。",
+    "notes": "“矫手顿足”在宴乐语境指舞动，不按现代“顿足”一律解释为懊悔。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 108,
+    "original": "嫡後嗣續，祭祀烝嘗。",
+    "translation": "嫡系后人承续家业，按时举行冬祭、秋祭。",
+    "notes": "“嫡后”反映宗法继承制度；“烝”“尝”为古代季祭名，不等于现代继承规则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "嫡後",
+        "definition": "反映宗法继承制度。",
+        "kind": "字词"
+      },
+      {
+        "term": "烝",
+        "definition": "“尝”为古代季祭名。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 109,
+    "original": "稽顙再拜，悚懼恐惶。",
+    "translation": "额头触地，反复行拜礼，心中敬畏惶恐。",
+    "notes": "“稽颡”指以额触地；属于传统礼仪，今不必照搬其动作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "稽顙",
+        "definition": "指以额触地。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 110,
+    "original": "牋牒簡要，顧答審詳。",
+    "translation": "书信文书要简明扼要，答复问候要审慎周详。",
+    "notes": "“笺牒”指书面文书，“顾答”联系答复、应答；简要与详审并不矛盾。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "顧答",
+        "definition": "联系答复、应答。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 111,
+    "original": "骸垢想浴，執熱願涼。",
+    "translation": "身体污垢时想洗浴，手持热物时盼清凉。",
+    "notes": "用日常感受说明需要随处境而生；“执热”按持热物理解，也有更广的燥热处境解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 112,
+    "original": "驢騾犢特，駭躍超驤。",
+    "translation": "驴、骡、牛犊、公牛，惊起跃动，奔腾向前。",
+    "notes": "“犊”指小牛，“特”此处指公牛；“骧”形容腾跃、昂举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "犢",
+        "definition": "指小牛。",
+        "kind": "字词"
+      },
+      {
+        "term": "特",
+        "definition": "此处指公牛。",
+        "kind": "字词"
+      },
+      {
+        "term": "驤",
+        "definition": "形容腾跃、昂举。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 113,
+    "original": "誅斬賊盜，捕獲叛亡。",
+    "translation": "诛讨盗贼，捕获叛逃、亡命的人。",
+    "notes": "反映古代刑政叙述，不能据简短韵语推导现代罪名或刑罚。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 114,
+    "original": "布射遼丸，嵇琴阮嘯。",
+    "translation": "吕布善射，宜僚善于弄丸，嵇康善琴，阮籍善啸。",
+    "notes": "四组用人名省称和技艺相配；“辽”联系宜僚，“啸”是撮口发声的古代技艺，不只是吹口哨。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "遼",
+        "definition": "联系宜僚。",
+        "kind": "字词"
+      },
+      {
+        "term": "嘯",
+        "definition": "是撮口发声的古代技艺。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 115,
+    "original": "恬筆倫紙，鈞巧任釣。",
+    "translation": "蒙恬以制笔著称，蔡伦以造纸著称，马钧有巧技，任公子善钓。",
+    "notes": "古人制笔、造纸故事不等于此前从无笔纸；蔡伦主要联系改进造纸。“任钓”出自寓言，不作实测捕鱼记载。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "任釣",
+        "definition": "出自寓言。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 116,
+    "original": "釋紛利俗，並皆佳妙。",
+    "translation": "这些本领，有的排解纷难，有的便利世用，都各有精妙。",
+    "notes": "“利俗”指有益日常、世用，承接前列不同技艺，不是认为每则传说都可实际复制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "利俗",
+        "definition": "指有益日常、世用，承接前列不同技艺。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 117,
+    "original": "毛施淑姿，工嚬研笑。",
+    "translation": "毛嫱、西施姿容美好，即使蹙眉、微笑也显得动人。",
+    "notes": "“毛施”为美女名的省称；底本“研笑”通常联系妍笑，疑字保留，不拿容貌衡量人的价值。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "毛施",
+        "definition": "为美女名的省称。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 118,
+    "original": "年矢每催，羲暉朗曜。",
+    "translation": "年岁如箭催人，太阳的光辉明亮照耀。",
+    "notes": "“羲”联系羲和、太阳之称，“年矢”为岁月迅速的比喻。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "羲",
+        "definition": "联系羲和、太阳之称。",
+        "kind": "字词"
+      },
+      {
+        "term": "年矢",
+        "definition": "为岁月迅速的比喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 119,
+    "original": "璇璣懸斡，晦魄環照。",
+    "translation": "天上星辰悬转，月亮由暗而明，循环照临。",
+    "notes": "“璇玑”可指北斗或相关天象意象，“斡”是旋转；本稿译其天体运行大意，不指现代机械装置。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "璇璣",
+        "definition": "可指北斗或相关天象意象。",
+        "kind": "字词"
+      },
+      {
+        "term": "斡",
+        "definition": "是旋转。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 120,
+    "original": "指薪脩祜，永綏吉劭。",
+    "translation": "像添薪使火延续那样修养福泽，长久保持安宁和吉祥。",
+    "notes": "“指薪脩祜”底本文字、典故连属未明；暂依薪火相续及修福意象译出，不把这条解释当作定论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "指薪脩祜",
+        "definition": "底本文字、典故连属未明。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 121,
+    "original": "矩步引領，俯仰廊廟。",
+    "translation": "迈着合乎规矩的步子，伸颈肃立，在朝廷中俯仰应对。",
+    "notes": "“廊庙”借指朝廷，“矩步”重行止有度，不要求人按尺量步。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "廊廟",
+        "definition": "借指朝廷。",
+        "kind": "字词"
+      },
+      {
+        "term": "矩步",
+        "definition": "重行止有度。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 122,
+    "original": "束帶矜莊，徘徊瞻眺。",
+    "translation": "束好衣带，保持庄重，缓步往来，举目观望。",
+    "notes": "“矜庄”是庄重自持，“徘徊”此处不必含犹豫不决之意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "矜莊",
+        "definition": "是庄重自持。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 123,
+    "original": "孤陋寡聞，愚蒙等誚。",
+    "translation": "见识孤陋、听闻很少，愚昧蒙昧，都会招致讥诮。",
+    "notes": "“等诮”取同受讥评之意；是劝学语，不应据此羞辱缺少教育机会者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "等誚",
+        "definition": "取同受讥评之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-qianziwen",
+    "passageIndex": 124,
+    "original": "謂語助者，焉哉乎也。",
+    "translation": "说到语气助词，有焉、哉、乎、也这些。",
+    "notes": "结尾列出文言助词，兼有凑足千字、收束篇章的作用；各字在具体句中功能不同，不能一概译成同一语气。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  }
+]

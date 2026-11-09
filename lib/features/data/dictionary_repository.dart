@@ -1,43 +1,32 @@
+import 'codecs/dictionary_json_codec.dart';
+import '../domain/dictionary_entry.dart';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import '../domain/models.dart';
-
-abstract interface class DictionaryRepository {
-  Future<ChineseEntry?> findExactCharacter(String character);
-  Future<Map<String, String>> primaryPinyinFor(Iterable<String> characters);
-  Future<List<ChineseEntry>> all();
-}
+import '../../core/async/async_resource.dart';
+import '../domain/dictionary_repository.dart';
 
 class AssetDictionaryRepository implements DictionaryRepository {
-  List<ChineseEntry>? _cache;
+  AssetDictionaryRepository({AssetBundle? bundle})
+      : _bundle = bundle ?? rootBundle;
+  final AssetBundle _bundle;
+  final _resource = AsyncResource<List<ChineseEntry>>();
   Map<String, ChineseEntry>? _byCharacter;
-  Future<List<ChineseEntry>>? _loading;
 
-  Future<List<ChineseEntry>> _load() async {
-    if (_cache case final value?) return value;
-    if (_loading case final pending?) return pending;
-    final pending = _read();
-    _loading = pending;
-    try {
-      return await pending;
-    } finally {
-      if (identical(_loading, pending)) _loading = null;
-    }
-  }
+  Future<List<ChineseEntry>> _load() => _resource.load(_read);
 
   Future<List<ChineseEntry>> _read() async {
-    final raw =
-        await rootBundle.loadString('assets/data/chinese_entries_v3.json');
+    final raw = await _bundle.loadString('assets/data/chinese_entries_v3.json',
+        cache: false);
     final entries = await compute(_decodeDictionaryEntries, raw);
     assert(
       entries.map((entry) => entry.character).toSet().length == entries.length,
       '字头不可重复',
     );
     _byCharacter = {for (final entry in entries) entry.character: entry};
-    return _cache = entries;
+    return entries;
   }
 
   @override
@@ -80,7 +69,7 @@ List<ChineseEntry> _decodeDictionaryEntries(String raw) {
     }
   }
   return rows
-      .map(ChineseEntry.fromJson)
+      .map(DictionaryJsonCodec.entry)
       .where((entry) =>
           entry.character.isNotEmpty &&
           entry.sourceId.isNotEmpty &&

@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-sunzi-bingfa",
+  "title": "孙子兵法",
+  "passages": 257,
+  "annotatedPassages": 257,
+  "headwords": 309,
+  "selectedSenses": 330,
+  "references": 463,
+  "originalTranslationAndPinyinAssetSha256": "9bd65bca42b893588dd0a66054ed708b6e95b5c5d4d10b90e1ada8575dc04900",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

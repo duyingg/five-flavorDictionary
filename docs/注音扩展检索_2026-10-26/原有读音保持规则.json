@@ -1,0 +1,192 @@
+[
+  {
+    "id": "classic-lunyu",
+    "passage": 139,
+    "characterOffset": 15,
+    "ruleText": "子曰不仁者不可以久處約不可以長處樂",
+    "ruleOffset": 14,
+    "reading": "cháng",
+    "preventedReading": "zhǎng",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-lunyu",
+    "passage": 480,
+    "characterOffset": 20,
+    "ruleText": "孔子於鄉黨恂恂如也似不能言者其在宗廟朝廷便便言唯謹爾",
+    "ruleOffset": 19,
+    "reading": "tíng",
+    "preventedReading": "tínɡ",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "passage": 184,
+    "characterOffset": 8,
+    "ruleText": "故善用兵者譬如率然率然者常山之蛇也",
+    "ruleOffset": 7,
+    "reading": "shuài",
+    "preventedReading": "lǜ",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "passage": 217,
+    "characterOffset": 4,
+    "ruleText": "發火有時起火有日",
+    "ruleOffset": 3,
+    "reading": "shí",
+    "preventedReading": "xuān",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "passage": 238,
+    "characterOffset": 7,
+    "ruleText": "故用間有五有鄉間有內間有反間有死間有生間",
+    "ruleOffset": 6,
+    "reading": "xiāng",
+    "preventedReading": "lǚ",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "passage": 240,
+    "characterOffset": 1,
+    "ruleText": "鄉間者因其鄉人而用之",
+    "ruleOffset": 0,
+    "reading": "xiāng",
+    "preventedReading": "lǚ",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "passage": 215,
+    "characterOffset": 13,
+    "ruleText": "山下有雷頤君子以慎言語節飲食",
+    "ruleOffset": 12,
+    "reading": "yǐn",
+    "preventedReading": "yìn",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "passage": 256,
+    "characterOffset": 23,
+    "ruleText": "不習无不利地道光也含章可貞以時發也或從王事知光大也括囊无咎慎不害也黃裳元吉文在中也龍戰于野其道窮也",
+    "ruleOffset": 22,
+    "reading": "guāng",
+    "preventedReading": "ɡuānɡ",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "passage": 283,
+    "characterOffset": 26,
+    "ruleText": "出門同人又誰咎也同人于宗吝道也伏戎于莽敵剛也三歲不興安行也乘其庸義弗克也其吉則困而反則也同人之先以中直也大師相遇言相克也",
+    "ruleOffset": 25,
+    "reading": "xīng",
+    "preventedReading": "xìng",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "passage": 430,
+    "characterOffset": 4,
+    "ruleText": "上九曰亢龍有悔",
+    "ruleOffset": 3,
+    "reading": "kàng",
+    "preventedReading": "kànɡ",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "passage": 700,
+    "characterOffset": 281,
+    "ruleText": "有天地然後萬物生焉盈天地之間者唯萬物故受之以屯屯者盈也屯者物之始生也物生必蒙故受之以蒙蒙者蒙也物之穉也物穉不可不養也故受之以需需者飲食之道也飲食必有訟故受之以訟訟必有眾起故受之以師師者眾也眾必有所比故受之以比比者比也比必有所畜也故受之以小畜物畜然後有禮故受之以履履而泰然後安故受之以泰泰者通也物不可以終通故受之以否物不可以終否故受之以同人與人同者物必歸焉故受之以大有有大者不可以盈故受之以謙有大而能謙必豫故受之以豫豫必有隨故受之以隨以喜隨人者必有事故受之以蠱蠱者事也有事而后可大故受之以臨臨者大也物大然後可觀故受之以觀可觀而后有所合故受之以噬嗑嗑者合也物不可以苟合而已故受之以賁賁者飾也致飾然後亨則盡矣故受之以剝剝者剝也物不可以終盡剝窮上反下故受之以復復則不妄矣故受之以无妄有无妄然後可畜故受之以大畜物畜然後可養故受之以頤頤者養也不養則不可動故受之以大過物不可以終過故受之以坎坎者陷也陷必有所麗故受之以離",
+    "ruleOffset": 280,
+    "reading": "gǒu",
+    "preventedReading": "ɡǒu",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-laozi",
+    "passage": 308,
+    "characterOffset": 7,
+    "ruleText": "夫唯病病是以不病",
+    "ruleOffset": 6,
+    "reading": "bù",
+    "preventedReading": "bú",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-laozi",
+    "passage": 308,
+    "characterOffset": 8,
+    "ruleText": "夫唯病病是以不病",
+    "ruleOffset": 7,
+    "reading": "bìnɡ",
+    "preventedReading": "bìng",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "passage": 96,
+    "characterOffset": 17,
+    "ruleText": "立勢而制事必先察同異別是非之語見內外之辭知有無之數决安危之計定親疏之事然後乃權量之",
+    "ruleOffset": 16,
+    "reading": "nèi",
+    "preventedReading": "nà",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "passage": 216,
+    "characterOffset": 36,
+    "ruleText": "化有五氣者志也思也神也德也神其一長也靜和者養氣氣得其和四者不衰四邊威勢無不爲存而舍之是謂神化歸於身謂之眞人眞人者同天而合道執一而養産萬類懐天心施徳養無爲以包志慮思意而行威勢者也",
+    "ruleOffset": 35,
+    "reading": "wú",
+    "preventedReading": "zhuó",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "passage": 243,
+    "characterOffset": 13,
+    "ruleText": "撓其一指觀其餘次動變見形無能間者",
+    "ruleOffset": 12,
+    "reading": "wú",
+    "preventedReading": "zhuó",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "passage": 244,
+    "characterOffset": 4,
+    "ruleText": "審於唱和以間見間動變明而威可分也",
+    "ruleOffset": 3,
+    "reading": "hè",
+    "preventedReading": "hé",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "passage": 252,
+    "characterOffset": 1,
+    "ruleText": "無間則不散勢者待間而動動而勢分矣",
+    "ruleOffset": 0,
+    "reading": "wú",
+    "preventedReading": "zhuó",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "passage": 265,
+    "characterOffset": 5,
+    "ruleText": "故聖人以無爲待有徳言察辭合於事兊者知之也",
+    "ruleOffset": 4,
+    "reading": "wú",
+    "preventedReading": "zhuó",
+    "reason": "Preserve prior runtime fallback when nearby new locks change phrase segmentation"
+  }
+]

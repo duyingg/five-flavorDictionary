@@ -1,0 +1,98 @@
+[
+  {
+    "id": "classic-lunyu",
+    "title": "论语",
+    "passages": 1170,
+    "nonemptyTranslation": 1010,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-daxue",
+    "title": "大学",
+    "passages": 88,
+    "nonemptyTranslation": 74,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-zhongyong",
+    "title": "中庸",
+    "passages": 215,
+    "nonemptyTranslation": 191,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-sanzijing",
+    "title": "三字经",
+    "passages": 176,
+    "nonemptyTranslation": 74,
+    "hasBookAppreciation": false,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-qianziwen",
+    "title": "千字文",
+    "passages": 125,
+    "nonemptyTranslation": 73,
+    "hasBookAppreciation": false,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "title": "孙子兵法",
+    "passages": 257,
+    "nonemptyTranslation": 208,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-dizigui",
+    "title": "弟子规",
+    "passages": 115,
+    "nonemptyTranslation": 112,
+    "hasBookAppreciation": false,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-xinjing",
+    "title": "心经",
+    "passages": 9,
+    "nonemptyTranslation": 2,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "title": "棋经十三篇",
+    "passages": 119,
+    "nonemptyTranslation": 111,
+    "hasBookAppreciation": false,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-yizhuan",
+    "title": "易传",
+    "passages": 745,
+    "nonemptyTranslation": 592,
+    "hasBookAppreciation": false,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-laozi",
+    "title": "老子",
+    "passages": 354,
+    "nonemptyTranslation": 267,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  },
+  {
+    "id": "classic-guiguzi",
+    "title": "鬼谷子",
+    "passages": 294,
+    "nonemptyTranslation": 201,
+    "hasBookAppreciation": true,
+    "notesChars": 0
+  }
+]

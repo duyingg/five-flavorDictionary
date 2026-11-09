@@ -1,47 +1,26 @@
+import '../domain/dictionary_entry.dart';
+import '../domain/app_settings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/language/zhuyin_utils.dart';
 import '../../core/widgets/common_widgets.dart';
 import '../../core/widgets/global_han_lookup.dart';
-import '../domain/models.dart';
 import '../learning/favorite_feedback.dart';
-import 'single_han_validator.dart';
+import '../../app/query_providers.dart';
+import 'lookup_history_notice.dart';
 import 'stroke_order_view.dart';
 
-class CharacterDetailPage extends ConsumerStatefulWidget {
+class CharacterDetailPage extends ConsumerWidget {
   const CharacterDetailPage({required this.value, super.key});
   final String value;
 
   @override
-  ConsumerState<CharacterDetailPage> createState() =>
-      _CharacterDetailPageState();
-}
-
-class _CharacterDetailPageState extends ConsumerState<CharacterDetailPage> {
-  late final Future<ChineseEntry?> future;
-
-  @override
-  void initState() {
-    super.initState();
-    final valid = const SingleHanValidator().validate(widget.value) is ValidHan;
-    future = valid
-        ? ref
-            .read(dictionaryRepositoryProvider)
-            .findExactCharacter(widget.value)
-        : Future.value(null);
-    future.then((entry) {
-      if (entry != null && mounted) {
-        ref.read(searchHistoryControllerProvider.notifier).add(entry.character);
-      }
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final lookup = ref.watch(characterLookupProvider(value));
     return Scaffold(
       appBar: AppBar(
         title: const Text('汉字详情'),
@@ -53,18 +32,22 @@ class _CharacterDetailPageState extends ConsumerState<CharacterDetailPage> {
           ),
         ],
       ),
-      body: FutureBuilder<ChineseEntry?>(
-        future: future,
-        builder: (context, snapshot) {
-          final entry = snapshot.data;
-          if (snapshot.connectionState != ConnectionState.done) {
-            return const Center(child: CircularProgressIndicator());
-          }
+      body: lookup.when(
+        skipLoadingOnRefresh: false,
+        loading: () => const Center(child: CircularProgressIndicator()),
+        error: (_, __) => Center(
+            child: TextButton(
+                onPressed: () => ref.invalidate(characterLookupProvider(value)),
+                child: const Text('汉字加载失败，点击重试'))),
+        data: (entry) {
           if (entry == null) {
             return const EmptyState(
                 title: '未找到该字', message: '当前词库暂未收录，可以返回查询其他汉字。');
           }
-          return CharacterDetailContent(entry: entry);
+          return Column(children: [
+            LookupHistoryNotice(value: entry.character),
+            Expanded(child: CharacterDetailContent(entry: entry)),
+          ]);
         },
       ),
     );

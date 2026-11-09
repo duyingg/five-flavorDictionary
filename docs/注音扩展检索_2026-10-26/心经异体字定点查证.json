@@ -1,0 +1,82 @@
+[
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 5,
+    "characterOffset": 15,
+    "character": "罣",
+    "context": "依般若波羅蜜多故心無【罣】礙無罣礙故無有恐怖遠",
+    "currentExactOrContext": null,
+    "sources": {
+      "guà": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=71940&la=1&powerMode=0",
+        "https://glossaries.dila.edu.tw/search?commit=Search&locale=zh-TW&term=%E7%BD%A3%E7%A4%99&utf8=%E2%9C%93",
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "reading": "guà",
+    "ruleText": "菩提薩埵依般若波羅蜜多故心無罣礙無罣礙故無有恐怖遠離顛倒夢想究竟涅槃",
+    "ruleOffset": 14,
+    "basis": "MOE and DILA explicitly give 罣礙 guà ài; publisher line 心无挂碍、无挂碍故 supplies wú. Graphic form is checked, not a guessed reading."
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 5,
+    "characterOffset": 16,
+    "character": "礙",
+    "context": "般若波羅蜜多故心無罣【礙】無罣礙故無有恐怖遠離",
+    "currentExactOrContext": null,
+    "sources": {
+      "ài": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=71940&la=1&powerMode=0",
+        "https://glossaries.dila.edu.tw/search?commit=Search&locale=zh-TW&term=%E7%BD%A3%E7%A4%99&utf8=%E2%9C%93",
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "reading": "ài",
+    "ruleText": "菩提薩埵依般若波羅蜜多故心無罣礙無罣礙故無有恐怖遠離顛倒夢想究竟涅槃",
+    "ruleOffset": 15,
+    "basis": "MOE and DILA explicitly give 罣礙 guà ài; publisher line 心无挂碍、无挂碍故 supplies wú. Graphic form is checked, not a guessed reading."
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 5,
+    "characterOffset": 17,
+    "character": "無",
+    "context": "若波羅蜜多故心無罣礙【無】罣礙故無有恐怖遠離顛",
+    "currentExactOrContext": null,
+    "sources": {
+      "wú": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=71940&la=1&powerMode=0",
+        "https://glossaries.dila.edu.tw/search?commit=Search&locale=zh-TW&term=%E7%BD%A3%E7%A4%99&utf8=%E2%9C%93",
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "reading": "wú",
+    "ruleText": "菩提薩埵依般若波羅蜜多故心無罣礙無罣礙故無有恐怖遠離顛倒夢想究竟涅槃",
+    "ruleOffset": 16,
+    "basis": "MOE and DILA explicitly give 罣礙 guà ài; publisher line 心无挂碍、无挂碍故 supplies wú. Graphic form is checked, not a guessed reading."
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 5,
+    "characterOffset": 18,
+    "character": "罣",
+    "context": "波羅蜜多故心無罣礙無【罣】礙故無有恐怖遠離顛倒",
+    "currentExactOrContext": null,
+    "sources": {
+      "guà": [
+        "https://dict.revised.moe.edu.tw/dictView.jsp?ID=71940&la=1&powerMode=0",
+        "https://glossaries.dila.edu.tw/search?commit=Search&locale=zh-TW&term=%E7%BD%A3%E7%A4%99&utf8=%E2%9C%93",
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "reading": "guà",
+    "ruleText": "菩提薩埵依般若波羅蜜多故心無罣礙無罣礙故無有恐怖遠離顛倒夢想究竟涅槃",
+    "ruleOffset": 17,
+    "basis": "MOE and DILA explicitly give 罣礙 guà ài; publisher line 心无挂碍、无挂碍故 supplies wú. Graphic form is checked, not a guessed reading."
+  }
+]

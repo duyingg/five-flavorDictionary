@@ -1,12 +1,19 @@
+import 'package:wuwei_dictionary/features/domain/daily_content_repository.dart';
+import 'package:wuwei_dictionary/features/domain/word_entry.dart';
+import 'package:wuwei_dictionary/features/domain/script.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wuwei_dictionary/app/app.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
 import 'package:wuwei_dictionary/core/privacy/privacy_policy.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
+import 'package:wuwei_dictionary/features/data/privacy_consent_storage.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_repository.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
+import 'package:wuwei_dictionary/features/domain/word_repository.dart';
 import 'package:wuwei_dictionary/features/dictionary/dictionary_pages.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
 import 'package:wuwei_dictionary/features/index_search/index_search_page.dart';
 import 'package:wuwei_dictionary/features/learning/learning_pages.dart';
 import 'package:wuwei_dictionary/features/profile/profile_pages.dart';
@@ -216,15 +223,28 @@ void main() {
     await tester.pumpWidget(const ProviderScope(child: DictionaryApp()));
     await tester.pump(const Duration(seconds: 1));
 
+    // Consent is loaded by its provider before the gate schedules the route.
+    for (var frame = 0;
+        frame < 20 && find.text('隐私政策提示').evaluate().isEmpty;
+        frame++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+
     expect(find.text('隐私政策提示'), findsOneWidget);
     expect(find.text('不同意并退出'), findsOneWidget);
     expect(find.text('查看完整政策'), findsOneWidget);
     await tester.tap(find.text('同意并继续'));
-    await tester.pump(const Duration(milliseconds: 500));
+    for (var frame = 0;
+        frame < 20 && find.text('隐私政策提示').evaluate().isNotEmpty;
+        frame++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
 
     expect(find.text('隐私政策提示'), findsNothing);
     final preferences = await SharedPreferences.getInstance();
-    expect(preferences.getBool(PrivacyPolicy.acceptedKey), isTrue);
+    expect((await PrivacyConsentStorage().read())!.policyVersion,
+        PrivacyPolicy.version);
+    expect(preferences.get(PrivacyPolicy.acceptedKey), isNull);
   });
 
   testWidgets('底部四页可切换并显示无内购声明', (tester) async {
@@ -590,7 +610,7 @@ void main() {
       ),
     );
     await tester.pump();
-    expect(find.text('当前第 1 关'), findsOneWidget);
+    expect(find.text('已完成 0 关'), findsOneWidget);
     expect(find.text('当前第 1 轮'), findsOneWidget);
     await tester.tap(find.text('闯关'));
     await tester.pumpAndSettle();

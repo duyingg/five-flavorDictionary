@@ -1,7 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
-import '../features/culture/culture_pages.dart';
+import '../features/culture/culture_page.dart';
+import '../features/culture/culture_detail_page.dart';
+import '../features/culture/poetry_detail_page.dart';
+import '../features/culture/solar_terms.dart';
+import '../features/culture/rhyme_books.dart';
 import '../features/culture/poetry_author_page.dart';
 import '../features/dictionary/dictionary_pages.dart';
 import '../features/dictionary/word_detail_page.dart';
@@ -11,6 +15,7 @@ import '../features/learning/learning_pages.dart';
 import '../features/learning/primary_school_characters_page.dart';
 import '../features/learning/word_study_page.dart';
 import '../features/learning/classical_dictionary_page.dart';
+import '../features/learning/poetry_vocabulary_page.dart';
 import '../features/profile/profile_pages.dart';
 import '../core/widgets/global_han_lookup.dart';
 import 'app_routes.dart';
@@ -88,6 +93,10 @@ final appRouter = GoRouter(
         parentNavigatorKey: rootNavigatorKey,
         builder: (_, __) => const ClassicalDictionaryPage()),
     GoRoute(
+        path: AppRoutes.learningPoetryVocabulary,
+        parentNavigatorKey: rootNavigatorKey,
+        builder: (_, __) => const PoetryVocabularyPage()),
+    GoRoute(
         path: AppRoutes.learningWordStudy,
         parentNavigatorKey: rootNavigatorKey,
         builder: (_, __) => const WordStudyPage()),
@@ -96,6 +105,25 @@ final appRouter = GoRouter(
         parentNavigatorKey: rootNavigatorKey,
         builder: (_, state) =>
             CultureDetailPage(id: state.pathParameters['id']!)),
+    GoRoute(
+        path: AppRoutes.rhymeBooks,
+        parentNavigatorKey: rootNavigatorKey,
+        builder: (_, __) => const RhymeBooksPage()),
+    GoRoute(
+        path: AppRoutes.rhymeBookPattern,
+        parentNavigatorKey: rootNavigatorKey,
+        builder: (_, state) => RhymeBookPage(
+              key: ValueKey(state.uri.path),
+              id: state.pathParameters['book']!,
+            )),
+    GoRoute(
+        path: AppRoutes.rhymeSectionPattern,
+        parentNavigatorKey: rootNavigatorKey,
+        builder: (_, state) => RhymeBookPage(
+              key: ValueKey(state.uri.path),
+              id: state.pathParameters['book']!,
+              section: int.tryParse(state.pathParameters['section']!) ?? -1,
+            )),
     GoRoute(
         path: AppRoutes.poetryDetailPattern,
         parentNavigatorKey: rootNavigatorKey,

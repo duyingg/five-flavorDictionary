@@ -1,0 +1,27 @@
+PROGRESS	25/340	{'cached': 14, 'fetched': 11, 'error': 0}
+PROGRESS	50/340	{'cached': 22, 'fetched': 28, 'error': 0}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/15124/	error: The read operation timed out
+PROGRESS	75/340	{'cached': 29, 'fetched': 45, 'error': 1}
+PROGRESS	100/340	{'cached': 35, 'fetched': 64, 'error': 1}
+PROGRESS	125/340	{'cached': 42, 'fetched': 82, 'error': 1}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/15621/	error: <urlopen error [Errno 2] No such file or directory>
+PROGRESS	150/340	{'cached': 51, 'fetched': 97, 'error': 2}
+PROGRESS	175/340	{'cached': 57, 'fetched': 116, 'error': 2}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/15912/	error: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>
+PROGRESS	200/340	{'cached': 61, 'fetched': 136, 'error': 3}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/16026/	error: IncompleteRead(48885 bytes read, 12005 more expected)
+PROGRESS	225/340	{'cached': 66, 'fetched': 155, 'error': 4}
+PROGRESS	250/340	{'cached': 81, 'fetched': 165, 'error': 4}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/16187/	error: The read operation timed out
+ERROR	https://www.cngwzj.com/pygushi/TangDai/27256/	error: The read operation timed out
+PROGRESS	275/340	{'cached': 88, 'fetched': 181, 'error': 6}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/67211/	error: The read operation timed out
+PROGRESS	300/340	{'cached': 93, 'fetched': 200, 'error': 7}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/72497/	error: The read operation timed out
+PROGRESS	325/340	{'cached': 93, 'fetched': 224, 'error': 8}
+ERROR	https://www.cngwzj.com/pygushi/TangDai/86490/	error: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>
+ERROR	https://www.cngwzj.com/pygushi/TangDai/72511/	error: The read operation timed out
+ERROR	https://www.cngwzj.com/pygushi/TangDai/90810/	error: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>
+ERROR	https://www.cngwzj.com/pygushi/TangDai/90816/	error: <urlopen error [Errno 2] No such file or directory>
+ERROR	https://www.cngwzj.com/pygushi/TangDai/90821/	error: <urlopen error [Errno 2] No such file or directory>
+PROGRESS	340/340	{'cached': 93, 'fetched': 234, 'error': 13}

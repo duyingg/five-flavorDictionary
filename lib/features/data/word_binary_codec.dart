@@ -1,8 +1,8 @@
+import '../domain/word_entry.dart';
 import 'dart:convert';
 import 'dart:typed_data';
 
 import '../../core/language/pinyin_utils.dart';
-import '../domain/models.dart';
 
 class WordCatalog {
   WordCatalog._(this._data, this._offsets, this._recordsStart);

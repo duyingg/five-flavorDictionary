@@ -1,0 +1,1511 @@
+[
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 245,
+    "characterOffset": 11,
+    "character": "不",
+    "context": "孔子對曰有顏回者好學【不】遷怒不貳過不幸短命死",
+    "currentExactOrContext": "bù",
+    "sources": {
+      "bù": [
+        "https://www.cngwzj.com/pygushi/XianQin/86864/"
+      ],
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/86869/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bù"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 477,
+    "characterOffset": 7,
+    "character": "反",
+    "context": "唐棣之華偏其【反】而豈不爾思",
+    "currentExactOrContext": null,
+    "sources": {
+      "fān": [
+        "https://www.cngwzj.com/pygushi/XianQin/86867/"
+      ]
+    },
+    "candidates": [
+      "fān"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "fǎn"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 545,
+    "characterOffset": 11,
+    "character": "不",
+    "context": "孔子對曰有顏回者好學【不】幸短命死矣今也則亡",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.cngwzj.com/pygushi/XianQin/86864/"
+      ],
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/86869/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 709,
+    "characterOffset": 7,
+    "character": "少",
+    "context": "始有曰苟合矣【少】有曰苟完矣",
+    "currentExactOrContext": null,
+    "sources": {
+      "shāo": [
+        "https://www.cngwzj.com/pygushi/XianQin/86871/"
+      ]
+    },
+    "candidates": [
+      "shāo"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "shǎo"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 788,
+    "characterOffset": 10,
+    "character": "要",
+    "context": "見利思義見危授命久【要】不忘平生之言亦可以爲",
+    "currentExactOrContext": null,
+    "sources": {
+      "yuē": [
+        "https://www.cngwzj.com/pygushi/XianQin/86872/"
+      ]
+    },
+    "candidates": [
+      "yuē"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "yào"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 1093,
+    "characterOffset": 10,
+    "character": "施",
+    "context": "周公謂魯公曰君子不【施】其親不使大臣怨乎不以",
+    "currentExactOrContext": "shǐ",
+    "sources": {
+      "chí": [
+        "https://www.cngwzj.com/pygushi/XianQin/86750/"
+      ]
+    },
+    "candidates": [
+      "chí",
+      "shǐ"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "shǐ"
+  },
+  {
+    "id": "classic-daxue",
+    "book": "大学",
+    "passage": 12,
+    "characterOffset": 13,
+    "character": "謙",
+    "context": "惡臭如好好色此之謂自【謙】",
+    "currentExactOrContext": null,
+    "sources": {
+      "qiè": [
+        "https://www.cngwzj.com/pygushi/XianQin/86652/"
+      ]
+    },
+    "candidates": [
+      "qiè"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "qiān"
+  },
+  {
+    "id": "classic-daxue",
+    "book": "大学",
+    "passage": 76,
+    "characterOffset": 7,
+    "character": "迸",
+    "context": "唯仁人放流之【迸】諸四夷不與同中國",
+    "currentExactOrContext": "bèng",
+    "sources": {
+      "bǐng": [
+        "https://www.cngwzj.com/pygushi/XianQin/86656/"
+      ]
+    },
+    "candidates": [
+      "bèng",
+      "bǐng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "bèng"
+  },
+  {
+    "id": "classic-zhongyong",
+    "book": "中庸",
+    "passage": 116,
+    "characterOffset": 6,
+    "character": "跲",
+    "context": "言前定則不【跲】事前定則不困行前定則",
+    "currentExactOrContext": null,
+    "sources": {
+      "jié": [
+        "https://www.cngwzj.com/pygushi/LiangHan/90181/"
+      ]
+    },
+    "candidates": [
+      "jié"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "jiá"
+  },
+  {
+    "id": "classic-zhongyong",
+    "book": "中庸",
+    "passage": 155,
+    "characterOffset": 12,
+    "character": "不",
+    "context": "曰天之所以爲天也於乎【不】顯文王之德之純",
+    "currentExactOrContext": null,
+    "sources": {
+      "pī": [
+        "https://www.cngwzj.com/pygushi/LiangHan/90189/"
+      ]
+    },
+    "candidates": [
+      "pī"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "bù"
+  },
+  {
+    "id": "classic-zhongyong",
+    "book": "中庸",
+    "passage": 210,
+    "characterOffset": 3,
+    "character": "不",
+    "context": "詩曰【不】顯惟德百辟其刑之",
+    "currentExactOrContext": null,
+    "sources": {
+      "pī": [
+        "https://www.cngwzj.com/pygushi/LiangHan/90196/"
+      ]
+    },
+    "candidates": [
+      "pī"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "bù"
+  },
+  {
+    "id": "classic-sanzijing",
+    "book": "三字经",
+    "passage": 167,
+    "characterOffset": 5,
+    "character": "釀",
+    "context": "蚕吐絲蜂【釀】蜜",
+    "currentExactOrContext": "niàng",
+    "sources": {
+      "niàng": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ],
+      "njàng": [
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "candidates": [
+      "niàng",
+      "njàng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "niàng"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 14,
+    "characterOffset": 7,
+    "character": "平",
+    "context": "坐朝問道垂拱【平】章",
+    "currentExactOrContext": "píng",
+    "sources": {
+      "pián": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "pián",
+      "píng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "píng"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 58,
+    "characterOffset": 6,
+    "character": "轉",
+    "context": "升階納陛弁【轉】疑星",
+    "currentExactOrContext": "zhuàn",
+    "sources": {
+      "zhuǎn": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "zhuàn",
+      "zhuǎn"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "zhuàn"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 62,
+    "characterOffset": 6,
+    "character": "俠",
+    "context": "府羅將相路【俠】槐卿",
+    "currentExactOrContext": "xiá",
+    "sources": {
+      "jiā": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "jiā",
+      "xiá"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "xiá"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 67,
+    "characterOffset": 7,
+    "character": "阿",
+    "context": "磻溪伊尹佐時【阿】衡",
+    "currentExactOrContext": "ā",
+    "sources": {
+      "ē": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "ā",
+      "ē"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "ā"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 83,
+    "characterOffset": 2,
+    "character": "載",
+    "context": "俶【載】南畝我藝黍稷",
+    "currentExactOrContext": "zǎi",
+    "sources": {
+      "zài": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "zài",
+      "zǎi"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "zǎi"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 95,
+    "characterOffset": 3,
+    "character": "的",
+    "context": "渠荷【的】歷園莽抽條",
+    "currentExactOrContext": "de",
+    "sources": {
+      "dì": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "de",
+      "dì"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "de"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 116,
+    "characterOffset": 7,
+    "character": "任",
+    "context": "恬筆倫紙鈞巧【任】釣",
+    "currentExactOrContext": "rèn",
+    "sources": {
+      "rén": [
+        "https://www.cngwzj.com/pygushi/NanBeiChao/69820/"
+      ]
+    },
+    "candidates": [
+      "rèn",
+      "rén"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "rèn"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 32,
+    "characterOffset": 6,
+    "character": "車",
+    "context": "騎下馬乘下【車】過猶待百步餘",
+    "currentExactOrContext": "jū",
+    "sources": {
+      "chē": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "chē",
+      "jū"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "jū"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 39,
+    "characterOffset": 2,
+    "character": "起",
+    "context": "朝【起】早夜眠遲老易至惜此時",
+    "currentExactOrContext": "qǐ",
+    "sources": {
+      "qī": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "qī",
+      "qǐ"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "qǐ"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 50,
+    "characterOffset": 5,
+    "character": "跛",
+    "context": "勿踐閾勿【跛】倚勿箕踞勿搖髀",
+    "currentExactOrContext": "bǒ",
+    "sources": {
+      "bì": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "bì",
+      "bǒ"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bǒ"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 67,
+    "characterOffset": 9,
+    "character": "的",
+    "context": "見未真勿輕言知未【的】勿輕傳",
+    "currentExactOrContext": "dì",
+    "sources": {
+      "dí": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "dì",
+      "dí"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "dì"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 72,
+    "characterOffset": 6,
+    "character": "省",
+    "context": "見人惡即內【省】",
+    "currentExactOrContext": "xǐng",
+    "sources": {
+      "shěng": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "shěng",
+      "xǐng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "xǐng"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 82,
+    "characterOffset": 1,
+    "character": "行",
+    "context": "【行】高者名自高",
+    "currentExactOrContext": "xìng",
+    "sources": {
+      "xíng": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "xìng",
+      "xíng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "xìng"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 86,
+    "characterOffset": 6,
+    "character": "訾",
+    "context": "人所能勿輕【訾】",
+    "currentExactOrContext": "zī",
+    "sources": {
+      "zǐ": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "zī",
+      "zǐ"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "zī"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 102,
+    "characterOffset": 8,
+    "character": "不",
+    "context": "果仁者人多畏言【不】諱色不媚",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 105,
+    "characterOffset": 1,
+    "character": "不",
+    "context": "【不】力行但學文長浮華成何",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 113,
+    "characterOffset": 10,
+    "character": "卷",
+    "context": "讀看畢還原處雖有急【卷】束齊有缺壞就補之",
+    "currentExactOrContext": "juàn",
+    "sources": {
+      "juǎn": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "juàn",
+      "juǎn"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "juàn"
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "passage": 115,
+    "characterOffset": 11,
+    "character": "馴",
+    "context": "勿自暴勿自棄聖與賢可【馴】致",
+    "currentExactOrContext": "xún",
+    "sources": {
+      "xùn": [
+        "https://www.cngwzj.com/pygushi/QingDai/95932/"
+      ]
+    },
+    "candidates": [
+      "xùn",
+      "xún"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "xún"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 1,
+    "characterOffset": 22,
+    "character": "一",
+    "context": "蜜多時照見五蘊皆空度【一】切苦厄",
+    "currentExactOrContext": "yí",
+    "sources": {
+      "yī": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "yí",
+      "yī"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "yí"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 1,
+    "characterOffset": 23,
+    "character": "切",
+    "context": "多時照見五蘊皆空度一【切】苦厄",
+    "currentExactOrContext": "qiè",
+    "sources": {
+      "qiē": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "qiè",
+      "qiē"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "qiè"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 2,
+    "characterOffset": 5,
+    "character": "不",
+    "context": "舍利子色【不】異空空不異色色即是空",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 2,
+    "characterOffset": 9,
+    "character": "不",
+    "context": "舍利子色不異空空【不】異色色即是空空即是色",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 3,
+    "characterOffset": 8,
+    "character": "相",
+    "context": "舍利子是諸法空【相】不生不滅不垢不淨不增",
+    "currentExactOrContext": "xiàng",
+    "sources": {
+      "xiāng": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "xiàng",
+      "xiāng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "xiàng"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 3,
+    "characterOffset": 11,
+    "character": "不",
+    "context": "舍利子是諸法空相不生【不】滅不垢不淨不增不減",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 3,
+    "characterOffset": 13,
+    "character": "不",
+    "context": "子是諸法空相不生不滅【不】垢不淨不增不減",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 3,
+    "characterOffset": 15,
+    "character": "不",
+    "context": "諸法空相不生不滅不垢【不】淨不增不減",
+    "currentExactOrContext": "bú",
+    "sources": {
+      "bù": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bú"
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "passage": 6,
+    "characterOffset": 15,
+    "character": "耨",
+    "context": "依般若波羅蜜多故得阿【耨】多羅三藐三菩提",
+    "currentExactOrContext": "nòu",
+    "sources": {
+      "nuò": [
+        "https://www.kba-tx.org/sutras3"
+      ]
+    },
+    "candidates": [
+      "nuò",
+      "nòu"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "nòu"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 6,
+    "characterOffset": 11,
+    "character": "光",
+    "context": "坤厚載物德合无疆含弘【光】大品物咸亨牝馬地類行",
+    "currentExactOrContext": null,
+    "sources": {
+      "guǎng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88675/"
+      ]
+    },
+    "candidates": [
+      "guǎng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "ɡuānɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 14,
+    "characterOffset": 4,
+    "character": "光",
+    "context": "需有孚【光】亨貞吉位乎天位以正中",
+    "currentExactOrContext": null,
+    "sources": {
+      "guǎng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88678/"
+      ]
+    },
+    "candidates": [
+      "guǎng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "ɡuānɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 20,
+    "characterOffset": 11,
+    "character": "毒",
+    "context": "剛中而應行險而順以此【毒】天下而民從之吉又何咎",
+    "currentExactOrContext": "dú",
+    "sources": {
+      "dū": [
+        "https://www.cngwzj.com/pygushi/XianQin/88680/"
+      ]
+    },
+    "candidates": [
+      "dú",
+      "dū"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "dú"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 100,
+    "characterOffset": 24,
+    "character": "錫",
+    "context": "柔進而上行是以康侯用【錫】馬蕃庶晝日三接也",
+    "currentExactOrContext": null,
+    "sources": {
+      "cì": [
+        "https://www.cngwzj.com/pygushi/XianQin/89715/"
+      ]
+    },
+    "candidates": [
+      "cì"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "bènɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 161,
+    "characterOffset": 12,
+    "character": "當",
+    "context": "以動所歸妹也征凶位不【當】也无攸利柔乘剛也",
+    "currentExactOrContext": "dàng",
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89734/"
+      ],
+      "dāng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89744/"
+      ]
+    },
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "dàng"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 256,
+    "characterOffset": 8,
+    "character": "光",
+    "context": "不習无不利地道【光】也含章可貞以時發也或",
+    "currentExactOrContext": null,
+    "sources": {
+      "guǎng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88675/"
+      ]
+    },
+    "candidates": [
+      "guǎng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "ɡuānɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 256,
+    "characterOffset": 23,
+    "character": "光",
+    "context": "貞以時發也或從王事知【光】大也括囊无咎慎不害也",
+    "currentExactOrContext": null,
+    "sources": {
+      "guǎng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88675/"
+      ]
+    },
+    "candidates": [
+      "guǎng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "guāng"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 260,
+    "characterOffset": 41,
+    "character": "光",
+    "context": "求而往明也屯其膏施未【光】也",
+    "currentExactOrContext": null,
+    "sources": {
+      "guǎng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88676/"
+      ]
+    },
+    "candidates": [
+      "guǎng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "ɡuānɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 271,
+    "characterOffset": 11,
+    "character": "錫",
+    "context": "在師中吉承天寵也王三【錫】命懷萬邦也師或輿尸大",
+    "currentExactOrContext": null,
+    "sources": {
+      "cì": [
+        "https://www.cngwzj.com/pygushi/XianQin/88680/"
+      ]
+    },
+    "candidates": [
+      "cì"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "bènɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 278,
+    "characterOffset": 41,
+    "character": "不",
+    "context": "足以與行也咥人之凶位【不】當也武人為于大君志剛",
+    "currentExactOrContext": "bù",
+    "sources": {
+      "bù": [
+        "https://www.cngwzj.com/pygushi/XianQin/88683/"
+      ],
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89738/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bù"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 278,
+    "characterOffset": 53,
+    "character": "愬",
+    "context": "也武人為于大君志剛也【愬】愬終吉志行也",
+    "currentExactOrContext": null,
+    "sources": {
+      "sè": [
+        "https://www.cngwzj.com/pygushi/XianQin/88683/"
+      ]
+    },
+    "candidates": [
+      "sè"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "sù"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 278,
+    "characterOffset": 54,
+    "character": "愬",
+    "context": "武人為于大君志剛也愬【愬】終吉志行也",
+    "currentExactOrContext": null,
+    "sources": {
+      "sè": [
+        "https://www.cngwzj.com/pygushi/XianQin/88683/"
+      ]
+    },
+    "candidates": [
+      "sè"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "sù"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 294,
+    "characterOffset": 1,
+    "character": "咸",
+    "context": "【咸】臨貞吉志行正也咸臨吉",
+    "currentExactOrContext": null,
+    "sources": {
+      "gǎn": [
+        "https://www.cngwzj.com/pygushi/XianQin/88692/"
+      ]
+    },
+    "candidates": [
+      "gǎn"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "xián"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 298,
+    "characterOffset": 4,
+    "character": "不",
+    "context": "遇毒位【不】當也利艱貞吉未光也",
+    "currentExactOrContext": "bù",
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/88694/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bù"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 298,
+    "characterOffset": 5,
+    "character": "當",
+    "context": "遇毒位不【當】也利艱貞吉未光也",
+    "currentExactOrContext": "dāng",
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88694/"
+      ]
+    },
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "dāng"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 312,
+    "characterOffset": 10,
+    "character": "說",
+    "context": "有厲利已不犯災也輿【說】輹中无尤也利有攸往上",
+    "currentExactOrContext": null,
+    "sources": {
+      "tuō": [
+        "https://www.cngwzj.com/pygushi/XianQin/88699/"
+      ]
+    },
+    "candidates": [
+      "tuō"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "shuō"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 352,
+    "characterOffset": 11,
+    "character": "偏",
+    "context": "惠我德大得志也莫益之【偏】辭也或擊之自外來也",
+    "currentExactOrContext": null,
+    "sources": {
+      "biàn": [
+        "https://www.cngwzj.com/pygushi/XianQin/89722/"
+      ]
+    },
+    "candidates": [
+      "biàn"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "piān"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 365,
+    "characterOffset": 50,
+    "character": "說",
+    "context": "也劓刖志未得也乃徐有【說】以中直也利用祭祀受福",
+    "currentExactOrContext": null,
+    "sources": {
+      "tuō": [
+        "https://www.cngwzj.com/pygushi/XianQin/89727/"
+      ]
+    },
+    "candidates": [
+      "tuō"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "shuō"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 374,
+    "characterOffset": 31,
+    "character": "遂",
+    "context": "剛也震蘇蘇位不當也震【遂】泥未光也震往來厲危行",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhuì": [
+        "https://www.cngwzj.com/pygushi/XianQin/89731/"
+      ]
+    },
+    "candidates": [
+      "zhuì"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "suí"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 395,
+    "characterOffset": 22,
+    "character": "不",
+    "context": "之中心愿也可鼓或罷位【不】當也馬匹亡絕類上也有",
+    "currentExactOrContext": "bù",
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89741/"
+      ]
+    },
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "bù"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 395,
+    "characterOffset": 23,
+    "character": "當",
+    "context": "中心愿也可鼓或罷位不【當】也馬匹亡絕類上也有孚",
+    "currentExactOrContext": "dāng",
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89741/"
+      ]
+    },
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "dāng"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 401,
+    "characterOffset": 24,
+    "character": "當",
+    "context": "以行正也未濟征凶位不【當】也",
+    "currentExactOrContext": "dāng",
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89734/"
+      ],
+      "dāng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89744/"
+      ]
+    },
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "dāng"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 448,
+    "characterOffset": 24,
+    "character": "光",
+    "context": "得主而有常含萬物而化【光】",
+    "currentExactOrContext": null,
+    "sources": {
+      "guǎng": [
+        "https://www.cngwzj.com/pygushi/XianQin/88675/"
+      ]
+    },
+    "candidates": [
+      "guǎng"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "ɡuānɡ"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 463,
+    "characterOffset": 2,
+    "character": "疑",
+    "context": "陰【疑】於陽必戰為其嫌於无陽",
+    "currentExactOrContext": "yí",
+    "sources": {
+      "nǐ": [
+        "https://www.cngwzj.com/pygushi/XianQin/88675/"
+      ]
+    },
+    "candidates": [
+      "nǐ",
+      "yí"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "yí"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 497,
+    "characterOffset": 5,
+    "character": "見",
+    "context": "聖人有以【見】天下之賾而擬諸其形容",
+    "currentExactOrContext": "jiàn",
+    "sources": {
+      "jiàn": [
+        "https://www.cngwzj.com/pygushi/XianQin/89745/"
+      ],
+      "xiàn": [
+        "https://www.cngwzj.com/pygushi/XianQin/89745/"
+      ]
+    },
+    "candidates": [
+      "jiàn",
+      "xiàn"
+    ],
+    "decision": "",
+    "reason": "source_disagreement",
+    "currentRuntimeReading": "jiàn"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 557,
+    "characterOffset": 59,
+    "character": "趣",
+    "context": "剛柔者立本者也變通者【趣】時者也",
+    "currentExactOrContext": null,
+    "sources": {
+      "qǖ": [
+        "https://www.cngwzj.com/pygushi/XianQin/89746/"
+      ]
+    },
+    "candidates": [
+      "qǖ"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "qù"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 21,
+    "characterOffset": 3,
+    "character": "數",
+    "context": "多言【數】窮不如守中",
+    "currentExactOrContext": "shuò",
+    "sources": {
+      "sù": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "candidates": [
+      "shuò",
+      "sù"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "shuò"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 75,
+    "characterOffset": 4,
+    "character": "阿",
+    "context": "唯之與【阿】相去幾何",
+    "currentExactOrContext": "ē",
+    "sources": {
+      "hē": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "candidates": [
+      "hē",
+      "ē"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "ē"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 104,
+    "characterOffset": 183,
+    "character": "背",
+    "context": "行之以飛箝之術古之善【背】向者乃恊四海包諸侯忤",
+    "currentExactOrContext": null,
+    "sources": {
+      "bè": [
+        "https://www.cngwzj.com/pygushi/XianQin/94566/"
+      ]
+    },
+    "candidates": [
+      "bè"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "bèi"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 190,
+    "characterOffset": 28,
+    "character": "思",
+    "context": "者則無不聞以天下之心【思】慮者則無不知輻湊並進",
+    "currentExactOrContext": null,
+    "sources": {
+      "si": [
+        "https://www.cngwzj.com/pygushi/XianQin/94572/"
+      ]
+    },
+    "candidates": [
+      "si"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "sī"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 230,
+    "characterOffset": 87,
+    "character": "待",
+    "context": "故信心術守真一而不化【待】人意慮之交㑹聴之候也",
+    "currentExactOrContext": null,
+    "sources": {
+      "dàirén": [
+        "https://www.cngwzj.com/pygushi/XianQin/94575/"
+      ]
+    },
+    "candidates": [
+      "dàirén"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "dài"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 234,
+    "characterOffset": 19,
+    "character": "原",
+    "context": "物所造化見隂陽之終始【原】人事之政理",
+    "currentExactOrContext": null,
+    "sources": {
+      "yuàn": [
+        "https://www.cngwzj.com/pygushi/XianQin/94575/"
+      ]
+    },
+    "candidates": [
+      "yuàn"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "yuán"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 293,
+    "characterOffset": 14,
+    "character": "瀾",
+    "context": "所不見之事終可以觀漫【瀾】之命使有後㑹守義者謂",
+    "currentExactOrContext": null,
+    "sources": {
+      "làn": [
+        "https://www.cngwzj.com/pygushi/XianQin/94581/"
+      ]
+    },
+    "candidates": [
+      "làn"
+    ],
+    "decision": "",
+    "reason": "source_reading_outside_dictionary_inventory",
+    "currentRuntimeReading": "lán"
+  }
+]

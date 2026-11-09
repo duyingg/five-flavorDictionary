@@ -1,11 +1,13 @@
+import 'package:wuwei_dictionary/features/domain/poetry_repository.dart';
+import 'package:wuwei_dictionary/features/domain/poetry_item.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
 import 'package:wuwei_dictionary/features/data/poetry_binary_codec.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/learning/favorite_item.dart';
 import 'package:wuwei_dictionary/features/learning/learning_pages.dart';
 
@@ -34,6 +36,13 @@ class _PoetryRepository implements PoetryRepository {
 }
 
 void main() {
+  const transactions =
+      MethodChannel('com.duyingg.fiveflavordictionary/preference_transactions');
+  setUp(() => TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, (_) async => null));
+  tearDown(() => TestDefaultBinaryMessengerBinding
+      .instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, null));
   testWidgets('收藏页同时展示旧汉字、词语和古诗', (tester) async {
     SharedPreferences.setMockInitialValues({
       PreferencesKeys.favorites: [

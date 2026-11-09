@@ -1,13 +1,15 @@
+import '../domain/script.dart';
+import '../domain/app_settings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
+import '../../app/query_providers.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../data/han_script_converter.dart';
-import '../data/poetry_binary_codec.dart';
-import '../domain/models.dart';
+import 'application/poetry_browse.dart';
+import '../domain/poetry_query.dart';
 import 'poetry_author_profiles.dart';
 
 class PoetryAuthorPage extends ConsumerStatefulWidget {
@@ -25,72 +27,66 @@ class PoetryAuthorPage extends ConsumerStatefulWidget {
 }
 
 class _PoetryAuthorPageState extends ConsumerState<PoetryAuthorPage> {
-  Future<_AuthorWorks>? _worksFuture;
-  bool? _loadedFullLibrary;
-  var _visibleCount = 20;
+  late PoetryBrowseSession _session = _newSession();
 
-  Future<_AuthorWorks> _load(bool fullLibrary) async {
-    final results = await Future.wait<Object>([
-      ref.read(poetryRepositoryProvider).catalog(fullLibrary: fullLibrary),
-      ref.read(hanScriptConverterProvider.future),
-    ]);
-    final catalog = results[0] as PoetryCatalog;
-    final converter = results[1] as HanScriptConverter;
-    final author = converter.toSimplified(widget.author);
-    final dynasty = converter.toSimplified(widget.dynasty);
-    final candidates = await catalog.selectAsync(PoetryQuery(
-      author: author,
-      order: PoetryOrder.ascending,
-    ));
-    final works = <PoetryItem>[];
-    if (candidates != null) {
-      for (var index = 0; index < candidates.length; index++) {
-        final item = candidates.itemAt(index);
-        if (converter.toSimplified(item.author) == author &&
-            converter.toSimplified(item.dynasty) == dynasty) {
-          works.add(item);
-        }
-      }
+  PoetryBrowseSession _newSession() => PoetryBrowseSession(
+      pageSize: 20,
+      initialQuery: PoetryQuery(
+          author: widget.author,
+          dynasty: widget.dynasty,
+          exactAuthor: true,
+          order: PoetryOrder.ascending));
+
+  @override
+  void didUpdateWidget(covariant PoetryAuthorPage oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.author != widget.author ||
+        oldWidget.dynasty != widget.dynasty) {
+      _session = _newSession();
     }
-    return _AuthorWorks(converter: converter, items: works);
   }
 
   @override
   Widget build(BuildContext context) {
     final settings = ref.watch(settingsControllerProvider).valueOrNull ??
         const AppSettings();
-    if (_worksFuture == null ||
-        _loadedFullLibrary != settings.fullPoetryLibrary) {
-      _loadedFullLibrary = settings.fullPoetryLibrary;
-      _visibleCount = 20;
-      _worksFuture = _load(settings.fullPoetryLibrary);
-    }
+    final request = ref.watch(poetryBrowseProvider(_session));
     return Scaffold(
       appBar: AppBar(title: const Text('作者介绍')),
-      body: FutureBuilder<_AuthorWorks>(
-        future: _worksFuture,
-        builder: (context, snapshot) {
-          if (snapshot.connectionState != ConnectionState.done) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          if (snapshot.hasError || snapshot.data == null) {
-            return const EmptyState(title: '作者资料加载失败', message: '请稍后重试');
-          }
-          return _body(context, snapshot.data!, settings.scriptDisplay);
-        },
-      ),
+      body: request.data == null
+          ? request.error == null
+              ? const Center(child: CircularProgressIndicator())
+              : Center(
+                  child: TextButton(
+                      onPressed: () => ref
+                          .read(poetryBrowseProvider(_session).notifier)
+                          .retry(),
+                      child: const Text('作者资料加载失败，点击重试')))
+          : Column(children: [
+              if (request.isLoading) const LinearProgressIndicator(),
+              if (request.error != null)
+                TextButton(
+                    onPressed: () => ref
+                        .read(poetryBrowseProvider(_session).notifier)
+                        .retry(),
+                    child: const Text('作品更新失败，点击重试')),
+              Expanded(
+                  child: _body(context, request.data!, settings.scriptDisplay)),
+            ]),
     );
   }
 
-  Widget _body(
-      BuildContext context, _AuthorWorks data, ScriptDisplay scriptDisplay) {
+  Widget _body(BuildContext context, PoetryBrowsePage data,
+      ScriptDisplay scriptDisplay) {
     String display(String value) =>
         data.converter.convert(value, scriptDisplay);
     final profile =
         poetryAuthorProfiles[data.converter.toSimplified(widget.author)];
     final isAnonymous = {'佚名', '无名氏', '不详'}
         .contains(data.converter.toSimplified(widget.author));
-    final visible = data.items.take(_visibleCount).toList(growable: false);
+    final visible = [
+      for (var i = 0; i < data.visibleCount; i++) data.matches.itemAt(i)
+    ];
     return ResponsiveContent(
       maxWidth: 760,
       child: ListView(
@@ -120,13 +116,13 @@ class _PoetryAuthorPageState extends ConsumerState<PoetryAuthorPage> {
               style: const TextStyle(fontSize: 16, height: 1.8),
             ),
           const Divider(height: 40),
-          Text('本库作品 · ${data.items.length} 首',
+          Text('本库作品 · ${data.matches.length} 首',
               style: Theme.of(context).textTheme.titleLarge),
           const SizedBox(height: 6),
           ParagraphText('仅统计当前诗词库中朝代与作者署名相符的条目。',
               style: Theme.of(context).textTheme.bodySmall),
           const SizedBox(height: 12),
-          if (data.items.isEmpty)
+          if (data.matches.length == 0)
             const Text('当前诗词库暂无匹配作品。')
           else ...[
             for (final item in visible)
@@ -138,13 +134,15 @@ class _PoetryAuthorPageState extends ConsumerState<PoetryAuthorPage> {
                   onTap: () => context.push(AppRoutes.poetryDetail(item.id)),
                 ),
               ),
-            if (visible.length < data.items.length)
+            if (visible.length < data.matches.length)
               Align(
                 alignment: Alignment.center,
                 child: TextButton(
-                  onPressed: () => setState(() => _visibleCount += 20),
-                  child:
-                      Text('继续查看（还剩 ${data.items.length - visible.length} 首）'),
+                  onPressed: () => ref
+                      .read(poetryBrowseProvider(_session).notifier)
+                      .loadMore(),
+                  child: Text(
+                      '继续查看（还剩 ${data.matches.length - visible.length} 首）'),
                 ),
               ),
           ],
@@ -155,11 +153,4 @@ class _PoetryAuthorPageState extends ConsumerState<PoetryAuthorPage> {
       ),
     );
   }
-}
-
-class _AuthorWorks {
-  const _AuthorWorks({required this.converter, required this.items});
-
-  final HanScriptConverter converter;
-  final List<PoetryItem> items;
 }

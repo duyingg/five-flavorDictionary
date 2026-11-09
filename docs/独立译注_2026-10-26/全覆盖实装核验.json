@@ -1,0 +1,102 @@
+{
+  "books": [
+    {
+      "bookId": "classic-lunyu",
+      "title": "论语",
+      "passages": 1170,
+      "assetSha256": "89851cca49595731100cbb9c9dacbb28fa09d30c0138679f396d05b532649492",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-daxue",
+      "title": "大学",
+      "passages": 88,
+      "assetSha256": "42dd9fe9ec5786a6cac6c0760ae7b12b1b90bbec719f24042c4677fa2e02a37a",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-zhongyong",
+      "title": "中庸",
+      "passages": 215,
+      "assetSha256": "ce46ee3395b0521c1816182735dc4d7a4fc88455659bcff0cbba5a6992b0ead9",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-sanzijing",
+      "title": "三字经",
+      "passages": 176,
+      "assetSha256": "36a6b30dd5ed1e7501cd8b2dd606f25dfa5ec0d533f5ac757204b16a951941b1",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-qianziwen",
+      "title": "千字文",
+      "passages": 125,
+      "assetSha256": "8fbb6b7697fd42dfff4e7871a1a6a717c3eaf27c48d828875bfbd6fcf6753850",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-sunzi-bingfa",
+      "title": "孙子兵法",
+      "passages": 257,
+      "assetSha256": "9bd65bca42b893588dd0a66054ed708b6e95b5c5d4d10b90e1ada8575dc04900",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-dizigui",
+      "title": "弟子规",
+      "passages": 115,
+      "assetSha256": "e95c86297112d3aba60ebf23e92860629a611621a6fd4383a8b8b10d3722e931",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-qijing-shisanpian",
+      "title": "棋经十三篇",
+      "passages": 119,
+      "assetSha256": "e7f655e9ab72731f280295c190d7e20b0f0c6daa27f55645228fd067a0d932eb",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-yizhuan",
+      "title": "易传",
+      "passages": 745,
+      "assetSha256": "b9fef2f998e4bcc29bcdaa1d6812a0ddb90a826c0bbb3e9b70529d3eeb7f463d",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-laozi",
+      "title": "老子",
+      "passages": 354,
+      "assetSha256": "882400e3706c9f588862ebe4347d83d9d4364e7940053c8399f84fc3e9fda0f5",
+      "notesPublished": true
+    },
+    {
+      "bookId": "classic-guiguzi",
+      "title": "鬼谷子",
+      "passages": 294,
+      "assetSha256": "81e28d68265aae0871e7b67a3c39cb9fa86e6adb2fd0746b82bdf3773de158a2",
+      "notesPublished": true
+    }
+  ],
+  "totalPassages": 3658,
+  "emptyTranslations": 0,
+  "oldTranslationsRemaining": 0,
+  "catalogIdsUnchanged": true,
+  "nonBookCatalogItemsUnchanged": true,
+  "originalAndAppreciationCatalogFieldsUnchanged": true,
+  "newTranslationAndNotesAreAIDrafts": true,
+  "humanReviewClaimed": false,
+  "testResult": {
+    "passed": 15,
+    "failed": 0,
+    "scope": "culture_structure_test.dart + asset_repository_test.dart; resource compatibility only"
+  },
+  "catalogSha256": "66d7d7090e2ba1ad49c2a9ef387d7401d45b5502d11ae2f1c2812f30fe7b8a17",
+  "indexSha256": "2948dddab550fa1d80f4c6392ce7adee1b305b4cecd55170951cbe301159f175",
+  "noteFormatting": {
+    "numberedNotes": 3658,
+    "uniqueLiteralAnchors": 3504,
+    "programLogicChanged": false,
+    "evidence": "现有阅读器注释格式与原文锚点核验.json"
+  }
+}

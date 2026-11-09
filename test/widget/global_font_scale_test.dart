@@ -1,3 +1,4 @@
+import 'package:wuwei_dictionary/features/domain/appearance.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -6,8 +7,7 @@ import 'package:wuwei_dictionary/app/app.dart';
 import 'package:wuwei_dictionary/app/app_routes.dart';
 import 'package:wuwei_dictionary/app/router.dart';
 import 'package:wuwei_dictionary/core/privacy/privacy_policy.dart';
-import 'package:wuwei_dictionary/features/data/preferences_store.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/profile/profile_pages.dart';
 
 void main() {
@@ -45,7 +45,7 @@ void main() {
     final menuTiles = tester.widgetList<ListTile>(
       find.descendant(of: profile, matching: find.byType(ListTile)),
     );
-    expect(menuTiles.length, 7);
+    expect(menuTiles.length, 8);
     expect(menuTiles.every((tile) => tile.subtitle == null), isTrue);
     expect(find.text('功能与数据'), findsNothing);
     expect(find.text('帮助与支持'), findsNothing);

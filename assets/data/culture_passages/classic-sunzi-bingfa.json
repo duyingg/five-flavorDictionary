@@ -1,1322 +1,1801 @@
 [
   {
-    "heading": "始计篇",
-    "original": "孙子曰：兵者，国之大事，死生之地，存亡之道，不可不察也。",
-    "translation": "孙子说：战争，是国家的大事，它关系到军民的生死，国家的存亡，不能不慎重考察研究。"
+    "heading": "始計第一",
+    "original": "孫子曰：兵者，國之大事，死生之地，存亡之道，不可不察也。",
+    "translation": "孙子说：军事关系国家大事，关乎人的生死和国家的存亡，不能不认真考察。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故经之以五事，校之以计，而索其情：一曰道，二曰天，三曰地，四曰将、五曰法。",
-    "translation": "因此要从五个方面进行认真的比较分析，从而了解敌我双方的真实情况，来预测战争胜负的可能性：一是道，二是天时，三是战场的地利，四是将领，五是严谨的军法。"
+    "original": "故經之以五事，校之以七計，而索其情：一曰道，二曰天，三曰地，四曰將，五曰法。\n道者，令民與上同意，可與之死，可與之生，而不畏危也。",
+    "translation": "因此，用五项条件作纲领，用七方面比较来探求实际情况。五项是道、天、地、将、法。所谓道，是使民众与上位者意愿一致，能够同生共死，而不惧危险。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "道者，令民与上同意也，故可与之死，可与之生，而不畏危也。",
-    "translation": "所谓 道 ，就是从政治上使民众与君主的思想一致，这样，民众就能与君主同生死共患难，不会惧怕危险。"
+    "original": "天者，陰陽、寒暑、時制也。",
+    "translation": "天，是阴阳明晦、寒暑变化和时令节候。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "天者，阴阳、寒暑、时制也。",
-    "translation": "所谓 天 ，就是气候的阴晴、寒暑、四季节令的更替规律等。"
+    "original": "地者，高下、遠近、險易、廣狹、死生也。",
+    "translation": "地，是高低、远近、险阻或平易、宽阔或狭窄，以及有利于生存还是容易陷于死亡。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "地者，远近、险易、广狭、死生也。",
-    "translation": "所谓 地 ，就是指行程的远近、地势的险峻或平易，战地的广狭，是死地还是生地等。"
-  },
-  {
-    "heading": "",
-    "original": "将者，智、信、仁、勇、严也。",
-    "translation": "所谓 将 ，就是看将领们是否具备智、信、仁、勇、严五种素质。"
+    "original": "將者，智、信、仁、勇、嚴也。",
+    "translation": "将，是主将的智慧、信用、仁爱、勇气与严整。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "法者，曲制、官道、主用也。",
-    "translation": "所谓 法 ，就是指部队的组织编制制度，军官的职责范围规定，军需物资的供应管理制度等。"
+    "translation": "法，是编制制度、官职分工和军需费用的管理。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡此五者，将莫不闻，知之者胜，不知者不胜。",
-    "translation": "对这五个方面，将领都不能不做深刻了解。了解就能胜利，否则就不能取胜。"
+    "original": "凡此五者，將莫不聞，知之者勝，不知者不勝。",
+    "translation": "这五项，将领没有没听过的；真正懂得运用的能胜，不懂得的不能胜。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故校之以计，而索其情，曰：主孰有道？",
-    "translation": "因而，还要通过比较双方的具体条件来探究战争胜负的情形。这些条件是：双方哪一方的君主是有道明君，能得民心？"
+    "original": "故校之以七計而索其情，曰：主孰有道？",
+    "translation": "所以，要通过七方面比较探求情况：哪一方君主更能使人归心？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将孰有能？",
-    "translation": "哪一方的将领更有才能？"
+    "original": "將孰有能？",
+    "translation": "哪一方将领更有才能？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "天地孰得？",
-    "translation": "哪一方天时、地利占得多？"
+    "translation": "哪一方更得天时与地利？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "法令孰行？",
-    "translation": "哪一方军中法令执行得好？"
+    "translation": "哪一方法令更能贯彻？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "兵众孰强？",
-    "translation": "哪一方兵力更强大？"
+    "original": "兵眾孰強？",
+    "translation": "哪一方兵力更强？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "士卒孰练？",
-    "translation": "哪一方士兵更训练有素？"
+    "original": "士卒孰練？",
+    "translation": "哪一方士兵训练更熟？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "赏罚孰明？",
-    "translation": "哪一方奖赏与惩罚更严明？"
+    "original": "賞罰孰明？",
+    "translation": "哪一方赏罚更明白、公允？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "吾以此知胜负矣。",
-    "translation": "我凭着对这些情况的分析比较，就可知道战争胜负的情形了。"
+    "original": "吾以此知勝負矣。",
+    "translation": "我凭这些来判断胜负。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将听吾计，用之必胜，留之；将不听吾计，用之必败，去之。",
-    "translation": "如果君上听从我的计策，用计作战定能胜利，我就留下；如果君上不听我的计策行事，用计必然失败，我就离开。"
+    "original": "將聽吾計，用之必勝，留之；將不聽吾計，用之必敗，去之。",
+    "translation": "将领若采纳我的筹划，任用他就有取胜把握，应留下；不采纳，任用就会失败，应让他离去。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "计利以听，乃为之势，以佐其外。",
-    "translation": "好的计策被采纳，还要营造有利的态势，以辅助对外的行动。"
+    "original": "計利以聽，乃為之勢，以佐其外。",
+    "translation": "有利的筹划得到采纳后，还要创造有利态势，来配合计划之外的实际变化。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "势者，因利而制权也。兵者，诡道也。",
-    "translation": "所谓态势，就是根据如何有利于自己的原则，灵活机动运用兵力，掌握作战的主动权。"
+    "original": "勢者，因利而制權也。兵者，詭道也。",
+    "translation": "所谓势，就是依据有利条件，灵活调整处置。军事行动，是运用欺敌的道路。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故能而示之不能，用而示之不用，近而示之远，远而示之近；利而诱之，乱而取之，实而备之，强而避之，怒而挠之，卑而骄之，逸而劳之，亲而离之。攻其无备，出其不意。",
-    "translation": "用兵之道在于千变万化、出其不意。所以，明明能征善战，却向敌人装作软弱无能；本来准备用兵，却伪装不准备打仗；要攻打近处的目标，却给敌人造成攻击远处的假象；要攻打远处的目标，相反却伪装作要在近处攻击；敌人贪心就用小利来引诱他上当；敌人混乱就乘机攻取他；敌人实力雄厚就要谨慎防备；敌人强大就暂时避开其锋芒；敌人容易冲动发怒，就设法挑逗他，使其失去理智；对于小心谨慎的敌人，要千方百计骄纵他，使其丧失警惕；敌人安逸就设法骚扰他，搞得他疲劳不堪；内部团结的敌人，要设法离间他，让他分裂。"
+    "original": "故能而示之不能，用而示之不用，近而示之遠，遠而示之近。利而誘之，亂而取之，實而備之，強而避之，怒而撓之，卑而驕之，佚而勞之，親而離之。攻其無備，出其不意。",
+    "translation": "所以，有能力却显得无能力，准备行动却显得不行动；近处使敌以为远，远处使敌以为近。用利益引诱，趁混乱取胜；对方充实就防备，对方强大就避开；易怒就扰动，示以谦卑使其骄傲；安逸就使其疲劳，亲密就离间。攻击没有准备的地方，在没有预料时出现。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "此兵家之胜，不可先传也。",
-    "translation": "在敌人没有准备时，突然发起进攻，在敌人意料不到的情况下采取行动。"
+    "original": "此兵家之勝，不可先傳也。",
+    "translation": "这些是军事取胜的要领，不能在事先机械地说定。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫未战而庙算胜者，得算多也；未战而庙算不胜者，得算少也。",
-    "translation": "这些都是军事家克敌制胜的诀窍，对于作战计划，阴谋诡计不能还没做就到处传。"
+    "original": "夫未戰而廟算勝者，得算多也；未戰而廟算不勝者，得算少也。",
+    "translation": "交战前，在庙堂筹算就判断能够获胜，是有利条件多；判断不能获胜，是有利条件少。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "多算胜，少算不胜，而况于无算乎？",
-    "translation": "具备致胜条件多就胜，少就不能取胜，何况一个致胜条件也不具备的呢？"
+    "original": "多算勝，少算不勝，而況於無算乎？",
+    "translation": "筹算所得多，取胜的可能便大；所得少，便难胜，更何况毫无筹算呢？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "吾以此观之，胜负见矣。",
-    "translation": "我们根据这些来分析战争双方，那么胜负结果就可预见了。"
+    "original": "吾以此觀之，勝負見矣。",
+    "translation": "我由这些观察，便能看出胜负趋向。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "作战篇",
-    "original": "孙子曰：凡用兵之法，驰车千驷，革车千乘，带甲十万，千里馈粮，则内外之费，宾客之用，胶漆之材，车甲之奉，日费千金，然后十万之师举矣。",
-    "translation": "孙子说：用兵作战，一般要出动战车千乘，运输车千辆，集结士兵十万，沿途千里转运粮草。这样国内外的各种费用开支，招待使节、策士的用度，维修作战器械的胶、漆等材料费用，保养战车、甲胄的支出等，每天都要耗费数额巨大的资金。作好了这些准备后，十万大军才能出动啊！"
+    "heading": "作戰第二",
+    "original": "孫子曰：凡用兵之法，馳車千駟，革車千乘，帶甲十萬，千里饋糧，則內外之費，賓客之用，膠漆之材，車甲之奉，日費千金，然後十萬之師舉矣。",
+    "translation": "孙子说：按用兵的一般情形，动用快速战车一千乘、运输重车一千乘、披甲士兵十万人，越千里运粮，加上境内境外开支、接待往来人员的费用、胶漆材料及车甲供给，每日耗费巨大，才能使这十万大军出动。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "其用战也胜，久则钝兵挫锐，攻城则力屈，久暴师则国用不足。",
-    "translation": "所以，军队作战就要力争快速胜利，如果长久僵持，兵锋折损、锐气被挫，攻城就力竭，长期在外作战还必然导致国家财用不足。"
+    "original": "其用戰也，貴勝，久則鈍兵挫銳，攻城則力屈，久暴師則國用不足。",
+    "translation": "用兵贵在取得胜利；拖久了，武器损钝、锐气消磨；攻城使力量困竭，长期暴露军队在外，又使国家财用不足。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫钝兵挫锐，屈力殚货，则诸侯乘其弊而起，虽有智者，不能善其后矣。",
-    "translation": "如果军队因久战疲惫不堪，锐气受挫，军事实力耗尽，国内物资枯竭，那么，其他诸侯国就会趁这个困顿局面举兵进攻，即使睿智高明的人也难以收拾好这个局面。"
+    "original": "夫鈍兵挫銳，屈力殫貨，則諸侯乘其弊而起，雖有智者，不能善其後矣。",
+    "translation": "武器损钝、锐气消磨，力量衰竭、财货耗尽，其他诸侯就会趁虚而起；即使有智者，也难以善后。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵闻拙速，未睹巧之久也。",
-    "translation": "用兵打仗，只听说计谋不足但靠神速取胜的，没有见过有计谋却要长久作战的。"
+    "original": "故兵聞拙速，未睹巧之久也。",
+    "translation": "所以，只听说用兵虽然不够精巧，却能迅速解决；未见凭机巧而久拖仍有好处的。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫兵久而国利者，未之有也。",
-    "translation": "战争旷日持久而对国家有利这种事，从来就没有过。"
+    "original": "夫兵久而國利者，未之有也。",
+    "translation": "战争拖得长久而国家还能获利，这样的事未曾见过。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故不尽知用兵之害者，则不能尽知用兵之利也。",
-    "translation": "因此，不能完全了解战弊处的人，也就不能真正懂得战争的有利之处。"
+    "original": "故不盡知用兵之害者，則不能盡知用兵之利也。",
+    "translation": "所以，不能充分明白用兵的危害，也就不能充分明白用兵的利益。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "善用兵者，役不再籍，粮不三载，取用于国，因粮于敌，故军食可足也。",
-    "translation": "善于用兵打仗的人，兵员不再次征调，粮饷也不用多次转运。各项军用从国内征取后，粮草补给在敌国就地解决，这样兵员粮草都可得到满足了。"
+    "original": "善用兵者，役不再籍，糧不三載；取用於國，因糧於敵，故軍食可足也。",
+    "translation": "善于用兵的人，不反复征调，不多次从国内运粮；装备等取自本国，粮食则设法利用敌地供给，军粮因而可以充足。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "国之贫于师者远输，远输则百姓贫；近师者贵卖，贵卖则百姓财竭，财竭则急于丘役。",
-    "translation": "国家之所以因为打仗而贫困，是由于军队远征，物资不得不进行长途运输。长途转运百姓就会贫困。军队经过的地方物价必然飞涨，物价上涨就会使百姓财物枯竭，财物枯竭就更加难以应付赋役。"
+    "original": "國之貧於師者遠輸，遠輸則百姓貧；近師者貴賣，貴賣則百姓財竭，財竭則急於丘役。",
+    "translation": "国家因军队而贫困，往往在于远途输送；远运使百姓贫困。军队附近物价高涨，也使民财耗尽；财尽之后，赋役又更急迫。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "力屈财殚，中原内虚于家，百姓之费，十去其七；公家之费，破军罢马，甲胄矢弩，戟楯蔽橹，丘牛大车，十去其六。",
-    "translation": "民力耗尽，财物枯竭，国内财政空虚，百姓的资财耗去了十分之七。国家的资财，由于战车破损了，战马疲病了，盔甲、矢弩、矛盾、牛、车之类的损失，耗去了十分之六。"
+    "original": "力屈財殫，中原內虛於家。百姓之費，十去其七；公家之費，破車罷馬，甲胄矢弩，戟楯蔽櫓，丘牛大車，十去其六。",
+    "translation": "人力与财力都耗尽，国内各家空虚。百姓财费大约损去十分之七；官府因战车损坏、马匹疲敝，以及甲胄、弓弩、戟盾、蔽橹、耕牛、大车等耗损，也约去十分之六。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故智将务食于敌，食敌一钟，当吾二十钟；萁秆一石，当吾二十石。",
-    "translation": "因而，明智的将领总是力求从敌方夺取粮草，从敌方夺取一钟的粮食，就相当于从本国启运时的二十钟；就地夺取敌人饲草一石，相当于从本国启运时的二十石。"
+    "original": "故智將務食於敵，食敵一鍾，當吾二十鍾；萁稈一石，當吾二十石。",
+    "translation": "所以，明智将领重视就敌取食：在敌地得到一钟粮，抵得从本国远运二十钟；就地得到一石草料，也抵得远运二十石。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故杀敌者，怒也；取敌之利者，货也。",
-    "translation": "要让战士勇敢杀敌，就要激发他们对敌人的愤怒，激励他们；要让战士夺取敌人资财，就要善于奖赏他们。"
+    "original": "故殺敵者，怒也；取敵之利者，貨也。",
+    "translation": "激励士兵奋战杀敌，要调动愤激之心；要使士兵夺取敌方物资，就用财物奖励。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "车战得车十乘以上，赏其先得者，而更其旌旗，车杂而乘之，卒善而养之，是谓胜敌而益强。",
-    "translation": "因此在车战中，凡缴获战车十辆以上的，就奖赏最先夺得战车的士卒，并且更换敌战车上的旌旗，将其混合编入自己的车阵之中；对于俘虏，要优待他们，使他们有归顺之心，这就是所谓战胜敌人而使自己日益强大的方法。"
+    "original": "故",
+    "translation": "因此，",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵贵胜，不贵久。",
-    "translation": "所以，作战最重要、最有利的是速胜，最不宜的是旷日持久。"
+    "original": "車戰，得車十乘以上，賞其先得者，而更其旌旗。車雜而乘之，卒善而養之，是謂勝敵而益強。",
+    "translation": "车战中，缴获敌车十乘以上，要奖赏最先有功者，并换上本方旗帜；把缴获车辆编入自己的队伍，善待俘获士卒并供养他们。这叫战胜敌人后使自己更强。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故知兵之将，生民之司命，国家安危之主也。",
-    "translation": "真正懂得用兵之道、深知用兵利害的将帅，掌握着民众的生死，主宰着国家的安危。"
+    "original": "故兵貴勝，不貴久。",
+    "translation": "所以，用兵贵在获胜，不贵在旷日持久。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "谋攻篇",
-    "original": "孙子曰：夫用兵之法，全国为上，破国次之，全军为上，破军次之；全旅为上，破旅次之；全卒为上，破卒次之；全伍为上，破伍次之。",
-    "translation": "孙子说：大凡用兵的原则，使敌举国不战而降是上策，经过交战击破敌国使之降服就次一等；使敌国全军不战而降是上策，武力击破而取胜就次一等；使敌人全旅不战而降是上策，击破敌旅而取胜就次一等；使敌全卒不战而降是上策，击破敌卒使之降服就次一等；使敌全伍不战而降是上策，击破敌伍而取胜就次一等。"
+    "heading": "",
+    "original": "故知兵之將，民之司命，國家安危之主也。",
+    "translation": "所以，懂得军事的将领，关系民众的生命，掌握国家安危的关键。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "",
-    "original": "是故百战百胜，非善之善者也；不战而屈人之兵，善之善者也。",
-    "translation": "因此，百战百胜，不算是最好的用兵策略，只有在攻城之前，先让敌人的军事能力严重短缺，根本无力抵抗，才算是高明中最高明的。"
+    "heading": "謀攻第三",
+    "original": "孫子曰：凡用兵之法，全國為上，破國次之；全軍為上，破軍次之；全旅為上，破旅次之；全卒為上，破卒次之；全伍為上，破伍次之。",
+    "translation": "孙子说：用兵，以完整保全对方国家而使其屈服为上，毁坏它次之；保全其军为上，击破次之；对旅、卒、伍等各级队伍，也以完整使其屈服为上，破坏次之。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故上兵伐谋，其次伐交，其次伐兵，其下攻城。",
-    "translation": "所以上等的用兵策略是以谋略胜敌，其次是以外交手段胜敌，再其次是出动军队交兵胜敌，最下等的是攻城。"
+    "original": "是故百戰百勝，非善之善者也；不戰而屈人之兵，善之善者也。",
+    "translation": "所以，百战百胜，还不是最好的；不经交战便使对方军队屈服，才是最好。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "攻城之法为不得已。",
-    "translation": "攻城是在不得已的情况下才采取的策略。"
+    "original": "故上兵伐謀，其次伐交，其次伐兵，其下攻城。",
+    "translation": "因此，上等用兵在挫败敌方谋划，其次破坏其外交联合，其次打击军队，最下才是攻城。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "修橹轒辒，具器械，三月而后成，距堙，又三月而后已。",
-    "translation": "为了攻城，修造蔽橹、轒辒，准备各种攻城器械，需要花费三个月时间；堆积攻城的土山，又需要三个月的时间。"
+    "original": "攻城之法，為不得已。",
+    "translation": "攻城，是不得已才采用的办法。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将不胜其忿而蚁附之，杀士卒三分之一而城不拔者，此攻之灾也。",
-    "translation": "这时，将帅们已经非常焦躁忿怒，驱赶着士兵像蚂蚁一样去爬梯攻城，士卒伤亡三分之一而城还不能攻下，这便是攻城带来的灾害啊！"
+    "original": "修櫓轒轀，具器械，三月而後成；距闉，又三月而後已。將不勝其忿，而蟻附之，殺士三分之一，而城不拔者，此攻之災也。",
+    "translation": "修造蔽护器具和攻城车辆，备齐器械，要三个月才成；堆筑攻城土山，又要三个月。将领若压不住愤怒，令士兵像蚂蚁般攀附城墙，死伤三分之一还攻不下城，就是攻城的灾难。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善用兵者，屈人之兵而非战也，拔人之城而非攻也，毁人之国而非久也，必以全争于天下。",
-    "translation": "所以，善于用兵的人，使敌军屈服而不依靠交战；攻占敌城不用依附强攻；消灭敌国而不依靠和敌人打持久战。"
+    "original": "故善用兵者，屈人之兵而非戰也，拔人之城而非攻也，毀人之國而非久也，必以全爭於天下，",
+    "translation": "所以，善用兵的人使敌军屈服而不靠交战，取城而不靠强攻，摧解敌国而不靠长期耗战，务求以保全的方式争胜于天下，",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵不顿而利可全，此谋攻之法也。",
-    "translation": "比敌人兵力少时就撤退，比敌人兵力弱就避免正面于敌交战。"
+    "original": "故兵不頓而利可全，此謀攻之法也。",
+    "translation": "于是军队不受严重挫损，利益也能较完整地保存。这就是谋攻的办法。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故用兵之法，十则围之，五则攻之，倍则分之，敌则能战之，少则能逃之，不若则能避之。故小敌之坚，大敌之擒也。",
-    "translation": "兵力弱小如果顽固硬拼，就势必会被强大的敌人俘获。"
+    "original": "故用兵之法，十則圍之，五則攻之，倍則分之，敵則能戰之，少則能守之，不若則能避之。故小敵之堅，大敵之擒也。",
+    "translation": "用兵，力量十倍可考虑包围，五倍可进攻，两倍可分制对方；相当时须善于交战，少时须善守，不如时须避开。所以，小力硬抗大敌，会被强敌擒获。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫将者，国之辅也。",
-    "translation": "将帅，是国君的辅佐。"
+    "original": "夫將者，國之輔也。",
+    "translation": "将领，是国家的辅佐。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "辅周，则国必强；辅隙，则国必弱。",
-    "translation": "如果辅佐得周密，国家就强盛；辅佐有疏漏，国家就一定衰弱。"
+    "original": "輔周則國必強，輔隙則國必弱。",
+    "translation": "辅佐周密，国家就强；辅佐有隙，国家就弱。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故君之所以患于军者三：不知军之不可以进而谓之进，不知军之不可以退而谓之退，是谓 縻军 ；不知三军之事，而同三军之政者，则军士惑矣；不知三军之权，而同三军之任，则军士疑矣。",
-    "translation": "君主对军事行动造成危害的情况有三个方面：不懂得军队不能前进而命令他们前进，不懂得军队不能后退而命令他们后退，这叫束缚军队；不懂军中事务却干涉军中行政管理，就会使军中将士产生迷惑；不懂军中权谋之变而去干涉军队的指挥，就会使军中将士产生疑虑。"
+    "original": "故君之所以患於軍者三：不知軍之不可以進而謂之進，不知軍之不可以退而謂之退，是為縻軍；不知三軍之事，而同三軍之政，則軍士惑矣；不知三軍之權，而同三軍之任，則軍士疑矣。",
+    "translation": "君主给军队带来祸患有三种：不知军队不能进却命进，不能退却命退，这是束缚军队；不懂军中事务，却用不合适的政务方式干预，士卒便迷惑；不懂临机权变，却干预军中职任，士卒便疑虑。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "三军既惑且疑，则诸侯之难至矣，是谓 乱军引胜 。",
-    "translation": "如果三军将士既迷惑又疑虑，那么，诸侯乘机起而攻之的灾难就到来了。这就叫自乱其军而丧失了胜利。"
+    "original": "三軍既惑且疑，則諸侯之難至矣，是謂亂軍引勝。",
+    "translation": "军队既迷惑又疑虑，诸侯的威胁就会到来；这叫扰乱自己的军队，把取胜机会送给别人。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故知胜有五：知可以战与不可以战者胜，识众寡之用者胜，上下同欲者胜，以虞待不虞者胜，将能而君不御者胜。",
-    "translation": "所以，预知胜利的情况有五种：懂得什么条件下可以打或者不打的，能够胜利；懂得众与寡的灵活运用的，能够胜利；全军上下一心，同仇敌忾的，能够胜利；以有准备之师击无准备之敌的，能够胜利；将领富于才能而国君又不从中干预牵制的，能够胜利。"
+    "original": "故知勝有五：知可以戰與不可以戰者勝，識衆寡之用者勝，上下同欲者勝，以虞待不虞者勝，將能而君不御者勝。",
+    "translation": "判断胜势有五点：知道可战与不可战，懂得多与少怎样运用，上下目标一致，以有准备应对无准备，将领有能而君主不作不当牵制。具备这些，便有取胜条件。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "此五者，知胜之道也。",
-    "translation": "这五种就是预知胜利的方法。"
+    "original": "此五者，知勝之道也。",
+    "translation": "这五点，是认识取胜条件的方法。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故曰：知彼知己者，百战不殆；不知彼而知己，一胜一负，不知彼，不知己，每战必殆。",
-    "translation": "所以说：对敌人的情况和自己的情况都有透彻的了解，作战就不会失败；不了解敌人但了解自己的情况，胜负的机率各一半；既不了解敌人又不了解自己的，每战必败。"
+    "original": "故曰：知彼知己，百戰不殆；不知彼而知己，一勝一負；不知彼不知己，每戰必殆。",
+    "translation": "所以说，了解敌人也了解自己，多次交战也不致陷入危险；不知敌而只知己，胜负互见；双方都不了解，每次作战都危险。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "军形篇",
-    "original": "孙子曰：昔之善战者，先为不可胜，以待敌之可胜。",
-    "translation": "孙子说：从前，善于指挥作战的人，首先要创造条件，使自己不致被敌人战胜，然后等待和寻求敌人可能被我战胜的时机。"
+    "heading": "軍形第四",
+    "original": "孫子曰：昔之善戰者，先為不可勝，以待敵之可勝。",
+    "translation": "孙子说：过去善战的人，先使自己不易被击败，再等待敌人出现可被击败的机会。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "不可胜在己，可胜在敌。故善战者，能为不可胜，不能使敌之必可胜。",
-    "translation": "做到不会被敌人战胜的关键，在于自己创造充分的条件；战胜敌人则关键在于敌人出现可乘之隙。所以，善于指挥作战的人，先要做到不会被敌人所战胜，然后待机战胜敌人。"
+    "original": "不可勝在己，可勝在敵。故善戰者，能為不可勝，不能使敵之必可勝。",
+    "translation": "不被击败，取决于自身；可击败的机会，取决于敌人。因此，善战者能使自己不败，却不能让敌人必然露出可败之隙。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故曰：胜可知，而不可为。",
-    "translation": "所以说，胜利可以预测，但不可强求。"
+    "original": "故曰：勝可知，而不可為。",
+    "translation": "所以说，胜机可以认识，却不能凭空强造。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "不可胜者，守也；可胜者，攻也。",
-    "translation": "想要不被敌人战胜，在于防守；想战胜敌人，在于进攻。"
+    "original": "不可勝者，守也；可勝者，攻也。",
+    "translation": "使自己不被击败，重在守；发现对方可以击败，才进攻。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "守则不足，攻则有余。",
-    "translation": "实行防守，是因为兵力不足；采取进攻，是因为兵力足够而敌人相对弱小。"
+    "original": "守則不足，攻則有餘。",
+    "translation": "采取防守，因进攻条件尚不足；采取进攻，因已有可用的余力。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "善守者，藏于九地之下，善攻者，动于九天之上，故能自保而全胜也。",
-    "translation": "善于防守的，隐蔽自己的兵力如同深藏于地底，使敌人无形可窥；善于进攻的，展开自己的兵力如同神兵天降。因而，既能有效地保全自己，又能获取全面的胜利。"
+    "original": "善守者，藏於九地之下；善攻者，動於九天之上，故能自保而全勝也。",
+    "translation": "善守者藏得像在九地之下，善攻者发动得像从九天之上到来，所以能自保并争取完整胜利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "见胜不过众人之所知，非善之善者也；战胜而天下曰善，非善之善者也。",
-    "translation": "预见胜利不超过一般人的见识，并不算是最高明的。经过力战而取得胜利，即使天下人都称赞，也算不上是高明中最高明的。"
+    "original": "見勝不過衆人之所知，非善之善者也；戰勝而天下曰善，非善之善者也。",
+    "translation": "只看见众人都能看见的胜利，不算最好；打赢后让天下都称赞，也还未必是最好。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故举秋毫不为多力，见日月不为明目，闻雷霆不为聪耳。",
-    "translation": "就像举起秋天鸟兽新长的毫毛不算力大，能看见太阳、月亮算不上眼睛明亮，能听见雷霆的声音算不上耳朵灵敏一样。"
+    "original": "故舉秋毫不為多力，見日月不為明目，聞雷霆不為聰耳。",
+    "translation": "举起秋毫不算力大，看见日月不算眼明，听见雷霆不算耳聪。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "古之所谓善战者，胜于易胜者也。",
-    "translation": "古代善于用兵打仗的人，只是战胜了容易战胜的敌人。"
+    "original": "古之所謂善戰者，勝於易勝者也。",
+    "translation": "古人所说善战，是能在对手已容易被击败时取胜。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善战者之胜也，无智名，无勇功。",
-    "translation": "因而，这些善于打仗的人的胜利，既没有智谋的名声，也没有勇武的战功。"
+    "original": "故善戰者之勝也，無智名，無勇功。",
+    "translation": "所以，善战者取胜，未必有惊人的智名，也未必有显赫的勇功。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故其战胜不忒，不忒者，其所措必胜，胜已败者也。",
-    "translation": "但他们所取得的胜利是不会有丝毫误差的。之所以没有误差，是因为他们所采取的制胜措施都建立在必胜的基础上，战胜的是那些已处于失败境地的敌人。"
+    "original": "故其戰勝不忒。不忒者，其所措必勝，勝已敗者也。",
+    "translation": "因此，他取胜少有差失；不差失，在于所安排的条件已能取胜，是胜过已经处于败势的敌人。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善战者，立于不败之地，而不失敌之败也。",
-    "translation": "善于打仗的人，总是让自己先处于不败之地，同时，也绝不会放过任何一个打败敌人的时机。"
+    "original": "故善戰者，立於不敗之地，而不失敵之敗也。",
+    "translation": "所以，善战者立于不败的条件上，也不放过敌方败隙。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故胜兵先胜而后求战，败兵先战而后求胜。",
-    "translation": "所以，胜利之师是先创造必胜条件然后再去交战，失败之师总是先盲目地同敌人交战，然后期求从苦战中侥幸取胜。"
+    "original": "是故勝兵先勝而後求戰，敗兵先戰而後求勝。",
+    "translation": "因此，胜利的军队先建立胜势再求战，失败的军队先贸然开战再求侥幸取胜。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "善用兵者，修道而保法，故能为胜败之政。",
-    "translation": "善于用兵的人，总是注意修明政治，确保治军法度，所以能成为战争胜负的主宰。"
+    "original": "善用兵者，修道而保法，故能為勝敗之政。",
+    "translation": "善用兵的人，修治使人归心的道，保持法度，因此能够掌握胜败的治理条件。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "兵法：一曰度，二曰量，三曰数，四曰称，五曰胜。",
-    "translation": "用兵必须注意：一是 度 ，土地幅员；二是 量 ，军赋物资；三是 数 ，部队兵员战斗实力；四是 称 ，双方的军事综合实力对比；五是 胜 ，胜负优劣的判断。"
+    "original": "兵法：一曰度，二曰量，三曰數，四曰稱，五曰勝。",
+    "translation": "兵法的衡量次序是：度、量、数、称、胜。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "地生度，度生量，量生数，数生称，称生胜。故胜兵若以镒称铢，败兵若以铢称镒。",
-    "translation": "敌我双方所处地域的广狭，决定着土地幅员大小；敌我土地幅员的大小，决定着双方军赋物资的贫富；军赋物资的不同，决定着双方军队和兵员多寡；敌我军队和兵员的不同，决定着双方军事实力的强弱；敌我军事实力的不同，最终决定了战争的胜负。"
+    "original": "地生度，度生量，量生數，數生稱，稱生勝。故勝兵若以鎰稱銖，敗兵若以銖稱鎰。",
+    "translation": "地形产生度量依据，度量据以估算容量，容量据以计算数量，数量据以比较力量，比较据以判断胜势。因此，胜军如用一镒去称一铢，败军如用一铢去称一镒。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "胜者之战民也，若决积水于千仞之溪者，形也。",
-    "translation": "所以胜利之师如同以镒对铢，是以强大的军事实力取胜于弱小的敌方，败亡之师如同以铢对镒，是以弱小的军事实力对抗强大的敌方。"
+    "original": "勝者之戰民也，若決積水於千仞之溪者，形也。",
+    "translation": "胜者使用军队，如从极高的山谷决下积水，这就是形所形成的力量。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "兵势篇",
-    "original": "孙子曰：凡治众如治寡，分数是也；斗众如斗寡，形名是也；三军之众，可使必受敌而无败者，奇正是也；兵之所加，如以碫投卵者，虚实是也。",
-    "translation": "孙子说：管理人数众多的军队就像治理小部队一样应付自如，是依靠军队合理的组织、结构、编制；指挥人数众多的军队作战就像指挥小部队作战一样到位，是依靠明确、高效的号令指挥系统；全军与敌人对抗而不会失败，关键在于 奇正 战术运用正确、巧妙：攻击敌军，如同以石击卵一样容易，关键在于避实就虚。"
-  },
-  {
-    "heading": "",
-    "original": "凡战者，以正合，以奇胜。",
-    "translation": "大凡作战，都是以正兵作正面交战，而用奇兵去出奇制胜。"
+    "heading": "兵勢第五",
+    "original": "孫子曰：凡治衆如治寡，分數是也；鬥衆如鬥寡，形名是也；三軍之衆，可使必受敵而無敗者，奇正是也；兵之所加，如以碫投卵者，虛實是也。",
+    "translation": "孙子说：管理大部队如管理小部队，靠编制分工；指挥大部队如指挥小部队，靠标志号令；大军受敌而不败，靠奇正配合；攻击像石块投向鸡蛋，靠分清虚实。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善出奇者，无穷如天地，不竭如江海。",
-    "translation": "善于运用奇兵，出奇制胜的人，他的战术变化就像天地运行一样无穷无尽，像江海一样永不枯竭。"
+    "original": "凡戰者，以正合，以奇勝。",
+    "translation": "一般交战，以正面常规力量接敌，再凭出其不意的力量取胜。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "终而复始，日月是也。",
-    "translation": "像日月运行一样，周而复始；像四季更迭一样，去了又来。"
+    "original": "故善出奇者，無窮如天地，不竭如江海。",
+    "translation": "善于运用奇兵的人，变化如天地无穷，如江海不竭。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "死而更生，四时是也。声不过五，五声之变，不可胜听也；色不过五，五色之变，不可胜观也；味不过五，五味之变，不可胜尝也；战势不过奇正，奇正之变，不可胜穷也。",
-    "translation": "宫、商、角、徵、羽不过五个音阶，但五个音阶的组合变化却是无穷无尽；青、赤、黄、白、黑不过五种色，但五种颜色调和绘成的画图之美是观赏不完的；酸、甜、苦、辣、咸不过五味，但五种味道的组合变化，却是品尝不完。战争中作战的方法不过 奇 、 正 两种，但 奇 、 正 的组合变化，却是无穷无尽。"
+    "original": "終而復始，日月是也。",
+    "translation": "终而复始，像日月的运行。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "奇正相生，如循环之无端，孰能穷之哉！",
-    "translation": "奇正相生、相互转化，就好比圆环旋绕，无始无终，谁能穷尽呢。"
+    "original": "死而復生，四時是也。聲不過五，五聲之變，不可勝聽也；色不過五，五色之變，不可勝觀也；味不過五，五味之變，不可勝嘗也；戰勢不過奇正，奇正之變，不可勝窮也。",
+    "translation": "消歇而又生发，像四季循环。基本声调不过五类，组合变化却听不尽；基本颜色不过五类，变化却看不尽；基本滋味不过五类，变化却尝不尽；作战态势不过奇正，变化也穷尽不了。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "激水之疾，至于漂石者，势也；鸷鸟之疾，至于毁折者，节也。",
-    "translation": "迅疾的流水之所以能漂动大石，是因为水势强大；猛禽搏击雀鸟，一举可致对手于死地，是因为它掌握了最有利于爆发冲击力的时空位置，节奏迅猛。"
+    "original": "奇正相生，如循環之無端，孰能窮之哉？",
+    "translation": "奇正互相转化，像没有起点终点的圆环，谁能把变化穷尽呢？",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善战者，其势险，其节短。",
-    "translation": "所以善于作战的将帅，他所造成的态势是险峻的，发起进攻的节奏是短促有力的。"
+    "original": "激水之疾，至於漂石者，勢也；鷙鳥之疾，至於毀折者，節也。",
+    "translation": "急流迅猛得能漂走石头，是势；猛禽疾下能摧折猎物，是节。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "势如扩弩，节如发机。",
-    "translation": "险峻的态势如同满弓待发的弩，短促的节奏如同触发的弩机。"
+    "original": "故善戰者，其勢險，其節短。",
+    "translation": "所以，善战者所蓄态势峻急，发动时机短促。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "纷纷纭纭，斗乱而不可乱；浑浑沌沌，形圆而不可败。",
-    "translation": "旌旗纷纷，人马纭纭，双方混战，战场上事态万端，但自己的指挥、组织、阵脚不能乱；浑沌不清，必须把队伍部署得四面八方都能应付自如，使敌人无隙可乘，无法败我。"
+    "original": "勢如彍弩，節如發機。\n紛紛紜紜，鬥亂而不可亂也；渾渾沌沌，形圓而不可敗也。亂生於治，怯生於勇，弱生於強。治亂，數也；勇怯，勢也；強弱，形也。\n故善動敵者，形之，敵必從之；予之，敵必取之。以利動之，以卒待之。\n故善戰者，求之於勢，不責於人，故能擇人而任勢。任勢者，其戰人也，如轉木石。木石之性，安則靜，危則動，方則止，圓則行。",
+    "translation": "势如张满的弩，节如扣动弩机。即使战斗纷杂，也不能使己方真乱；阵形浑成，也不易败。示乱须以有序为本，示怯须以勇为本，示弱须以强为本。治乱关乎编制，勇怯关乎态势，强弱关乎部署。善于调动敌人，显出某种形势，敌人便跟随；给出诱因，敌人便趋取。以利益引动，再以备好的兵力等待。善战者着重利用势，不把要求全压在个人身上，因而能够选人并发挥态势。利用势使人作战，如使木石滚动：放稳则静，处险则动，方的易止，圆的易行。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善战人之势，如转圆石于千仞之山者，势也。",
-    "translation": "在一定条件下， 乱 可以由 治 产生， 怯 可以由 勇 产生， 弱 可以由 强 产生。"
+    "original": "故善戰人之勢，如轉圓石於千仞之山者，勢也。",
+    "translation": "所以，善于组织作战的态势，就像使圆石从高山上滚下；这就是势的作用。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "虚实篇",
-    "original": "孙子曰：凡先处战地而待敌者佚，后处战地而趋战者劳，故善战者，致人而不致于人。",
-    "translation": "孙子说：两军交战，凡先到达战地而等待敌人的就从容、主动，后到达战地而仓促应战的就疲劳、被动。所以，善于指挥作战的人，总是能调动敌人而不被敌人所调动。"
+    "heading": "虛實第六",
+    "original": "孫子曰：凡先處戰地而待敵者佚，後處戰地而趨戰者勞。故善戰者，致人而不致於人。",
+    "translation": "孙子说：先到战地等敌，比较从容；后来赶赴战地急于交战，就疲劳。所以，善战者使敌人受自己调动，而不受敌人调动。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "能使敌人自至者，利之也；能使敌人不得至者，害之也，故敌佚能劳之，饱能饥之，安能动之。",
-    "translation": "能使敌人自动进入我方预定区域，是以小利引诱的结果；能使敌人不能到达其预定地域的，是因为给敌人制造困难，设法使它别有顾忌而阻止了它的行动。"
+    "original": "能使敵自至者，利之也；能使敵不得至者，害之也。故敵佚能勞之，飽能饑之，安能動之。",
+    "translation": "能让敌人自己来到，是因为以利引之；能让敌人不能来到，是因为使其有所顾忌。因此，可以使安逸者劳顿、饱足者饥乏、安定者移动。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "出其所不趋，趋其所不意。行千里而不劳者，行于无人之地也。",
-    "translation": "所以，即使敌人休整得好，也能设法使它疲劳；即使敌人粮草充足，也能设法使它饥困；即使敌军驻扎安稳，也能够使它移动。"
+    "original": "出其所不趨，趨其所不意。\n行千里而不勞者，行於無人之地也。",
+    "translation": "从敌人来不及趋救的地方出现，赶向敌人未曾预料之处。行军很远而不受困扰，是因为走在没有敌军阻碍的地方。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "攻而必取者，攻其所不守也；守而必固者，守其所不攻也。",
-    "translation": "攻击时，向敌人来不及急救的地方进军；进军时，向敌人意料不到的地方挺进，定能获胜。"
+    "translation": "攻而能取，是攻对方没有有效防守处；守而能固，是守住对方不能有效攻击的要害。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善攻者，敌不知其所守；善守者，敌不知其所攻。",
-    "translation": "军队行进上千里不感到疲惫，是因为行进在没有敌人及其没有设防的地区。"
+    "original": "故善攻者，敵不知其所守；善守者，敵不知其所攻。",
+    "translation": "所以，善攻使敌人不知道该守哪里，善守使敌人不知道该攻哪里。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "微乎微乎，至于无形。神乎神乎，至于无声，故能为敌之司命。进而不可御者，冲其虚也；退而不可追者，速而不可及也。",
-    "translation": "进攻就一定会获胜，是因为攻击的是敌人疏于防守的地方；防守必然稳固，是因为防守在敌人无力进攻的地方。所以，善于进攻的，能做到使敌方不知道在哪防守；善于防守的，使敌人不知道从哪进攻，不知怎样进攻。真微妙啊！微妙得看不出一点形迹；真神秘啊！"
+    "original": "微乎微乎！至于無形；神乎神乎！至于無聲，故能為敵之司命。\n進而不可禦者，沖其虛也；退而不可追者，速而不可及也。",
+    "translation": "精微到看不出形，神妙到听不到声，因此能掌握敌军行动的关键。前进难以阻挡，是冲击空虚处；退却难以追上，是行动迅速而不可及。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故我欲战，敌虽高垒深沟，不得不与我战者，攻其所必救也；我不欲战，虽画地而守之，敌不得与我战者，乖其所之也。",
-    "translation": "神秘到听不出一点声息。正因如此，所以才能成为敌人命运的主宰者。进攻时，敌人无法抵御，是因为冲击了敌人空虚的地方；撤退时，敌人无法追击，是因为退得非常迅速，敌人追赶不上。所以，我军若求战，敌人即使有高墙深壕可以据守，也不得不出来应战，是由于我军进攻的是敌人所必救的地方；我军若不想交战，即使画地而守，敌人也无法和我军交战，是因为我军已设法改变了敌军进攻的方向。"
+    "original": "故我欲戰，敵雖高壘深溝，不得不與我戰者，攻其所必救也；我不欲戰，雖畫地而守之，敵不得與我戰者，乖其所之也。",
+    "translation": "我想交战，敌人即使深沟高垒也不得不出来，是因为攻其必须救援处；我不想交战，即使划地作守，敌人也难迫我作战，是因为改变了它原定的趋向。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故形人而我无形，则我专而敌分。我专为一，敌分为十，是以十攻其一也，则我众而敌寡；能以众击寡者，则吾之所与战者，约矣。",
-    "translation": "所以，使敌人暴露实力而我军能隐藏自己的行迹，我军就可以集中兵力，使敌人兵力分散；我军把兵力集中于一处，设法使敌人的兵力分散于十处，我军就能以十倍于敌的兵力打击敌人，这样就能在局部战场上造成我众而敌寡的有利态势；既然能造成以众击寡的有利态势，那么敌军也就难有作为了。"
+    "original": "故形人而我無形，則我專而敵分。我專為一，敵分為十，是以十攻其一也，則我衆而敵寡。能以衆擊寡者，則吾之所與戰者，約矣。",
+    "translation": "使敌人露出部署，而自己不露重点，我方就能集中、敌方却分散。我方集中一处，敌方分为十处，局部便形成以十对一。我多敌少，与我实际交战的敌力便有限。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "吾所与战之地不可知，不可知，则敌所备者多；敌所备者多，则吾之所与战者，寡矣。",
-    "translation": "我军所要进攻的地点事先不能让敌人知道，敌人不知道进攻的地点，它就要分散兵力处处防备；敌人防备的地方越多，兵力越分散，这样，能够与我军在特定的地点直接交战的敌军就少了。"
+    "original": "吾所與戰之地不可知，不可知，則敵所備者多，敵所備者多，則吾之所與戰者寡矣。",
+    "translation": "我将要交战的地点不让敌人预知，它要防备的地方就多；备处越多，实际同我交战的兵力就越少。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故备前则后寡，备后则前寡，备左则右寡，备右则左寡，无所不备，则无所不寡。",
-    "translation": "所以，着重防备前面，后方的兵力就薄弱；着重防备后面，前方的兵力就薄弱；着重防备左翼，右翼的兵力就薄弱；着重防备右翼，左翼的兵力就薄弱；处处防备，就处处兵力薄弱。"
+    "original": "故備前則後寡，備後則前寡，備左則右寡，備右則左寡，無所不備，則無所不寡。",
+    "translation": "防前，后面就少；防后，前面就少；防左，右边就少；防右，左边就少。处处都防，便处处不足。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "寡者，备人者也；众者，使人备己者也。",
-    "translation": "敌人兵力薄弱的原因，是由于处处防备，兵力分散；我方兵力所以多，是由于迫使敌人分兵防备我军的结果。"
+    "original": "寡者，備人者也；衆者，使人備己者也。",
+    "translation": "兵力显少，是因为处处防别人；兵力能集中显多，是使别人处处防自己。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故知战之地，知战之日，则可千里而会战。",
-    "translation": "能预料同敌人交战的地点，能预料同敌人交战的时间，那么算是跋涉千里也可以同敌人交战。"
+    "original": "故知戰之地，知戰之日，則可千里而會戰；",
+    "translation": "知道交战地点和日期，就能够从远处按时会师。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "不知战地，不知战日，则左不能救右，右不能救左，前不能救后，后不能救前，而况远者数十里，近者数里乎？",
-    "translation": "如果不能预料交战的地点，也不能能预料交战的日期，仓促遇敌，则会致使左翼难救右翼，右翼也难救左翼；前军难救后军，后军难救前军，更何况各路军队远的相隔数十里，近的也有数里呢？"
+    "original": "不知戰之地，不知戰之日，則左不能救右，右不能救左，前不能救後，後不能救前，而況遠者數十里，近者數里乎！",
+    "translation": "不知道地点与日期，就会左不能援右、右不能援左、前后不能相救，更何况各部远隔几十里、近也隔几里呢！",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "以吾度之，越人之兵虽多，亦奚益于胜败哉？",
-    "translation": "依我分析，越国兵力虽多，对于决定战争的胜败又有什么补益呢？"
+    "original": "以吾度之，越人之兵雖多，亦奚益於勝敗哉！",
+    "translation": "据我衡量，越军即使人数多，对于最终胜负又能增益多少呢！",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故曰：胜可为也。",
-    "translation": "所以说，胜利是可以争取到的。"
+    "original": "故曰：勝可擅也。",
+    "translation": "所以说，胜势是可以争取并掌握的。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "敌虽众，可使无斗。",
-    "translation": "敌人虽然总量多，但由于处处设防而分散，所以可以使他们失去战斗力。"
+    "original": "敵雖衆，可使無鬥。",
+    "translation": "敌军虽多，也可以使它难以合力交战。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故策之而知得失之计，作之而知动静之理，形之而知死生之地，角之而知有余不足之处。故形兵之极，至于无形。",
-    "translation": "所以要认真分析判断，以求明了敌人作战计划的优劣长短；挑动敌人，以求了解他们的行动规律；示形诱敌，以求摸清其所处地形的有利与不利；进行试探性进攻，以求探明敌人兵力部署的强弱多寡。"
+    "original": "故策之而知得失之計，作之而知動靜之理，形之而知死生之地，角之而知有餘不足之處。故形兵之極，至於無形。",
+    "translation": "因此，筹察可知得失，触动可知动静，示形可知其安危之地，试探比较可知其强弱所在。所以，部署的极致，在于使敌看不出固定形迹。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "无形，则深间不能窥，智者不能谋。因形而措胜于众，众不能知；人皆知我所以胜之形，而莫知吾所以制胜之形。",
-    "translation": "所以，示形诱敌的方法运用到极妙的程度，能使人们看不出一点形迹，看不出一点形迹，即使是潜伏再深的间谍也窥探不到我军的底细，即使智慧高超的敌军将领也无计可施。根据敌情采取制胜的策略，即使摆在众人面前，众人也理解不了。人们知道我克敌制胜的方法，却不知道我是怎样运用这些方法制胜的。"
+    "original": "無形，則深間不能窺，智者不能謀。因形而措勝於衆，衆不能知。人皆知我所以勝之形，而莫知吾所以制勝之形。",
+    "translation": "没有固定形迹，深入的间谍也难窥测，智者也难预谋。根据敌情把胜利展现在众人眼前，众人却未必知道其所以然；人们看见获胜的结果，却不知道如何组织成这样的胜势。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故其战胜不复，而应形于无穷。",
-    "translation": "因为每一次作战取胜所采用的战术都不是简单的重复，而是适应不同的情况，变化无穷。"
+    "original": "故其戰勝不復，而應形於無窮。",
+    "translation": "所以，取胜的方式不机械重复，而是随对方形势作无穷变化。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫兵形象水，水之形，避高而趋下，兵之形，避实而击虚。",
-    "translation": "所以说，用兵的规律像水的流动，水避开高处而向低处奔流，用兵的规律是避开敌军的主力或者防守牢固之处，而攻击其薄弱的地方。"
+    "original": "夫兵形象水，水之行，避高而趨下；兵之勝，避實而擊虛。水因地而制行，兵因敵而制勝。故兵無成勢，無恒形，能因敵變化而取勝者，謂之神。",
+    "translation": "军队的部署像水：水避高趋低，用兵避坚实、击空虚。水因地而变流向，兵因敌而求胜。所以，兵没有永远固定的势，也没有永远固定的形；能随敌变化而取胜，才称得上神妙。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "水因地而制流，兵因敌而制胜。",
-    "translation": "水因地势的高低而决定流向，作战则根据敌情而采用不同的制胜之策。"
+    "original": "故五行無常勝，四時無常位，日有短長，月有死生。",
+    "translation": "所以，五行没有一行永远占胜，四季没有一季永远居位，白昼有长短，月亮有晦明。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "軍爭第七",
+    "original": "孫子曰：凡用兵之法，將受命於君，合軍聚衆，交和而舍，莫難於軍爭。",
+    "translation": "孙子说：用兵，将领受君命，合军聚众，与敌相接而驻营，其中最难的是争取有利条件。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵无常势，水无常形，能因敌变化而取胜者，谓之神。",
-    "translation": "所以，用兵作战没有固定不变的方式方法，就像水流没有固定的形态一样；能依据敌情变化而取胜的，就称得上用兵如神了。"
+    "original": "軍爭之難者，以迂為直，以患為利。",
+    "translation": "军争难在把迂远转为便捷，把不利转为有利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故五行无常胜，四时无常位，日有短长，月有死生。",
-    "translation": "所以用兵的规律就像自然现象一样， 五行 相生相克，四季依次交替，白天有短有长，月亮有缺有圆，永远处于变化之中。"
-  },
-  {
-    "heading": "军争篇",
-    "original": "孙子曰：凡用兵之法，将受命于君，合军聚众，交和而舍，莫难于军争。",
-    "translation": "孙子说：用兵的原则，从将帅接受国君命令，聚集民众组成军队，到开赴战场与敌对峙，没有比率先争得有利先机、掌握主动权更困难的了。"
+    "original": "故迂其途，而誘之以利，後人發，先人至，此知迂直之計者也。\n故軍爭為利，軍爭為危。",
+    "translation": "使行路看似迂回，同时用利益牵动对方，便可后出发而先到。这是懂得迂直转换的人。争利既可能得利，也可能招险。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "军争之难者，以迂为直，以患为利。",
-    "translation": "军队争取先机之利中最困难的地方就在于以迂回进军的方式实现更快到达预定战场的目的，把看似不利的条件变为有利的条件。"
+    "original": "舉軍而爭利，則不及；委軍而爭利，則輜重捐。",
+    "translation": "全军一起赶去争利，往往来不及；丢开大部队轻装争利，又会损失辎重。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故迂其途，而诱之以利，后人发，先人至，此知迂直之计者也。军争为利，军争为危。",
-    "translation": "所以，由于我们迂回前进，又用利益来诱惑敌人，使敌人不知我意欲何去，因而后于敌人发动，却先于敌人到达目的地。能这么做，就是知道迂直之计的人。 军争 既有有利的一面，也有不利的一面。"
+    "original": "是故卷甲而趨，日夜不處，倍道兼行，百里而爭利，則擒三軍將，勁者先，疲者後，其法十一而至；五十里而爭利，則蹶上軍將，其法半至；三十里而爭利，則三分之二至。",
+    "translation": "因此，卷起铠甲急走，昼夜不停，加倍赶路；为争利急行百里，可能连主将也被俘，强者先到、疲者落后，通常仅十分之一到达；急行五十里，前军也易受挫，约一半到达；急行三十里，约三分之二到达。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "举军而争利则不及，委军而争利则辎重捐。",
-    "translation": "率领全部携带装备辎重的军队前去争利则不能按时到达；如果扔下一部分军队去争利，则装备辎重将会受到损失。"
+    "original": "是故軍無輜重則亡，無糧食則亡，無委積則亡。",
+    "translation": "所以，军队没有辎重、没有粮食、没有储备，都可能败亡。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故卷甲而趋，日夜不处，倍道兼行，百里而争利，则擒三将军，劲者先，疲者后，其法十一而至；五十里而争利，则蹶上将军，其法半至；三十里而争利，则三分之二至。",
-    "translation": "卷甲急进，白天黑夜不休息地急行军，若奔赴百里，一意争利，则三将的将领会成为敌之俘虏。士卒身强力壮者先到，疲弱者滞后掉队，这种做法只有十分之一兵力能到位；强行军五十里去争利，则前军将领会受挫折，而军士一般仅有一半如期到达；强行军三十里去争利，则士卒也仅能有三分之二到位。"
+    "original": "故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+    "translation": "不了解诸侯意图，就不能预定结交；不知山林险阻、低湿沼泽的形势，就不能行军；不用熟悉当地的人引导，就难得地利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故军无辎重则亡，无粮食则亡，无委积则亡。",
-    "translation": "这样，部队没有辎重就不能生存，没有粮食供应就不能生存，没有战备物资储备就无以生存。"
+    "original": "故兵以詐立，以利動，以分合為變者也。",
+    "translation": "军事行动凭欺敌立足，按利益而动，用分散与集中实现变化。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故不知诸侯之谋者，不能豫交；不知山林、险阻、沮泽之形者，不能行军；不用乡导者，不能得地利。",
-    "translation": "所以说不了解诸侯各国的图谋，就不要轻易与他们打交道；不知道山林、险阻和沼泽的地形分布，不能行军作战；不使用向导，就不能掌握和利用有利的地形。"
+    "original": "故其疾如風，其徐如林，侵掠如火，不動如山，難知如陰，動如雷震。",
+    "translation": "迅速如风，舒缓整肃如林，侵掠如火，稳守不动如山，难以窥知如阴暗，发动如雷震。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵以诈立，以利动，以分合为变者也。",
-    "translation": "所以，用兵打仗要以谋略来取得胜利，以利益作为行动的目的，以分散与集中作为变化手段。"
+    "original": "掠鄉分衆，廓地分利，懸權而動。",
+    "translation": "获取乡野物资，要分布兵力；拓展土地，要分配利益；权衡轻重以后再行动。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故其疾如风，其徐如林，侵掠如火，不动如山，难知如阴，动如雷震。",
-    "translation": "按照战场形势的需要，部队行动迅速时，如狂风飞旋；行进从容时，如森林徐徐展开；攻城掠地时，如烈火迅猛；驻守防御时，如大山岿然；军情隐蔽时，如乌云蔽日；大军出动时，如雷霆万钧。"
+    "original": "先知迂直之計者勝，此軍爭之法也。\n《",
+    "translation": "预先懂得迂直之计的人能取胜，这是军争的原则。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "掠乡分众，廓地分利，悬权而动。",
-    "translation": "夺取敌方的财物，掳掠百姓，应分兵行动。扩张领土，分夺利益，应该分兵扼守要害之地。"
-  },
-  {
-    "heading": "",
-    "original": "先知迂直之计者胜，此军争之法也。",
-    "translation": "这些都应该权衡利弊，根据实际情况，相机行事。只有率先知道 迂直之计 的将帅，才能赢得胜利，这是军争所应遵循的原则。"
-  },
-  {
-    "heading": "",
-    "original": "《军政》曰： 言不相闻，故为之金鼓；视不相见，故为之旌旗。",
-    "translation": "《军政》说： 战场上说话指挥，听不清或听不见，所以设置了金鼓；用手势来指挥，看不清或看不见，所以用旌旗。"
+    "original": "軍政》曰：「言不相聞，故為金鼓；視不相見，故為旌旗。」",
+    "translation": "《军政》说：“话语彼此听不见，所以使用金鼓；身形彼此看不清，所以使用旗帜。”",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "夫金鼓旌旗者，所以一民之耳目也。",
-    "translation": "金鼓、旌旗，是用来统一士兵的视听的。"
+    "translation": "金鼓与旗帜，是用来统一士卒的听觉、视觉指令。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "民既专一，则勇者不得独进，怯者不得独退，此用众之法也。",
-    "translation": "军队的行动统一整齐，那么勇敢的士兵就不能单独冒进，胆怯的士兵也不敢独自后退。这就是指挥大军作战的方法。"
+    "original": "民既專一，則勇者不得獨進，怯者不得獨退，此用衆之法也。",
+    "translation": "号令统一，勇者不能独自前冲，怯者不能独自后退；这就是指挥众人的方法。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故夜战多金鼓，昼战多旌旗，所以变人之耳目也。",
-    "translation": "所以，夜间作战大多用金鼓指挥，白天打仗多使用旌旗指挥。这是用来扰乱敌人视听的。"
+    "original": "故夜戰多金鼓，晝戰多旌旗，所以變人之耳目也。",
+    "translation": "所以，夜战多用金鼓，昼战多用旗帜，以适应耳目所能接收的信号。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "三军可夺气，将军可夺心。",
-    "translation": "对于敌方的军队，可以挫伤其士气；对于敌军的将帅，也可以动摇他的决心，使其丧失斗志。"
+    "original": "三軍可奪氣，將軍可奪心。",
+    "translation": "军队的锐气可以受挫，将军的意志也可以被动摇。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故朝气锐，昼气惰，暮气归。",
-    "translation": "所以，刚列好阵势时，士气必盛；半天不开战，士气就低落；整日不接战，人心思归，其气益衰。"
+    "original": "是故朝氣銳，晝氣惰，暮氣歸。",
+    "translation": "因此，初起锐气盛，历时渐久容易懈怠，到了后期便思归。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "善用兵者，避其锐气，击其惰归，此治气者也。",
-    "translation": "善于统兵打仗的人，总是会避开敌人锐气强盛的时候，趁其士气衰竭时才发动攻击。"
+    "original": "故",
+    "translation": "因此，",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "以治待乱，以静待哗，此治心者也。",
-    "translation": "这就是正确运用士气的原则。用治理严整的我军来对付军政混乱的敌军，用我镇定平稳的军心来对付军心躁动的敌人。"
+    "original": "善用兵者，避其銳氣，擊其惰歸，此治氣者也；",
+    "translation": "善用兵者，避开对手锐气正盛时，乘其疲惫思归时再击；这是掌握士气。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "以近待远，以佚待劳，以饱待饥，此治力者也。",
-    "translation": "这就是从心理上制伏、战胜敌人的办法。"
+    "original": "以治待亂，以靜待嘩，此治心者也；",
+    "translation": "用整齐应对混乱，用沉静应对喧嚣，这是保持心志。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "无邀正正之旗，勿击堂堂之阵，此治变者也。故用兵之法，高陵勿向，背丘勿逆，佯北勿从，锐卒勿攻，饵兵勿食，归师勿遏，围师遗阙，穷寇勿迫，此用兵之法也。",
-    "translation": "用就近进入战场的部队来等待长途奔袭的敌军，用休整良好的部队对付仓促疲劳的敌军；饱食的部队对付饥饿的部队，这就是从体力上制伏、战胜敌人的办法。"
-  },
-  {
-    "heading": "九变篇",
-    "original": "孙子曰：凡用兵之法，将受命于君，合军聚众。圮地无舍，衢地交合，绝地无留，围地则谋，死地则战，途有所不由，军有所不击，城有所不攻，地有所不争，君命有所不受。",
-    "translation": "孙子说：用兵的原则，将帅接受国君的命令，召集民众组建军队，出征后遇到山林险阻、沼泽水洼等难以通行的 圮地 ，慎勿驻扎；在几国交界、四通八达的 衢地 ，则注意结交邻国诸侯；在难以生存的地区千万不可停留；在四周有险阻容易被包围的地区要设法避免，误入死地则须坚决作战。有的道路不要走，有的敌军可以不去阻击，有些城池可以不去攻占，有的地域可以不去争夺，甚至君主的某些不合理的命令也可以不接受。"
+    "original": "以近待遠，以佚待勞，以飽待饑，此治力者也；",
+    "translation": "在近处等候远来，用休整充分应对疲劳，用饱足应对饥乏，这是掌握体力。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故将通于九变之利者，知用兵矣；将不通九变之利，虽知地形，不能得地之利矣；治兵不知九变之术，虽知五利，不能得而用之矣。",
-    "translation": "所以将帅精通 九变 的具体运用，就算是真正懂得用兵了；将帅不精通 九变 的具体运用，就算熟悉地形，也不能发挥其有利作用。将帅指挥作战如果不懂 九变 的方法，即使知道五种地形的利与弊，也不能充分发挥部队的战斗力。"
+    "original": "無邀正正之旗，無擊堂堂之陣，此治變者也。\n故用兵之法，高陵勿向，背丘勿逆，佯北勿從，銳卒勿攻，餌兵勿食，歸師勿遏，圍師必闕，窮寇勿迫，此用兵之法也。",
+    "translation": "不截击旗号齐整的队伍，不硬击阵容堂皇的军阵，这是掌握变化。用兵不要仰攻高地，不要迎击背靠山丘的对手；不追佯败，不攻锐卒，不吞诱饵，不硬拦归军；围敌须留余口，穷敌不要逼迫过甚。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "九變第八",
+    "original": "孫子曰：凡用兵之法，將受命於君，合軍聚眾。圮地無舍，衢地合交，絕地無留，圍地則謀，死地則戰。途有所不由，軍有所不擊，城有所不攻，地有所不爭，君命有所不受。故將通於九變之利者，知用兵矣；將不通於九變之利，雖知地形，不能得地之利矣；治兵不知九變之術，雖知地利，不能得人之用矣。",
+    "translation": "孙子说：将领受命组军，遇毁败难行地不驻宿，交通要地重结交，隔绝地不久留，被围则谋出路，死地则奋战。有路不走，有军不击，有城不攻，有地不争，也有君命不受。通晓这些变通利益，才算知兵；不懂变通，即使知地形也用不上地利；不懂变通的治军，即使有地利也用不好人。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故智者之虑，必杂于利害，杂于利而务可信也，杂于害而患可解也。",
-    "translation": "智慧的将帅考虑问题，必定兼顾到利与害这两方面的条件。在考虑不利条件时，同时考虑有利条件，战事就能顺利进行；在看到有利因素时同时考虑到不利因素，各种可能发生的祸患就可以预先排除。"
+    "original": "是故智者之慮，必雜於利害，雜於利而務可信也，雜於害而患可解也。",
+    "translation": "智者考虑问题，必把利害合看：困境中考虑有利处，事情才可成；得利时考虑危害，祸患才可解。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故屈诸侯者以害，役诸侯者以业，趋诸侯者以利。",
-    "translation": "因此，用最令人头痛的事去使敌国屈服，用复杂的事去使敌国穷于应付，以利益为钓饵引诱敌国疲于奔命。"
+    "original": "是故屈諸侯者以害，役諸侯者以業，趨諸侯者以利。",
+    "translation": "使诸侯屈服，靠它所忌惮的损害；使其受牵制，靠使它忙于应付的事务；使其趋赴，靠它所求的利益。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故用兵之法，无恃其不来，恃吾有以待之；无恃其不攻，恃吾有所不可攻也。",
-    "translation": "所以用兵的原则是：不要侥幸指望敌人不来侵犯，而要依靠自己应付敌人侵犯的充分准备；不要侥幸指望敌人不来进攻，而要依靠自己有着使敌人不敢进攻的强大实力。"
+    "original": "故用兵之法，無恃其不來，恃吾有以待之；無恃其不攻，恃吾有所不可攻也。",
+    "translation": "用兵不要寄望敌人不来，要依靠自己有准备；不要寄望敌人不攻，要依靠自身具备难攻的条件。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故将有五危，必死可杀，必生可虏，忿速可侮，廉洁可辱，爱民可烦。",
-    "translation": "所以，将领有五种致命的弱点：蛮干死拼，可能招致杀身之祸；贪生怕死，则可能被敌军俘；性情急躁易怒，可能受敌轻侮而失去理智；过分廉洁好名，矜于名节，可能会被羞辱引发冲动；爱民过甚，受不了敌方的扰民行动而不能采取相应的对敌行动。"
+    "original": "故將有五危︰必死，可殺也﹔必生，可虜也﹔忿速，可侮也﹔廉潔，可辱也﹔愛民，可煩也。",
+    "translation": "将领有五种危险：只知拼死，易被杀；只求活命，易被俘；急躁易怒，易被挑衅；过度顾惜清名，易被羞辱激动；一味忧爱民众，易被牵累。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡此五者，将之过也，用兵之灾也。",
-    "translation": "这五种情况，是将帅的性格大忌，也是用兵的灾难。"
+    "original": "凡此五者，將之過也，用兵之災也。",
+    "translation": "这五项，是将领可能有的偏失，也是用兵的祸端。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "覆军杀将，必以五危，不可不察也。",
-    "translation": "军队覆没，将领牺牲，必定是因为这五种危害，因此一定要认识到这五种危害的严重性。"
+    "original": "覆軍殺將，必以五危，不可不察也。",
+    "translation": "军队覆败、将领被杀，可能由这五种危险而来，不能不审察。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "行军篇",
-    "original": "孙子曰：凡处军相敌：绝山依谷，视生处高，战隆无登，此处山之军也。",
-    "translation": "孙子说：凡军队行军作战和观察判断敌情，应该注意：在通过山地时要靠近有水草的谷地；驻止时，要选择 生地 ，居高向阳；如果敌人占据高地，不要仰攻。"
-  },
-  {
-    "heading": "",
-    "original": "绝水必远水；客绝水而来，勿迎之于水内，令半济而击之，利；欲战者，无附于水而迎客；视生处高，无迎水流，此处水上之军也。",
-    "translation": "这些是在山地行军作战的处置原则。横渡江河，要在离江河稍远的地方驻扎；如果敌军渡河前来进攻，不要在江河中迎击，而要乘它部分已渡、部分未渡半渡时予以攻击，这样比较有利；如果要与敌军交战，那就不要靠近江河迎击它；在江河地带驻扎，也要居高向阳，切勿在敌军下游低凹地驻扎或布阵。"
-  },
-  {
-    "heading": "",
-    "original": "绝斥泽，惟亟去无留；若交军于斥泽之中，必依水草而背众树，此处斥泽之军也。",
-    "translation": "这些是在江河地带行军作战的处置原则。通过盐碱沼泽地带，要迅速离开，不宜停留；如在盐碱沼泽地带与敌军遭遇，那就要占领有水草而靠树林的地方。这些是在盐碱沼泽地带行军作战的处置原则。"
+    "heading": "行軍第九",
+    "original": "孫子曰：凡處軍相敵，絕山依谷，視生處高，戰隆無登，此處山之軍也。",
+    "translation": "孙子说：部署军队、观察敌情，越山应依谷地，向阳处选高地，遇高处敌军不要仰攻；这是山地驻军的原则。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "平陆处易，而右背高，前死后生，此处平陆之军也。",
-    "translation": "在平原地带驻军，要选择地势平坦的地方，最好背靠高处，前低后高。这些是平原地带行军作战的处置原则。"
+    "original": "絕水必遠水，客絕水而來，勿迎之于水內，令半濟而擊之，利；欲戰者，無附于水而迎客，視生處高，無迎水流，此處水上之軍也。",
+    "translation": "渡河后离开水边；敌军渡来，不在水中迎战，待其半渡而击较有利。若求战，不贴水迎敌；驻高向阳，不逆水流迎击。这是水边驻军的原则。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡此四军之利，黄帝之所以胜四帝也。",
-    "translation": "以上四种 处军 原则的好处，是黄帝所以能够战胜 四帝 的重要原因。"
+    "original": "絕斥澤，惟亟去無留，若交軍於斥澤之中，必依水草，而背衆樹，此處斥澤之軍也。",
+    "translation": "穿越盐碱沼泽，要尽快离开，不可停留；若不得不在沼泽交战，就依靠水草，背靠树木。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡军好高而恶下，贵阳而贱阴，养生而处实，军无百疾，是谓必胜。",
-    "translation": "大凡驻军，总是喜欢干燥的高地，讨厌潮湿低洼的地方；要求向阳而回避阴湿，驻扎在生活方便和地势较高的地方，将士就不至于发生各种疾病，这是作战必胜的可靠保证。"
+    "original": "平陸處易，而右背高，前死後生，此處平陸之軍也。",
+    "translation": "平地驻军，选择平坦地，右侧和后方依高，前有难地、后有生地，这是平陆驻军的原则。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "丘陵堤防，必处其阳，而右背之。",
-    "translation": "军队在丘陵、堤防扎营，必须选择向阳的一面，并且要背靠着它。"
+    "original": "凡此四軍之利，黃帝之所以勝四帝也。",
+    "translation": "掌握这四种环境的有利条件，是黄帝据说能胜四帝的缘故。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "凡軍好高而惡下，貴陽而賤陰，養生而處實，軍無百疾，是謂必勝。",
+    "translation": "驻军通常喜高厌低、重向阳避阴湿，照顾生养、处于坚实之地，减少疾病，才有胜利保障。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "丘陵堤防，必處其陽，而右背之，",
+    "translation": "遇丘陵堤防，应据其向阳面，并使它在右侧、后方形成依靠。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "此兵之利，地之助也。",
-    "translation": "这样做给军队所带来的好处，是得自地理条件的辅助。"
+    "translation": "这是军事得利，也是地形给予的助益。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "上雨，水沫至，欲涉者，待其定也。",
-    "translation": "上游下暴雨，看到水沫漂来，不要涉水过河，应等水势稳定之后再行动。"
+    "translation": "上游降雨，河中浮沫冲来，想渡水时应等水势安定。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡地有绝涧、天井、天牢、天罗、天陷、天隙，必亟去之，勿近也。吾远之，敌近之；吾迎之，敌背之。",
-    "translation": "凡是遇到两山险峻且有湍急水流流淌其间的地方；四周高，中间低洼，形状像井的地方；三面绝壁，没有撤退、逃跑路线，易进难出的地方；林深草荗，形状像网，往来困难的地方；地势低洼，沼泽连绵，泥泞易陷的地方；地形狭窄，不易通过，有如缝隙的地方等地形，一定要迅速离开，也不要接近。"
+    "original": "凡地有絕澗，遇天井、天牢、天羅、天陷、天隙，必亟去之，勿近也。吾遠之，敵近之；吾迎之，敵背之。軍旁有險阻、潢井、葭葦、林木、蘙薈者，必謹覆索之，此伏奸之所處也。",
+    "translation": "遇绝涧、天井、天牢、天罗、天陷、天隙等险地，应赶快离开，不要靠近；自己远离，使敌近之；自己面对，使敌背之。军旁有险阻、低洼积水、芦苇、林木和茂草，须仔细反复搜索，因为可能藏伏兵、奸细。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "军行有险阻、潢井、葭苇、山林、蘙荟者，必谨覆索之，此伏奸之所处也。",
-    "translation": "行军时，一定要远离这些地形，同时设法让自己的敌人靠近这类地形；最好的办法是，自己面向这些地形，而让敌人背靠着它。"
+    "original": "敵近而靜者，恃其險也；遠而挑戰者，欲人之進也；其所居易者，利也；",
+    "translation": "敌近而安静，多因依仗险势；敌远却挑战，多想引人前进；敌驻地平易，可能是在示利诱我。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "敌近而静者，恃其险也；远而挑战者，欲人之进也；其所居易者，利也。",
-    "translation": "当在山川险阻、芦苇从生的低洼地或草木茂盛的山林地区行军时，一定要仔细反复地搜索，节不可存有丝毫大意，因为这些地方都是敌人可能埋设伏兵或隐伏奸细的地方。"
+    "original": "衆樹動者，來也；衆草多障者，疑也；鳥起者，伏也；獸駭者，覆也；塵高而銳者，車來也；卑而廣者，徒來也；散而條達者，樵采也；少而往來者，營軍也；",
+    "translation": "树林成片摇动，可能有敌来；草间多遮障，可能设疑阵；鸟突然飞起，可能有埋伏；兽惊奔，可能有伏袭。尘高而尖，多为车来；低而广，多为步兵来；散成条状，多为樵采；尘少而往来，多为营地活动。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "众树动者，来也；众草多障者，疑也；鸟起者，伏也；兽骇者，覆也；尘高而锐者，车来也；卑而广者，徒来也；散而条达者，樵采也；少而往来者，营军也。",
-    "translation": "敌人逼近而能保持安静，是因为占据着险要地形；敌人远道而来向我们挑衅，是想引诱我军前进；敌人不抢占险要地形而在平地驻扎，定有它的好处和用意。树林里很多树木摇动的，是敌人荫蔽向我袭来的迹象；草丛中设有许多遮蔽物，是敌人企图迷惑我而布下的疑阵；鸟儿突然飞起，是下面有伏兵；走兽受惊猛跑，是敌人大举进攻造成的。飞尘高而锐直的，是敌人战车驶来；飞尘低而宽广的，是敌人步卒开来；飞尘分散而细长的，是敌人在打柴；飞尘少而时起时落的，是敌军在察看地形，准备扎营。"
+    "original": "辭卑而益備者，進也；辭強而進驅者，退也；輕車先出，居其側者，陣也；無約而請和者，謀也；奔走而陳兵者，期也；半進半退者，誘也；杖而立者，饑也；汲而先飲者，渴也；見利而不進者，勞也；鳥集者，虛也；夜呼者，恐也；軍擾者，將不重也；旌旗動者，亂也；吏怒者，倦也；粟馬肉食，軍無懸缻，而不返其舍者，窮寇也；諄諄翕翕，徐與人言者，失衆也；數賞者，窘也；數罰者，困也；先暴而後畏其衆者，不精之至也；來委謝者，欲休息也。",
+    "translation": "言辞谦卑却加强准备，可能将进；措辞强硬又前驱示势，可能将退。轻车先出居侧，是布阵；无约而求和，可能有谋；奔走陈兵，是赶赴约会时机；半进半退，是诱动。倚兵器而立，可能饥饿；取水先自饮，可能口渴；见利不进，可能疲劳；鸟落营中，可能营空；夜间惊呼，可能恐慌；军中扰动，可能将领威信不足；旗帜纷动，可能阵乱；官吏急怒，可能疲倦。用粮喂马、杀畜吃肉，不再悬锅、不回营舍，可能已作绝境打算。反复柔声笼络，可能失去军心；频赏可能窘迫，频罚可能困难；先暴虐后惧怕部众，是极不会治军；来使委婉致谢，可能想休整。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "辞卑而益备者，进也；辞强而进驱者，退也；轻车先出居其侧者，陈也；无约而请和者，谋也；奔走而陈兵车者，期也；半进半退者，诱也。",
-    "translation": "敌人派来的使者措辞谦恭却正在加紧战备的，是准备进攻；使者措辞强硬而摆出前进姿态的，是准备撤退；敌人的轻车先出动，部署在两翼的，是在布兵列阵；敌人尚未受挫而主动请求讲和的，是另有阴谋；敌方急速奔走并展开兵车的，是期求与我交战；敌军半进半退的，可能是伪装混乱来引诱我。"
+    "original": "兵怒而相迎，久而不合，又不相去，必謹察之。",
+    "translation": "敌军怒气冲冲迎来，却久不交战，也不离去，一定要谨慎察看其意图。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "杖而立者，饥也；汲而先饮者，渴也；见利而不进者，劳也；鸟集者，虚也；夜呼者，恐也；军扰者，将不重也；旌旗动者，乱也；吏怒者，倦也；粟马肉食，军无悬缻，不返其舍者，穷寇也；谆谆翕翕，徐与人言者，失众也；数赏者，窘也；数罚者，困也；先暴而后畏其众者，不精之至也；来委谢者，欲休息也。",
-    "translation": "敌人拄着武器站立，是饥饿难忍；敌人从井里打水而抢着先喝的，是干渴难耐；敌人见利而不前进的，是由于疲劳过度。敌方营寨上有飞鸟聚集，说明营寨已空置无人；敌营夜间有人惊呼的，是恐慌的表现；敌营纷扰无秩序的，是其将帅没有威严；敌营旌旗摇动不整，是由于军纪不严队伍混乱；敌人军官吏急躁易怒，是由于敌军过度疲倦。敌人杀马吃肉，是由于缺粮；炊具悬置不用，士兵不回营房休息的，是要拼死的穷寇；敌兵聚集一起私下低声议论，是其将领不得众心；再三犒赏士卒的。说明敌军已没有别的办法；一再重罚部属的，是敌军陷于困境；将帅先对士卒凶暴后又畏惧士卒的，说明其太不精明了；敌人借故派使者来谈判的，是想休兵息战。"
+    "original": "故兵非貴益多也，惟無武進，足以併力、料敵、取人而已。夫惟無慮而易敵者，必擒於人。",
+    "translation": "兵力不以越多越可贵，只要不轻率冒进，能集中力量、判断敌情、选用合适的人就够了。无筹虑而轻敌的人，必容易受制于人。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "兵怒而相迎，久而不合，又不相去，必谨察之。",
-    "translation": "敌军盛怒出阵，但久不接战，又不退去，必有蹊跷，一定要仔细侦察。"
+    "original": "卒未親附而罰之，則不服，不服則難用也。卒已親附而罰不行，則不可用也。",
+    "translation": "士卒还未亲附就惩罚，会不服，不服就难指挥；已经亲附却不能执行纪律，也不能使用。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "兵非益多也，惟无武进，足以并力、料敌、取人而已。夫惟无虑而易敌者，必擒于人。",
-    "translation": "打仗并不是兵力愈多愈好，只要不轻视敌人贸然进攻，并能集中兵力，掌握好敌情，取得部下的信任和支持，也就足以战胜敌人了。那种既没有深谋远虑，又自负轻敌的人，必定会被敌人俘虏。"
+    "original": "故令之以文，齊之以武，是謂必取。",
+    "translation": "以文德教令引导，以军纪整齐，才是争取胜利的办法。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "卒未亲附而罚之，则不服，不服则难用也。卒已亲附而罚不行，则不可用也。",
-    "translation": "将帅在士卒尚未亲近依附时，就贸然处罚士卒，那他们一定不服，这样就很难指挥他们打仗；如果士卒对将帅已经亲近依附，仍不执行军纪军法，这样也无法指挥他们作战。"
+    "original": "令素行以教其民，則民服；令素不行以教其民，則民不服。",
+    "translation": "平日号令能落实，用来教导士卒，士卒便服；平日不能落实，士卒就不服。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故令之以文，齐之以武，是谓必取。",
-    "translation": "所以，用教育等 文 的办法号令士兵，用军纪等 武 的办法统一士兵行动，这样的军队打起仗来就必定胜利。"
+    "original": "令素行者，與衆相得也。",
+    "translation": "号令平常能够落实，是因为同众人相互信服、配合。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "地形第十",
+    "original": "孫子曰：凡地形有通者、有掛者、有支者、有隘者、有險者、有遠者。",
+    "translation": "孙子说：地形有通、挂、支、隘、险、远六类。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "令素行以教其民，则民服；令不素行以教其民，则民不服。",
-    "translation": "平素能认真执行命令、教育士卒，士卒就能养成服从的习惯；如果平时法令得不到贯彻执行，士卒就会养成不服从法令的习惯。"
+    "original": "我可以往，彼可以來，曰通。通形者，先居高陽，利糧道，以戰則利。",
+    "translation": "我能往、敌能来的，叫通地。此地先占高处向阳处，保证粮道，交战较有利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "令素行者，与众相得也。",
-    "translation": "平时的法令能得到贯彻执行，这表明将帅与士卒之间相处融洽，互相信任。"
-  },
-  {
-    "heading": "地形篇",
-    "original": "孙子曰：地形有通者，有挂者，有支者，有隘者，有险者，有远者。",
-    "translation": "孙子说：地形有 通 、 挂 、 支 、 隘 、 险 、 远 六类。"
+    "original": "可以往，難以返，曰掛。掛形者，敵無備，出而勝之；敵若有備，出而不勝，難以返，不利。",
+    "translation": "可以前进、难以返回的，叫挂地。敌无备可出而取胜；敌有备而不能胜，就难返，因而不利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "我可以往，彼可以来，曰通；通形者，先居高阳，利粮道，以战则利。",
-    "translation": "我军可以去，敌人可以来的地域叫做通；在通形地域，先占领地势高而且向阳，又有利于补给、道路畅通的阵地，就会对作战有利。"
+    "original": "我出而不利，彼出而不利，曰支。支形者，敵雖利我，我無出也，引而去之，令敵半出而擊之，利。",
+    "translation": "我出不利、敌出也不利，叫支地。即使敌示利，也不要贸然出；可退引其出，等其部分出来再击。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "可以往，难以返，曰挂；挂形者，敌无备，出而胜之；敌若有备，出而不胜，难以返，不利。",
-    "translation": "可以前往，不易返回的地域叫做挂；在挂形地域，如果敌军没有防备，我军就可以出击取胜；如果敌有防备，我军击又不能保证取胜，就难以返回，那就不利了。"
+    "original": "隘形者，我先居之，必盈之以待敵。若敵先居之，盈而勿從，不盈而從之。",
+    "translation": "隘地，我方先到，就应充实守备待敌；敌先到，守备充足便不强进，不充足才考虑进取。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "我出而不利，彼出而不利，曰支；支形者，敌虽利我，我无出也；引而去之，令敌半出而击之，利。",
-    "translation": "凡是我军出击不利，敌出击也不利的地方，叫做支；在支形地区，敌人虽然以利诱我，也不要出击；最好是带领部队假装离去，诱使敌军前出一半时，我军突然发起攻击，这样有利。"
+    "original": "險形者，我先居之，必居高陽以待敵；若敵先居之，引而去之，勿從也。",
+    "translation": "险地，我先到应据高向阳等敌；敌先到，就退离，不要仰从。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "隘形者，我先居之，必盈之以待敌；若敌先居之，盈而勿从，不盈而从之。",
-    "translation": "在隘形地，我若先敌占据，就要用重兵堵塞隘口，等待敌人来攻；如果敌军已先我军占据隘口，并以重兵据守，那就不要进击，若敌人没有用重兵据守隘口，就迅速攻取它。"
+    "original": "遠形者，勢均，難以挑戰，戰而不利。",
+    "translation": "相距遥远、力量相当，难以主动挑战，交战不利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "险形者，我先居之，必居高阳以待敌；若敌先居之，引而去之，勿从也。",
-    "translation": "在险形地区，如果我军比敌军先占领，一定要占据地势高而向阳的地方侍击敌人；如果敌军已经先占领，那就主动撤退，不要去进攻。"
+    "original": "凡此六者，地之道也，將之至任，不可不察也。",
+    "translation": "这六项，是利用地形的道理，也是将领重大责任，不能不察。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "远形者，势均，难以挑战，战而不利。",
-    "translation": "敌我双方实力相当时，这个时候就不宜挑战，如果勉强出战，就会不利。"
+    "original": "故兵有走者、有弛者、有陷者、有崩者、有亂者、有北者。凡此六者，非天之災，將之過也。",
+    "translation": "军队有奔走、松弛、陷没、崩溃、混乱、败北六种问题。这不是天降灾害，而是将领的过失。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡此六者，地之道也；将之至任，不可不察也。",
-    "translation": "以上六点，是关于利用地形的原则；这是将帅的重要责任，是不可不认真考虑研究的。"
+    "original": "夫勢均，以一擊十，曰走；卒强吏弱，曰弛；吏强卒弱，曰陷；大吏怒而不服，遇敵懟而自戰，將不知其能，曰崩；將弱不嚴，教道不明，吏卒無常，陳兵縱橫，曰亂；將不能料敵，以少合衆，以弱擊強，兵無選鋒，曰北。",
+    "translation": "条件相近却以一当十，是走；士卒强、军官弱，是弛；军官强、士卒弱，是陷；高级军官愤怒不服、遇敌自行开战而主将不知其能，是崩；主将软弱、纪律教育不明、官兵职守不定、阵列杂乱，是乱；不能料敌，以少敌众、以弱敌强，又无精锐先锋，是北。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵有走者，有弛者，有陷者，有崩者，有乱者，有北者。凡此六者，非天之灾，将之过也。",
-    "translation": "军队打仗失败的情况有走、弛、陷、崩、乱、北六种。这六种情况，都不是由于天灾造成的，而是由于将帅的过失所致。"
-  },
-  {
-    "heading": "",
-    "original": "夫势均，以一击十，曰走；卒强吏弱，曰弛，吏强卒弱，曰陷；大吏怒而不服，遇敌怼而自战，将不知其能，曰崩；将弱不严，教道不明，吏卒无常，陈兵纵横，曰乱；将不能料敌，以少合众，以弱击强，兵无选锋，曰北。",
-    "translation": "军官强悍，而士卒怯弱，战斗力差导致的失败，叫做陷。部将急躁易怒而不服从指挥，一遇到敌人就忿然擅自出战，主将又不了解他们的能力而加以约束，因而失败的，叫做崩。主将软弱而缺少威严，对部下教育不够，吏卒无所遵循，列阵杂乱无章，因而失败的，叫做乱。将帅不能正确判断敌情，以少击众，以弱击强，作战又没有精锐先锋部队，因而落败的，叫作 北 。"
-  },
-  {
-    "heading": "",
-    "original": "凡此六者，败之道也；将之至任，不可不察也。",
-    "translation": "以上六种情况，必然导致军队的失败；这是将帅的重大责任，是不可不认真考虑研究的。"
+    "original": "凡此六者，敗之道也，將之至任，不可不察也。",
+    "translation": "这六种情况，都是走向失败的途径，属将领重大责任，不能不察。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "夫地形者，兵之助也。",
-    "translation": "地形是用兵作战的辅助条件。"
+    "translation": "地形，是作战的辅助条件。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "料敌制胜，计险厄远近，上将之道也。",
-    "translation": "正确判断敌情，制定克敌制胜的计划，研究地形的险易，计算道路的远近，这些都是高明的将帅的职责。"
+    "original": "料敵制勝，計險厄遠近，上將之道也。",
+    "translation": "判断敌人以争取胜利，计算险易、远近，是优秀将领的职责。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "知此而用战者必胜，不知此而用战者必败。",
-    "translation": "懂得这些道理去指导作战的，就必然胜利，不懂得这些道理去指挥作战的，就必然失败。"
+    "original": "知此而用戰者必勝，不知此而用戰者必敗。",
+    "translation": "懂得这些并据以作战，就有胜利保障；不懂却作战，就会失败。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故战道必胜，主曰无战，必战可也；战道不胜，主曰必战，无战可也。",
-    "translation": "所以，如果根据战场实情确有必胜把握，即使国君不让打，也可以不听，坚决地打；如果根据战场实情不能取胜，即使国君命令打，也可以不听命令，不打。"
+    "original": "故戰道必勝，主曰無戰，必戰可也；戰道不勝，主曰必戰，無戰可也。",
+    "translation": "如果依作战条件能胜，即使君主说不战，也可以作战；如果条件不能胜，即使君主说必战，也可以不战。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故进不求名，退不避罪，唯人是保，而利合于主，国之宝也。",
-    "translation": "作为一个将帅，应该进不贪求战胜的功名，退不回避罪责，只求保全百姓，符合国家利益，这样的将帅才算是国家最宝贵的财富。"
+    "original": "是故進不求名，退不避罪，唯民是保，而利合於主，國之寶也。\n視卒如嬰兒，故可以與之赴深溪；視卒如愛子，故可與之俱死。",
+    "translation": "因此，进不为求名，退不为避罪，只求保全民众、符合国家正当利益，这样的将领是国宝。看待士卒如幼儿，才能同赴艰险；视如爱子，才能共同面对死亡。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "视卒如婴儿，故可与之赴深溪；视卒如爱子，故可与之俱死。",
-    "translation": "将帅对士卒能像对待婴儿一样体贴，士卒就会随他去冲锋陷阵；将帅对士卒能像对待自己的 爱子 一样，士卒就会随他同生共死。"
+    "original": "厚而不能使，愛而不能令，亂而不能治，譬若驕子，不可用也。",
+    "translation": "厚待却不能指挥，爱护却不能施令，混乱却不能治理，就像溺爱的孩子，难以使用。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "厚而不能使，爱而不能令，乱而不能治，譬若骄子，不可用也。",
-    "translation": "但是，将帅对士卒如果过分厚养而不能使用，一味溺爱而不能指挥，违犯了纪律也不能严肃处理，这样的军队就好比骄子一般，是不能用来打仗的。"
+    "original": "知吾卒之可以擊，而不知敵之不可擊，勝之半也；知敵之可擊，而不知吾卒之不可以擊，勝之半也；知敵之可擊，知吾卒之可以擊，而不知地形之不可以戰，勝之半也。",
+    "translation": "只知己军能攻，不知敌军不可攻，只掌握一半；只知敌可攻，不知己军不能攻，也只一半；双方都知，却不知地形不宜战，仍只掌握一半。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "知吾卒之可以击，而不知敌之不可击，胜之半也；知敌之可击，而不知吾卒之不可以击，胜之半也；知敌之可击，知吾卒之可以击，而不知地形之不可以战，胜之半也。",
-    "translation": "只了解我方军队能打，而不了解敌军不可以打，只有一半的胜算；只了解敌军可以打，而不了解我军不能打，也只有一半的胜算；了解敌军可以打，也了解我军能打，而不了解地形条件不可以打，仍然只有一半的胜算。"
+    "original": "故知兵者，動而不迷，舉而不窮。",
+    "translation": "所以，懂得军事的人，行动不迷乱，发起行动不易困穷。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故知兵者，动而不迷，举而不穷。",
-    "translation": "所以，真正懂得用兵的将帅，行动起来不会迷惑，战术也能变化无穷。"
+    "original": "故曰：知彼知己，勝乃不殆；知天知地，勝乃可全。",
+    "translation": "所以说，知彼知己，胜利才不易陷险；知天知地，胜利才能更完整。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "九地第十一",
+    "original": "孫子曰：凡用兵之法，有散地，有輕地，有爭地，有交地，有衢地，有重地，有圮地，有圍地，有死地。諸侯自戰其地者，為散地；入人之地而不深者，為輕地；我得則利，彼得亦利者，為爭地；我可以往，彼可以來者，為交地；諸侯之地三屬，先至而得天下之衆者，為衢地；入人之地深，背城邑多者，為重地；山林、險阻、沮澤，凡難行之道者，為圮地；所由入者隘，所從歸者迂，彼寡可以擊吾之衆者，為圍地；疾戰則存，不疾戰則亡者，為死地。",
+    "translation": "孙子说：地势情境有九类：本国作战叫散地；入敌境不深叫轻地；双方得之都利叫争地；双方可往来叫交地；多国相接、先到可得各方助力叫衢地；深入敌境、背后已过许多城邑叫重地；山林险阻沼泽等难行处叫圮地；入口狭、归路迂、敌少能制我众叫围地；快战可存、不战将亡叫死地。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故曰：知彼知己，胜乃不殆；知天知地，胜乃不穷。",
-    "translation": "所以说：了解敌方，了解我方，就能必胜不败；了解天时，了解地利，胜利就不可穷尽了。"
-  },
-  {
-    "heading": "九地篇",
-    "original": "孙子曰：用兵之法，有散地，有轻地，有争地，有交地，有衢地，有重地，有圮地，有围地，有死地。",
-    "translation": "孙子说：按用兵的原则，战地可分为散地、轻地、争地、交地、衢地、重地、圮地、围地、死地等九类。"
+    "original": "是故散地則無戰，輕地則無止，爭地則無攻，交地則無絕，衢地則合交，重地則掠，圮地則行，圍地則謀，死地則戰。",
+    "translation": "所以，散地不轻战，轻地不久停，争地不硬攻已占之敌，交地不使联系断绝，衢地重结交，重地取给，圮地通过，围地谋出路，死地奋战。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "诸侯自战其地，为散地。入人之地不深者，为轻地。我得则利，彼得亦利者，为争地。我可以往，彼可以来者，为交地。诸侯之地三属，先至而得天下之众者，为衢地。入人之地深，背城邑多者，为重地。行山林、险阻、沮泽，凡难行之道者，为圮地。所由入者隘，所从归者迂，彼寡可以击吾之众者，为围地。疾战则存，不疾战则亡者，为死地。",
-    "translation": "诸侯在自己的领地上与敌开战，其部众遇着危急情况很容易逃散，所以称散地；军队进入敌境不深的地区作战，因为距离本土不远，在危急关头可以轻易返回，所以称轻地；我方抢先占据，就对我方有利；敌人抢先占领，就对敌人有利，敌我双方互相争夺，所以称争地；我方可以去，敌人也可以来，地势平坦，交通方便的地区，叫做交地；敌我双方同其他诸侯国接壤的地区，先到达就可以与诸侯结交，取得大多数国家的支持，所以称衢地；军队深入敌境，越过许多城邑，就会面临严峻的形势，所以称重地；军队在山林、险阻、沼泽地带行动，凡是难以通行的地方，就叫做圮地；我方进入的道路狭隘，退出的道路迂远，敌人以少数兵力能打败我方众多兵力的地区，叫做围地；军队迅速奋战就能够生存，不迅速奋战就会被消灭的地区，叫做死地。"
+    "original": "所謂古之善用兵者，能使敵人前後不相及，衆寡不相恃，貴賤不相救，上下不相收，卒離而不集，兵合而不齊。",
+    "translation": "古代善用兵者，能使敌前后不及、大小部不能互靠、上下不能互救收整，分散难集、合兵也不协调。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故散地则无战，轻地则无止，争地则无攻，交地则无绝，衢地则合交，重地则掠，圮地则行，围地则谋，死地则战。",
-    "translation": "因此，处于散地不宜作战，处于轻地不宜停留，处于争地不要勉强强攻，处于交地要保证队伍能相互策应而不被截断，进入衢地应该主动结交诸侯，深入重地要掠取军需物资，遇到圮地则必须要迅速通过，陷入围地就要设计脱险，置于死地就要力战求生。"
+    "original": "合於利而動，不合於利而止。",
+    "translation": "符合利益才行动，不符合就停止。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "所谓古之善用兵者，能使敌人前后不相及，众寡不相恃，贵贱不相救，上下不相收，卒离而不集，兵合而不齐。",
-    "translation": "古时候善于用兵的人，能使敌人的先头部队和后续部队无法策应，大部队和小部队无法协调，官兵无法救援，上下阻隔，无法收拢，士卒溃散，无法集合，即使集合起来，也很不整齐。"
+    "original": "敢問︰「敵衆整而將來，待之若何？」",
+    "translation": "有人问：“敌人兵多、整齐地开来，该怎样应对？”",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "合于利而动，不合于利而止。",
-    "translation": "即使在这样的条件下，也要坚持有利就行动，不利就停止的原则。"
+    "original": "曰：「先奪其所愛，則聽矣。」",
+    "translation": "回答说：“先控制它最重视的东西，它就会受牵制。”",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "敢问： 敌众整而将来，待之若何？",
-    "translation": "试问： 如果敌军众多而且阵势齐整地向我方进攻，该如何对付它呢？"
-  },
-  {
-    "heading": "",
-    "original": "曰： 先夺其所爱，则听矣。",
-    "translation": "回答是： 先夺取敌人的要害之处，这样，敌人就会被迫听任我的摆布了。"
+    "original": "故",
+    "translation": "因此，",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "兵之情主速，乘人之不及，由不虞之道，攻其所不戒也。",
-    "translation": "用兵的情事势就是要迅速，乘敌人措手不及的时机动手，走敌人意料不到的道路，攻击敌人没有戒备的地方。"
+    "translation": "用兵的实际要求在于迅速，乘对方来不及应对，从它未料到的途径行动，攻其未戒备处。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡为客之道：深入则专，主人不克；掠于饶野，三军足食；谨养而勿劳，并气积力，运兵计谋，为不可测。",
-    "translation": "凡是进入敌国作战的原则是：深入敌境，军心就越要稳固，敌军就无法战胜我们；在敌国富饶的地区夺取粮草，保障全军补给充足；注意修整，不要让军队太过疲劳，提高士气，养精蓄锐；部署兵力要巧用计谋，使敌人无法揣测我军的真实意图。"
+    "original": "凡為客之道，深入則專，主人不克。掠于饒野，三軍足食。謹養而勿勞，併氣積力，運兵計謀，為不可測。",
+    "translation": "在外作战，深入后意志较集中，防守方较难制服；从富饶地区取粮，供足军食。谨慎养护，不使过劳，集中士气、积蓄力量，调动与谋划使敌难测。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "投之无所往，死且不北，死焉不得，士人尽力。",
-    "translation": "把部队置于无路可走的境地，士兵就会死也不败退；既然士卒死都不怕，就会尽力作战了。"
+    "original": "投之無所往，死且不北。死焉不得，士人盡力。",
+    "translation": "置于无路可退的处境，便可能至死不逃；既无退避死亡的办法，士卒就会尽力。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "兵士甚陷则不惧，无所往则固。深入则拘，不得已则斗。",
-    "translation": "当士卒深陷危地时，就会无所畏惧；无路可走，军心就能稳固；越是深入敌境，军心就不会涣散；迫不得已时，将士们就会拼死战斗。"
+    "original": "兵士甚陷則不懼，無所往則固，深入則拘，不得已則鬥。",
+    "translation": "士卒深陷险境反不退惧，无处可去便坚固，深入便受拘束，不得已便战斗。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故其兵不修而戒，不求而得，不约而亲，不令而信，禁祥去疑，至死无所之。",
-    "translation": "因此，这样的军队不待修整，都懂得戒备，不待筑励，都会竭尽全力战斗，不待约束，都能亲近相助，不待申令，都会信守纪律。禁止迷信，消除部队的疑虑，即使战死也不退避。"
+    "original": "是故其兵不修而戒，不求而得，不約而親，不令而信。禁祥去疑，至死無所之。",
+    "translation": "因此，不待整饬也能警戒，不待索求也能努力，不待约定也相亲，不待反复命令也信守。禁绝祥瑞迷信，去掉疑惑，直到死境也不再分心他向。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "吾士无余财，非恶货也；无余命，非恶寿也。",
-    "translation": "我军士兵舍弃多余的财物，并不是他们不爱财；不怕牺牲生命，并不是他们不想活命。"
+    "original": "吾士無餘財，非惡貨也；無餘命，非惡壽也。",
+    "translation": "士卒没有余财，不是厌恶财物；不留余命，不是厌恶长寿。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "令发之日，士卒坐者涕沾襟。偃卧者涕交颐。投之无所往者，诸、刿之勇也。",
-    "translation": "当作战命令下达的时候，士卒们坐着的泪水沾湿了衣襟，躺着的士卒泪流满面，但一旦将他们置于无路可走的绝境，他们就会像专诸、曹刿一样勇敢了。"
+    "original": "令發之日，士卒坐者涕沾襟，偃臥者淚交頤。投之無所往者，則諸、劌之勇也。",
+    "translation": "命令下达之日，坐着的人泪湿衣襟，躺着的人泪流满面；置于无处可退，便可能显出专诸、曹刿般的勇气。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善用兵者，譬如率然；率然者，常山之蛇也。",
-    "translation": "所以，善于用兵打仗的人，能使部队像 率然 一样。"
+    "original": "故善用兵者，譬如率然。率然者，常山之蛇也。",
+    "translation": "善用兵，就像率然。率然是常山传说中的蛇。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "击其首则尾至，击其尾则首至，击其中则首尾俱至。",
-    "translation": "率然是指常山的蛇，打它的头，尾部会来呼应肆敝，打它的尾，头部也来援应咬人，打它的腹部，首尾都来夹攻敌人。"
+    "original": "擊其首則尾至，擊其尾則首至，擊其中則首尾俱至。",
+    "translation": "击头则尾来救，击尾则头来救，击中间则头尾一起来救。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "敢问： 兵可使如率然乎？ 曰： 可。",
-    "translation": "试问： 军队有可能指挥得像率然一样灵活吗？ 回答是： 可以。"
+    "original": "敢問︰「兵可使如率然乎？」曰︰「可。",
+    "translation": "有人问：“军队也能像率然吗？”答：“可以。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫吴人与越人相恶也，当其同舟而济，遇风，其相救也如左右手。",
-    "translation": "吴国人与越国人虽然互相厌恶仇视，但是当他们同船渡河时，如果遇上大风，他们互相救助就如同一个人的左右手那样。"
+    "original": "夫吳人與越人相惡也，當其同舟而濟。遇風，其相救也，如左右手。」",
+    "translation": "吴人与越人本相仇，若同船渡水遇风，他们也会互救，像左右手一样。”",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故方马埋轮，未足恃也；齐勇若一，政之道也；刚柔皆得，地之理也。",
-    "translation": "因此，用系住马匹、埋起车轮的办法来稳定军队，那是靠不住的。要使全军整齐一致，奋勇杀敌，在于组织指挥得法；要使强弱都能各尽其力，在于恰当地利用地形。"
+    "original": "是故方馬埋輪，未足恃也；齊勇如一，政之道也；剛柔皆得，地之理也。",
+    "translation": "所以，仅拴住马、埋住车轮，不足依靠；使勇气协调一致，在于治理；使刚柔各得其用，在于地势处境。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故善用兵者，携手若使一人，不得已也。",
-    "translation": "所以，善于用兵作战的人，能使全军上下携手团结如同一人一样服从指挥，这是由于客观形势迫使部队不得不如此。"
+    "original": "故善用兵者，攜手若使一人，不得已也。",
+    "translation": "所以，善用兵者使众人携手如同一人，是共同处境使其不得不如此。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将军之事：静以幽，正以治。",
-    "translation": "主持军事行动，要做到考虑谋略沉着冷静而幽深莫测，管理部队公正严明而有条不紊。"
+    "original": "將軍之事，靜以幽，正以治。",
+    "translation": "将军办事，应沉静而谋虑深藏，端正而治理有序。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "能愚士卒之耳目，使之无知。",
-    "translation": "能蒙蔽士卒的耳目，使他们对作战计划一无所知。"
+    "original": "能愚士卒之耳目，使之無知；",
+    "translation": "能使士卒的耳目不知全部意图，避免计划外泄；",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "易其事，革其谋，使人无识；易其居，迂其途，使人不得虑。",
-    "translation": "善于用兵的人，故意改变任务，变更计谋，使人们无法识破作战计划。驻军常改变驻地，进军迂回绕道，使人们无法推断行动意图。"
+    "original": "易其事，革其謀，使人無識；易其居，迂其途，使人不得慮。",
+    "translation": "改变行动安排、调整谋划，使人难识；更换驻地、迂回道路，使人难预判。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "帅与之期，如登高而去其梯；帅与之深入诸侯之地，而发其机，焚舟破釜，若驱群羊，驱而往，驱而来，莫知所之。",
-    "translation": "向部属下达作战命令要像登高抽去梯子一样，使士卒有进无退。率领军队深入诸侯国土，要像击发弯机射出箭一样，使其一往直前。烧掉船只，砸破炊具，表示必死决心；像驱赶羊群一样，把士卒赶过来，赶过去，使他们不知道到底要到哪里去。"
+    "original": "帥與之期，如登高而去其梯；帥與之深入諸侯之地，而發其機，焚舟破釜，若驅群羊。驅而往，驅而來，莫知所之。",
+    "translation": "主帅授以任务，如登高后撤去梯子；率军深入后发动，如焚舟破釜，像驱羊往来，使人不知道最后将往何处。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "聚三军之众，投之于险，此谓将军之事也。",
-    "translation": "聚集全军士卒，投置于危险的境地，使他们殊死战斗，这便是将军的责任。"
+    "original": "聚三軍之衆，投之於險，此謂將軍之事也。",
+    "translation": "聚集大军，投入险要处境，这是原书所说将军承担的事情。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "九地之变，屈伸之利，人情之理，不可不察。",
-    "translation": "根据不同地区采取不同的行动方针，要及时应变，能屈能伸，进退得宜，掌握士卒在不同情况下的心理状态。这些，都是将帅不能不认真考察和仔细研究的。"
+    "original": "九地之變，屈伸之利，人情之理，不可不察",
+    "translation": "九地的变化，进退屈伸的利益，以及人情的道理，都不能不考察",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡为客之道：深则专，浅则散。",
-    "translation": "深入敌国作战的规律是：进入敌境越深，士卒就越专心一致，进入得浅，士卒就容易逃散。"
+    "original": "也。",
+    "translation": "啊。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "去国越境而师者，绝地也；四达者，衢地也；入深者，重地也；入浅者，轻地也；背固前隘者，围地也；无所往者，死地也。",
-    "translation": "离开本国，越过邻国进入敌国作战的地区，叫做绝地；四通八达的地区叫衢地；进入敌境深的地区叫重地；进入敌境浅的地区叫轻地；后险前狭的地区叫围地；无处可走的地区叫死地。"
+    "original": "凡為客之道，深則專，淺則散。",
+    "translation": "在外作战，深入较易集中，浅入较易离散。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故散地，吾将一其志；轻地，吾将使之属；争地，吾将趋其后；交地，吾将谨其守；衢地，吾将固其结；重地，吾将继其食；圮地，吾将进其途；围地，吾将塞其阙；死地，吾将示之以不活。",
-    "translation": "因此，在散地作战，我方就要使军心稳固；在轻地，我就要使部队相连接；在争地作战，我方要令后续部队迅速跟进；逢交地，我就要谨慎防守；在衢地，就要巩固与诸侯国的结盟；在重地，就要保证军队粮食的不断供应；经圮地，就要迅速通过；陷入围地，就要堵塞缺口；到了死地，就要显示死战的决心。"
+    "original": "去國越境而師者，絕地也；四達者，衢地也；入深者，重地也；入淺者，輕地也；背固前隘者，圍地也；無所往者，死地也。",
+    "translation": "离国越境出师，是绝地；四通之处是衢地；深入为重地，浅入为轻地；后有障碍前有狭隘为围地；无处可退为死地。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故兵之情，围则御，不得已则斗，过则从。",
-    "translation": "所以，士卒的心理变化是：被包围就会抵御，迫不得已就会战斗，深陷于危险的境地就会听从指挥。"
+    "original": "是故散地，吾將一其志；輕地，吾將使之屬；爭地，吾將趨其後；交地，吾將謹其守；衢地，吾將固其結；重地，吾將繼其食；圮地，吾將進其途；圍地，吾將塞其闕；死地，吾將示之以不活。",
+    "translation": "因此，散地要统一志向；轻地使各部相连；争地使后续迅速跟上；交地谨慎守备；衢地巩固盟结；重地续足军食；圮地尽快通过；围地堵住本方退隙以固志；死地示明无退生路。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故不知诸侯之谋者，不能预交；不知山林、险阻、沮泽之形者，不能行军；不用乡导者，不能得地利。",
-    "translation": "不了解列国诸侯作战计谋，就不能与之结交；不熟悉山林、险阻、沼泽等地形情况，就不能行军作战；不用当地人做向导，就不能得到地形之利。"
+    "original": "故兵之情：圍則禦，不得已則鬥，過則從。",
+    "translation": "军众的一般情形，是被围便抵御，不得已便战斗，陷入深险便听从。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "是故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+    "translation": "不了解诸侯谋划，不能预作结交；不了解山林险阻沼泽，不能行军；不用当地向导，不能充分得地利。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "四五者，不知一，非霸王之兵也。",
-    "translation": "这些情况，如果有一项不了解，都不能算争王称霸的军队。"
+    "translation": "这些方面，有一项不懂，就不足以成为霸王之军。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫霸王之兵，伐大国，则其众不得聚；威加于敌，则其交不得合。",
-    "translation": "强大的军队，攻伐大国，可使其军民来不及动员、集聚；威力加在敌人头上，可使其无法与别国结交。"
+    "original": "夫霸王之兵，伐大國，則其衆不得聚；威加於敵，則其交不得合。",
+    "translation": "霸王之军攻大国，能使其军众难聚；威势加于敌，能使其盟友难合。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故不争天下之交，不养天下之权，信己之私，威加于敌，故其城可拔，其国可隳。",
-    "translation": "因此，没有必要去争着同天下诸侯结交，也用不着在各诸侯国里培植自己的势力，只要能施展自己的战略意图，把兵威施加在敌人头上，就可以拔取敌人的城邑，摧毁敌人的国都。"
+    "original": "是故不爭天下之交，不養天下之權，信己之私，威加於敵，則其城可拔，其國可隳。",
+    "translation": "因此，不必一味争夺天下交结，也不必处处培植外部权势；伸展自己的谋划、把威势加于敌，就能取城、摧解其国。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "施无法之赏，悬无政之令，犯三军之众，若使一人。",
-    "translation": "施行超越惯例的奖赏，颁布不拘常规的号令，指挥全军就如同使用一个人一样。"
+    "original": "施無法之賞，懸無政之令。犯三軍之衆，若使一人。",
+    "translation": "施行超出常格的奖赏，发布不同于常规的号令，调动大军如同调动一人。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "犯之以事，勿告以言；犯之以利，勿告以害。",
-    "translation": "向部下布置作战任务，但不说明其中意图。"
+    "translation": "用任务引导他们，不把全部谋划说出；用有利目标推动，不把一切危害都预告。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "投之亡地然后存，陷之死地然后生。",
-    "translation": "只告知利益而不指出危害。在特殊情况下，把士卒投入危亡的境地，才能保存他们；把士卒投入灭绝的境地，才能使他们生存下来。"
+    "original": "投之亡地然後存，陷之死地然後生。",
+    "translation": "投入似将败亡之地而后求存，陷于死境而后求生。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫众陷于害，然后能为胜败。",
-    "translation": "士卒陷于危险的境地，然后才能会殊死战斗。"
+    "original": "夫衆陷於害，然後能為勝敗。",
+    "translation": "众人陷于危害，然后才可能奋力争取胜负。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故为兵之事，在于顺详敌之意，并敌一向，千里杀将，此谓巧能成事者也。",
-    "translation": "所以，指挥作战，在于假装顺从敌人意图，一旦发现有可乘之机，便集中兵力指向敌人一点。这样，即使长驱千里，也可擒杀敌将。这便是通常说的机智能成就大事。"
+    "original": "故為兵之事，在於佯順敵之意，併敵一向，千里殺將，是謂巧能成事者也。",
+    "translation": "用兵的事情，在于先表现顺从敌意，再集中力量于一个方向，即使远赴也能打击其指挥关键；这叫巧于成事。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故政举之日，夷关折符，无通其使；厉于廊庙之上，以诛其事。",
-    "translation": "因此，当决定进行战争的时候，就要封锁边关，废除通行证，停止与敌国使节的往来，在庙堂上反复商议，研究决定作战计划。"
+    "original": "是故政舉之日，夷關折符，無通其使；厲於廊廟之上，以誅其事。",
+    "translation": "因此，决定出兵时，关闭关口、停止通行凭证，不通敌使；在庙堂严肃商议，决定军事事务。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "敌人开阖，必亟入之。",
-    "translation": "一旦发现敌人有隙可乘，就要迅速乘机而入。"
+    "original": "敵人開闔，必亟入之，",
+    "translation": "敌方一露出可乘的空隙，就要及时把握。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "先其所爱，微与之期。",
-    "translation": "首先要夺取敌人最关紧要的地方，而不要同敌人约期交战。"
+    "original": "先其所愛，微與之期，",
+    "translation": "先控制对方重视的要点，隐微地与它争取时机。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "践墨随敌，以决战事。",
-    "translation": "实施计划要随着敌情的变化而不断加以改变，以求战争的胜利。"
+    "original": "踐墨隨敵，以決戰事。",
+    "translation": "按原定尺度推进，又随敌变化，以决定战事。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "是故始如处女，敌人开户，后如脱兔，敌不及拒。",
-    "translation": "所以，战争开始要像处女一样沉静，不露声色，使敌放松戒备，战争展开之后，要像脱兔一样迅速行动，使敌人来不及抵抗。"
+    "original": "是故始如處女，敵人開戶；後如脫兔，敵不及拒。",
+    "translation": "起初如安静的少女，使敌放松门户；随后如逃脱的兔子，快得让敌来不及抵御。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "火攻篇",
-    "original": "孙子曰：凡火攻有五：一曰火人，二曰火积，三曰火辎，四曰火库，五曰火队。",
-    "translation": "孙子说：火攻的作战方式有五种：一是焚烧敌军的人马，二是焚烧敌军的粮草积聚，三是焚烧敌军的辎重，四是焚烧敌军的仓库，五是焚烧敌军的运输设施。"
+    "heading": "火攻第十二",
+    "original": "孫子曰：凡火攻有五：一曰火人，二曰火積，三曰火輜，四曰火庫，五曰火隊。",
+    "translation": "孙子说：火攻有五类：焚烧人员营处、粮草积储、运输辎重、仓库和行进队伍。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
     "original": "行火必有因，烟火必素具。",
-    "translation": "实施火攻必须具备一定的条件，火攻的器材必须事先就准备好。"
+    "translation": "施行火攻必须有相应条件，所需烟火器具须预先备好。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "发火有时，起火有日。",
-    "translation": "火攻要看准天时，选好有利的日子。"
+    "original": "發火有時，起火有日。",
+    "translation": "用火有适当时节，也要考虑当日条件。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "时者，天之燥也；日者，月在箕、壁、翼、轸也。凡此四宿者，风起之日也。",
-    "translation": "所谓有利的时候，是指天气干燥；所谓有利的日期，指月亮运行到箕、壁、翼、轸四个星宿的位置，凡是月亮运行到这四个星宿位置时，就是起风的日子。"
+    "original": "時者，天之燥也。日者，月在箕、壁、翼、軫也。凡此四宿者，風起之日也。",
+    "translation": "时节，是天气干燥；所谓日，是月亮经过箕、壁、翼、轸等星宿的时候，古人认为这些日子易起风。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡火攻，必因五火之变而应之。",
-    "translation": "凡用火攻，必须根据上述五种火攻所造成的情况变化，灵活部署兵力策应。"
+    "original": "凡火攻，必因五火之變而應之：",
+    "translation": "使用火攻，要随这五种火势情形作出应对。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "火发于内，则早应之于外。",
-    "translation": "如果从敌人内部放火，就要早早派兵从外面策应。"
+    "original": "火發於內，則早應之於外；",
+    "translation": "火从敌营内部起来，外部便及早配合。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "火发兵静者，待而勿攻，极其火力，可从而从之，不可从而止。",
-    "translation": "如果敌人内部火已烧起，但敌军仍然保持镇静的，要观察等待，不要马上进攻；等火势烧到最旺的时候，再根据具体情况作出决策，可以进攻就发起进攻，不可以进攻就停止。"
+    "original": "火發而其兵靜者，待而勿攻，極其火力，可從而從之，不可從則止；",
+    "translation": "起火后敌兵仍安静，就等待，不贸然攻击；等火势发展，能随势进就进，不能进就停止。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "火可发于外，无待于内，以时发之。",
-    "translation": "火也可以从敌营的外部放，那就不必等待内应，只要有合适的时机就可以放火。"
+    "original": "火可發於外，無待於內，以時發之；",
+    "translation": "具备从外部起火的条件，就不必等待内部，择时而动。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "火发上风，无攻下风。",
-    "translation": "从上风放火，不可从下风进攻。"
+    "original": "火發上風，無攻下風；",
+    "translation": "火从上风处发起，不从下风方向迎击火势。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "昼风久，夜风止。",
-    "translation": "白天风刮久了，到了夜晚风就很容易停止。"
+    "original": "晝風久，夜風止。",
+    "translation": "白天起的风可能延续较久，夜间的风可能止息。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡军必知有五火之变，以数守之。",
-    "translation": "大凡指挥军队作战，都必须懂得灵活运用上述五种火攻形式，等待时机成熟，然后实施火攻。"
+    "original": "凡軍必知有五火之變，以數守之。",
+    "translation": "军队必须知道火势变化，并依据条件测察防备。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故以火佐攻者明，以水佐攻者强。",
-    "translation": "所以说，用火来辅助进攻，明显地容易取胜；用水来辅助进攻的，攻势可以加强。"
+    "original": "故以火佐攻者明，以水佐攻者強。",
+    "translation": "用火助攻，重明察；用水助攻，能增强力量。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "水可以绝，不可以夺。",
-    "translation": "水可以分割、隔绝敌人，但是不如火攻那样，可以焚毁敌人的各种军用物资。"
+    "original": "水可以絕，不可以奪。",
+    "translation": "水能阻断联系，却不能像火那样直接夺毁一切物资。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "夫战胜攻取，而不修其功者凶，命曰费留。",
-    "translation": "凡打了胜仗，攻取了许多土地、城池，而不能够巩固胜利，都是很危险的，这就叫做 费留 。"
+    "original": "夫戰勝攻取，而不修其功者凶，命曰「費留」。",
+    "translation": "打赢、攻取以后，却不修治巩固所得功业，就有危险，这叫费用耗留而成果不实。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故曰：明主虑之，良将修之。",
-    "translation": "因此明智的君主要慎重地考虑这个问题，贤良的将帅必须认真处理这个问题。"
+    "original": "故曰：明主慮之，良將修之，",
+    "translation": "所以，明君要考虑，良将要修治落实。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "非利不动，非得不用，非危不战。",
-    "translation": "对国家不利，就不要采取军事行动；没有取胜的把握，就不要随便用兵；不到危急紧迫之时，就不要轻易开战。"
+    "original": "非利不動，非得不用，非危不戰。",
+    "translation": "没有利益不动，没有所得不用兵，不到危急不交战。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "主不可以怒而兴师，将不可以愠而致战；合于利而动，不合于利而止。",
-    "translation": "国君不能因为一时的愤怒就发动战争，将帅不能因为一时的气愤就贸然下令出战。符合国家利益就行动，不符合国家利益就停止。"
+    "original": "主不可以怒而興師，將不可以慍而致戰。合於利而動，不合於利而止。",
+    "translation": "君主不能因愤怒而发兵，将领不能因怨愤而交战；有利才行动，无利就停止。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "怒可以复喜，愠可以复悦；亡国不可以复存，死者不可以复生。",
-    "translation": "恼怒可以重新欢喜，怨愤可以重新高兴，国亡了就不能再存，人死了不能再活。"
+    "original": "怒可以復喜，慍可以復悅，亡國不可以復存，死者不可以復生。",
+    "translation": "愤怒可以转为喜悦，怨愤可以恢复平和，国家亡了却难再恢复，死人更不能复生。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故明君慎之，良将警之，此安国全军之道也。",
-    "translation": "所以明智的国君要慎重对待战争，贤良的将帅应该小心警惕贸然作战，这都是安定国家保全军队的根本原则！"
+    "original": "故明主慎之，良將警之，此安國全軍之道也。",
+    "translation": "所以，明君慎重，良将警惕；这是安国、保全军队的道路。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "用间篇",
-    "original": "孙子曰：凡兴师十万，出征千里，百姓之费，公家之奉，日费千金；内外骚动，怠于道路，不得操事者，七十万家。",
-    "translation": "孙子说：凡兴兵十万，出征千里，百姓的耗费，国家的开支，每天至少耗资千金；国家内外动荡，民夫兵卒因往来奔波而疲惫不堪，不能安心从事耕作的人多达七十万家。"
-  },
-  {
-    "heading": "",
-    "original": "相守数年，以争一日之胜，而爱爵禄百金，不知敌之情者，不仁之至也，非人之将也，非主之佐也，非胜之主也。",
-    "translation": "战争双方相持数年，是为了胜于一旦，如果吝啬爵禄和金钱不重用间谍，以致不能了解敌人情况而遭受失败，那就太 不仁 了。"
-  },
-  {
-    "heading": "",
-    "original": "故明君贤将，所以动而胜人，成功出于众者，先知也。",
-    "translation": "这样的将帅，不是军队的好将帅，不是国君的好助手；这样的国君，不是能打胜仗的好国君。"
+    "heading": "用間第十三",
+    "original": "孫子曰：凡興師十萬，出征千里，百姓之費，公家之奉，日費千金，內外騷動，怠于道路，不得操事者，七十萬家。",
+    "translation": "孙子说：兴兵十万、远征千里，民众与官府每日耗费巨大，境内境外扰动，道路劳顿，受影响而不能正常从业的，可能达到七十万家。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "先知者，不可取于鬼神，不可象于事，不可验于度，必取于人，知敌之情者也。",
-    "translation": "英明的国君，良好的将帅，之所以一出兵就能战胜敌人，成功地超出众人之上的，其重要原因，在于他事先了解敌情。而要事先了解敌情，不可用迷信鬼神和占卜等方法去取得，不可用过去相似的事情作类比也不可用观察日月星辰运行位置去验证，一定要从了解敌情的人那里去获得。"
+    "original": "相守數年，以爭一日之勝，而愛爵祿百金，不知敵之情者，不仁之至也，非人之將也，非主之佐也，非勝之主也。",
+    "translation": "对峙数年只为争取一日决胜，却吝惜爵禄与赏金，不肯弄清敌情，这是极大的不仁，不配做军众主将、君主辅佐，也不配主持胜事。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故用间有五：有因间，有内间，有反间，有死间，有生间。",
-    "translation": "使用间谍有五种：有因间，有内间，有反间，有死间，有生间。"
+    "original": "故明君賢將，所以動而勝人，成功出於眾者，先知也。",
+    "translation": "明君贤将一动能胜、成就超出众人，缘于事先掌握情况。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "五间俱起，莫知其道，是谓神纪，人君之宝也。",
-    "translation": "五种间谍同时都使用起来，便敌人莫测高深而无从应付，这是神妙的道理，是国君制胜敌人的法宝。"
+    "original": "先知者，不可取於鬼神，不可象於事，不可驗於度，必取於人，知敵之情者也。",
+    "translation": "事先了解敌情，不能从鬼神求得，不能只凭相似往事推测，也不能只靠度数测算，必须从知道敌情的人那里取得。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "因间者，因其乡人而用之。",
-    "translation": "所谓因间，是指利用敌国乡里的普通人做间谍。"
+    "original": "故用間有五：有鄉間，有內間，有反間，有死間，有生間。",
+    "translation": "用间有五类：乡间、内间、反间、死间、生间。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "内间者，因其官人而用之。",
-    "translation": "所谓内间，是指收买敌国的官吏做间谍。"
+    "original": "五間俱起，莫知其道，是謂「神紀」，人君之寶也。",
+    "translation": "五类配合而运作，使外人不知其途径，称为神妙的纲纪，是君主的重要凭借。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "反间者，因其敌间而用之。",
-    "translation": "所谓反间，是指收买或利用敌方派来的间谍为我效力。"
+    "original": "鄉間者，因其鄉人而用之；",
+    "translation": "乡间，是利用对方当地人提供信息。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "死间者，为诳事于外，令吾间知之，而传于敌间也。",
-    "translation": "所谓死间，是指故意散布虚假情况，让我方间谍知道而传给敌方，敌人上当后往往将其处死。"
+    "original": "內間者，因其官人而用之；",
+    "translation": "内间，是利用对方官员提供信息。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "生间者，反报也。",
-    "translation": "所谓生间，是指派往敌方侦察后能活着回报敌情的。"
+    "original": "反間者，因其敵間而用之；",
+    "translation": "反间，是把对方派来的间谍转为己用。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故三军之事，莫亲于间，赏莫厚于间，事莫密于间。",
-    "translation": "所以军队人事中，没有比间谍再亲信的，奖赏没有比间谍更优厚的，事情没有比用间更机密的。"
+    "original": "死間者，為誑事於外，令吾間知之，而傳於敵間也；",
+    "translation": "死间，是在外造出虚假情况，让本方间者知悉，再由其传给敌方间者。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "非圣智不能用间，非仁义不能使间，非微妙不能得间之实。",
-    "translation": "不是才智过人的将帅不能使用间谍；不是仁慈慷慨的将帅也不能使用间谍；不是用心精细、手段巧妙的将帅不能取得间谍的真实情报。"
+    "original": "生間者，反報也。",
+    "translation": "生间，是能够回来报告情报的人。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "微哉！",
-    "translation": "微妙啊！"
+    "original": "故三軍之事，莫親於間，賞莫厚於間，事莫密於間，",
+    "translation": "军中事务，没有比间者更需亲近信任的，没有比其更宜厚赏的，也没有比相关事务更需保密的。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "微哉！",
-    "translation": "微妙啊！"
+    "original": "非聖智不能用間，非仁義不能使間，非微妙不能得間之實。",
+    "translation": "没有明智不能善用间，没有仁义不能使其尽力，没有精细判断不能取得真实情报。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "无所不用间也。",
-    "translation": "真是无处不可使用间谍呀！"
+    "original": "微哉！微哉！",
+    "translation": "精微啊，精微啊！",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "间事未发，而先闻者，间与所告者皆死。",
-    "translation": "用间的计谋尚未施行，就被泄露出去，间谍和知道机密的人都要处死。"
+    "original": "無所不用間也。",
+    "translation": "各方面都可能需要掌握隐秘情况。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡军之所欲击，城之所欲攻，人之所欲杀，必先知其守将，左右，谒者，门者，舍人之姓名，令吾间必索知之。",
-    "translation": "凡是要攻击的敌方军队，要攻的敌人城邑，要斩杀的敌方人员，必须预先了解那些守城将帅、左右亲信、掌管传达、通报的官员、负责守门的官吏以及门客幕僚的姓名，命令我方间谍一定要侦察清楚。"
+    "original": "間事未發而先聞者，間與所告者皆死。",
+    "translation": "机密尚未实行却已泄露，原书规定间者和知情泄密者都处死。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "必索敌人之间来间我者，因而利之，导而舍之，故反间可得而用也。",
-    "translation": "必须搜索出敌方派来侦察我方的间谍，以便依据情况进行重金收买、优礼款待，要经过诱导交给任务，然后放他回去，这样，反间就可以为我所用了。"
+    "original": "凡軍之所欲擊，城之所欲攻，人之所欲殺，必先知其守將、左右、謁者、門者、舍人之姓名，令吾間必索知之。",
+    "translation": "准备打击的军队、攻击的城邑、针对的人，都要先了解守将、近侍、通报者、守门者与门客的姓名，让掌情报者查明。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "因是而知之，故乡间、内间可得而使也；因是而知之，故死间为诳事，可使告敌。",
-    "translation": "从反间那里得知敌人情况之后，所以乡间、内间就可得以使用了。因从反间那里得知敌人情况，所以散布给死间的虚假情况就可以传给敌人。"
+    "original": "必索敵人之間來間我者，因而利之，導而舍之，故反間可得而用也；",
+    "translation": "要查知敌方派来刺探的人，给以利益、加以引导安置，才可能转为反间。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "因是而知之，故生间可使如期。",
-    "translation": "因从反间那里得知敌人情况，所以生间就可遵照预定的期限，回来报告敌情。"
+    "original": "因是而知之，故鄉間、內間可得而使也；因是而知之，故死間為誑事，可使告敵；",
+    "translation": "由反间掌握情况，才便于使用乡间、内间；也才知道怎样使虚假信息通过死间传向敌方。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "五间之事，主必知之，知之必在于反间，故反间不可不厚也。",
-    "translation": "五种间谍使用之事，国君都必须懂得，其中的关键在于会用反间。所以，对反间不可不给予优厚的待遇。"
+    "original": "因是而知之，故生間可使如期。",
+    "translation": "也由此，使生间能够按预定要求返回报告。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "昔殷之兴也，伊挚在夏；周之兴也，吕牙在殷。",
-    "translation": "从前商朝的兴起，是由于重用了在夏为臣的伊尹；周朝的兴起，是由于重用了在殷为官的姜子牙。"
+    "original": "五間之事，主必知之，知之必在於反間，故反間不可不厚也。",
+    "translation": "五间事务，主将必须了解；掌握这些尤其依赖反间，所以不可不厚待反间。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "故惟明君贤将，能以上智为间者，必成大功。",
-    "translation": "所以，明智的国君、贤能的将帅，能用极有智谋的人做间谍，一定能成就大的功业。"
+    "original": "昔殷之興也，伊摯在夏；周之興也，呂牙在殷。",
+    "translation": "从前商朝兴起，伊挚曾在夏；周朝兴起，吕牙曾在商。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "此兵之要，三军之所恃而动也。",
-    "translation": "这是用兵作战的重要一着，整个军队都要依靠间谍提供情报而采取行动。"
+    "original": "故明君賢將，能以上智為間者，必成大功。",
+    "translation": "所以，明君贤将能用极明智的人掌握隐情，就能成就大功。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "此兵之要，三軍之所恃而動也。",
+    "translation": "这是用兵的重要关键，是大军据以行动的凭借。",
+    "originalSource": "孫子兵法",
+    "translationSourceId": "project-ai-independent-20261026"
   }
 ]

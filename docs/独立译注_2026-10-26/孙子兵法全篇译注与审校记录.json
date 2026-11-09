@@ -1,0 +1,3838 @@
+[
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 0,
+    "original": "孫子曰：兵者，國之大事，死生之地，存亡之道，不可不察也。",
+    "translation": "孙子说：军事关系国家大事，关乎人的生死和国家的存亡，不能不认真考察。",
+    "notes": "“孙子”〔义项1〕：传统对孙武的尊称。孙武为春秋末年军事思想人物，传统以《孙子兵法》相归属，书中材料形成与传承问题仍可另作文本研究。\n“兵”〔义项1〕：战争、军事行动或用兵之事，古代论兵常以此统称有关军队、作战与国家动员的事务，不只指士兵个人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1d6b71efe2d955c7",
+      "ref-ceca5a491bd5792b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 1,
+    "original": "故經之以五事，校之以七計，而索其情：一曰道，二曰天，三曰地，四曰將，五曰法。\n道者，令民與上同意，可與之死，可與之生，而不畏危也。",
+    "translation": "因此，用五项条件作纲领，用七方面比较来探求实际情况。五项是道、天、地、将、法。所谓道，是使民众与上位者意愿一致，能够同生共死，而不惧危险。",
+    "notes": "“经”〔义项3〕：以某种纲领加以考察、衡量，古代论事可将列定的项目作为经纬，作动词。\n“校”〔义项1〕：比较、核对，依据相同项目衡量不同对象，与校舍、学校的名词义不同。\n“情”〔义项1〕：事情的实际情况、实情，古代可用于敌情、政情等；与喜怒哀乐的感情义不同。\n“同意”〔义项1〕：意向、意志相同，古代可用于上下同心的关系；与现代表示对某项意见作肯定答复的习惯用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c9b910dc7adcfc47",
+      "ref-5c522a1465185b74",
+      "ref-3d38a3829285b5d7",
+      "ref-28f232bef62a68e6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 2,
+    "original": "天者，陰陽、寒暑、時制也。",
+    "translation": "天，是阴阳明晦、寒暑变化和时令节候。",
+    "notes": "“天”〔义项2〕：天时、时令和气候条件，古代兵农论述中常包含寒暑、昼夜等，与天命、天帝等观念义分开。\n“阴阳”〔义项1〕：古代解释事物相对属性及其变化关系的概念，如明暗、动静、开合等。各家具体对应有别，不能把所有用法限定为两种固定实物。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7447ba4447efa321",
+      "ref-4ca52b322868773f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 3,
+    "original": "地者，高下、遠近、險易、廣狹、死生也。",
+    "translation": "地，是高低、远近、险阻或平易、宽阔或狭窄，以及有利于生存还是容易陷于死亡。",
+    "notes": "“地”〔义项1〕：地域、地势与相关条件，军事论述可包含远近、险易、广狭及其对行动的影响。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1f9b75847311da31"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 4,
+    "original": "將者，智、信、仁、勇、嚴也。",
+    "translation": "将，是主将的智慧、信用、仁爱、勇气与严整。",
+    "notes": "“将”〔义项1〕：统领军队的人，古代军队的指挥者。与将要的副词义、拿持的动词义应分开。\n“智”〔义项1〕：辨别、理解事理并作出适当判断的能力，儒家常把它列为德目之一；古书也可写作“知”。\n“信”〔义项1〕：诚实、可靠，能够遵守所说的话与承担的约定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a07cdae6ab1d1874",
+      "ref-deb1d4baf7ea93d5",
+      "ref-b177c1063cc6db14"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 5,
+    "original": "法者，曲制、官道、主用也。",
+    "translation": "法，是编制制度、官职分工和军需费用的管理。",
+    "notes": "“法”〔义项2〕：军队的组织、号令、分职与资源管理等制度，古代论兵的“法”不只指刑罚条文。\n“曲制”〔义项1〕：军队部曲的编组与节制，包括兵众如何分属、如何以旗鼓等协调行动的制度。\n“官道”〔义项1〕：古兵书中关于分职与军需交通的用语，古注多以“官”为职官分任、“道”为粮饷道路解释，也有将两字合说官制的解释。\n“主用”〔义项1〕：掌管军资与用度的制度。古注有以“主”为职掌军资者、“用”为所需费用物资的解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-67b76508780b5a77",
+      "ref-366c69c9292ce80b",
+      "ref-e542ad9f36d85a4a",
+      "ref-7774114a5dd7dbad"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 6,
+    "original": "凡此五者，將莫不聞，知之者勝，不知者不勝。",
+    "translation": "这五项，将领没有没听过的；真正懂得运用的能胜，不懂得的不能胜。",
+    "notes": "“将”〔义项1〕：统领军队的人，古代军队的指挥者。与将要的副词义、拿持的动词义应分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b1a07d27cf9fa765"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 7,
+    "original": "故校之以七計而索其情，曰：主孰有道？",
+    "translation": "所以，要通过七方面比较探求情况：哪一方君主更能使人归心？",
+    "notes": "“校”〔义项1〕：比较、核对，依据相同项目衡量不同对象，与校舍、学校的名词义不同。\n“主”〔义项1〕：君主、主持国家政令的人，古代兵书常与统兵的将领相对称述；与主张、主要的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3f315ce1175e17b3",
+      "ref-eba9aff0602945b1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 8,
+    "original": "將孰有能？",
+    "translation": "哪一方将领更有才能？",
+    "notes": "“将”〔义项1〕：统领军队的人，古代军队的指挥者。与将要的副词义、拿持的动词义应分开。\n“能”〔义项2〕：能够胜任所任事务的才能，古代论将可包括判断、组织、指挥等方面；与表示可能的助动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-09a0c0f6dcd58eac",
+      "ref-0b1d69b03dab0bd7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 9,
+    "original": "天地孰得？",
+    "translation": "哪一方更得天时与地利？",
+    "notes": "“天”〔义项2〕：天时、时令和气候条件，古代兵农论述中常包含寒暑、昼夜等，与天命、天帝等观念义分开。\n“地”〔义项1〕：地域、地势与相关条件，军事论述可包含远近、险易、广狭及其对行动的影响。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-888642d1e0820a87",
+      "ref-49687aad50ec4a5b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 10,
+    "original": "法令孰行？",
+    "translation": "哪一方法令更能贯彻？",
+    "notes": "“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-173503a64cfd55e0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 11,
+    "original": "兵眾孰強？",
+    "translation": "哪一方兵力更强？",
+    "notes": "“兵”〔义项2〕：军队、武装力量，古代可作集合名词表示一定兵力；与战争、兵器等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-43d2b5a2cb0447ef"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 12,
+    "original": "士卒孰練？",
+    "translation": "哪一方士兵训练更熟？",
+    "notes": "“练”〔义项1〕：训练、熟练，古代兵事中可指兵众对号令、器械、阵法等已熟习。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6009fb7b37abb86a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 13,
+    "original": "賞罰孰明？",
+    "translation": "哪一方赏罚更明白、公允？",
+    "notes": "“明”〔义项3〕：明白、清楚，形容制度、赏罚等有明确标准并为人所知；与光亮的本义和明察的能力义有所区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-264ab6cc57aceeab"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 14,
+    "original": "吾以此知勝負矣。",
+    "translation": "我凭这些来判断胜负。",
+    "notes": "“胜负”〔义项1〕：胜利与失败，古代争战、技艺、论辩等都可用来称结果的优劣。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3c89fd39ae1a03b4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 15,
+    "original": "將聽吾計，用之必勝，留之；將不聽吾計，用之必敗，去之。",
+    "translation": "将领若采纳我的筹划，任用他就有取胜把握，应留下；不采纳，任用就会失败，应让他离去。",
+    "notes": "“计”〔义项1〕：计谋、筹划与比较所得的方案，古代论兵常指根据条件作出的用兵判断；与计数的动作义分开。\n“留”〔义项1〕：保留、留下继续任用，古代可用于人事取舍，区别于停留在某地的用法。\n【文献校记】“将听吾计”的“将”在句法、指代上有将领、将要等不同解释，通用词条不代替这处句读的选择。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3c0b24ea273c705c",
+      "ref-eebc153698dd239c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“将听吾计”的“将”在句法、指代上有将领、将要等不同解释，通用词条不代替这处句读的选择。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 16,
+    "original": "計利以聽，乃為之勢，以佐其外。",
+    "translation": "有利的筹划得到采纳后，还要创造有利态势，来配合计划之外的实际变化。",
+    "notes": "“势”〔义项2〕：由兵力部署、地形、时机和行动配合形成的态势与力量，古代兵论常借水流、张弩等比喻说明其作用。\n“佐”〔义项1〕：帮助、辅助，也可名词化指辅佐者，古代政治军事与一般论事皆可用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-61290241d9d5f037",
+      "ref-362068e4c6f1e11a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 17,
+    "original": "勢者，因利而制權也。兵者，詭道也。",
+    "translation": "所谓势，就是依据有利条件，灵活调整处置。军事行动，是运用欺敌的道路。",
+    "notes": "“势”〔义项2〕：由兵力部署、地形、时机和行动配合形成的态势与力量，古代兵论常借水流、张弩等比喻说明其作用。\n“权”〔义项1〕：衡量具体情势而作适当变通，古代伦理、政治与兵棋论述均可用；由秤锤、权衡轻重的意义引申。\n“诡道”〔义项1〕：出奇、隐蔽意图、使对手判断失误的方法。古代兵法中用于对敌策略的讨论，不等同于一般交往中的同一行为评价。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-715c60f6805d18c1",
+      "ref-6b9b4222a81b5ac0",
+      "ref-c980c011e1795f9b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 18,
+    "original": "故能而示之不能，用而示之不用，近而示之遠，遠而示之近。利而誘之，亂而取之，實而備之，強而避之，怒而撓之，卑而驕之，佚而勞之，親而離之。攻其無備，出其不意。",
+    "translation": "所以，有能力却显得无能力，准备行动却显得不行动；近处使敌以为远，远处使敌以为近。用利益引诱，趁混乱取胜；对方充实就防备，对方强大就避开；易怒就扰动，示以谦卑使其骄傲；安逸就使其疲劳，亲密就离间。攻击没有准备的地方，在没有预料时出现。",
+    "notes": "“佚”〔义项1〕：同“逸”，安逸、从容而力量有余，兵法常与劳疲相对；与散失、亡佚的用法不同。\n“挠”〔义项1〕：扰乱、搅动，使对方不能保持原有的稳定状态；与屈挠、弯曲等意义有关。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2b8e8b328da31741",
+      "ref-54c5e649d5b75bc0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 19,
+    "original": "此兵家之勝，不可先傳也。",
+    "translation": "这些是军事取胜的要领，不能在事先机械地说定。",
+    "notes": "“传”〔义项2〕：传授、转告，古代论事可用于把方法、意图提前告知别人；与君位相传、传记名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-eb3dcab07014e92c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 20,
+    "original": "夫未戰而廟算勝者，得算多也；未戰而廟算不勝者，得算少也。",
+    "translation": "交战前，在庙堂筹算就判断能够获胜，是有利条件多；判断不能获胜，是有利条件少。",
+    "notes": "“庙算”〔义项1〕：古代出兵前在庙堂中比较敌我条件、商议战事的筹算，亦可概称战前决策。\n“算”〔义项1〕：事先筹划、比较条件、计算利弊，古代兵法与棋论常用；可以包括形势判断，不限于机械计数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9dab27d240f417b5",
+      "ref-5aac34e4ada88593"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 21,
+    "original": "多算勝，少算不勝，而況於無算乎？",
+    "translation": "筹算所得多，取胜的可能便大；所得少，便难胜，更何况毫无筹算呢？",
+    "notes": "“算”〔义项1〕：事先筹划、比较条件、计算利弊，古代兵法与棋论常用；可以包括形势判断，不限于机械计数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8107ad95924e1c9b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 22,
+    "original": "吾以此觀之，勝負見矣。",
+    "translation": "我由这些观察，便能看出胜负趋向。",
+    "notes": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-36beedd4aa34ef18"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 23,
+    "original": "孫子曰：凡用兵之法，馳車千駟，革車千乘，帶甲十萬，千里饋糧，則內外之費，賓客之用，膠漆之材，車甲之奉，日費千金，然後十萬之師舉矣。",
+    "translation": "孙子说：按用兵的一般情形，动用快速战车一千乘、运输重车一千乘、披甲士兵十万人，越千里运粮，加上境内境外开支、接待往来人员的费用、胶漆材料及车甲供给，每日耗费巨大，才能使这十万大军出动。",
+    "notes": "“驰车”〔义项1〕：古代用于作战、行进较快的战车，兵书中常与承载物资的重车相对称述，具体车制因时代而异。\n“驷”〔义项1〕：四匹马为一组，古代通常用于驾一乘车，也可由此计称车马数量。\n“革车”〔义项1〕：古代以皮革等加固、用于军中的车辆，相关兵注常与辎重、载运器材相联系；具体职能与轻车的区别须按车制辨别。\n“带甲”〔义项1〕：穿戴铠甲的人，古代军队动员叙述常借以称士卒数量；“带”取佩带、披着之义。\n“馈粮”〔义项1〕：向行军、驻军处输送粮食，古代后勤的重要活动，“馈”取输送、供给义。\n“奉”〔义项1〕：供给、供养，古代可名词化指所需供应、用度；与奉承、尊奉等用法分开。\n“金”〔义项1〕：金属或金属货币的通称，古代按时代可涉及不同材质和计量。“千金”等不能直接折为现代固定货币金额。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1387767d1048d273",
+      "ref-06af72f6faebaafb",
+      "ref-358272143ccb5c60",
+      "ref-637a35477c2df924",
+      "ref-f0e99a39c523dbca",
+      "ref-c7d40116284bbf2a",
+      "ref-6effc2298592303b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 24,
+    "original": "其用戰也，貴勝，久則鈍兵挫銳，攻城則力屈，久暴師則國用不足。",
+    "translation": "用兵贵在取得胜利；拖久了，武器损钝、锐气消磨；攻城使力量困竭，长期暴露军队在外，又使国家财用不足。",
+    "notes": "“钝兵”〔义项1〕：兵器变钝或兵力疲敝，古代论兵可借兵刃迟钝的形象说明长期作战后效能下降。\n“挫锐”〔义项1〕：损伤锐利、锐气，古代可用于武器、军心及进取势头。\n“暴”〔义项1〕：暴露、长期处于外面，古代军旅叙述可指军队久驻野外；与暴烈的性情义分开。\n“贵”〔义项1〕：看重、以为重要，形容词贵用作动词，古代论事常用来表示取舍先后。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b9e830b33675ee87",
+      "ref-08a81f6179659c6b",
+      "ref-2e2d097ad3afbb18",
+      "ref-c7bc45a521cf1e1f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 25,
+    "original": "夫鈍兵挫銳，屈力殫貨，則諸侯乘其弊而起，雖有智者，不能善其後矣。",
+    "translation": "武器损钝、锐气消磨，力量衰竭、财货耗尽，其他诸侯就会趁虚而起；即使有智者，也难以善后。",
+    "notes": "“殚”〔义项1〕：用尽、耗尽，也可作副词表示完全、尽力，与数量多少本身不同。\n“弊”〔义项1〕：弊病、缺点、可以被利用的漏洞，兵棋论中可指自身或对手的弱点。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8029a8345e1c5f60",
+      "ref-4f0bffc2b1328304"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 26,
+    "original": "故兵聞拙速，未睹巧之久也。",
+    "translation": "所以，只听说用兵虽然不够精巧，却能迅速解决；未见凭机巧而久拖仍有好处的。",
+    "notes": "“拙速”〔义项1〕：虽非精巧周密却能迅速结束的作战方式，是古代讨论战争成本、时效的术语，与长期拖延而自称巧妙相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9a42b93bccc090b5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 27,
+    "original": "夫兵久而國利者，未之有也。",
+    "translation": "战争拖得长久而国家还能获利，这样的事未曾见过。",
+    "notes": "“兵”〔义项1〕：战争、军事行动或用兵之事，古代论兵常以此统称有关军队、作战与国家动员的事务，不只指士兵个人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-29245e07688a3a6f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 28,
+    "original": "故不盡知用兵之害者，則不能盡知用兵之利也。",
+    "translation": "所以，不能充分明白用兵的危害，也就不能充分明白用兵的利益。",
+    "notes": "“害”〔义项1〕：损害、祸患或不利的条件，古代可与利相对，既有名词也有动词用法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7c6a53ea7cdc3f56"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 29,
+    "original": "善用兵者，役不再籍，糧不三載；取用於國，因糧於敵，故軍食可足也。",
+    "translation": "善于用兵的人，不反复征调，不多次从国内运粮；装备等取自本国，粮食则设法利用敌地供给，军粮因而可以充足。",
+    "notes": "“籍”〔义项1〕：登记名籍并据以征发，古代兵役、赋役制度中可用作动词；与书籍的名词义不同。\n“因粮”〔义项1〕：依靠所在地区取得军粮，古代兵书常与本国远途输粮相对，属于军需来源的论述。\n【文献校记】“役不再籍、粮不三载”的数目含有对动员与补给次数的强调，具体训释与制度背景应另核，不当作现代固定后勤配额。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-18813a72dddcd490",
+      "ref-dc0cd401b0f53690"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“役不再籍、粮不三载”的数目含有对动员与补给次数的强调，具体训释与制度背景应另核，不当作现代固定后勤配额。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 30,
+    "original": "國之貧於師者遠輸，遠輸則百姓貧；近師者貴賣，貴賣則百姓財竭，財竭則急於丘役。",
+    "translation": "国家因军队而贫困，往往在于远途输送；远运使百姓贫困。军队附近物价高涨，也使民财耗尽；财尽之后，赋役又更急迫。",
+    "notes": "“丘役”〔义项1〕：古代按田土、居民组织征发的军赋、徭役。丘为一定土地或基层编制单位，具体数制随文献时代而不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ec8f6fc40f0c6aa0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 31,
+    "original": "力屈財殫，中原內虛於家。百姓之費，十去其七；公家之費，破車罷馬，甲胄矢弩，戟楯蔽櫓，丘牛大車，十去其六。",
+    "translation": "人力与财力都耗尽，国内各家空虚。百姓财费大约损去十分之七；官府因战车损坏、马匹疲敝，以及甲胄、弓弩、戟盾、蔽橹、耕牛、大车等耗损，也约去十分之六。",
+    "notes": "“殚”〔义项1〕：用尽、耗尽，也可作副词表示完全、尽力，与数量多少本身不同。\n“罢”〔义项1〕：通“疲”，疲乏、疲惫，可用于人马；与停止、罢免的动词义不同。\n“甲胄”〔义项1〕：甲为护身的铠甲，胄为护头的头盔，合称古代防护装备，材料、形制因时代而异。\n“楯”〔义项1〕：与“盾”相通，抵御兵器的防护器具；古籍中形制、大小有多种，不等同于所有櫓具。\n“橹”〔义项1〕：古代大盾，可用于遮护人员、攻城作业；与船上划水的橹及望楼等同形词用法分开。\n“去”〔义项3〕：失去、耗掉，古代以总数与所去之数相比较时可表示支出、耗损的份额；与离开的动作义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1c05d801b93d05b8",
+      "ref-3e14e68fbc090e9a",
+      "ref-093fb0efbcacda71",
+      "ref-c28d682ccb31ac4f",
+      "ref-b8490b953acbb690",
+      "ref-5cbfb4724aaf8dd5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 32,
+    "original": "故智將務食於敵，食敵一鍾，當吾二十鍾；萁稈一石，當吾二十石。",
+    "translation": "所以，明智将领重视就敌取食：在敌地得到一钟粮，抵得从本国远运二十钟；就地得到一石草料，也抵得远运二十石。",
+    "notes": "“钟”〔义项1〕：古代容量单位，常用于计量粮食，具体折合随地域、制度而异，不能脱离时代换作统一现代升数。\n“石”〔义项1〕：古代衡量粮食、秣草等的单位，历史上有重量、容量两类用法，具体换算须依时代、物类与制度。\n“萁秆”〔义项1〕：豆秸、禾秆等可作牲畜饲料的植物茎秆，古代军需中与马牛饲养有关。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cfd5623c4e3a1fc0",
+      "ref-34e8109b96f760ce",
+      "ref-9aa9743843f902c2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 33,
+    "original": "故殺敵者，怒也；取敵之利者，貨也。",
+    "translation": "激励士兵奋战杀敌，要调动愤激之心；要使士兵夺取敌方物资，就用财物奖励。",
+    "notes": "“货”〔义项1〕：财货、可供交换或赏赐的物资，不只指现代商店里的商品，也可与金钱并称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4e76f1a5870307ca"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 34,
+    "original": "故",
+    "translation": "因此，",
+    "notes": "“故”〔义项2〕：所以、因此，用来承接前文原因而引出结论；与旧人、旧物及事情原因的名词义分开。\n【文献校记】本段仅“故”，与前后文连读；为解释连接作用立虚词引用，不另造整段义理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-06ab10cef4eefde6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "本段仅“故”，与前后文连读；为解释连接作用立虚词引用，不另造整段义理。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 35,
+    "original": "車戰，得車十乘以上，賞其先得者，而更其旌旗。車雜而乘之，卒善而養之，是謂勝敵而益強。",
+    "translation": "车战中，缴获敌车十乘以上，要奖赏最先有功者，并换上本方旗帜；把缴获车辆编入自己的队伍，善待俘获士卒并供养他们。这叫战胜敌人后使自己更强。",
+    "notes": "“旌旗”〔义项1〕：军队用于标识、传令、指挥的旗帜，不同旗形、颜色可代表不同部属或命令。\n“乘”〔义项2〕：古代计数车的单位，常连同驾车之马、随车士卒等说明军赋规模；与乘坐的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-91f6d15b2ac38fca",
+      "ref-eba69c4c4192c2ba"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 36,
+    "original": "故兵貴勝，不貴久。",
+    "translation": "所以，用兵贵在获胜，不贵在旷日持久。",
+    "notes": "“兵”〔义项1〕：战争、军事行动或用兵之事，古代论兵常以此统称有关军队、作战与国家动员的事务，不只指士兵个人。\n“贵”〔义项1〕：看重、以为重要，形容词贵用作动词，古代论事常用来表示取舍先后。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5ba8b3d3faf0a2aa",
+      "ref-dbec76a428cd9d4b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 37,
+    "original": "故知兵之將，民之司命，國家安危之主也。",
+    "translation": "所以，懂得军事的将领，关系民众的生命，掌握国家安危的关键。",
+    "notes": "“司命”〔义项1〕：古代掌管生命的神名或职掌意象，后可借指对生命安危具有重大影响的人或因素。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d914c011cf20b7cc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 38,
+    "original": "孫子曰：凡用兵之法，全國為上，破國次之；全軍為上，破軍次之；全旅為上，破旅次之；全卒為上，破卒次之；全伍為上，破伍次之。",
+    "translation": "孙子说：用兵，以完整保全对方国家而使其屈服为上，毁坏它次之；保全其军为上，击破次之；对旅、卒、伍等各级队伍，也以完整使其屈服为上，破坏次之。",
+    "notes": "“全”〔义项1〕：使保持完整、保全，不经严重损坏而达到目的，古兵论可用于国、军及部伍等对象。\n“旅”〔义项1〕：古代军队的一级编组，周礼体系通常以五百人为旅，实际规模与层级随时代而异；与旅行的动词义不同。\n“卒”〔义项1〕：古代军队的一种编组，周礼体系通常以百人为卒；也可泛指士卒，编组义与个人称谓义须分开。\n“伍”〔义项1〕：古代常以五人为伍，是军队、居民互保等基层编组名称，具体制度因时代而变化。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8fe9f02709b07050",
+      "ref-4ca87a30b0aaaf50",
+      "ref-e90984c43a6947d6",
+      "ref-dfb3bfb29c170ed8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 39,
+    "original": "是故百戰百勝，非善之善者也；不戰而屈人之兵，善之善者也。",
+    "translation": "所以，百战百胜，还不是最好的；不经交战便使对方军队屈服，才是最好。",
+    "notes": "“屈”〔义项1〕：使对方屈服、受制，古代兵事论述中常用作使动，与弯曲的形状义相关而有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c179be16865c26e5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 40,
+    "original": "故上兵伐謀，其次伐交，其次伐兵，其下攻城。",
+    "translation": "因此，上等用兵在挫败敌方谋划，其次破坏其外交联合，其次打击军队，最下才是攻城。",
+    "notes": "“伐”〔义项1〕：攻击、讨伐，古代既可指武力攻打，也可用来描述破坏对方谋划、外交等；与砍伐、夸功的用法分开。\n“交”〔义项1〕：与其他邦国建立的关系、联盟，古代兵书可将破坏对方结盟作为谋略层次之一。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9906c204cde7d8aa",
+      "ref-ed0f8745f3a577d8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 41,
+    "original": "攻城之法，為不得已。",
+    "translation": "攻城，是不得已才采用的办法。",
+    "notes": "“不得已”〔义项1〕：没有其他适当办法，不得不如此，古代常用于说明行动是在条件限制下采取。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-22cec0074169b7df"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 42,
+    "original": "修櫓轒轀，具器械，三月而後成；距闉，又三月而後已。將不勝其忿，而蟻附之，殺士三分之一，而城不拔者，此攻之災也。",
+    "translation": "修造蔽护器具和攻城车辆，备齐器械，要三个月才成；堆筑攻城土山，又要三个月。将领若压不住愤怒，令士兵像蚂蚁般攀附城墙，死伤三分之一还攻不下城，就是攻城的灾难。",
+    "notes": "“橹”〔义项1〕：古代大盾，可用于遮护人员、攻城作业；与船上划水的橹及望楼等同形词用法分开。\n“轒辒”〔义项1〕：古代攻城时遮护人员作业、运土等的车辆，古注常形容为上有防护的车具；具体形制须据军械资料区分。\n“距闉”〔义项1〕：为逼近、登临城墙而堆筑的土山、土垒，“闉”与城门、城郭有关；与自然山丘不同。\n“蚁附”〔义项1〕：士卒像蚂蚁一样密集攀附城壁的攻城方式，古代用此形容未经充分准备便强攻造成的状态。\n“拔”〔义项1〕：攻下、夺取城邑或据点，古代军事记述常见；与拔出草木的本义分开。\n“胜”〔义项1〕：能够承受、控制，古代可用于情绪、力量等；与战胜、列举不尽的用法须区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f1b4223e6f055891",
+      "ref-5c420cd67acd4530",
+      "ref-9bbecf69b20e15d3",
+      "ref-c64a46585cc4e275",
+      "ref-c49b1a921213b971",
+      "ref-b8718aabbbc53a46"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 43,
+    "original": "故善用兵者，屈人之兵而非戰也，拔人之城而非攻也，毀人之國而非久也，必以全爭於天下，",
+    "translation": "所以，善用兵的人使敌军屈服而不靠交战，取城而不靠强攻，摧解敌国而不靠长期耗战，务求以保全的方式争胜于天下，",
+    "notes": "“屈”〔义项1〕：使对方屈服、受制，古代兵事论述中常用作使动，与弯曲的形状义相关而有别。\n“拔”〔义项1〕：攻下、夺取城邑或据点，古代军事记述常见；与拔出草木的本义分开。\n“全”〔义项1〕：使保持完整、保全，不经严重损坏而达到目的，古兵论可用于国、军及部伍等对象。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7fe0ea51d97f7e85",
+      "ref-882470db8fcca1b1",
+      "ref-3a84dade9348d1e7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 44,
+    "original": "故兵不頓而利可全，此謀攻之法也。",
+    "translation": "于是军队不受严重挫损，利益也能较完整地保存。这就是谋攻的办法。",
+    "notes": "“顿”〔义项2〕：古书中可通“钝”，疲惫、受挫、损伤，常用于兵力、器械等；与停顿、安置等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-78e57af46b9bb3a3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 45,
+    "original": "故用兵之法，十則圍之，五則攻之，倍則分之，敵則能戰之，少則能守之，不若則能避之。故小敵之堅，大敵之擒也。",
+    "translation": "用兵，力量十倍可考虑包围，五倍可进攻，两倍可分制对方；相当时须善于交战，少时须善守，不如时须避开。所以，小力硬抗大敌，会被强敌擒获。",
+    "notes": "“敌”〔义项1〕：力量相当、能够相抗，用作动词或形容性谓语；与敌人、敌军的名词义不同。\n【文献校记】“少则能守之”等文字在传本中有差异，数量条件也是兵法论述的概括，不把它改为确定的现代作战公式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-90d58fc9bda8e974"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“少则能守之”等文字在传本中有差异，数量条件也是兵法论述的概括，不把它改为确定的现代作战公式。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 46,
+    "original": "夫將者，國之輔也。",
+    "translation": "将领，是国家的辅佐。",
+    "notes": "“辅”〔义项1〕：辅佐、帮助，也可指承担辅佐职责的人，古代常用于君臣政治关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4b57aa73409e6847"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 47,
+    "original": "輔周則國必強，輔隙則國必弱。",
+    "translation": "辅佐周密，国家就强；辅佐有隙，国家就弱。",
+    "notes": "“周”〔义项1〕：周全、完备，指考虑或安排没有明显遗漏；与环绕一周、周朝等用法不同。\n“隙”〔义项1〕：空隙、缺陷、不周到之处，古代论人、论政可借以说明辅佐或配合不严密。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-014a125861e906c9",
+      "ref-015044192ac01c50"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 48,
+    "original": "故君之所以患於軍者三：不知軍之不可以進而謂之進，不知軍之不可以退而謂之退，是為縻軍；不知三軍之事，而同三軍之政，則軍士惑矣；不知三軍之權，而同三軍之任，則軍士疑矣。",
+    "translation": "君主给军队带来祸患有三种：不知军队不能进却命进，不能退却命退，这是束缚军队；不懂军中事务，却用不合适的政务方式干预，士卒便迷惑；不懂临机权变，却干预军中职任，士卒便疑虑。",
+    "notes": "“縻”〔义项2〕：捆束、牵制，使不能自由行动，古代军政论述可用来描述统帅受不当干预，与维系联络义有别。\n“三军”〔义项1〕：古代军队总称，名称与左中右或上中下等分军制度有关，但不同文献不必都实指三个同样规模的编组。\n“权”〔义项1〕：衡量具体情势而作适当变通，古代伦理、政治与兵棋论述均可用；由秤锤、权衡轻重的意义引申。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-213a8eb1a2903e55",
+      "ref-18346465607fe90f",
+      "ref-6c807f1184582778"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 49,
+    "original": "三軍既惑且疑，則諸侯之難至矣，是謂亂軍引勝。",
+    "translation": "军队既迷惑又疑虑，诸侯的威胁就会到来；这叫扰乱自己的军队，把取胜机会送给别人。",
+    "notes": "“诸侯”〔义项1〕：古代受封或占有一定邦国、统辖其地的君主，周代礼制还按爵位分等；与普通官吏不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4c8539e5099d22eb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 50,
+    "original": "故知勝有五：知可以戰與不可以戰者勝，識衆寡之用者勝，上下同欲者勝，以虞待不虞者勝，將能而君不御者勝。",
+    "translation": "判断胜势有五点：知道可战与不可战，懂得多与少怎样运用，上下目标一致，以有准备应对无准备，将领有能而君主不作不当牵制。具备这些，便有取胜条件。",
+    "notes": "“众寡”〔义项1〕：数量、力量的多与少，军事、棋局中常用于比较双方局部或整体的实力。\n“虞”〔义项1〕：预料、考虑并加以防备，兵法中“有虞”“不虞”分别表示有准备、没有准备。\n“御”〔义项1〕：控制、干预，古代论将可指君主对现场指挥的牵制；与驾车、抵御等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c344a2cbae21b9f4",
+      "ref-49a308a5410ef5d5",
+      "ref-83f8ab93cad33f45"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 51,
+    "original": "此五者，知勝之道也。",
+    "translation": "这五点，是认识取胜条件的方法。",
+    "notes": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b3adbff436ef1d8d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 52,
+    "original": "故曰：知彼知己，百戰不殆；不知彼而知己，一勝一負；不知彼不知己，每戰必殆。",
+    "translation": "所以说，了解敌人也了解自己，多次交战也不致陷入危险；不知敌而只知己，胜负互见；双方都不了解，每次作战都危险。",
+    "notes": "“殆”〔义项1〕：危险、接近危殆。与表示大概的推测副词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-498dd8c8754da1b5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 53,
+    "original": "孫子曰：昔之善戰者，先為不可勝，以待敵之可勝。",
+    "translation": "孙子说：过去善战的人，先使自己不易被击败，再等待敌人出现可被击败的机会。",
+    "notes": "“可胜”〔义项1〕：存在能够击败的条件，可用来描述对方露出的弱点；也可随句法表示自己有获胜的可能，引用时须辨明主客。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d7e8c6d165134a89"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 54,
+    "original": "不可勝在己，可勝在敵。故善戰者，能為不可勝，不能使敵之必可勝。",
+    "translation": "不被击败，取决于自身；可击败的机会，取决于敌人。因此，善战者能使自己不败，却不能让敌人必然露出可败之隙。",
+    "notes": "“可胜”〔义项1〕：存在能够击败的条件，可用来描述对方露出的弱点；也可随句法表示自己有获胜的可能，引用时须辨明主客。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e331717b7e0e59c8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 55,
+    "original": "故曰：勝可知，而不可為。",
+    "translation": "所以说，胜机可以认识，却不能凭空强造。",
+    "notes": "“为”〔义项1〕：做成、使某种结果发生，古代可用于讨论人的能力能否改变事情，与判断词是的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-11d738d355b9e742"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 56,
+    "original": "不可勝者，守也；可勝者，攻也。",
+    "translation": "使自己不被击败，重在守；发现对方可以击败，才进攻。",
+    "notes": "“守”〔义项1〕：防守、保持既有条件，古代可用于城邑、军阵或势力的防护，与侍候的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-72db0a477c3fc92f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 57,
+    "original": "守則不足，攻則有餘。",
+    "translation": "采取防守，因进攻条件尚不足；采取进攻，因已有可用的余力。",
+    "notes": "“余”〔义项1〕：有剩余、超过所需的部分，也可形容力量充足；与第一人称自称的余分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c4b68972a9d38f27"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 58,
+    "original": "善守者，藏於九地之下；善攻者，動於九天之上，故能自保而全勝也。",
+    "translation": "善守者藏得像在九地之下，善攻者发动得像从九天之上到来，所以能自保并争取完整胜利。",
+    "notes": "“九地”〔义项1〕：地下极深之处，古代兵论取其隐蔽、难测的形象；与九类作战地域的专门“九地”不是同一义项。\n“九天”〔义项1〕：天空极高之处，古代诗文与兵论可用来形容高远、迅疾或难以防备的形势；九为概数、极数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-480b733ade708a69",
+      "ref-b470502b9524f95a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 59,
+    "original": "見勝不過衆人之所知，非善之善者也；戰勝而天下曰善，非善之善者也。",
+    "translation": "只看见众人都能看见的胜利，不算最好；打赢后让天下都称赞，也还未必是最好。",
+    "notes": "“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9cc1a98857feb28a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 60,
+    "original": "故舉秋毫不為多力，見日月不為明目，聞雷霆不為聰耳。",
+    "translation": "举起秋毫不算力大，看见日月不算眼明，听见雷霆不算耳聪。",
+    "notes": "“秋毫”〔义项1〕：秋季鸟兽新生的细毛，古代以此比喻极细微、极轻小之物，不是固定长度单位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4346041667391203"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 61,
+    "original": "古之所謂善戰者，勝於易勝者也。",
+    "translation": "古人所说善战，是能在对手已容易被击败时取胜。",
+    "notes": "“易”〔义项4〕：容易、难度较小，常与难相对；与平坦地形、交换、改变等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-924a77d51ce15a31"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 62,
+    "original": "故善戰者之勝也，無智名，無勇功。",
+    "translation": "所以，善战者取胜，未必有惊人的智名，也未必有显赫的勇功。",
+    "notes": "“智名”〔义项1〕：以智谋著称的名声，古代论将常与勇功等并举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-24705c380731ab7b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 63,
+    "original": "故其戰勝不忒。不忒者，其所措必勝，勝已敗者也。",
+    "translation": "因此，他取胜少有差失；不差失，在于所安排的条件已能取胜，是胜过已经处于败势的敌人。",
+    "notes": "“忒”〔义项1〕：差错、偏失。古文中常与否定词连用，表示行为或准则没有偏差。\n“措”〔义项2〕：安置、安排、采取某种行动，古代论事可指选择和部署；与停止、搁下的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2efc3f97a672f1fe",
+      "ref-f54ce6cef3eca496"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 64,
+    "original": "故善戰者，立於不敗之地，而不失敵之敗也。",
+    "translation": "所以，善战者立于不败的条件上，也不放过敌方败隙。",
+    "notes": "“败”〔义项1〕：失败、失利，可用于战争、技艺或事业未能达到目标，与毁坏物品的及物用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-32a78dce9276241d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 65,
+    "original": "是故勝兵先勝而後求戰，敗兵先戰而後求勝。",
+    "translation": "因此，胜利的军队先建立胜势再求战，失败的军队先贸然开战再求侥幸取胜。",
+    "notes": "“兵”〔义项2〕：军队、武装力量，古代可作集合名词表示一定兵力；与战争、兵器等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e857e088a7d49fde"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 66,
+    "original": "善用兵者，修道而保法，故能為勝敗之政。",
+    "translation": "善用兵的人，修治使人归心的道，保持法度，因此能够掌握胜败的治理条件。",
+    "notes": "“法”〔义项2〕：军队的组织、号令、分职与资源管理等制度，古代论兵的“法”不只指刑罚条文。\n“政”〔义项1〕：管理、主导，古代可用于掌握治理、胜败等关键事务；与现代行政机关的专名义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a53aaa61e4d533e6",
+      "ref-bcfe87ca9b875947"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 67,
+    "original": "兵法：一曰度，二曰量，三曰數，四曰稱，五曰勝。",
+    "translation": "兵法的衡量次序是：度、量、数、称、胜。",
+    "notes": "“度”〔义项2〕：测量土地、长度等，古代也可引申为估测，作动词；与制度、分寸的名词义分开。\n“量”〔义项1〕：估量、计算能够容纳、产出或使用的数量，古代可用于粮食、资源、人口等对象。\n“数”〔义项4〕：数量、数目，表示可以计数的多少；与频繁的副词义、数术体系的概念义分开。\n“称”〔义项2〕：衡量轻重、比较相对分量，古代可由衡器的计量引申为比较实力；与相称、称呼等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-54d1b38ba0deed33",
+      "ref-a7aeec5d61f4f6c9",
+      "ref-1b605226f3b408dc",
+      "ref-969985518160fc47"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 68,
+    "original": "地生度，度生量，量生數，數生稱，稱生勝。故勝兵若以鎰稱銖，敗兵若以銖稱鎰。",
+    "translation": "地形产生度量依据，度量据以估算容量，容量据以计算数量，数量据以比较力量，比较据以判断胜势。因此，胜军如用一镒去称一铢，败军如用一铢去称一镒。",
+    "notes": "“镒”〔义项1〕：古代重量单位，文献有二十两、二十四两等不同折合的记载。与极小的铢比较时，重在显示数量差距，不宜据一说统一所有时代。\n“铢”〔义项1〕：古代小重量单位，常见一两分二十四铢的制度。诗文也可借指极轻微的分量。\n“称”〔义项2〕：衡量轻重、比较相对分量，古代可由衡器的计量引申为比较实力；与相称、称呼等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7ef5a9d68565a335",
+      "ref-44eb27775d197d07",
+      "ref-8eb82e66151cbd3c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 69,
+    "original": "勝者之戰民也，若決積水於千仞之溪者，形也。",
+    "translation": "胜者使用军队，如从极高的山谷决下积水，这就是形所形成的力量。",
+    "notes": "“民”〔义项1〕：军队中的兵众、士卒，古代兵书有此用法；与一般民众义须按指挥、作战等搭配区分。\n“仞”〔义项1〕：古代长度单位，有七尺、八尺等不同制度解释。“千仞”常作高深的概数，不能无条件折成统一米数。\n【文献校记】“战民”涉及使兵众作战的词法，民不是泛指战地平民；形、势等篇际概念仍有不同解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e21e649a3816c35f",
+      "ref-8b81e07eae79509d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“战民”涉及使兵众作战的词法，民不是泛指战地平民；形、势等篇际概念仍有不同解释。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 70,
+    "original": "孫子曰：凡治衆如治寡，分數是也；鬥衆如鬥寡，形名是也；三軍之衆，可使必受敵而無敗者，奇正是也；兵之所加，如以碫投卵者，虛實是也。",
+    "translation": "孙子说：管理大部队如管理小部队，靠编制分工；指挥大部队如指挥小部队，靠标志号令；大军受敌而不败，靠奇正配合；攻击像石块投向鸡蛋，靠分清虚实。",
+    "notes": "“分数”〔义项1〕：分部、编组及其数量安排，古代用来说明大军如何分属、分任；与现代数学分数或考试分数不同。\n“形名”〔义项1〕：借可见的旗帜形制与可闻的金鼓声号组织行动，古兵注常据此解释军队众而不乱的通信指挥办法。\n“碫”〔义项1〕：坚硬的磨刀石，古代兵书以石击卵比喻强实对脆弱的压倒性力量。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4e70a6554232bbda",
+      "ref-20eae772b5250816",
+      "ref-6f26ac29a416999c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 71,
+    "original": "凡戰者，以正合，以奇勝。",
+    "translation": "一般交战，以正面常规力量接敌，再凭出其不意的力量取胜。",
+    "notes": "“正”〔义项2〕：常规的、正面的部署与方法，与出其不意的“奇”或因时变通的“权”相对；它不直接等于棋盘中的正向行走。\n“奇”〔义项1〕：出于常规之外、使对方难以预料的部署或手段，古代常与“正”相配说明用兵、行棋。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-83cb6f6658787abe",
+      "ref-7e5309273294f5b2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 72,
+    "original": "故善出奇者，無窮如天地，不竭如江海。",
+    "translation": "善于运用奇兵的人，变化如天地无穷，如江海不竭。",
+    "notes": "“奇”〔义项1〕：出于常规之外、使对方难以预料的部署或手段，古代常与“正”相配说明用兵、行棋。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-14f3859713d71372"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 73,
+    "original": "終而復始，日月是也。",
+    "translation": "终而复始，像日月的运行。",
+    "notes": "“终”〔义项1〕：结束、最终，古代可与始相对，描述事情从开始到完成的时序。\n“复”〔义项1〕：又、再一次，表示同一行为重复发生；与返回、恢复等用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-44af9f118123b05d",
+      "ref-2f965b8c0a93d7b7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 74,
+    "original": "死而復生，四時是也。聲不過五，五聲之變，不可勝聽也；色不過五，五色之變，不可勝觀也；味不過五，五味之變，不可勝嘗也；戰勢不過奇正，奇正之變，不可勝窮也。",
+    "translation": "消歇而又生发，像四季循环。基本声调不过五类，组合变化却听不尽；基本颜色不过五类，变化却看不尽；基本滋味不过五类，变化却尝不尽；作战态势不过奇正，变化也穷尽不了。",
+    "notes": "“四时”〔义项1〕：春、夏、秋、冬四季的合称，古代农事、礼仪和天文记述常按四时安排。\n“五声”〔义项1〕：宫、商、角、徵、羽五个基本音名，古代音乐分类的重要体系；与八音的乐器材料分类不同。\n“五色”〔义项1〕：传统常指青、赤、黄、白、黑五种正色，也可泛指众多颜色及其变化，具体搭配依古代色彩体系。\n“五味”〔义项1〕：酸、苦、甘、辛、咸五类基本滋味的传统分类，古代也用于说明不同滋味的调和变化。\n“胜”〔义项2〕：尽、承受得尽，古代“不胜……”常表示数量太多，无法全部听见、看见或列举；与战胜的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bce8c8428bfcff88",
+      "ref-23183e2a82568060",
+      "ref-1e1b92a6b7212ecb",
+      "ref-4fb6708b9abf1086",
+      "ref-2d1a6800b7e51f9c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 75,
+    "original": "奇正相生，如循環之無端，孰能窮之哉？",
+    "translation": "奇正互相转化，像没有起点终点的圆环，谁能把变化穷尽呢？",
+    "notes": "“正”〔义项2〕：常规的、正面的部署与方法，与出其不意的“奇”或因时变通的“权”相对；它不直接等于棋盘中的正向行走。\n“奇”〔义项1〕：出于常规之外、使对方难以预料的部署或手段，古代常与“正”相配说明用兵、行棋。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2e18e7f2b08bb12f",
+      "ref-b0b35cdedf20bd45"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 76,
+    "original": "激水之疾，至於漂石者，勢也；鷙鳥之疾，至於毀折者，節也。",
+    "translation": "急流迅猛得能漂走石头，是势；猛禽疾下能摧折猎物，是节。",
+    "notes": "“势”〔义项2〕：由兵力部署、地形、时机和行动配合形成的态势与力量，古代兵论常借水流、张弩等比喻说明其作用。\n“鸷鸟”〔义项1〕：鹰、隼等猛禽的概称，古代常借其迅疾扑击的形象论说力量与时机。\n“节”〔义项2〕：行动发出的关键时机、节奏与分寸，古代兵论可用猛禽疾击、弩机发动等形象说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f8fb68d74dfe03fd",
+      "ref-db21b1d0feac7fdc",
+      "ref-2d47868ef753760c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 77,
+    "original": "故善戰者，其勢險，其節短。",
+    "translation": "所以，善战者所蓄态势峻急，发动时机短促。",
+    "notes": "“势”〔义项2〕：由兵力部署、地形、时机和行动配合形成的态势与力量，古代兵论常借水流、张弩等比喻说明其作用。\n“节”〔义项2〕：行动发出的关键时机、节奏与分寸，古代兵论可用猛禽疾击、弩机发动等形象说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-17470d3b5ef2291c",
+      "ref-70450e4dec4ca6f0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 78,
+    "original": "勢如彍弩，節如發機。\n紛紛紜紜，鬥亂而不可亂也；渾渾沌沌，形圓而不可敗也。亂生於治，怯生於勇，弱生於強。治亂，數也；勇怯，勢也；強弱，形也。\n故善動敵者，形之，敵必從之；予之，敵必取之。以利動之，以卒待之。\n故善戰者，求之於勢，不責於人，故能擇人而任勢。任勢者，其戰人也，如轉木石。木石之性，安則靜，危則動，方則止，圓則行。",
+    "translation": "势如张满的弩，节如扣动弩机。即使战斗纷杂，也不能使己方真乱；阵形浑成，也不易败。示乱须以有序为本，示怯须以勇为本，示弱须以强为本。治乱关乎编制，勇怯关乎态势，强弱关乎部署。善于调动敌人，显出某种形势，敌人便跟随；给出诱因，敌人便趋取。以利益引动，再以备好的兵力等待。善战者着重利用势，不把要求全压在个人身上，因而能够选人并发挥态势。利用势使人作战，如使木石滚动：放稳则静，处险则动，方的易止，圆的易行。",
+    "notes": "“彍弩”〔义项1〕：把弩弓张满、积蓄发射力量的状态。“彍”有张、扩张之义，与实际扣机发射的动作相别。\n“机”〔义项3〕：弩上控制弦发的扳机、机关，扣动后释放蓄积的力量；由此又可引申为事物发动的关键。\n“形”〔义项2〕：军队外在可见的部署、兵力组织与攻守态势，可显露给对手，也可通过隐藏、变化使对方难以判断。\n“形”〔义项3〕：显示一定的外在形迹，使对方据此行动或显露其部署，古代兵书可用作使动、引动的行为描述。\n【文献校记】形字既有军形名词，也有“形之”的示形引敌动作义，引用分别选择出现位置，不能仅凭同字全配一种义项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1c688f8316d071ff",
+      "ref-dfa4d8efe6cc2b84",
+      "ref-9e4b1c92f6a14136",
+      "ref-9460acf7f8fff73a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "形字既有军形名词，也有“形之”的示形引敌动作义，引用分别选择出现位置，不能仅凭同字全配一种义项。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 79,
+    "original": "故善戰人之勢，如轉圓石於千仞之山者，勢也。",
+    "translation": "所以，善于组织作战的态势，就像使圆石从高山上滚下；这就是势的作用。",
+    "notes": "“势”〔义项2〕：由兵力部署、地形、时机和行动配合形成的态势与力量，古代兵论常借水流、张弩等比喻说明其作用。\n“仞”〔义项1〕：古代长度单位，有七尺、八尺等不同制度解释。“千仞”常作高深的概数，不能无条件折成统一米数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f98e52ce4a58db4b",
+      "ref-231f467b9f337289"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 80,
+    "original": "孫子曰：凡先處戰地而待敵者佚，後處戰地而趨戰者勞。故善戰者，致人而不致於人。",
+    "translation": "孙子说：先到战地等敌，比较从容；后来赶赴战地急于交战，就疲劳。所以，善战者使敌人受自己调动，而不受敌人调动。",
+    "notes": "“佚”〔义项1〕：同“逸”，安逸、从容而力量有余，兵法常与劳疲相对；与散失、亡佚的用法不同。\n“致”〔义项1〕：使到来、调动到某处，古代军事论述可用于掌握主动、使对方按所设条件行动；与达到极致、表达情意等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c7388be647a8007d",
+      "ref-717646010961ac41"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 81,
+    "original": "能使敵自至者，利之也；能使敵不得至者，害之也。故敵佚能勞之，飽能饑之，安能動之。",
+    "translation": "能让敌人自己来到，是因为以利引之；能让敌人不能来到，是因为使其有所顾忌。因此，可以使安逸者劳顿、饱足者饥乏、安定者移动。",
+    "notes": "“佚”〔义项1〕：同“逸”，安逸、从容而力量有余，兵法常与劳疲相对；与散失、亡佚的用法不同。\n“利”〔义项1〕：给予利益、使对方认为有利，用作使动或及物动词；与利益的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b8530de94058fbb4",
+      "ref-5c64a254a955060d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 82,
+    "original": "出其所不趨，趨其所不意。\n行千里而不勞者，行於無人之地也。",
+    "translation": "从敌人来不及趋救的地方出现，赶向敌人未曾预料之处。行军很远而不受困扰，是因为走在没有敌军阻碍的地方。",
+    "notes": "“趋”〔义项2〕：奔向、迅速前往，古代可用于行军赴战；与礼仪小步快行的用法有联系而不相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ba48ad551cefa7f5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 83,
+    "original": "攻而必取者，攻其所不守也；守而必固者，守其所不攻也。",
+    "translation": "攻而能取，是攻对方没有有效防守处；守而能固，是守住对方不能有效攻击的要害。",
+    "notes": "“守”〔义项1〕：防守、保持既有条件，古代可用于城邑、军阵或势力的防护，与侍候的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e34bd67a84fc7e29"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 84,
+    "original": "故善攻者，敵不知其所守；善守者，敵不知其所攻。",
+    "translation": "所以，善攻使敌人不知道该守哪里，善守使敌人不知道该攻哪里。",
+    "notes": "“守”〔义项1〕：防守、保持既有条件，古代可用于城邑、军阵或势力的防护，与侍候的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-82a5de155322be30"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 85,
+    "original": "微乎微乎！至于無形；神乎神乎！至于無聲，故能為敵之司命。\n進而不可禦者，沖其虛也；退而不可追者，速而不可及也。",
+    "translation": "精微到看不出形，神妙到听不到声，因此能掌握敌军行动的关键。前进难以阻挡，是冲击空虚处；退却难以追上，是行动迅速而不可及。",
+    "notes": "“司命”〔义项1〕：古代掌管生命的神名或职掌意象，后可借指对生命安危具有重大影响的人或因素。\n“虚”〔义项3〕：兵力、守备或准备薄弱的方面，与充实稳固的“实”相对；不必指某处完全没有人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b076159dfa5bdd49",
+      "ref-7be19104eeef9ae1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 86,
+    "original": "故我欲戰，敵雖高壘深溝，不得不與我戰者，攻其所必救也；我不欲戰，雖畫地而守之，敵不得與我戰者，乖其所之也。",
+    "translation": "我想交战，敌人即使深沟高垒也不得不出来，是因为攻其必须救援处；我不想交战，即使划地作守，敌人也难迫我作战，是因为改变了它原定的趋向。",
+    "notes": "“壘”〔义项1〕：营垒、用于防御的土墙、围障，古代常与沟堑等共同构成守备设施。\n“之”〔义项2〕：到、往，表示前往某处，古代可用作动词，与指代词、领属助词的之不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1dd054b957b6f302",
+      "ref-c3172a06b214d3cd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 87,
+    "original": "故形人而我無形，則我專而敵分。我專為一，敵分為十，是以十攻其一也，則我衆而敵寡。能以衆擊寡者，則吾之所與戰者，約矣。",
+    "translation": "使敌人露出部署，而自己不露重点，我方就能集中、敌方却分散。我方集中一处，敌方分为十处，局部便形成以十对一。我多敌少，与我实际交战的敌力便有限。",
+    "notes": "“形”〔义项3〕：显示一定的外在形迹，使对方据此行动或显露其部署，古代兵书可用作使动、引动的行为描述。\n“形”〔义项2〕：军队外在可见的部署、兵力组织与攻守态势，可显露给对手，也可通过隐藏、变化使对方难以判断。\n“专”〔义项1〕：专一、集中而不分散，可用于学习、处理事务的态度，也可表示力量、意志集中。\n“约”〔义项2〕：少、简省，古代可形容所需对付的数量较少、范围收缩；与约定、约束等用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-108d527a26dc5dd0",
+      "ref-87bfb12d47a73d5a",
+      "ref-1b3fa7832aae900b",
+      "ref-47a3be33be414abc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 88,
+    "original": "吾所與戰之地不可知，不可知，則敵所備者多，敵所備者多，則吾之所與戰者寡矣。",
+    "translation": "我将要交战的地点不让敌人预知，它要防备的地方就多；备处越多，实际同我交战的兵力就越少。",
+    "notes": "“备”〔义项1〕：准备、防备，以人力、器物或部署预先应付可能发生的情况；也可名词化指守备。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8cc51fd6df10296d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 89,
+    "original": "故備前則後寡，備後則前寡，備左則右寡，備右則左寡，無所不備，則無所不寡。",
+    "translation": "防前，后面就少；防后，前面就少；防左，右边就少；防右，左边就少。处处都防，便处处不足。",
+    "notes": "“备”〔义项1〕：准备、防备，以人力、器物或部署预先应付可能发生的情况；也可名词化指守备。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c1aae23474a35325"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 90,
+    "original": "寡者，備人者也；衆者，使人備己者也。",
+    "translation": "兵力显少，是因为处处防别人；兵力能集中显多，是使别人处处防自己。",
+    "notes": "“寡”〔义项1〕：数量少、缺少，古代可形容人口、兵力等，与众相对；与寡妇、寡人等固定称谓不全相同。\n“众”〔义项1〕：数量多，也可指众人、较多的力量，古代可与寡相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d7cbaaeb6673482d",
+      "ref-d76641cf18665b2c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 91,
+    "original": "故知戰之地，知戰之日，則可千里而會戰；",
+    "translation": "知道交战地点和日期，就能够从远处按时会师。",
+    "notes": "“会战”〔义项1〕：双方在约定、预判或实际会合的地区交战，古代也可泛指军队集中决战，与现代特定战役建制不必相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fb95a75cde41f6c9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 92,
+    "original": "不知戰之地，不知戰之日，則左不能救右，右不能救左，前不能救後，後不能救前，而況遠者數十里，近者數里乎！",
+    "translation": "不知道地点与日期，就会左不能援右、右不能援左、前后不能相救，更何况各部远隔几十里、近也隔几里呢！",
+    "notes": "“况”〔义项1〕：何况，承前一层而进一步加强语气，通常引出更明显或更重要的情形。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e9d319db42271268"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 93,
+    "original": "以吾度之，越人之兵雖多，亦奚益於勝敗哉！",
+    "translation": "据我衡量，越军即使人数多，对于最终胜负又能增益多少呢！",
+    "notes": "“度”〔义项1〕：推测、估量，古代可用于人的心意、事物尺度或形势；与制度、次数等名词义分开。\n“奚”〔义项1〕：何、为什么、怎么，古代疑问代词或疑问副词，具体取义由句法决定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4098133a2ab1c6c9",
+      "ref-e4cbf070af1a14a9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 94,
+    "original": "故曰：勝可擅也。",
+    "translation": "所以说，胜势是可以争取并掌握的。",
+    "notes": "“擅”〔义项2〕：独有、掌握、得而控制，古代“擅胜”一类用语可表示能够使胜利条件归于自己。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-af93fec093b6c39e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 95,
+    "original": "敵雖衆，可使無鬥。",
+    "translation": "敌军虽多，也可以使它难以合力交战。",
+    "notes": "“斗”〔义项1〕：争斗、战斗，古代可用于个人争执或军队交战，与量器斗的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2d2fa7b74e5b34fa"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 96,
+    "original": "故策之而知得失之計，作之而知動靜之理，形之而知死生之地，角之而知有餘不足之處。故形兵之極，至於無形。",
+    "translation": "因此，筹察可知得失，触动可知动静，示形可知其安危之地，试探比较可知其强弱所在。所以，部署的极致，在于使敌看不出固定形迹。",
+    "notes": "“策”〔义项2〕：计量、筹度，或以一定行动试察情况，古代论兵常用于了解对手得失、虚实。\n“作”〔义项2〕：使有所行动、激起反应，古代可用来试察对方动静；与创制、著作的用法分开。\n“形”〔义项3〕：显示一定的外在形迹，使对方据此行动或显露其部署，古代兵书可用作使动、引动的行为描述。\n“形”〔义项2〕：军队外在可见的部署、兵力组织与攻守态势，可显露给对手，也可通过隐藏、变化使对方难以判断。\n“角”〔义项1〕：较量、试其强弱，古代可指以一定程度的接触检验对方有余、不足；与角落、牛角的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b29bf06859083b40",
+      "ref-83e5282dcdc24ccb",
+      "ref-06a2b8f413f3dd92",
+      "ref-c41a47f3596cae10",
+      "ref-d3fe2e5a1a412633"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 97,
+    "original": "無形，則深間不能窺，智者不能謀。因形而措勝於衆，衆不能知。人皆知我所以勝之形，而莫知吾所以制勝之形。",
+    "translation": "没有固定形迹，深入的间谍也难窥测，智者也难预谋。根据敌情把胜利展现在众人眼前，众人却未必知道其所以然；人们看见获胜的结果，却不知道如何组织成这样的胜势。",
+    "notes": "“间”〔义项1〕：从事获取、传递敌方情况等活动的人员，古代兵书称间、间者；与间隙、间隔的名词义不同。\n“形”〔义项2〕：军队外在可见的部署、兵力组织与攻守态势，可显露给对手，也可通过隐藏、变化使对方难以判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-87fb62ff213639e0",
+      "ref-25d3d2db237bcfd8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 98,
+    "original": "故其戰勝不復，而應形於無窮。",
+    "translation": "所以，取胜的方式不机械重复，而是随对方形势作无穷变化。",
+    "notes": "“复”〔义项2〕：再次发生、重复同一状态或做法，古代论事可讨论是否照搬原有方法，与回复某处的动作义不同。\n“形”〔义项2〕：军队外在可见的部署、兵力组织与攻守态势，可显露给对手，也可通过隐藏、变化使对方难以判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e22e19f0cd868518",
+      "ref-3d567ff9c9abeee5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 99,
+    "original": "夫兵形象水，水之行，避高而趨下；兵之勝，避實而擊虛。水因地而制行，兵因敵而制勝。故兵無成勢，無恒形，能因敵變化而取勝者，謂之神。",
+    "translation": "军队的部署像水：水避高趋低，用兵避坚实、击空虚。水因地而变流向，兵因敌而求胜。所以，兵没有永远固定的势，也没有永远固定的形；能随敌变化而取胜，才称得上神妙。",
+    "notes": "“虚”〔义项3〕：兵力、守备或准备薄弱的方面，与充实稳固的“实”相对；不必指某处完全没有人。\n“实”〔义项2〕：兵力、守备、准备较为充足的方面，与虚相对；古代可据此判断宜避、宜攻的方向。\n“成”〔义项2〕：已经形成而不再变化的状态，古代论事可用来表示定型、固定；与完成事业的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-46a9581d2e7d23b6",
+      "ref-b77e5e178b70c6ac",
+      "ref-c994f874946fc2fb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 100,
+    "original": "故五行無常勝，四時無常位，日有短長，月有死生。",
+    "translation": "所以，五行没有一行永远占胜，四季没有一季永远居位，白昼有长短，月亮有晦明。",
+    "notes": "“五行”〔义项1〕：木、火、土、金、水五类，古代用以解释时令、物类与事物关系的分类体系。不同理论还安排相生相胜等关系，不是现代化学元素表。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e75fa45e0295b852"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 101,
+    "original": "孫子曰：凡用兵之法，將受命於君，合軍聚衆，交和而舍，莫難於軍爭。",
+    "translation": "孙子说：用兵，将领受君命，合军聚众，与敌相接而驻营，其中最难的是争取有利条件。",
+    "notes": "“舍”〔义项1〕：停驻、住宿，古代军旅可指驻营；与舍弃和屋舍名词义分开。\n“军争”〔义项1〕：军队在交会、进退过程中争取有利位置、时机等条件的行动，是古代兵书讨论机动与利害的术语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1756070036e628c5",
+      "ref-c2a208c6838f0732"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 102,
+    "original": "軍爭之難者，以迂為直，以患為利。",
+    "translation": "军争难在把迂远转为便捷，把不利转为有利。",
+    "notes": "“迂直”〔义项1〕：迂回与径直、绕远与就近，古代行军论可借此讨论路线表象和到达效果的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-de2481f8035fc807"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 103,
+    "original": "故迂其途，而誘之以利，後人發，先人至，此知迂直之計者也。\n故軍爭為利，軍爭為危。",
+    "translation": "使行路看似迂回，同时用利益牵动对方，便可后出发而先到。这是懂得迂直转换的人。争利既可能得利，也可能招险。",
+    "notes": "“迂直”〔义项1〕：迂回与径直、绕远与就近，古代行军论可借此讨论路线表象和到达效果的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0693a8ebc5446174"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 104,
+    "original": "舉軍而爭利，則不及；委軍而爭利，則輜重捐。",
+    "translation": "全军一起赶去争利，往往来不及；丢开大部队轻装争利，又会损失辎重。",
+    "notes": "“辎重”〔义项1〕：随军携带、运送的器械、衣物、粮秣等物资及其车辆，古代军队行进与供给的重要组成。\n“捐”〔义项1〕：弃置、丢掉，古代可用于物资、财货等；与捐赠的现代常用义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-170e4442362cd2d6",
+      "ref-3c98cd8da2bb948e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 105,
+    "original": "是故卷甲而趨，日夜不處，倍道兼行，百里而爭利，則擒三軍將，勁者先，疲者後，其法十一而至；五十里而爭利，則蹶上軍將，其法半至；三十里而爭利，則三分之二至。",
+    "translation": "因此，卷起铠甲急走，昼夜不停，加倍赶路；为争利急行百里，可能连主将也被俘，强者先到、疲者落后，通常仅十分之一到达；急行五十里，前军也易受挫，约一半到达；急行三十里，约三分之二到达。",
+    "notes": "“卷甲”〔义项1〕：把铠甲卷收以利快速行进，古兵书用来描写减轻负担而急趋的状态。\n“倍道”〔义项1〕：加倍通常的行程、日夜兼行，古代以此形容急行军，不必当作每次都精确走日常两倍距离。\n“十一”〔义项1〕：十分之一、十份中一份，古文有用“十一”连写表示比例的习惯，与现代十加一所得的十一须分义。\n“蹶”〔义项1〕：挫败、倒仆，使原有行动受挫，古代兵书可用于军队、将领失利；与起身的其他古义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c8f20986df328f22",
+      "ref-1d749f4aa2bea765",
+      "ref-e2b28caaa1597653",
+      "ref-ad6e69cf9515ca32"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 106,
+    "original": "是故軍無輜重則亡，無糧食則亡，無委積則亡。",
+    "translation": "所以，军队没有辎重、没有粮食、没有储备，都可能败亡。",
+    "notes": "“辎重”〔义项1〕：随军携带、运送的器械、衣物、粮秣等物资及其车辆，古代军队行进与供给的重要组成。\n“委积”〔义项1〕：预先积储、分置的粮草物资，古代军需以此支持行军、驻守；与动词委积、堆积的用法相关。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8ae0980e9264b302",
+      "ref-eb562e70a17f4cc2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 107,
+    "original": "故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+    "translation": "不了解诸侯意图，就不能预定结交；不知山林险阻、低湿沼泽的形势，就不能行军；不用熟悉当地的人引导，就难得地利。",
+    "notes": "“沮泽”〔义项1〕：低洼潮湿的沼泽、泥泞之地，行军地形中常与山林、险阻并列。\n“乡导”〔义项1〕：熟悉当地地势、道路而引路的人，“乡”取本地义，与乡间泛称的人员不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d72ae395a13b6a81",
+      "ref-ea59f4f8341bb833"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 108,
+    "original": "故兵以詐立，以利動，以分合為變者也。",
+    "translation": "军事行动凭欺敌立足，按利益而动，用分散与集中实现变化。",
+    "notes": "“诈”〔义项1〕：欺骗、假托，表示有意使别人误认事实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5f8aaae6b6fd5670"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 109,
+    "original": "故其疾如風，其徐如林，侵掠如火，不動如山，難知如陰，動如雷震。",
+    "translation": "迅速如风，舒缓整肃如林，侵掠如火，稳守不动如山，难以窥知如阴暗，发动如雷震。",
+    "notes": "“疾”〔义项1〕：快、迅速，形容办事、行动的速度；与疾病、痛苦等名词义不同。\n“徐”〔义项1〕：缓慢、从容，形容行动节奏不急迫；与姓氏徐的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-298a309498c59869",
+      "ref-6b49595abcb9a608"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 110,
+    "original": "掠鄉分衆，廓地分利，懸權而動。",
+    "translation": "获取乡野物资，要分布兵力；拓展土地，要分配利益；权衡轻重以后再行动。",
+    "notes": "“悬权”〔义项1〕：悬起秤锤衡量轻重，引申为审察、权衡利害，古代用以描述行动前的判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0bdc857085f1761a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 111,
+    "original": "先知迂直之計者勝，此軍爭之法也。\n《",
+    "translation": "预先懂得迂直之计的人能取胜，这是军争的原则。",
+    "notes": "“迂直”〔义项1〕：迂回与径直、绕远与就近，古代行军论可借此讨论路线表象和到达效果的关系。\n【文献校记】段末书名号与下一段《军政》连读，不把残缺字符另建为书名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-626dc0c57c361a3e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "段末书名号与下一段《军政》连读，不把残缺字符另建为书名。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 112,
+    "original": "軍政》曰：「言不相聞，故為金鼓；視不相見，故為旌旗。」",
+    "translation": "《军政》说：“话语彼此听不见，所以使用金鼓；身形彼此看不清，所以使用旗帜。”",
+    "notes": "“金鼓”〔义项1〕：军中用于号令的金属响器与鼓，配合旗帜使远近部伍知进退，具体信号方式依制度而异。\n“旌旗”〔义项1〕：军队用于标识、传令、指挥的旗帜，不同旗形、颜色可代表不同部属或命令。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3ef2780cbc1158ea",
+      "ref-d561282ad26bae60"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 113,
+    "original": "夫金鼓旌旗者，所以一民之耳目也。",
+    "translation": "金鼓与旗帜，是用来统一士卒的听觉、视觉指令。",
+    "notes": "“一”〔义项4〕：使统一、使一致，古代可用于意志、耳目、号令等对象；与统一疆土的用法侧重不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-00d34f4f8c9e8725"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 114,
+    "original": "民既專一，則勇者不得獨進，怯者不得獨退，此用衆之法也。",
+    "translation": "号令统一，勇者不能独自前冲，怯者不能独自后退；这就是指挥众人的方法。",
+    "notes": "“专”〔义项1〕：专一、集中而不分散，可用于学习、处理事务的态度，也可表示力量、意志集中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8bca8daff96e9ffc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 115,
+    "original": "故夜戰多金鼓，晝戰多旌旗，所以變人之耳目也。",
+    "translation": "所以，夜战多用金鼓，昼战多用旗帜，以适应耳目所能接收的信号。",
+    "notes": "“金鼓”〔义项1〕：军中用于号令的金属响器与鼓，配合旗帜使远近部伍知进退，具体信号方式依制度而异。\n“旌旗”〔义项1〕：军队用于标识、传令、指挥的旗帜，不同旗形、颜色可代表不同部属或命令。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9a5475acf01a0087",
+      "ref-a48fe364c1577b89"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 116,
+    "original": "三軍可奪氣，將軍可奪心。",
+    "translation": "军队的锐气可以受挫，将军的意志也可以被动摇。",
+    "notes": "“气”〔义项1〕：军队的精神、气势与作战状态，古代兵书以锐、惰、归等词描述其变化，与自然气体概念不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e6d88689b460f2a3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 117,
+    "original": "是故朝氣銳，晝氣惰，暮氣歸。",
+    "translation": "因此，初起锐气盛，历时渐久容易懈怠，到了后期便思归。",
+    "notes": "“气”〔义项1〕：军队的精神、气势与作战状态，古代兵书以锐、惰、归等词描述其变化，与自然气体概念不同。\n“归”〔义项1〕：思归、趋于收敛退去的状态，古代军心论可指进取之气转弱而想休息；与单纯回到原处的动作义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-853a293ab85d64b2",
+      "ref-2305a94bda13b0de"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 118,
+    "original": "故",
+    "translation": "因此，",
+    "notes": "“故”〔义项2〕：所以、因此，用来承接前文原因而引出结论；与旧人、旧物及事情原因的名词义分开。\n【文献校记】本段仅“故”，承接前后文。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-048f5ec61d82e2b1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "本段仅“故”，承接前后文。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 119,
+    "original": "善用兵者，避其銳氣，擊其惰歸，此治氣者也；",
+    "translation": "善用兵者，避开对手锐气正盛时，乘其疲惫思归时再击；这是掌握士气。",
+    "notes": "“归”〔义项1〕：思归、趋于收敛退去的状态，古代军心论可指进取之气转弱而想休息；与单纯回到原处的动作义不同。\n“气”〔义项1〕：军队的精神、气势与作战状态，古代兵书以锐、惰、归等词描述其变化，与自然气体概念不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-599c7636b515ec98",
+      "ref-d632f08bc545a0e6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 120,
+    "original": "以治待亂，以靜待嘩，此治心者也；",
+    "translation": "用整齐应对混乱，用沉静应对喧嚣，这是保持心志。",
+    "notes": "“治”〔义项1〕：治理有序、组织整齐的状态，古代军政论述常与乱相对；与医治、办理的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4748f487bb6ad988"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 121,
+    "original": "以近待遠，以佚待勞，以飽待饑，此治力者也；",
+    "translation": "在近处等候远来，用休整充分应对疲劳，用饱足应对饥乏，这是掌握体力。",
+    "notes": "“佚”〔义项1〕：同“逸”，安逸、从容而力量有余，兵法常与劳疲相对；与散失、亡佚的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b3af8513a815cb7c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 122,
+    "original": "無邀正正之旗，無擊堂堂之陣，此治變者也。\n故用兵之法，高陵勿向，背丘勿逆，佯北勿從，銳卒勿攻，餌兵勿食，歸師勿遏，圍師必闕，窮寇勿迫，此用兵之法也。",
+    "translation": "不截击旗号齐整的队伍，不硬击阵容堂皇的军阵，这是掌握变化。用兵不要仰攻高地，不要迎击背靠山丘的对手；不追佯败，不攻锐卒，不吞诱饵，不硬拦归军；围敌须留余口，穷敌不要逼迫过甚。",
+    "notes": "“邀”〔义项1〕：拦截、迎击，古代行军、战事记述常用；与邀请的常用义分开。\n“北”〔义项1〕：败退、逃走，古代战争叙述中的动词或名词用法，与方位北不同。\n“闕”〔义项1〕：空隙、缺口，也可作动词表示留下缺口；与宫阙的名物义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c4a4421d5ada5dd5",
+      "ref-8fc65a78d0bbe578",
+      "ref-162bc4e97addc512"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 123,
+    "original": "孫子曰：凡用兵之法，將受命於君，合軍聚眾。圮地無舍，衢地合交，絕地無留，圍地則謀，死地則戰。途有所不由，軍有所不擊，城有所不攻，地有所不爭，君命有所不受。故將通於九變之利者，知用兵矣；將不通於九變之利，雖知地形，不能得地之利矣；治兵不知九變之術，雖知地利，不能得人之用矣。",
+    "translation": "孙子说：将领受命组军，遇毁败难行地不驻宿，交通要地重结交，隔绝地不久留，被围则谋出路，死地则奋战。有路不走，有军不击，有城不攻，有地不争，也有君命不受。通晓这些变通利益，才算知兵；不懂变通，即使知地形也用不上地利；不懂变通的治军，即使有地利也用不好人。",
+    "notes": "“圮地”〔义项1〕：山林、险阻、沼泽等难以通行的地域，古代兵书按对军队行动的影响立此名称，不只是土地倒塌之地。\n“衢地”〔义项1〕：多方道路、邦国地域交会而可联结多方力量的地方，“衢”是四通的道路，兵学着眼于交通与结盟条件。\n“绝地”〔义项1〕：与支援、补给等隔绝而不宜停留的地域，古注对水草、交通等判定条件有不同说明；与越境远征的另一用法分开。\n“围地”〔义项1〕：进入通道狭窄、回程迂远，对方以少数兵力即可牵制己方较多兵力的地域，是对进退条件的军事分类。\n“死地”〔义项1〕：不迅速作战便难以生存、缺乏其他退路的处境，是兵书按行动条件对地域或局势的分类。\n“九变”〔义项1〕：因具体情势而采用的多方面变通用兵方法。九的具体计数与所指历来有不同解释，也有以九表示变化之多的说法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e7747399485ff341",
+      "ref-d57bde53eff20e95",
+      "ref-428e6e42ba97b159",
+      "ref-9096a6d4b6e262d6",
+      "ref-a72c25fb1e546642",
+      "ref-68a9cc742ace6514"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 124,
+    "original": "是故智者之慮，必雜於利害，雜於利而務可信也，雜於害而患可解也。",
+    "translation": "智者考虑问题，必把利害合看：困境中考虑有利处，事情才可成；得利时考虑危害，祸患才可解。",
+    "notes": "“杂”〔义项1〕：交杂、兼有，古代论判断时可指同时考虑相对的几方面，而不单取一端。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b5275023033776e2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 125,
+    "original": "是故屈諸侯者以害，役諸侯者以業，趨諸侯者以利。",
+    "translation": "使诸侯屈服，靠它所忌惮的损害；使其受牵制，靠使它忙于应付的事务；使其趋赴，靠它所求的利益。",
+    "notes": "“屈”〔义项1〕：使对方屈服、受制，古代兵事论述中常用作使动，与弯曲的形状义相关而有别。\n“役”〔义项1〕：役使、支配，古文可用来形容心神被外事牵制，与服役的身份用法分开。\n“业”〔义项1〕：所从事的事务、事业，古代军政论还可用来表示需要投入劳力、资源的事情；与学业、产业等具体派生义相关。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-196a19c47cd0b862",
+      "ref-c4f5364c42c79ba9",
+      "ref-e752b6c7b98dfe00"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 126,
+    "original": "故用兵之法，無恃其不來，恃吾有以待之；無恃其不攻，恃吾有所不可攻也。",
+    "translation": "用兵不要寄望敌人不来，要依靠自己有准备；不要寄望敌人不攻，要依靠自身具备难攻的条件。",
+    "notes": "“恃”〔义项1〕：依靠、依仗，把某种条件作为自认为可凭借的依据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-210928b7c70e77d5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 127,
+    "original": "故將有五危︰必死，可殺也﹔必生，可虜也﹔忿速，可侮也﹔廉潔，可辱也﹔愛民，可煩也。",
+    "translation": "将领有五种危险：只知拼死，易被杀；只求活命，易被俘；急躁易怒，易被挑衅；过度顾惜清名，易被羞辱激动；一味忧爱民众，易被牵累。",
+    "notes": "“忿速”〔义项1〕：容易发怒而行动急迫，古代论将以此形容判断容易受到情绪推动的倾向。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bd9f97594b229a0e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 128,
+    "original": "凡此五者，將之過也，用兵之災也。",
+    "translation": "这五项，是将领可能有的偏失，也是用兵的祸端。",
+    "notes": "“过”〔义项2〕：错误、过失，作名词；与超过限度、经过等动词用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-38e750b4e6906f07"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 129,
+    "original": "覆軍殺將，必以五危，不可不察也。",
+    "translation": "军队覆败、将领被杀，可能由这五种危险而来，不能不审察。",
+    "notes": "“覆”〔义项4〕：倾覆、覆没，古代军队叙述可表示全军败没；与覆盖、复核等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f0225c46b1d9f54e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 130,
+    "original": "孫子曰：凡處軍相敵，絕山依谷，視生處高，戰隆無登，此處山之軍也。",
+    "translation": "孙子说：部署军队、观察敌情，越山应依谷地，向阳处选高地，遇高处敌军不要仰攻；这是山地驻军的原则。",
+    "notes": "“相”〔义项1〕：察看、审察，古代可用于相地、相敌等，以观察所得判断情况；与相互的副词义不同。\n“绝”〔义项2〕：横渡、穿过，古代行军记述可用于山水、道路；与断绝、极点等义分开。\n“生”〔义项2〕：向阳、较利生息的地方，古代军营选择中常与阴湿、低洼相对；与生命生长的普通动词义分开。\n“隆”〔义项1〕：高起的地势、丘陵，古代行军、接战记述可用，与隆重的抽象形容词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-387f4f28b18b2818",
+      "ref-b4da62c9a023fc05",
+      "ref-a7eac922cad36767",
+      "ref-795d7a21f242809f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 131,
+    "original": "絕水必遠水，客絕水而來，勿迎之于水內，令半濟而擊之，利；欲戰者，無附于水而迎客，視生處高，無迎水流，此處水上之軍也。",
+    "translation": "渡河后离开水边；敌军渡来，不在水中迎战，待其半渡而击较有利。若求战，不贴水迎敌；驻高向阳，不逆水流迎击。这是水边驻军的原则。",
+    "notes": "“绝”〔义项2〕：横渡、穿过，古代行军记述可用于山水、道路；与断绝、极点等义分开。\n“济”〔义项1〕：渡过江河，古代水战、行旅常用；与救济、成功的引申义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0f5797d6619f3577",
+      "ref-b6fa2d1774d9ad27"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 132,
+    "original": "絕斥澤，惟亟去無留，若交軍於斥澤之中，必依水草，而背衆樹，此處斥澤之軍也。",
+    "translation": "穿越盐碱沼泽，要尽快离开，不可停留；若不得不在沼泽交战，就依靠水草，背靠树木。",
+    "notes": "“斥泽”〔义项1〕：有盐碱或卤质的沼泽地，古注常以水草不足、难以久驻说明其行军条件。\n“亟”〔义项1〕：急速、赶快，古代可用来催促行动；与表示屡次的另一读法、义项不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-974693bf01f814da",
+      "ref-322c664b9f676de6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 133,
+    "original": "平陸處易，而右背高，前死後生，此處平陸之軍也。",
+    "translation": "平地驻军，选择平坦地，右侧和后方依高，前有难地、后有生地，这是平陆驻军的原则。",
+    "notes": "“易”〔义项5〕：平坦、容易行走的地方，古代军旅文献常与高险、沮泽相对；与事情容易完成的抽象义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-158697b1d536de9f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 134,
+    "original": "凡此四軍之利，黃帝之所以勝四帝也。",
+    "translation": "掌握这四种环境的有利条件，是黄帝据说能胜四帝的缘故。",
+    "notes": "“黄帝”〔义项1〕：古代帝王传说中的重要人物，传统联系轩辕氏及多种文化发明、政治事迹。其谱系与年代在不同古史体系中有差异。\n【文献校记】黄帝胜四帝属于古史传说叙述，未作为已经考定的战史事件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d86b3c25a1e54540"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "黄帝胜四帝属于古史传说叙述，未作为已经考定的战史事件。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 135,
+    "original": "凡軍好高而惡下，貴陽而賤陰，養生而處實，軍無百疾，是謂必勝。",
+    "translation": "驻军通常喜高厌低、重向阳避阴湿，照顾生养、处于坚实之地，减少疾病，才有胜利保障。",
+    "notes": "“阳”〔义项1〕：日光照射、向阳的一面，古代地理常以山南、水北等判别，具体地势还需按对象区分。\n“阴”〔义项1〕：背阳、较少受日照的一面，古代地理常以山北、水南等判别，与阴阳学说中的抽象阴性不尽相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a225758d99411719",
+      "ref-13b81f0a0a69a6c4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 136,
+    "original": "丘陵堤防，必處其陽，而右背之，",
+    "translation": "遇丘陵堤防，应据其向阳面，并使它在右侧、后方形成依靠。",
+    "notes": "“阳”〔义项1〕：日光照射、向阳的一面，古代地理常以山南、水北等判别，具体地势还需按对象区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9ea973e3d347de8c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 137,
+    "original": "此兵之利，地之助也。",
+    "translation": "这是军事得利，也是地形给予的助益。",
+    "notes": "“地”〔义项1〕：地域、地势与相关条件，军事论述可包含远近、险易、广狭及其对行动的影响。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ca446ab911423115"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 138,
+    "original": "上雨，水沫至，欲涉者，待其定也。",
+    "translation": "上游降雨，河中浮沫冲来，想渡水时应等水势安定。",
+    "notes": "“涉”〔义项1〕：徒步渡水、经过水域，古代行旅、军事文献常用；与牵涉事情的抽象义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3310119edee4f6ad"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 139,
+    "original": "凡地有絕澗，遇天井、天牢、天羅、天陷、天隙，必亟去之，勿近也。吾遠之，敵近之；吾迎之，敵背之。軍旁有險阻、潢井、葭葦、林木、蘙薈者，必謹覆索之，此伏奸之所處也。",
+    "translation": "遇绝涧、天井、天牢、天罗、天陷、天隙等险地，应赶快离开，不要靠近；自己远离，使敌近之；自己面对，使敌背之。军旁有险阻、低洼积水、芦苇、林木和茂草，须仔细反复搜索，因为可能藏伏兵、奸细。",
+    "notes": "“绝涧”〔义项1〕：深而陡峭、进退不便的沟涧，古兵书列为难以驻止、通行的险地。\n“天井”〔义项1〕：四周高而中间低、形如井口的地势，古代兵书以其易被围困、上下受制而列为险地；与建筑采光天井不同。\n“天牢”〔义项1〕：深山或林谷环束、出入受限的地势，古兵书借牢狱的形象称述其受困条件。\n“天罗”〔义项1〕：草木、荆棘等密集交错，行动易受牵缠、难以通行的地域，借罗网为名。\n“天陷”〔义项1〕：低湿、泥泞，容易陷足或陷车的地域，古代行军地形分类之一。\n“天隙”〔义项1〕：山地夹束、道路狭隘而进退受限的地势，古兵书以隙缝比喻其险窄。\n“潢井”〔义项1〕：积水的坑洼、低湿处，古代行军察地时可与林木、芦苇等容易隐蔽人马的地物并称。\n“蘙荟”〔义项1〕：草木繁茂、浓密遮蔽的样子，古文也写作相关异体、通写形式。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7d432f9acc76ffc3",
+      "ref-728261a2b9c0a23e",
+      "ref-e7b34ac15b126bb3",
+      "ref-5f66efc7862f1659",
+      "ref-7174faaef9deb381",
+      "ref-c38c81c0b2e03d5f",
+      "ref-bef21f663887d055",
+      "ref-fd1c81811036bc7f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 140,
+    "original": "敵近而靜者，恃其險也；遠而挑戰者，欲人之進也；其所居易者，利也；",
+    "translation": "敌近而安静，多因依仗险势；敌远却挑战，多想引人前进；敌驻地平易，可能是在示利诱我。",
+    "notes": "“恃”〔义项1〕：依靠、依仗，把某种条件作为自认为可凭借的依据。\n“易”〔义项5〕：平坦、容易行走的地方，古代军旅文献常与高险、沮泽相对；与事情容易完成的抽象义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4406d65ece5de8e3",
+      "ref-72df42c012120003"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 141,
+    "original": "衆樹動者，來也；衆草多障者，疑也；鳥起者，伏也；獸駭者，覆也；塵高而銳者，車來也；卑而廣者，徒來也；散而條達者，樵采也；少而往來者，營軍也；",
+    "translation": "树林成片摇动，可能有敌来；草间多遮障，可能设疑阵；鸟突然飞起，可能有埋伏；兽惊奔，可能有伏袭。尘高而尖，多为车来；低而广，多为步兵来；散成条状，多为樵采；尘少而往来，多为营地活动。",
+    "notes": "“徒”〔义项1〕：步行作战的士兵，与车兵、骑兵等相对，是古代军事中的人物集合称谓。\n“樵采”〔义项1〕：砍柴、采集草木等活动，古代军队后勤中可涉及燃料、饲草取得。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1625787128bfb76c",
+      "ref-61f4e5cfc9784550"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 142,
+    "original": "辭卑而益備者，進也；辭強而進驅者，退也；輕車先出，居其側者，陣也；無約而請和者，謀也；奔走而陳兵者，期也；半進半退者，誘也；杖而立者，饑也；汲而先飲者，渴也；見利而不進者，勞也；鳥集者，虛也；夜呼者，恐也；軍擾者，將不重也；旌旗動者，亂也；吏怒者，倦也；粟馬肉食，軍無懸缻，而不返其舍者，窮寇也；諄諄翕翕，徐與人言者，失衆也；數賞者，窘也；數罰者，困也；先暴而後畏其衆者，不精之至也；來委謝者，欲休息也。",
+    "translation": "言辞谦卑却加强准备，可能将进；措辞强硬又前驱示势，可能将退。轻车先出居侧，是布阵；无约而求和，可能有谋；奔走陈兵，是赶赴约会时机；半进半退，是诱动。倚兵器而立，可能饥饿；取水先自饮，可能口渴；见利不进，可能疲劳；鸟落营中，可能营空；夜间惊呼，可能恐慌；军中扰动，可能将领威信不足；旗帜纷动，可能阵乱；官吏急怒，可能疲倦。用粮喂马、杀畜吃肉，不再悬锅、不回营舍，可能已作绝境打算。反复柔声笼络，可能失去军心；频赏可能窘迫，频罚可能困难；先暴虐后惧怕部众，是极不会治军；来使委婉致谢，可能想休整。",
+    "notes": "“杖”〔义项1〕：以物支撑、拄着，名词杖用作动词，可形容人疲乏或借物站立的状态。\n“粟马”〔义项1〕：给马喂谷物，“粟”由粮食名词转为动词，古代兵注常与粮食用度、牲畜处理等并论。\n“缻”〔义项1〕：与“缶”相通，古代瓦器，可用以盛水、炊煮等，具体用途依文献而定。\n“窘”〔义项1〕：窘迫、处境紧张，古代可用于财力、人力或形势受限的情况。\n“委谢”〔义项1〕：委曲表达、道歉或辞让，古代交往、军使言辞中可用；词义范围不专指现代的感谢。\n“数”〔义项3〕：频繁、次数过密，古文可与稀疏相对；与计算数字的动词义及数目名词义不同。\n【文献校记】“辞强而进驱”“诸谆翕翕”等语在传本、古注中有不同释读，保留现字，不据字面造确定战例。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-807178ea415780a4",
+      "ref-50606d48f3406004",
+      "ref-6695c6c738119c10",
+      "ref-9352eca062c614f3",
+      "ref-c070e3713ae206d7",
+      "ref-0bd4a8debffcade1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“辞强而进驱”“诸谆翕翕”等语在传本、古注中有不同释读，保留现字，不据字面造确定战例。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 143,
+    "original": "兵怒而相迎，久而不合，又不相去，必謹察之。",
+    "translation": "敌军怒气冲冲迎来，却久不交战，也不离去，一定要谨慎察看其意图。",
+    "notes": "“合”〔义项1〕：双方接触、交战，兵事叙述中的动词义，与合适、合并等用法区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1922f6ada84e0418"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 144,
+    "original": "故兵非貴益多也，惟無武進，足以併力、料敵、取人而已。夫惟無慮而易敵者，必擒於人。",
+    "translation": "兵力不以越多越可贵，只要不轻率冒进，能集中力量、判断敌情、选用合适的人就够了。无筹虑而轻敌的人，必容易受制于人。",
+    "notes": "“料敌”〔义项1〕：审察、判断对方的兵力、准备与意图，料取估量之义，是军事认识活动的通称。\n“易”〔义项6〕：轻视、以为容易对付，形容对人或事缺乏足够重视；与交换、改变等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c4f8a97b392a6830",
+      "ref-9fcef78e7b53ee44"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 145,
+    "original": "卒未親附而罰之，則不服，不服則難用也。卒已親附而罰不行，則不可用也。",
+    "translation": "士卒还未亲附就惩罚，会不服，不服就难指挥；已经亲附却不能执行纪律，也不能使用。",
+    "notes": "“服”〔义项1〕：信从、心中认可并愿意接受，与外在迫使服从的用法分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d76fbe3829d6a870"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 146,
+    "original": "故令之以文，齊之以武，是謂必取。",
+    "translation": "以文德教令引导，以军纪整齐，才是争取胜利的办法。",
+    "notes": "“文”〔义项2〕：文德、恩惠、信实等使人亲附的治理方式，古代兵论常与武的纪律、威罚相对；与典籍学问的“文”分义。\n“武”〔义项1〕：军事纪律、威严与必要的惩罚，古代治军论中与恩信的“文”配合，不只指武力作战。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c8f15e919935b965",
+      "ref-40a0b82fe67c044b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 147,
+    "original": "令素行以教其民，則民服；令素不行以教其民，則民不服。",
+    "translation": "平日号令能落实，用来教导士卒，士卒便服；平日不能落实，士卒就不服。",
+    "notes": "“素”〔义项2〕：平日、一向如此，古代可用来说明规则、行为是否长期实行；与现居某种地位的义项区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-87f7d1135a334d02"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 148,
+    "original": "令素行者，與衆相得也。",
+    "translation": "号令平常能够落实，是因为同众人相互信服、配合。",
+    "notes": "“素”〔义项2〕：平日、一向如此，古代可用来说明规则、行为是否长期实行；与现居某种地位的义项区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5bb6afd7073c3c2a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 149,
+    "original": "孫子曰：凡地形有通者、有掛者、有支者、有隘者、有險者、有遠者。",
+    "translation": "孙子说：地形有通、挂、支、隘、险、远六类。",
+    "notes": "“通”〔义项1〕：双方都能够自由往来、展开行动的地形，古代地形分类以交通条件命名。\n“挂”〔义项1〕：向前可以进入、回返却困难的地形，古兵书用来讨论是否能一举获胜与退路条件。\n“支”〔义项1〕：双方各守其位而主动出动都处不利的地形，古兵注常联系隔险相持、道路限制等条件。\n“隘”〔义项1〕：空间、通路狭窄的地势，进出和展开受到限制，古代作战地形分类之一。\n“险”〔义项1〕：高峻、险要的地形，古兵书从制高、驻止与攻守方向等说明其影响。\n“远”〔义项2〕：双方相距较远的地势条件，古兵书用以讨论兵力相当时远出挑战的利害。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-65989a3870582689",
+      "ref-575bf30a916ea23b",
+      "ref-45864571759a6928",
+      "ref-012ba0d6496c3522",
+      "ref-80ca545034459940",
+      "ref-237bea6222c2796b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 150,
+    "original": "我可以往，彼可以來，曰通。通形者，先居高陽，利糧道，以戰則利。",
+    "translation": "我能往、敌能来的，叫通地。此地先占高处向阳处，保证粮道，交战较有利。",
+    "notes": "“通”〔义项1〕：双方都能够自由往来、展开行动的地形，古代地形分类以交通条件命名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-efe0d603e9a98f9a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 151,
+    "original": "可以往，難以返，曰掛。掛形者，敵無備，出而勝之；敵若有備，出而不勝，難以返，不利。",
+    "translation": "可以前进、难以返回的，叫挂地。敌无备可出而取胜；敌有备而不能胜，就难返，因而不利。",
+    "notes": "“挂”〔义项1〕：向前可以进入、回返却困难的地形，古兵书用来讨论是否能一举获胜与退路条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-26217fd92680a1c2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 152,
+    "original": "我出而不利，彼出而不利，曰支。支形者，敵雖利我，我無出也，引而去之，令敵半出而擊之，利。",
+    "translation": "我出不利、敌出也不利，叫支地。即使敌示利，也不要贸然出；可退引其出，等其部分出来再击。",
+    "notes": "“支”〔义项1〕：双方各守其位而主动出动都处不利的地形，古兵注常联系隔险相持、道路限制等条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0466f1273a059d84"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 153,
+    "original": "隘形者，我先居之，必盈之以待敵。若敵先居之，盈而勿從，不盈而從之。",
+    "translation": "隘地，我方先到，就应充实守备待敌；敌先到，守备充足便不强进，不充足才考虑进取。",
+    "notes": "“隘”〔义项1〕：空间、通路狭窄的地势，进出和展开受到限制，古代作战地形分类之一。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4adb767a456d79b0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 154,
+    "original": "險形者，我先居之，必居高陽以待敵；若敵先居之，引而去之，勿從也。",
+    "translation": "险地，我先到应据高向阳等敌；敌先到，就退离，不要仰从。",
+    "notes": "“险”〔义项1〕：高峻、险要的地形，古兵书从制高、驻止与攻守方向等说明其影响。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7c9fe05977d0d9bb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 155,
+    "original": "遠形者，勢均，難以挑戰，戰而不利。",
+    "translation": "相距遥远、力量相当，难以主动挑战，交战不利。",
+    "notes": "“远”〔义项2〕：双方相距较远的地势条件，古兵书用以讨论兵力相当时远出挑战的利害。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-249a20e4fd99dd0b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 156,
+    "original": "凡此六者，地之道也，將之至任，不可不察也。",
+    "translation": "这六项，是利用地形的道理，也是将领重大责任，不能不察。",
+    "notes": "“至任”〔义项1〕：最重大的责任、所承担的要务，至表示程度极高。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5833778a0caad0ce"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 157,
+    "original": "故兵有走者、有弛者、有陷者、有崩者、有亂者、有北者。凡此六者，非天之災，將之過也。",
+    "translation": "军队有奔走、松弛、陷没、崩溃、混乱、败北六种问题。这不是天降灾害，而是将领的过失。",
+    "notes": "“走”〔义项3〕：作战失利而逃走，古兵书也用作一类败军状态名称；与行走、棋局行棋的用法分开。\n“弛”〔义项1〕：士卒强而管理军官弱，指挥约束失效的一类军队状态，弛取松弛、不张之义。\n“陷”〔义项1〕：军官强而士卒弱，作战容易陷败的一类军队状态，与地形天陷的名物义不同。\n“崩”〔义项1〕：军官不服节制、因愤怒各自行动而使整体指挥瓦解的一类败军状态，借崩裂为喻。\n“北”〔义项1〕：败退、逃走，古代战争叙述中的动词或名词用法，与方位北不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2ead2f7f62115b7f",
+      "ref-1f5817224f263f1d",
+      "ref-a38b6539e7730397",
+      "ref-b4ec6bc69b43117b",
+      "ref-29199f34abf7ba6e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 158,
+    "original": "夫勢均，以一擊十，曰走；卒强吏弱，曰弛；吏强卒弱，曰陷；大吏怒而不服，遇敵懟而自戰，將不知其能，曰崩；將弱不嚴，教道不明，吏卒無常，陳兵縱橫，曰亂；將不能料敵，以少合衆，以弱擊強，兵無選鋒，曰北。",
+    "translation": "条件相近却以一当十，是走；士卒强、军官弱，是弛；军官强、士卒弱，是陷；高级军官愤怒不服、遇敌自行开战而主将不知其能，是崩；主将软弱、纪律教育不明、官兵职守不定、阵列杂乱，是乱；不能料敌，以少敌众、以弱敌强，又无精锐先锋，是北。",
+    "notes": "“走”〔义项3〕：作战失利而逃走，古兵书也用作一类败军状态名称；与行走、棋局行棋的用法分开。\n“弛”〔义项1〕：士卒强而管理军官弱，指挥约束失效的一类军队状态，弛取松弛、不张之义。\n“陷”〔义项1〕：军官强而士卒弱，作战容易陷败的一类军队状态，与地形天陷的名物义不同。\n“崩”〔义项1〕：军官不服节制、因愤怒各自行动而使整体指挥瓦解的一类败军状态，借崩裂为喻。\n“北”〔义项1〕：败退、逃走，古代战争叙述中的动词或名词用法，与方位北不同。\n“怼”〔义项1〕：怨恨、愤怒，古代可用于人因不满而生的情绪。\n“选锋”〔义项1〕：挑选出的精锐、前锋部队，古代交战可由其担任率先接敌等任务。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a6a62d3d61dce8a6",
+      "ref-2353d94493135ee3",
+      "ref-feccc8d70a3828fb",
+      "ref-0839dda86143790e",
+      "ref-e19bea5fecb08382",
+      "ref-89d6982abdf0c222",
+      "ref-f708644ee610e753"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 159,
+    "original": "凡此六者，敗之道也，將之至任，不可不察也。",
+    "translation": "这六种情况，都是走向失败的途径，属将领重大责任，不能不察。",
+    "notes": "“至任”〔义项1〕：最重大的责任、所承担的要务，至表示程度极高。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3fc1e975dda9188e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 160,
+    "original": "夫地形者，兵之助也。",
+    "translation": "地形，是作战的辅助条件。",
+    "notes": "“地形”〔义项1〕：土地的高低、远近、险易及相互分布，古代论兵着重其对交通、驻守、交战的影响。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9565ba2a9c5f61a7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 161,
+    "original": "料敵制勝，計險厄遠近，上將之道也。",
+    "translation": "判断敌人以争取胜利，计算险易、远近，是优秀将领的职责。",
+    "notes": "“料敌”〔义项1〕：审察、判断对方的兵力、准备与意图，料取估量之义，是军事认识活动的通称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-478457375372f334"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 162,
+    "original": "知此而用戰者必勝，不知此而用戰者必敗。",
+    "translation": "懂得这些并据以作战，就有胜利保障；不懂却作战，就会失败。",
+    "notes": "“战”〔义项1〕：交战、与对方争胜，古代围棋论常借用兵语表达局部接触、攻防；它并不指实际兵器作战。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0437def7531d77df"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 163,
+    "original": "故戰道必勝，主曰無戰，必戰可也；戰道不勝，主曰必戰，無戰可也。",
+    "translation": "如果依作战条件能胜，即使君主说不战，也可以作战；如果条件不能胜，即使君主说必战，也可以不战。",
+    "notes": "“战道”〔义项1〕：作战的原则、方法和可据以判断胜负的条件，古代可用于讨论现场用兵与君命的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-45ee9749ce07588d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 164,
+    "original": "是故進不求名，退不避罪，唯民是保，而利合於主，國之寶也。\n視卒如嬰兒，故可以與之赴深溪；視卒如愛子，故可與之俱死。",
+    "translation": "因此，进不为求名，退不为避罪，只求保全民众、符合国家正当利益，这样的将领是国宝。看待士卒如幼儿，才能同赴艰险；视如爱子，才能共同面对死亡。",
+    "notes": "“民”〔义项1〕：军队中的兵众、士卒，古代兵书有此用法；与一般民众义须按指挥、作战等搭配区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dcd577d8c6d4c5c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 165,
+    "original": "厚而不能使，愛而不能令，亂而不能治，譬若驕子，不可用也。",
+    "translation": "厚待却不能指挥，爱护却不能施令，混乱却不能治理，就像溺爱的孩子，难以使用。",
+    "notes": "“驕子”〔义项1〕：受到过度宠爱而缺少约束的孩子，古代可借以比喻有爱而无节制的关系；不是赞其才能。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c0669be1cd5feba7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 166,
+    "original": "知吾卒之可以擊，而不知敵之不可擊，勝之半也；知敵之可擊，而不知吾卒之不可以擊，勝之半也；知敵之可擊，知吾卒之可以擊，而不知地形之不可以戰，勝之半也。",
+    "translation": "只知己军能攻，不知敌军不可攻，只掌握一半；只知敌可攻，不知己军不能攻，也只一半；双方都知，却不知地形不宜战，仍只掌握一半。",
+    "notes": "“卒”〔义项2〕：士兵、军中普通兵众，古代可与指挥、管理者的吏、将相对；与百人编组的卒及终于的副词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ffa8f860cc5afda1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 167,
+    "original": "故知兵者，動而不迷，舉而不窮。",
+    "translation": "所以，懂得军事的人，行动不迷乱，发起行动不易困穷。",
+    "notes": "“举”〔义项3〕：发动、采取行动，古代军政论可概称用兵或施行事务；与荐举人才、举起器物的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5cfc6ba654800c64"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 168,
+    "original": "故曰：知彼知己，勝乃不殆；知天知地，勝乃可全。",
+    "translation": "所以说，知彼知己，胜利才不易陷险；知天知地，胜利才能更完整。",
+    "notes": "“殆”〔义项1〕：危险、接近危殆。与表示大概的推测副词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-966f21f2a2f85efc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 169,
+    "original": "孫子曰：凡用兵之法，有散地，有輕地，有爭地，有交地，有衢地，有重地，有圮地，有圍地，有死地。諸侯自戰其地者，為散地；入人之地而不深者，為輕地；我得則利，彼得亦利者，為爭地；我可以往，彼可以來者，為交地；諸侯之地三屬，先至而得天下之衆者，為衢地；入人之地深，背城邑多者，為重地；山林、險阻、沮澤，凡難行之道者，為圮地；所由入者隘，所從歸者迂，彼寡可以擊吾之衆者，為圍地；疾戰則存，不疾戰則亡者，為死地。",
+    "translation": "孙子说：地势情境有九类：本国作战叫散地；入敌境不深叫轻地；双方得之都利叫争地；双方可往来叫交地；多国相接、先到可得各方助力叫衢地；深入敌境、背后已过许多城邑叫重地；山林险阻沼泽等难行处叫圮地；入口狭、归路迂、敌少能制我众叫围地；快战可存、不战将亡叫死地。",
+    "notes": "“散地”〔义项1〕：在自己邦国范围内作战的地域，古代兵书从士卒近家、易生离散之意这一条件命名。\n“轻地”〔义项1〕：进入对方境内不深的地区，退路较近，是古兵书按深入程度与心理条件作出的分类。\n“争地”〔义项1〕：己方取得有利、敌方取得也有利，双方都希望控制的战略要地。\n“交地”〔义项1〕：己方可往、对方可来的地域，双方行动通路互通，古兵书据交通条件分类。\n“衢地”〔义项1〕：多方道路、邦国地域交会而可联结多方力量的地方，“衢”是四通的道路，兵学着眼于交通与结盟条件。\n“重地”〔义项1〕：深入对方境内、身后已越过多处城邑的地区，离本国支援较远，古兵书按深入程度命名。\n“圮地”〔义项1〕：山林、险阻、沼泽等难以通行的地域，古代兵书按对军队行动的影响立此名称，不只是土地倒塌之地。\n“围地”〔义项1〕：进入通道狭窄、回程迂远，对方以少数兵力即可牵制己方较多兵力的地域，是对进退条件的军事分类。\n“死地”〔义项1〕：不迅速作战便难以生存、缺乏其他退路的处境，是兵书按行动条件对地域或局势的分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-11e2848921b0cb1d",
+      "ref-40ccc19cb65a8d89",
+      "ref-2afd18081fac8e09",
+      "ref-f8925a3cc8fd5e24",
+      "ref-d7d9016df96a521f",
+      "ref-88ee903bc9645949",
+      "ref-6a12bf729277bead",
+      "ref-5dd1987f2ec3a9e9",
+      "ref-fd1cea028726ca48"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 170,
+    "original": "是故散地則無戰，輕地則無止，爭地則無攻，交地則無絕，衢地則合交，重地則掠，圮地則行，圍地則謀，死地則戰。",
+    "translation": "所以，散地不轻战，轻地不久停，争地不硬攻已占之敌，交地不使联系断绝，衢地重结交，重地取给，圮地通过，围地谋出路，死地奋战。",
+    "notes": "“散地”〔义项1〕：在自己邦国范围内作战的地域，古代兵书从士卒近家、易生离散之意这一条件命名。\n“轻地”〔义项1〕：进入对方境内不深的地区，退路较近，是古兵书按深入程度与心理条件作出的分类。\n“争地”〔义项1〕：己方取得有利、敌方取得也有利，双方都希望控制的战略要地。\n“交地”〔义项1〕：己方可往、对方可来的地域，双方行动通路互通，古兵书据交通条件分类。\n“衢地”〔义项1〕：多方道路、邦国地域交会而可联结多方力量的地方，“衢”是四通的道路，兵学着眼于交通与结盟条件。\n“重地”〔义项1〕：深入对方境内、身后已越过多处城邑的地区，离本国支援较远，古兵书按深入程度命名。\n“圮地”〔义项1〕：山林、险阻、沼泽等难以通行的地域，古代兵书按对军队行动的影响立此名称，不只是土地倒塌之地。\n“围地”〔义项1〕：进入通道狭窄、回程迂远，对方以少数兵力即可牵制己方较多兵力的地域，是对进退条件的军事分类。\n“死地”〔义项1〕：不迅速作战便难以生存、缺乏其他退路的处境，是兵书按行动条件对地域或局势的分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a43bef69680bc3fd",
+      "ref-7c6ffc9259bdbfda",
+      "ref-2df201940cf1a491",
+      "ref-40e5fa0a18e04b4a",
+      "ref-725a2f8ee2a2acae",
+      "ref-499d0f5eafa1e3bb",
+      "ref-4cccb47dacf63b0d",
+      "ref-85f7991a64f400f2",
+      "ref-fac66a69641d4170"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 171,
+    "original": "所謂古之善用兵者，能使敵人前後不相及，衆寡不相恃，貴賤不相救，上下不相收，卒離而不集，兵合而不齊。",
+    "translation": "古代善用兵者，能使敌前后不及、大小部不能互靠、上下不能互救收整，分散难集、合兵也不协调。",
+    "notes": "“恃”〔义项1〕：依靠、依仗，把某种条件作为自认为可凭借的依据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0b333716d9dc1fe4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 172,
+    "original": "合於利而動，不合於利而止。",
+    "translation": "符合利益才行动，不符合就停止。",
+    "notes": "“利”〔义项2〕：利益、有利条件或所得，古代常与害、义等对举；与给予利益的使动用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8bd07f178ba1a1cc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 173,
+    "original": "敢問︰「敵衆整而將來，待之若何？」",
+    "translation": "有人问：“敌人兵多、整齐地开来，该怎样应对？”",
+    "notes": "“整”〔义项1〕：部伍、组织排列有序，古代兵书可用于形容队伍不散乱，也可作动词表示整顿。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-73e3f0d569fce9bf"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 174,
+    "original": "曰：「先奪其所愛，則聽矣。」",
+    "translation": "回答说：“先控制它最重视的东西，它就会受牵制。”",
+    "notes": "“爱”〔义项1〕：喜爱、珍惜，也可借指所珍视的人或物，与吝惜不愿付出的义项须按搭配区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-13ea5e7379908c0c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 175,
+    "original": "故",
+    "translation": "因此，",
+    "notes": "“故”〔义项2〕：所以、因此，用来承接前文原因而引出结论；与旧人、旧物及事情原因的名词义分开。\n【文献校记】本段仅“故”，与后文连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0964752c89026139"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "本段仅“故”，与后文连读。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 176,
+    "original": "兵之情主速，乘人之不及，由不虞之道，攻其所不戒也。",
+    "translation": "用兵的实际要求在于迅速，乘对方来不及应对，从它未料到的途径行动，攻其未戒备处。",
+    "notes": "“虞”〔义项1〕：预料、考虑并加以防备，兵法中“有虞”“不虞”分别表示有准备、没有准备。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-49d63862e5463111"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 177,
+    "original": "凡為客之道，深入則專，主人不克。掠于饒野，三軍足食。謹養而勿勞，併氣積力，運兵計謀，為不可測。",
+    "translation": "在外作战，深入后意志较集中，防守方较难制服；从富饶地区取粮，供足军食。谨慎养护，不使过劳，集中士气、积蓄力量，调动与谋划使敌难测。",
+    "notes": "“客”〔义项1〕：进入他国或他人地境作战的一方，与据守本境的主相对，古代兵书常据主客条件讨论用兵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0f6a5f2f8de3267b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 178,
+    "original": "投之無所往，死且不北。死焉不得，士人盡力。",
+    "translation": "置于无路可退的处境，便可能至死不逃；既无退避死亡的办法，士卒就会尽力。",
+    "notes": "“北”〔义项1〕：败退、逃走，古代战争叙述中的动词或名词用法，与方位北不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dc0853a0ce384266"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 179,
+    "original": "兵士甚陷則不懼，無所往則固，深入則拘，不得已則鬥。",
+    "translation": "士卒深陷险境反不退惧，无处可去便坚固，深入便受拘束，不得已便战斗。",
+    "notes": "“固”〔义项2〕：坚固、凝结而不易动摇，古代可形容军心、据守等，与确实的副词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c3dbcbcd110e9aa7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 180,
+    "original": "是故其兵不修而戒，不求而得，不約而親，不令而信。禁祥去疑，至死無所之。",
+    "translation": "因此，不待整饬也能警戒，不待索求也能努力，不待约定也相亲，不待反复命令也信守。禁绝祥瑞迷信，去掉疑惑，直到死境也不再分心他向。",
+    "notes": "“禁祥”〔义项1〕：禁止军中以吉凶征兆等传说扰乱判断，祥包括对征兆的推断，属于古代治军与灾祥观的关系用语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f39f6480b3d8be71"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 181,
+    "original": "吾士無餘財，非惡貨也；無餘命，非惡壽也。",
+    "translation": "士卒没有余财，不是厌恶财物；不留余命，不是厌恶长寿。",
+    "notes": "“恶”〔义项1〕：憎恶、厌弃，作动词；与表示坏、恶劣的形容词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-749d0122031d0c55"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 182,
+    "original": "令發之日，士卒坐者涕沾襟，偃臥者淚交頤。投之無所往者，則諸、劌之勇也。",
+    "translation": "命令下达之日，坐着的人泪湿衣襟，躺着的人泪流满面；置于无处可退，便可能显出专诸、曹刿般的勇气。",
+    "notes": "“涕”〔义项1〕：泪水，古文常与泣、流、沾等搭配；与现代常指鼻涕的习惯义不同。\n“颐”〔义项1〕：两腮、下巴一带的部位，古代身体部位名称。\n“诸刿”〔义项1〕：古兵书中勇士的省称，传统多联系专诸与曹刿，也存在曹沫等人物对应的讨论。诗文用以喻勇决，具体史事应按引文辨别。\n【文献校记】“诸、刿”的具体人物及与专诸、曹刿、曹沫的关系有不同古注解释，按勇士省称记义，保留人物核校。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-60e672ac902fd660",
+      "ref-af4ba49de7ec3c02",
+      "ref-761d515d16cb99f1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“诸、刿”的具体人物及与专诸、曹刿、曹沫的关系有不同古注解释，按勇士省称记义，保留人物核校。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 183,
+    "original": "故善用兵者，譬如率然。率然者，常山之蛇也。",
+    "translation": "善用兵，就像率然。率然是常山传说中的蛇。",
+    "notes": "“率然”〔义项1〕：古兵书称常山一种首尾能相救的蛇，以其受击不同部位而全身相应比喻军队互相接应；动物所指与叙事来源应区别于现代物种鉴定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e9e08ebe3621c965"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 184,
+    "original": "擊其首則尾至，擊其尾則首至，擊其中則首尾俱至。",
+    "translation": "击头则尾来救，击尾则头来救，击中间则头尾一起来救。",
+    "notes": "“俱”〔义项1〕：都、全，表示所列对象无一例外。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ea3562a3b5afc847"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 185,
+    "original": "敢問︰「兵可使如率然乎？」曰︰「可。",
+    "translation": "有人问：“军队也能像率然吗？”答：“可以。",
+    "notes": "“率然”〔义项1〕：古兵书称常山一种首尾能相救的蛇，以其受击不同部位而全身相应比喻军队互相接应；动物所指与叙事来源应区别于现代物种鉴定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0e1dacb01bbe77e2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 186,
+    "original": "夫吳人與越人相惡也，當其同舟而濟。遇風，其相救也，如左右手。」",
+    "translation": "吴人与越人本相仇，若同船渡水遇风，他们也会互救，像左右手一样。”",
+    "notes": "“济”〔义项1〕：渡过江河，古代水战、行旅常用；与救济、成功的引申义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c543f892ec9d9de4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 187,
+    "original": "是故方馬埋輪，未足恃也；齊勇如一，政之道也；剛柔皆得，地之理也。",
+    "translation": "所以，仅拴住马、埋住车轮，不足依靠；使勇气协调一致，在于治理；使刚柔各得其用，在于地势处境。",
+    "notes": "“方马埋轮”〔义项1〕：把马并系、把车轮埋定以表示不退的安排，古兵书用来讨论仅靠外在约束与军心协调的区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4c93f2ba1bf75553"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 188,
+    "original": "故善用兵者，攜手若使一人，不得已也。",
+    "translation": "所以，善用兵者使众人携手如同一人，是共同处境使其不得不如此。",
+    "notes": "“不得已”〔义项1〕：没有其他适当办法，不得不如此，古代常用于说明行动是在条件限制下采取。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d6a9204d0a0b959b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 189,
+    "original": "將軍之事，靜以幽，正以治。",
+    "translation": "将军办事，应沉静而谋虑深藏，端正而治理有序。",
+    "notes": "“幽”〔义项1〕：深沉、隐密，古代可用于心意、计划不轻易显露的状态；与幽暗地处的用法相关。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e74570c57e1df814"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 190,
+    "original": "能愚士卒之耳目，使之無知；",
+    "translation": "能使士卒的耳目不知全部意图，避免计划外泄；",
+    "notes": "“愚”〔义项1〕：使不知道、使不明白，用作使动，古代论兵可涉及不使士卒事先知晓全部部署；与直接称人愚笨的形容词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-819907ecc92bea3e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 191,
+    "original": "易其事，革其謀，使人無識；易其居，迂其途，使人不得慮。",
+    "translation": "改变行动安排、调整谋划，使人难识；更换驻地、迂回道路，使人难预判。",
+    "notes": "“易”〔义项7〕：改变、更换，使原有事务、安排发生变化；与容易、平易的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c35a9330ed8e2878"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 192,
+    "original": "帥與之期，如登高而去其梯；帥與之深入諸侯之地，而發其機，焚舟破釜，若驅群羊。驅而往，驅而來，莫知所之。",
+    "translation": "主帅授以任务，如登高后撤去梯子；率军深入后发动，如焚舟破釜，像驱羊往来，使人不知道最后将往何处。",
+    "notes": "“期”〔义项2〕：约定、给定行动时间，也可涉及交付预期任务，古代兵注对特定搭配有不同解释；与周年、期月等时间名词义分开。\n“焚舟破釜”〔义项1〕：烧毁船只、破坏炊具，以此表示深入后不再依原退路返回，古代兵论取其造成决战处境的形象；与某一后世成语故事的唯一归属不相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cb4267455c5907da",
+      "ref-65c3319e943ad826"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 193,
+    "original": "聚三軍之衆，投之於險，此謂將軍之事也。",
+    "translation": "聚集大军，投入险要处境，这是原书所说将军承担的事情。",
+    "notes": "“三军”〔义项1〕：古代军队总称，名称与左中右或上中下等分军制度有关，但不同文献不必都实指三个同样规模的编组。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-19ad222e07f1f108"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 194,
+    "original": "九地之變，屈伸之利，人情之理，不可不察",
+    "translation": "九地的变化，进退屈伸的利益，以及人情的道理，都不能不考察",
+    "notes": "“九地”〔义项2〕：散、轻、争、交、衢、重、圮、围、死九类地域的合称，分类综合敌我位置、交通、补给与行动条件，不是单纯九种自然地貌。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1467d884c7c76c4c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 195,
+    "original": "也。",
+    "translation": "啊。",
+    "notes": "“也”〔义项1〕：句末语气词，常用于陈述、判断、解释或感叹，具体语气依句法而定；不能一律翻成判断词“是”。\n【文献校记】本段仅句末“也”，承上一段结句，记录语气词而不另造独立句意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e5dcb4537d6a816d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "本段仅句末“也”，承上一段结句，记录语气词而不另造独立句意。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 196,
+    "original": "凡為客之道，深則專，淺則散。",
+    "translation": "在外作战，深入较易集中，浅入较易离散。",
+    "notes": "“客”〔义项1〕：进入他国或他人地境作战的一方，与据守本境的主相对，古代兵书常据主客条件讨论用兵。\n“专”〔义项1〕：专一、集中而不分散，可用于学习、处理事务的态度，也可表示力量、意志集中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-815928cb293528bd",
+      "ref-d5d4df1ae5689d06"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 197,
+    "original": "去國越境而師者，絕地也；四達者，衢地也；入深者，重地也；入淺者，輕地也；背固前隘者，圍地也；無所往者，死地也。",
+    "translation": "离国越境出师，是绝地；四通之处是衢地；深入为重地，浅入为轻地；后有障碍前有狭隘为围地；无处可退为死地。",
+    "notes": "“绝地”〔义项2〕：离开本国、越过国境在外用兵的地域称谓，着眼于脱离本土而为客；与缺少支援、难以停留的地势义项须分开。\n“衢地”〔义项1〕：多方道路、邦国地域交会而可联结多方力量的地方，“衢”是四通的道路，兵学着眼于交通与结盟条件。\n“重地”〔义项1〕：深入对方境内、身后已越过多处城邑的地区，离本国支援较远，古兵书按深入程度命名。\n“轻地”〔义项1〕：进入对方境内不深的地区，退路较近，是古兵书按深入程度与心理条件作出的分类。\n“围地”〔义项1〕：进入通道狭窄、回程迂远，对方以少数兵力即可牵制己方较多兵力的地域，是对进退条件的军事分类。\n“死地”〔义项1〕：不迅速作战便难以生存、缺乏其他退路的处境，是兵书按行动条件对地域或局势的分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b040a2764c1190f4",
+      "ref-f65094e15f8d86ee",
+      "ref-bd5fc028ad473e16",
+      "ref-a07e993bf3b22113",
+      "ref-1a763f1d01d6c7ae",
+      "ref-cef25b9d9351bd06"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 198,
+    "original": "是故散地，吾將一其志；輕地，吾將使之屬；爭地，吾將趨其後；交地，吾將謹其守；衢地，吾將固其結；重地，吾將繼其食；圮地，吾將進其途；圍地，吾將塞其闕；死地，吾將示之以不活。",
+    "translation": "因此，散地要统一志向；轻地使各部相连；争地使后续迅速跟上；交地谨慎守备；衢地巩固盟结；重地续足军食；圮地尽快通过；围地堵住本方退隙以固志；死地示明无退生路。",
+    "notes": "“一”〔义项4〕：使统一、使一致，古代可用于意志、耳目、号令等对象；与统一疆土的用法侧重不同。\n“属”〔义项1〕：接续、相联，使行动或组织保持联系；与归属、类别的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d753a63a0f117fcb",
+      "ref-f63a458fbf6a7e21"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 199,
+    "original": "故兵之情：圍則禦，不得已則鬥，過則從。",
+    "translation": "军众的一般情形，是被围便抵御，不得已便战斗，陷入深险便听从。",
+    "notes": "“御”〔义项2〕：抵抗、防御，古书也写作禦；与驾车、掌控等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e6a24c47b8dd0f5f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 200,
+    "original": "是故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+    "translation": "不了解诸侯谋划，不能预作结交；不了解山林险阻沼泽，不能行军；不用当地向导，不能充分得地利。",
+    "notes": "“沮泽”〔义项1〕：低洼潮湿的沼泽、泥泞之地，行军地形中常与山林、险阻并列。\n“乡导”〔义项1〕：熟悉当地地势、道路而引路的人，“乡”取本地义，与乡间泛称的人员不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cce7691415b3afa6",
+      "ref-55379bb3df36d1d9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 201,
+    "original": "四五者，不知一，非霸王之兵也。",
+    "translation": "这些方面，有一项不懂，就不足以成为霸王之军。",
+    "notes": "“霸王”〔义项1〕：兼举王者、霸者，或泛称能以强大力量主导诸侯的君主，古兵书可由此称述其军队与联盟条件。\n【文献校记】“四五者”的计数与所指存在传本、章句问题，未将其直接等同于前文某套已确定的四项或五项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-739cd2a50cb99973"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“四五者”的计数与所指存在传本、章句问题，未将其直接等同于前文某套已确定的四项或五项。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 202,
+    "original": "夫霸王之兵，伐大國，則其衆不得聚；威加於敵，則其交不得合。",
+    "translation": "霸王之军攻大国，能使其军众难聚；威势加于敌，能使其盟友难合。",
+    "notes": "“霸王”〔义项1〕：兼举王者、霸者，或泛称能以强大力量主导诸侯的君主，古兵书可由此称述其军队与联盟条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-91b52470b4b699f4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 203,
+    "original": "是故不爭天下之交，不養天下之權，信己之私，威加於敵，則其城可拔，其國可隳。",
+    "translation": "因此，不必一味争夺天下交结，也不必处处培植外部权势；伸展自己的谋划、把威势加于敌，就能取城、摧解其国。",
+    "notes": "“信”〔义项4〕：通“伸”，伸展、推行，使力量或意志得以展开；与诚实、信用等义项分开。\n“隳”〔义项1〕：毁坏、使崩毁，古代可用于城邑、制度或功业，与普通后退不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-53cdc7be9591a89b",
+      "ref-20e1f19c8e072997"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 204,
+    "original": "施無法之賞，懸無政之令。犯三軍之衆，若使一人。",
+    "translation": "施行超出常格的奖赏，发布不同于常规的号令，调动大军如同调动一人。",
+    "notes": "“犯”〔义项1〕：驱使、使投入某种事务或情境，古兵书可用来描述动员士卒；与侵犯、违反规则的常用义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-da80a67b739c281c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 205,
+    "original": "犯之以事，勿告以言；犯之以利，勿告以害。",
+    "translation": "用任务引导他们，不把全部谋划说出；用有利目标推动，不把一切危害都预告。",
+    "notes": "“犯”〔义项1〕：驱使、使投入某种事务或情境，古兵书可用来描述动员士卒；与侵犯、违反规则的常用义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4ee821493b5247a4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 206,
+    "original": "投之亡地然後存，陷之死地然後生。",
+    "translation": "投入似将败亡之地而后求存，陷于死境而后求生。",
+    "notes": "“死地”〔义项1〕：不迅速作战便难以生存、缺乏其他退路的处境，是兵书按行动条件对地域或局势的分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bf99bccc0962dc31"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 207,
+    "original": "夫衆陷於害，然後能為勝敗。",
+    "translation": "众人陷于危害，然后才可能奋力争取胜负。",
+    "notes": "“害”〔义项1〕：损害、祸患或不利的条件，古代可与利相对，既有名词也有动词用法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8d5307ed8a5ae52a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 208,
+    "original": "故為兵之事，在於佯順敵之意，併敵一向，千里殺將，是謂巧能成事者也。",
+    "translation": "用兵的事情，在于先表现顺从敌意，再集中力量于一个方向，即使远赴也能打击其指挥关键；这叫巧于成事。",
+    "notes": "“佯”〔义项1〕：假装、作出并非真实意图的样子，古代可用于佯北、佯顺等组合。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-29324fc880353c6e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 209,
+    "original": "是故政舉之日，夷關折符，無通其使；厲於廊廟之上，以誅其事。",
+    "translation": "因此，决定出兵时，关闭关口、停止通行凭证，不通敌使；在庙堂严肃商议，决定军事事务。",
+    "notes": "“夷关”〔义项1〕：古代出兵时封闭、控制关口的措施，夷在相关旧注中取平、塞等解释，不与族群称谓相混。\n“折符”〔义项1〕：毁弃通行、通信的符信，使外交使者等不能凭信往来，古代备战措施之一。\n“廊庙”〔义项2〕：朝廷庙堂、国家重大事务的议决场所，古代可与谋兵、受命等行为相联系，与具体一座廊庑建筑的描述义有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6fd8693334b75956",
+      "ref-920dd427d9445297",
+      "ref-27190f14da6cee42"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 210,
+    "original": "敵人開闔，必亟入之，",
+    "translation": "敌方一露出可乘的空隙，就要及时把握。",
+    "notes": "“开阖”〔义项1〕：开与闭、动与静的变化，古代论兵可借指对方部署出现的时机、空隙；与一般门扉动作义相关。\n“亟”〔义项1〕：急速、赶快，古代可用来催促行动；与表示屡次的另一读法、义项不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fc9f07a1aa32f93b",
+      "ref-dbec9ef981f58bc0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 211,
+    "original": "先其所愛，微與之期，",
+    "translation": "先控制对方重视的要点，隐微地与它争取时机。",
+    "notes": "“微”〔义项3〕：隐密、不显露，古代可作状语表示暗中、秘密地进行；与微小数量的形容词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-aca10fc4c79c6f08"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 212,
+    "original": "踐墨隨敵，以決戰事。",
+    "translation": "按原定尺度推进，又随敌变化，以决定战事。",
+    "notes": "“践墨”〔义项1〕：墨本指绳墨准则，践有遵循、履行之义；古兵注用来说明随敌情变化而践行相应法则，具体句法另有解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cc09350caca58257"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 213,
+    "original": "是故始如處女，敵人開戶；後如脫兔，敵不及拒。",
+    "translation": "起初如安静的少女，使敌放松门户；随后如逃脱的兔子，快得让敌来不及抵御。",
+    "notes": "“处女”〔义项1〕：尚未出嫁的女子，古代也借其静处、未动的形象作比喻；与后世以性经验为中心的限定用法不同。\n“脱兔”〔义项1〕：逃脱、迅速奔出的兔，古代兵论以此形容行动一经发动便迅捷难及。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-27c677401679bd5c",
+      "ref-3e0191a6506e8b39"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 214,
+    "original": "孫子曰：凡火攻有五：一曰火人，二曰火積，三曰火輜，四曰火庫，五曰火隊。",
+    "translation": "孙子说：火攻有五类：焚烧人员营处、粮草积储、运输辎重、仓库和行进队伍。",
+    "notes": "“积”〔义项1〕：积聚储存的粮草、物资，古代军事叙述可名词化表示仓储；与单纯积累动作义分开。\n“辎”〔义项1〕：载运衣物、器械等的车辆及随军物资，常与重合称辎重。\n“火队”〔义项1〕：古代火攻分类名称，旧注有烧毁道路、运输队列等解释，队字亦有不同传写、读法。宜保留异说，不把名称限定为现代编制的消防队。\n【文献校记】火队的队、隧等字形及具体所烧对象有不同古注解释，保留相关异说；火攻分类的时代意义与现代编制名称分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7d7560218487620f",
+      "ref-412417dce71e3079",
+      "ref-36d27a19597bbef9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "火队的队、隧等字形及具体所烧对象有不同古注解释，保留相关异说；火攻分类的时代意义与现代编制名称分开。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 215,
+    "original": "行火必有因，烟火必素具。",
+    "translation": "施行火攻必须有相应条件，所需烟火器具须预先备好。",
+    "notes": "“素”〔义项3〕：事先、预先准备，古代可用于物资、器具等早已备办的状态；与平素习惯、质朴本色等义分开。\n“具”〔义项2〕：准备、备办，使所需物品齐备。与副词“都、皆”属于不同用法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1cfe69369c70e094",
+      "ref-00e25e350a1ec04f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 216,
+    "original": "發火有時，起火有日。",
+    "translation": "用火有适当时节，也要考虑当日条件。",
+    "notes": "“时”〔义项2〕：适合某种行动的时机、时间条件，与泛称历史时代或表示是、此的通假义分开。\n“日”〔义项1〕：日子、日辰，古代历占可依月行星宿等择日；与太阳的名物义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f0144253b7ad28bb",
+      "ref-eb528928152a8dcb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 217,
+    "original": "時者，天之燥也。日者，月在箕、壁、翼、軫也。凡此四宿者，風起之日也。",
+    "translation": "时节，是天气干燥；所谓日，是月亮经过箕、壁、翼、轸等星宿的时候，古人认为这些日子易起风。",
+    "notes": "“箕壁翼轸”〔义项1〕：箕、壁、翼、轸四个传统星宿名，属于二十八宿体系。古代兵书、历占有将其与风候相联系的说法，术语本身不等同于现代气象定律。\n【文献校记】四宿与起风的对应是传统天文、气候观念，词库只说明星宿名与该观念的历史性质。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1d88f6c77558308f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "四宿与起风的对应是传统天文、气候观念，词库只说明星宿名与该观念的历史性质。"
+    ]
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 218,
+    "original": "凡火攻，必因五火之變而應之：",
+    "translation": "使用火攻，要随这五种火势情形作出应对。",
+    "notes": "“应”〔义项2〕：响应别人的行动、作出相应处理，兵棋论中可指应战、应手等；与说话应声的用法区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a275be5483a5cd98"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 219,
+    "original": "火發於內，則早應之於外；",
+    "translation": "火从敌营内部起来，外部便及早配合。",
+    "notes": "“应”〔义项2〕：响应别人的行动、作出相应处理，兵棋论中可指应战、应手等；与说话应声的用法区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b66bc34a6a87ad18"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 220,
+    "original": "火發而其兵靜者，待而勿攻，極其火力，可從而從之，不可從則止；",
+    "translation": "起火后敌兵仍安静，就等待，不贸然攻击；等火势发展，能随势进就进，不能进就停止。",
+    "notes": "“极”〔义项2〕：达到最高、最充分的程度或尽头，可作动词表示推至其极；与准则的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dcb8f2d027dd08f3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 221,
+    "original": "火可發於外，無待於內，以時發之；",
+    "translation": "具备从外部起火的条件，就不必等待内部，择时而动。",
+    "notes": "“时”〔义项2〕：适合某种行动的时机、时间条件，与泛称历史时代或表示是、此的通假义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ec62dfb30eeddc4b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 222,
+    "original": "火發上風，無攻下風；",
+    "translation": "火从上风处发起，不从下风方向迎击火势。",
+    "notes": "“上风”〔义项1〕：风吹来的方向、迎风的一侧，按当时实际风向确定，不是固定的上方或北方。\n“下风”〔义项1〕：顺着风吹去的方向、背风的一侧，与上风相对；后世也可引申为处于不利地位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ef6680fe2445ef8e",
+      "ref-c87aaba346e3ad48"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 223,
+    "original": "晝風久，夜風止。",
+    "translation": "白天起的风可能延续较久，夜间的风可能止息。",
+    "notes": "“昼”〔义项1〕：白天、日间，与夜相对，古代军旅、起居与礼仪记述常用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-070c68993b195194"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 224,
+    "original": "凡軍必知有五火之變，以數守之。",
+    "translation": "军队必须知道火势变化，并依据条件测察防备。",
+    "notes": "“数”〔义项5〕：法数、需要掌握的条件与安排，古代可用于节令、军务等；与频繁、单纯数量的义项分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-08af03900956690f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 225,
+    "original": "故以火佐攻者明，以水佐攻者強。",
+    "translation": "用火助攻，重明察；用水助攻，能增强力量。",
+    "notes": "“佐”〔义项1〕：帮助、辅助，也可名词化指辅佐者，古代政治军事与一般论事皆可用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c280eca1d0d494c9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 226,
+    "original": "水可以絕，不可以奪。",
+    "translation": "水能阻断联系，却不能像火那样直接夺毁一切物资。",
+    "notes": "“绝”〔义项3〕：切断、阻绝，使道路、联系或往来不能继续，与渡水、穿越的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2162be5bbb309b34"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 227,
+    "original": "夫戰勝攻取，而不修其功者凶，命曰「費留」。",
+    "translation": "打赢、攻取以后，却不修治巩固所得功业，就有危险，这叫费用耗留而成果不实。",
+    "notes": "“费留”〔义项1〕：耗费财力而军队久留、战后功业未能及时落实的状态，古注在修功、久费不得归等方面有不同侧重，不是现代报销费用的名目。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f50a39ab208dda4d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 228,
+    "original": "故曰：明主慮之，良將修之，",
+    "translation": "所以，明君要考虑，良将要修治落实。",
+    "notes": "“虑”〔义项1〕：思考、筹划；兼有审察情况、权衡得失的意思。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3418372cd2391a52"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 229,
+    "original": "非利不動，非得不用，非危不戰。",
+    "translation": "没有利益不动，没有所得不用兵，不到危急不交战。",
+    "notes": "“利”〔义项2〕：利益、有利条件或所得，古代常与害、义等对举；与给予利益的使动用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bf7b2ea7a7bc185c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 230,
+    "original": "主不可以怒而興師，將不可以慍而致戰。合於利而動，不合於利而止。",
+    "translation": "君主不能因愤怒而发兵，将领不能因怨愤而交战；有利才行动，无利就停止。",
+    "notes": "“兴师”〔义项1〕：征集、出动军队，古代可泛指发动一次军事行动；与师生教育的“师”分义。\n“愠”〔义项1〕：怨恨、心中不快或发怒，古代常用于人因不被理解、受触犯而生的情绪。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e14d1e0a4b21596e",
+      "ref-738eb010fefdf2a6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 231,
+    "original": "怒可以復喜，慍可以復悅，亡國不可以復存，死者不可以復生。",
+    "translation": "愤怒可以转为喜悦，怨愤可以恢复平和，国家亡了却难再恢复，死人更不能复生。",
+    "notes": "“存”〔义项1〕：存在、保存、继续生存，古代可用于人、国家、事业等；与存心思虑的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1fede80d8a455018"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 232,
+    "original": "故明主慎之，良將警之，此安國全軍之道也。",
+    "translation": "所以，明君慎重，良将警惕；这是安国、保全军队的道路。",
+    "notes": "“全”〔义项1〕：使保持完整、保全，不经严重损坏而达到目的，古兵论可用于国、军及部伍等对象。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2b67e0ced13e96d4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 233,
+    "original": "孫子曰：凡興師十萬，出征千里，百姓之費，公家之奉，日費千金，內外騷動，怠于道路，不得操事者，七十萬家。",
+    "translation": "孙子说：兴兵十万、远征千里，民众与官府每日耗费巨大，境内境外扰动，道路劳顿，受影响而不能正常从业的，可能达到七十万家。",
+    "notes": "“兴师”〔义项1〕：征集、出动军队，古代可泛指发动一次军事行动；与师生教育的“师”分义。\n“骚动”〔义项1〕：动荡、扰动而不能安居，古代可用于征发、交通等使生活秩序受到影响的状态。\n“奉”〔义项1〕：供给、供养，古代可名词化指所需供应、用度；与奉承、尊奉等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4c14fe2e31f1eae8",
+      "ref-fe2912dd6008d566",
+      "ref-1830744417fa718b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 234,
+    "original": "相守數年，以爭一日之勝，而愛爵祿百金，不知敵之情者，不仁之至也，非人之將也，非主之佐也，非勝之主也。",
+    "translation": "对峙数年只为争取一日决胜，却吝惜爵禄与赏金，不肯弄清敌情，这是极大的不仁，不配做军众主将、君主辅佐，也不配主持胜事。",
+    "notes": "“爱”〔义项2〕：吝惜、不愿付出，古代可用于财物、爵赏等；与亲爱他人的用法分开。\n“爵禄”〔义项1〕：官爵与俸禄。爵位标示身份等级，俸禄是任职所得的待遇，合用也可泛指仕宦利益。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8e73e231a36148a1",
+      "ref-6ce5ac96acc9986b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 235,
+    "original": "故明君賢將，所以動而勝人，成功出於眾者，先知也。",
+    "translation": "明君贤将一动能胜、成就超出众人，缘于事先掌握情况。",
+    "notes": "“先知”〔义项1〕：在行动前知道对方的实情，古代兵书强调取知于人的信息；与宗教预言者的称谓、哲学先验概念不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-49a3bdfe9f577593"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 236,
+    "original": "先知者，不可取於鬼神，不可象於事，不可驗於度，必取於人，知敵之情者也。",
+    "translation": "事先了解敌情，不能从鬼神求得，不能只凭相似往事推测，也不能只靠度数测算，必须从知道敌情的人那里取得。",
+    "notes": "“先知”〔义项1〕：在行动前知道对方的实情，古代兵书强调取知于人的信息；与宗教预言者的称谓、哲学先验概念不同。\n“度”〔义项3〕：按已知时序、数理或征候进行推算、估测，古代可与察人、占验等认识方式区分；与直接量长短的度分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f0a7fc818754ffc3",
+      "ref-ec9aa3fa23e0d7f1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 237,
+    "original": "故用間有五：有鄉間，有內間，有反間，有死間，有生間。",
+    "translation": "用间有五类：乡间、内间、反间、死间、生间。",
+    "notes": "“乡间”〔义项1〕：利用对方当地居民取得情况的间谍活动或人员，是古代五间分类之一；与乡村地区的地理名词不同。\n“内间”〔义项1〕：利用对方内部官员等取得情况的间谍活动或人员，是古代五间分类之一。\n“反间”〔义项1〕：将对方派来的人转为己方可用的信息来源或传递渠道，是古代五间分类之一；与泛指挑拨离间的日常用法有别。\n“死间”〔义项1〕：使己方人员知悉虚构情况并向敌方传达，以影响敌方判断的间谍活动分类；名称与人员面临的高风险相联系。\n“生间”〔义项1〕：能够从敌方返回并报告所知情况的人员或活动，是古代五间分类之一，与只在外传递情况的方式相别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3f812eb8bc424492",
+      "ref-dba5209f43e2c5b7",
+      "ref-e02c5b27d77f7476",
+      "ref-4202b5eabed22c39",
+      "ref-9d3cf22cfa48e51c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 238,
+    "original": "五間俱起，莫知其道，是謂「神紀」，人君之寶也。",
+    "translation": "五类配合而运作，使外人不知其途径，称为神妙的纲纪，是君主的重要凭借。",
+    "notes": "“神纪”〔义项1〕：隐密而彼此配合的组织、统纪，古代五间论用来形容多类情报活动协调而外人难知的状态。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4d6ac7957d2ab88f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 239,
+    "original": "鄉間者，因其鄉人而用之；",
+    "translation": "乡间，是利用对方当地人提供信息。",
+    "notes": "“乡间”〔义项1〕：利用对方当地居民取得情况的间谍活动或人员，是古代五间分类之一；与乡村地区的地理名词不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0aecd4047c59d9e9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 240,
+    "original": "內間者，因其官人而用之；",
+    "translation": "内间，是利用对方官员提供信息。",
+    "notes": "“内间”〔义项1〕：利用对方内部官员等取得情况的间谍活动或人员，是古代五间分类之一。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-898dd7940a6b31af"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 241,
+    "original": "反間者，因其敵間而用之；",
+    "translation": "反间，是把对方派来的间谍转为己用。",
+    "notes": "“反间”〔义项1〕：将对方派来的人转为己方可用的信息来源或传递渠道，是古代五间分类之一；与泛指挑拨离间的日常用法有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4b60a7f32ac3a06c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 242,
+    "original": "死間者，為誑事於外，令吾間知之，而傳於敵間也；",
+    "translation": "死间，是在外造出虚假情况，让本方间者知悉，再由其传给敌方间者。",
+    "notes": "“死间”〔义项1〕：使己方人员知悉虚构情况并向敌方传达，以影响敌方判断的间谍活动分类；名称与人员面临的高风险相联系。\n“诳事”〔义项1〕：故意编造、使人误认的事情或消息，诳表示欺骗；与真实记录的事不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-828e3262511a9aa4",
+      "ref-30d2e3a1c49207da"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 243,
+    "original": "生間者，反報也。",
+    "translation": "生间，是能够回来报告情报的人。",
+    "notes": "“生间”〔义项1〕：能够从敌方返回并报告所知情况的人员或活动，是古代五间分类之一，与只在外传递情况的方式相别。\n“反报”〔义项1〕：返回并报告情况，“反”同返，古代使者、侦察人员等复命可以用此语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-05326421feac6b96",
+      "ref-dbd17e79c7969b38"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 244,
+    "original": "故三軍之事，莫親於間，賞莫厚於間，事莫密於間，",
+    "translation": "军中事务，没有比间者更需亲近信任的，没有比其更宜厚赏的，也没有比相关事务更需保密的。",
+    "notes": "“间”〔义项1〕：从事获取、传递敌方情况等活动的人员，古代兵书称间、间者；与间隙、间隔的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b655b27d8f5ddd32"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 245,
+    "original": "非聖智不能用間，非仁義不能使間，非微妙不能得間之實。",
+    "translation": "没有明智不能善用间，没有仁义不能使其尽力，没有精细判断不能取得真实情报。",
+    "notes": "“间”〔义项1〕：从事获取、传递敌方情况等活动的人员，古代兵书称间、间者；与间隙、间隔的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d0aee74d0e7a7a02"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 246,
+    "original": "微哉！微哉！",
+    "translation": "精微啊，精微啊！",
+    "notes": "“微”〔义项1〕：细小、隐微，不易察觉。伦理论述中可指尚未明显表现的心念或行为端绪。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a67ff3b9894ddc55"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 247,
+    "original": "無所不用間也。",
+    "translation": "各方面都可能需要掌握隐秘情况。",
+    "notes": "“间”〔义项1〕：从事获取、传递敌方情况等活动的人员，古代兵书称间、间者；与间隙、间隔的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-22ec2fcf78e49ea9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 248,
+    "original": "間事未發而先聞者，間與所告者皆死。",
+    "translation": "机密尚未实行却已泄露，原书规定间者和知情泄密者都处死。",
+    "notes": "“间”〔义项1〕：从事获取、传递敌方情况等活动的人员，古代兵书称间、间者；与间隙、间隔的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c2ec9433337fd19f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 249,
+    "original": "凡軍之所欲擊，城之所欲攻，人之所欲殺，必先知其守將、左右、謁者、門者、舍人之姓名，令吾間必索知之。",
+    "translation": "准备打击的军队、攻击的城邑、针对的人，都要先了解守将、近侍、通报者、守门者与门客的姓名，让掌情报者查明。",
+    "notes": "“谒者”〔义项1〕：掌通报、引见等事务的人员，古代既可为官名，也可泛指相关近侍，具体职掌随时代不同。\n“门者”〔义项1〕：守门、管理进出的人，古代宫府、军政人物身边可设此类人员；不是门徒的称呼。\n“舍人”〔义项1〕：古代主人身边的门客、近侍或相关职官名称，不同时代职掌、地位不同，须按政治组织辨别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3f00142653f99071",
+      "ref-e96839bfca8e5aa1",
+      "ref-ac44bc653d230f60"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 250,
+    "original": "必索敵人之間來間我者，因而利之，導而舍之，故反間可得而用也；",
+    "translation": "要查知敌方派来刺探的人，给以利益、加以引导安置，才可能转为反间。",
+    "notes": "“利”〔义项1〕：给予利益、使对方认为有利，用作使动或及物动词；与利益的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9662a8cec926ca74"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 251,
+    "original": "因是而知之，故鄉間、內間可得而使也；因是而知之，故死間為誑事，可使告敵；",
+    "translation": "由反间掌握情况，才便于使用乡间、内间；也才知道怎样使虚假信息通过死间传向敌方。",
+    "notes": "“诳事”〔义项1〕：故意编造、使人误认的事情或消息，诳表示欺骗；与真实记录的事不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4aaa6933c5505872"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 252,
+    "original": "因是而知之，故生間可使如期。",
+    "translation": "也由此，使生间能够按预定要求返回报告。",
+    "notes": "“生间”〔义项1〕：能够从敌方返回并报告所知情况的人员或活动，是古代五间分类之一，与只在外传递情况的方式相别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-87628cbd90998273"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 253,
+    "original": "五間之事，主必知之，知之必在於反間，故反間不可不厚也。",
+    "translation": "五间事务，主将必须了解；掌握这些尤其依赖反间，所以不可不厚待反间。",
+    "notes": "“反间”〔义项1〕：将对方派来的人转为己方可用的信息来源或传递渠道，是古代五间分类之一；与泛指挑拨离间的日常用法有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-68d66bf750729dfb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 254,
+    "original": "昔殷之興也，伊摯在夏；周之興也，呂牙在殷。",
+    "translation": "从前商朝兴起，伊挚曾在夏；周朝兴起，吕牙曾在商。",
+    "notes": "“伊挚”〔义项1〕：伊尹的另一称名，传统记述以其辅佐商汤为重要事迹；姓名、称号的用法在文献中可有不同。\n“吕牙”〔义项1〕：吕尚、姜太公的称名，古籍也有吕牙等写法，传统为周文王、武王的重要辅臣。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b917a1f967038567",
+      "ref-83efdcc96a99997e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 255,
+    "original": "故明君賢將，能以上智為間者，必成大功。",
+    "translation": "所以，明君贤将能用极明智的人掌握隐情，就能成就大功。",
+    "notes": "“上智”〔义项1〕：才智最高、识见出众的人，古代可名词化指被选用的人才，与上位者的身份不必相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6463a6145c80cecb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sunzi-bingfa",
+    "passageIndex": 256,
+    "original": "此兵之要，三軍之所恃而動也。",
+    "translation": "这是用兵的重要关键，是大军据以行动的凭借。",
+    "notes": "“要”〔义项1〕：关键、最重要的环节，古代论事常以此概括一套方法中不可缺少的部分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ebf113354eb193a4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  }
+]

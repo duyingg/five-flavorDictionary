@@ -1,53 +1,21 @@
+import '../domain/poetry_repository.dart';
+import '../domain/poetry_item.dart';
 import 'dart:convert';
 import 'dart:typed_data';
 
-import '../domain/models.dart';
+import '../domain/poetry_query.dart';
 
-enum PoetryOrder { random, ascending, descending }
-
-class PoetryQuery {
-  const PoetryQuery({
-    this.text = '',
-    this.author = '',
-    this.dynasty = '',
-    this.form = '',
-    this.style = '',
-    this.theme = '',
-    this.emotion = '',
-    this.translatedOnly = false,
-    this.order = PoetryOrder.random,
-  });
-
-  final String text;
-  final String author;
-  final String dynasty;
-  final String form;
-  final String style;
-  final String theme;
-  final String emotion;
-  final bool translatedOnly;
-  final PoetryOrder order;
-
-  bool get hasFilters =>
-      text.isNotEmpty ||
-      author.isNotEmpty ||
-      dynasty.isNotEmpty ||
-      form.isNotEmpty ||
-      style.isNotEmpty ||
-      theme.isNotEmpty ||
-      emotion.isNotEmpty ||
-      translatedOnly;
-}
-
-class PoetrySelection {
+class PoetrySelection implements PoetryItems {
   const PoetrySelection._(this._catalog, this.order, this._recordIndexes);
 
   final PoetryCatalog _catalog;
   final PoetryOrder order;
   final Uint32List? _recordIndexes;
 
+  @override
   int get length => _recordIndexes?.length ?? _catalog.length;
 
+  @override
   PoetryItem itemAt(int position) {
     RangeError.checkValidIndex(position, this, 'position', length);
     final recordIndex =
@@ -62,7 +30,7 @@ class PoetrySelection {
 /// are decoded only when a visible row or detail page asks for one. A bounded
 /// LRU cache prevents scrolling from recreating recently viewed records without
 /// allowing the full library to become a permanent object graph.
-class PoetryCatalog {
+class PoetryCatalog implements PoetryLibrary {
   PoetryCatalog._({
     required ByteData data,
     required List<String> sharedStrings,
@@ -92,6 +60,7 @@ class PoetryCatalog {
   final Uint32List? _subsetAscendingIndexes;
   final Map<int, PoetryItem> _cache;
 
+  @override
   int get length => _subsetIndexes?.length ?? _recordOffsets.length - 1;
 
   /// Shares the binary records with a compact membership index for the default library.
@@ -140,6 +109,7 @@ class PoetryCatalog {
     );
   }
 
+  @override
   PoetrySelection select(PoetryQuery query) {
     if (!query.hasFilters) {
       return PoetrySelection._(this, query.order, null);
@@ -160,6 +130,7 @@ class PoetryCatalog {
     );
   }
 
+  @override
   Future<PoetrySelection?> selectAsync(
     PoetryQuery query, {
     int chunkSize = 4096,
@@ -243,6 +214,7 @@ class PoetryCatalog {
     return item;
   }
 
+  @override
   PoetryItem? findById(String id) {
     final separator = id.lastIndexOf('-');
     final sequence =
@@ -271,11 +243,14 @@ class PoetryCatalog {
   bool _matches(int recordIndex, PoetryQuery query, List<int>? textBytes) {
     final reader = _recordReader(recordIndex)..skipUint32(2);
     reader.readUint32(); // display author
-    if (query.author.isNotEmpty &&
-        !_shared(reader.readUint32()).contains(query.author)) {
-      return false;
+    final author = _shared(reader.readUint32());
+    if (query.author.isNotEmpty) {
+      if (query.exactAuthor
+          ? author != query.author
+          : !author.contains(query.author)) {
+        return false;
+      }
     }
-    if (query.author.isEmpty) reader.skipUint32();
     if (!_matchesShared(reader, query.dynasty) ||
         !_matchesShared(reader, query.form) ||
         !_matchesShared(reader, query.style) ||

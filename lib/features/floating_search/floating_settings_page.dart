@@ -1,11 +1,13 @@
+import '../domain/appearance.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/widgets/committed_slider.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../domain/models.dart';
-import 'floating_preferences.dart';
+import '../../app/floating_preferences_provider.dart';
+import '../domain/floating_preferences.dart';
 import 'floating_search_setting.dart';
+import 'cross_app_text_setting.dart';
 
 class FloatingSettingsPage extends ConsumerWidget {
   const FloatingSettingsPage({super.key});
@@ -14,8 +16,8 @@ class FloatingSettingsPage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final value = ref.watch(floatingPreferencesProvider);
     final controller = ref.read(floatingPreferencesProvider.notifier);
-    void save(Future<void> operation) {
-      operation.catchError((Object _) {
+    Future<void> save(Future<void> operation) async {
+      await operation.catchError((Object _) {
         if (context.mounted) {
           ScaffoldMessenger.of(context)
               .showSnackBar(const SnackBar(content: Text('悬浮球设置保存失败，请重试')));
@@ -45,7 +47,13 @@ class FloatingSettingsPage extends ConsumerWidget {
                     ]),
               );
           List<Widget> switches(
-                  List<(String, bool, AppSettings Function(AppSettings, bool))>
+                  List<
+                          (
+                            String,
+                            bool,
+                            FloatingDisplayOptions Function(
+                                FloatingDisplayOptions, bool)
+                          )>
                       options) =>
               [
                 for (var index = 0; index < options.length; index++) ...[
@@ -181,6 +189,35 @@ class FloatingSettingsPage extends ConsumerWidget {
                   ]),
                 ]),
                 section('查询与操作', [
+                  SwitchListTile(
+                      title: const Text('OCR 识别文字'),
+                      subtitle: const Text('将悬浮球拖到屏幕中央松手启动；与提取文字同时开启时优先使用 OCR'),
+                      value: preferences.ocrRecognitionEnabled,
+                      onChanged: (v) => save(controller.setPreferences(
+                          (current) =>
+                              current.copyWith(ocrRecognitionEnabled: v)))),
+                  const Divider(height: 1),
+                  SwitchListTile(
+                      title: const Text('提取文字查询'),
+                      subtitle:
+                          const Text('通过无障碍服务读取页面文字；同时开启 OCR 时，仅检测到纯黑屏幕后自动切换'),
+                      value: preferences.textExtractionEnabled,
+                      onChanged: (v) => save(controller.setPreferences(
+                          (current) =>
+                              current.copyWith(textExtractionEnabled: v)))),
+                  const Divider(height: 1),
+                  CrossAppTextSetting(
+                      textExtractionEnabled: preferences.textExtractionEnabled,
+                      ocrRecognitionEnabled: preferences.ocrRecognitionEnabled),
+                  const Divider(height: 1),
+                  SwitchListTile(
+                      title: const Text('框选取字放大镜'),
+                      subtitle: const Text('调整取字方框时，放大局部文字辅助定位'),
+                      value: preferences.ocrMagnifierEnabled,
+                      onChanged: (v) => save(controller.setPreferences(
+                          (current) =>
+                              current.copyWith(ocrMagnifierEnabled: v)))),
+                  const Divider(height: 1),
                   SwitchListTile(
                       title: const Text('显示搜索框'),
                       value: preferences.showSearchBox,

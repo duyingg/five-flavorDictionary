@@ -4,6 +4,13 @@ abstract final class AppRoutes {
   static const culture = '/culture';
   static const profile = '/profile';
   static const history = '/history';
+  static const rhymeBooks = '/rhyme-books';
+  static const rhymeBookPattern = '/rhyme-books/:book';
+  static const rhymeSectionPattern = '/rhyme-books/:book/:section';
+  static String rhymeBook(String id) =>
+      '$rhymeBooks/${Uri.encodeComponent(id)}';
+  static String rhymeSection(String id, int section) =>
+      '${rhymeBook(id)}/$section';
 
   static const characterPattern = '/character/:value';
   static const wordPattern = '/word/:value';
@@ -23,6 +30,7 @@ abstract final class AppRoutes {
   static const learningPrimarySchoolCharacters =
       '/learning/primary-school-characters';
   static const learningClassicalDictionary = '/learning/classical-dictionary';
+  static const learningPoetryVocabulary = '/learning/poetry-vocabulary';
   static const learningWordStudy = '/learning/words';
 
   static const settingsFloating = '/settings/floating';

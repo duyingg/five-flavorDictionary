@@ -825688,5 +825688,394 @@
     "traditionalForms": [],
     "characterLevel": 3,
     "sourceId": "chinese-dictionary-main"
+  },
+  {
+    "character": "㕙",
+    "sourceIndex": 21157,
+    "pinyin": [
+      "jùn"
+    ],
+    "radical": "厶",
+    "strokeCount": 15,
+    "structure": "",
+    "unicode": "U+3559",
+    "senses": [
+      {
+        "definition": "狡兔。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "㗫",
+    "sourceIndex": 21158,
+    "pinyin": [
+      "qiè"
+    ],
+    "radical": "口",
+    "strokeCount": 14,
+    "structure": "",
+    "unicode": "U+35EB",
+    "senses": [
+      {
+        "definition": "低声说话。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "㟢",
+    "sourceIndex": 21159,
+    "pinyin": [
+      "qí"
+    ],
+    "radical": "山",
+    "strokeCount": 11,
+    "structure": "",
+    "unicode": "U+37E2",
+    "senses": [
+      {
+        "definition": "山石高低不平。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "㟼",
+    "sourceIndex": 21160,
+    "pinyin": [
+      "áo"
+    ],
+    "radical": "山",
+    "strokeCount": 14,
+    "structure": "",
+    "unicode": "U+37FC",
+    "senses": [
+      {
+        "definition": "多小石的山。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "㴩",
+    "sourceIndex": 21161,
+    "pinyin": [
+      "yōng"
+    ],
+    "radical": "水",
+    "strokeCount": 13,
+    "structure": "",
+    "unicode": "U+3D29",
+    "senses": [
+      {
+        "definition": "水名用字。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䌨",
+    "sourceIndex": 21162,
+    "pinyin": [
+      "cā",
+      "cài"
+    ],
+    "radical": "糸",
+    "strokeCount": 21,
+    "structure": "",
+    "unicode": "U+4328",
+    "senses": [
+      {
+        "definition": "可指薄绢，也可形容衣料摩擦的声音。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䍥",
+    "sourceIndex": 21163,
+    "pinyin": [
+      "lì"
+    ],
+    "radical": "网",
+    "strokeCount": 21,
+    "structure": "",
+    "unicode": "U+4365",
+    "senses": [
+      {
+        "definition": "可形容烟气弥漫，也有覆盖之义。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䒠",
+    "sourceIndex": 21164,
+    "pinyin": [
+      "fēng",
+      "xiá"
+    ],
+    "radical": "艸",
+    "strokeCount": 8,
+    "structure": "",
+    "unicode": "U+44A0",
+    "senses": [
+      {
+        "definition": "读 fēng 时，同“丰”，草木繁茂。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䖏",
+    "sourceIndex": 21165,
+    "pinyin": [
+      "chù",
+      "chǔ"
+    ],
+    "radical": "虍",
+    "strokeCount": 11,
+    "structure": "",
+    "unicode": "U+458F",
+    "senses": [
+      {
+        "definition": "“處”的异体字。"
+      }
+    ],
+    "variants": [
+      "處"
+    ],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䝟",
+    "sourceIndex": 21166,
+    "pinyin": [
+      "yà"
+    ],
+    "radical": "豸",
+    "strokeCount": 16,
+    "structure": "",
+    "unicode": "U+475F",
+    "senses": [
+      {
+        "definition": "见“䝟貐”，传说中的食人兽。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䟃",
+    "sourceIndex": 21167,
+    "pinyin": [
+      "cān",
+      "cà"
+    ],
+    "radical": "走",
+    "strokeCount": 18,
+    "structure": "",
+    "unicode": "U+47C3",
+    "senses": [
+      {
+        "definition": "快走、奔走。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䯱",
+    "sourceIndex": 21168,
+    "pinyin": [
+      "pī",
+      "pēi",
+      "fù"
+    ],
+    "radical": "髟",
+    "strokeCount": 14,
+    "structure": "",
+    "unicode": "U+4BF1",
+    "senses": [
+      {
+        "definition": "可形容兽毛竖立。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "䱜",
+    "sourceIndex": 21169,
+    "pinyin": [
+      "cuò"
+    ],
+    "radical": "魚",
+    "strokeCount": 19,
+    "structure": "",
+    "unicode": "U+4C5C",
+    "senses": [
+      {
+        "definition": "鲨鱼。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𥒘",
+    "sourceIndex": 21170,
+    "pinyin": [
+      "xún"
+    ],
+    "radical": "石",
+    "strokeCount": 11,
+    "structure": "",
+    "unicode": "U+25498",
+    "senses": [],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𦋺",
+    "sourceIndex": 21171,
+    "pinyin": [
+      "jì"
+    ],
+    "radical": "网",
+    "strokeCount": 15,
+    "structure": "",
+    "unicode": "U+262FA",
+    "senses": [
+      {
+        "definition": "见“罽”，一种毛织物。"
+      }
+    ],
+    "variants": [
+      "罽"
+    ],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𧉧",
+    "sourceIndex": 21172,
+    "pinyin": [
+      "qǔ",
+      "jié"
+    ],
+    "radical": "虫",
+    "strokeCount": 11,
+    "structure": "",
+    "unicode": "U+27267",
+    "senses": [],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𧹁",
+    "sourceIndex": 21173,
+    "pinyin": [],
+    "radical": "貝",
+    "strokeCount": 23,
+    "structure": "",
+    "unicode": "U+27E41",
+    "senses": [],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𧽼",
+    "sourceIndex": 21174,
+    "pinyin": [
+      "tán"
+    ],
+    "radical": "走",
+    "strokeCount": 19,
+    "structure": "",
+    "unicode": "U+27F7C",
+    "senses": [
+      {
+        "definition": "见“䟃𧽼”，奔走的样子。"
+      }
+    ],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𨣧",
+    "sourceIndex": 21175,
+    "pinyin": [
+      "jì"
+    ],
+    "radical": "酉",
+    "strokeCount": 21,
+    "structure": "",
+    "unicode": "U+288E7",
+    "senses": [],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
+  },
+  {
+    "character": "𪅝",
+    "sourceIndex": 21176,
+    "pinyin": [
+      "niǎo"
+    ],
+    "radical": "鳥",
+    "strokeCount": 22,
+    "structure": "",
+    "unicode": "U+2A15D",
+    "senses": [],
+    "variants": [],
+    "difficult": true,
+    "characterLevel": 3,
+    "sourceId": "unicode-unihan-17.0"
   }
 ]

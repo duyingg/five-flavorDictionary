@@ -1,0 +1,20 @@
+[
+  {
+    "id": "classic-qijing-shisanpian",
+    "passage": 89,
+    "characterOffset": 21,
+    "character": "遠",
+    "reading": "yuǎn",
+    "suppressedReading": "cuò",
+    "reason": "Preserve existing adjacent reading; not new source evidence"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "passage": 116,
+    "characterOffset": 9,
+    "character": "遠",
+    "reading": "yuǎn",
+    "suppressedReading": "cuò",
+    "reason": "Preserve existing adjacent reading; not new source evidence"
+  }
+]

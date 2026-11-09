@@ -1,0 +1,4066 @@
+[
+  {
+    "referenceId": "ref-68dfb0193efa5997",
+    "bookId": "classic-dizigui",
+    "passageIndex": 0,
+    "entryId": "entry-f19de766368fa9dc",
+    "senseId": "sense-c1ec904c1a476c1c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "弟子",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fa2b33f2077d64d86a12680f82b2537c3c1a26ed6cbf6f6e447ee274de5b7904",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fb2b38375f4618ff",
+    "bookId": "classic-dizigui",
+    "passageIndex": 0,
+    "entryId": "entry-07986adb79821365",
+    "senseId": "sense-12966da516b0179a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "規",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fa2b33f2077d64d86a12680f82b2537c3c1a26ed6cbf6f6e447ee274de5b7904",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6f9e86b2de7482a7",
+    "bookId": "classic-dizigui",
+    "passageIndex": 0,
+    "entryId": "entry-44042beaeae6bebc",
+    "senseId": "sense-170d0cc52e0842fc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 6,
+        "surface": "聖人",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fa2b33f2077d64d86a12680f82b2537c3c1a26ed6cbf6f6e447ee274de5b7904",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-94aaa0b817cf989f",
+    "bookId": "classic-dizigui",
+    "passageIndex": 0,
+    "entryId": "entry-322239c8b6fb2780",
+    "senseId": "sense-cb8df5b42bc50c21",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "訓",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fa2b33f2077d64d86a12680f82b2537c3c1a26ed6cbf6f6e447ee274de5b7904",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-205bf83f1b393b5b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 1,
+    "entryId": "entry-f1d9eb390e4a841e",
+    "senseId": "sense-c74148ef611b3fbb",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "弟",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5dfdedaab571a33a9ed2be8a688275789ff31ff4c1e47639968e47146a67f20c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-370dd0aa30faf0a9",
+    "bookId": "classic-dizigui",
+    "passageIndex": 1,
+    "entryId": "entry-6a5676887bf91528",
+    "senseId": "sense-4176dd4c8e3bfb13",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "謹",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5dfdedaab571a33a9ed2be8a688275789ff31ff4c1e47639968e47146a67f20c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-14adcbf6a69ac758",
+    "bookId": "classic-dizigui",
+    "passageIndex": 1,
+    "entryId": "entry-8bd2ce70f64ffd5c",
+    "senseId": "sense-0f854c1f2d8c327b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "信",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5dfdedaab571a33a9ed2be8a688275789ff31ff4c1e47639968e47146a67f20c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-25092ef3c8ecc499",
+    "bookId": "classic-dizigui",
+    "passageIndex": 2,
+    "entryId": "entry-9bb8ba43d7326590",
+    "senseId": "sense-9df1b7cada5916ce",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "汎",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "176bf8c0e2899f64ba154156c2ac63243be96cf2251c453c9fce449a4e274b66",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fa4c0122171e6329",
+    "bookId": "classic-dizigui",
+    "passageIndex": 2,
+    "entryId": "entry-b433a7ea39936c5c",
+    "senseId": "sense-699b40523cf5c199",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "仁",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "176bf8c0e2899f64ba154156c2ac63243be96cf2251c453c9fce449a4e274b66",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1cc4fbdee06ac19f",
+    "bookId": "classic-dizigui",
+    "passageIndex": 3,
+    "entryId": "entry-3677ef77b1574d16",
+    "senseId": "sense-cb0857e35d7df6a3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "文",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cf2107f7ed580f4c3687ce1d736eaaf2c41849dc9219c50c4fe30023f06ed691",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1934c1fc1a22cd3a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 4,
+    "entryId": "entry-6244c4c963a8b55a",
+    "senseId": "sense-46cfb95a815d409e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "應",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "786bc760e3139d7a9d8603fce03e5580c48a73befc7b1eaf38e309a0b37991e2",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e9d9e3e76860c9b5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 5,
+    "entryId": "entry-42abb81858b58c54",
+    "senseId": "sense-364aee6ea3126fb6",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "命",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e9efdbc9512911f89fca9dbbc0216e471d34990c05292d76b28b02a36b3b1339",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bf0eada319a3f251",
+    "bookId": "classic-dizigui",
+    "passageIndex": 5,
+    "entryId": "entry-4cc7b00050cb1c21",
+    "senseId": "sense-4d00380718fd51cf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "行",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e9efdbc9512911f89fca9dbbc0216e471d34990c05292d76b28b02a36b3b1339",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d316df8437c23355",
+    "bookId": "classic-dizigui",
+    "passageIndex": 5,
+    "entryId": "entry-9bab698a190131d0",
+    "senseId": "sense-033b99c2a43b558c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "懶",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e9efdbc9512911f89fca9dbbc0216e471d34990c05292d76b28b02a36b3b1339",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9d4cca4b2cdbc1fe",
+    "bookId": "classic-dizigui",
+    "passageIndex": 6,
+    "entryId": "entry-2b684a9bc670a767",
+    "senseId": "sense-6014f9afcdec44cc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "敬",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7835fb2278fa008d360b19db096519f1ab610d5b63516b70e0597c86f3cf5889",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1beb83d0fbc9ae42",
+    "bookId": "classic-dizigui",
+    "passageIndex": 7,
+    "entryId": "entry-07f34a1a190957b5",
+    "senseId": "sense-f19e5a70fc5b0ebe",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "順承",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1645b9da777bcb8d7e783490f17f56e5c6665aecad269c868edd3da0dbe11af0",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c4824ffb1b482711",
+    "bookId": "classic-dizigui",
+    "passageIndex": 8,
+    "entryId": "entry-ac4cf132625793ff",
+    "senseId": "sense-cd6e6686fb6a4c61",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "凊",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9249c292a8b7462e2d8dee443e8fea9874e9dce75feb560e6348ee59183a2f21",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ff1422d91e11a051",
+    "bookId": "classic-dizigui",
+    "passageIndex": 8,
+    "entryId": "entry-f5dcf19da3033e42",
+    "senseId": "sense-4455163efdc82441",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "省",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9249c292a8b7462e2d8dee443e8fea9874e9dce75feb560e6348ee59183a2f21",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b1987fc75c51175c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 8,
+    "entryId": "entry-a071406edf016fa0",
+    "senseId": "sense-de1920b76e12bfa6",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "定",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9249c292a8b7462e2d8dee443e8fea9874e9dce75feb560e6348ee59183a2f21",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-509b353429c734fb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 9,
+    "entryId": "entry-dcfb4541e0fd64e2",
+    "senseId": "sense-224c6c5d5fb4820e",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "反",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "24d0c78242651021c81ce4a1a600327fa3ce20c05954a5944ad836b605a06238",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-12f5733586f685a4",
+    "bookId": "classic-dizigui",
+    "passageIndex": 9,
+    "entryId": "entry-e0ce2334b50c0aa8",
+    "senseId": "sense-ce8af769740a5b47",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "面",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "24d0c78242651021c81ce4a1a600327fa3ce20c05954a5944ad836b605a06238",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-956e546d77780156",
+    "bookId": "classic-dizigui",
+    "passageIndex": 10,
+    "entryId": "entry-e6819185da27dd6d",
+    "senseId": "sense-decbc8a0df095ecd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "居",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2015be1fc2d25dcfec4eb368bc9a7ebbd62b73b2dbf017e66dfe8badddc9719e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1848c8f58f8d9f9b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 10,
+    "entryId": "entry-5fe518bf892a9b80",
+    "senseId": "sense-6f049ffd4c709412",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "擅",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2015be1fc2d25dcfec4eb368bc9a7ebbd62b73b2dbf017e66dfe8badddc9719e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9ad75f835c4ce882",
+    "bookId": "classic-dizigui",
+    "passageIndex": 11,
+    "entryId": "entry-e9d38782f3cf6aa5",
+    "senseId": "sense-815c895979cfb4d4",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "苟",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1390bec7ba79d2c04ebe6cd37d877936e6b3e60e6eb98f676b6e3e0825171e27",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b120afeeab3f3f84",
+    "bookId": "classic-dizigui",
+    "passageIndex": 11,
+    "entryId": "entry-4ebdccde613eef97",
+    "senseId": "sense-fb682d9893233002",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "虧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1390bec7ba79d2c04ebe6cd37d877936e6b3e60e6eb98f676b6e3e0825171e27",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-258e63e9a3719138",
+    "bookId": "classic-dizigui",
+    "passageIndex": 12,
+    "entryId": "entry-f2cb95fe3372c26b",
+    "senseId": "sense-494a551ecf788296",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "具",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "75b553e76c161a39030fcbe91d467d228ef4e0c6c5f278ce3928ce72e7823108",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-853e69c51aff1464",
+    "bookId": "classic-dizigui",
+    "passageIndex": 12,
+    "entryId": "entry-f867f34178594f89",
+    "senseId": "sense-894febd38b7f969a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "好",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "75b553e76c161a39030fcbe91d467d228ef4e0c6c5f278ce3928ce72e7823108",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4db10416f5967f73",
+    "bookId": "classic-dizigui",
+    "passageIndex": 13,
+    "entryId": "entry-85d846244d01b89e",
+    "senseId": "sense-812d8dbc5f7368a9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "惡",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7f297f40fa3bcde02370269721c8e3d73754ec4cce4408498c0e83e9fb78defb",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a43362615c462c25",
+    "bookId": "classic-dizigui",
+    "passageIndex": 13,
+    "entryId": "entry-99ae21ea6c39ccc1",
+    "senseId": "sense-157281409cb81914",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "去",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7f297f40fa3bcde02370269721c8e3d73754ec4cce4408498c0e83e9fb78defb",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cb8f0e2c08473237",
+    "bookId": "classic-dizigui",
+    "passageIndex": 14,
+    "entryId": "entry-fd12bf799634e4a4",
+    "senseId": "sense-56345881940cc3f9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "貽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d29313c441e5732ff10aecd30fe5c7415d4302d8e5adc067c1109351b03dc975",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d05b29d80e896800",
+    "bookId": "classic-dizigui",
+    "passageIndex": 15,
+    "entryId": "entry-2c881c4923a9863b",
+    "senseId": "sense-140f9045ce14731f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "德",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d041d26694c80acee0def407bda292ef0cde290b426734eb6dfd4627984f28e7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e32ae9c0ae11bc04",
+    "bookId": "classic-dizigui",
+    "passageIndex": 15,
+    "entryId": "entry-fd12bf799634e4a4",
+    "senseId": "sense-56345881940cc3f9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "貽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d041d26694c80acee0def407bda292ef0cde290b426734eb6dfd4627984f28e7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-75a991fe022ba2de",
+    "bookId": "classic-dizigui",
+    "passageIndex": 15,
+    "entryId": "entry-039770cc0fbbed07",
+    "senseId": "sense-278abcaae23a21d8",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "羞",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d041d26694c80acee0def407bda292ef0cde290b426734eb6dfd4627984f28e7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2b3ad0135b722a5a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 16,
+    "entryId": "entry-b23066ee852f211d",
+    "senseId": "sense-9eb776b834365cd0",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "賢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ca362684840e5c431150a13b32ff0c436065974b51bc8204283c040451e7a24b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ab36ec4bee12a289",
+    "bookId": "classic-dizigui",
+    "passageIndex": 16,
+    "entryId": "entry-f7778934807d1283",
+    "senseId": "sense-f396290d06a83fa0",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "過",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ca362684840e5c431150a13b32ff0c436065974b51bc8204283c040451e7a24b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7f987a8fcb440104",
+    "bookId": "classic-dizigui",
+    "passageIndex": 16,
+    "entryId": "entry-b20b1f5522cb81bd",
+    "senseId": "sense-7e61471c1eb00e2e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 13,
+        "surface": "諫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ca362684840e5c431150a13b32ff0c436065974b51bc8204283c040451e7a24b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-80f7f09590ebe41d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 16,
+    "entryId": "entry-69c679ef6bf3d499",
+    "senseId": "sense-59f9324e3fbe9ab2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "更",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ca362684840e5c431150a13b32ff0c436065974b51bc8204283c040451e7a24b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1d547d9740cda0c8",
+    "bookId": "classic-dizigui",
+    "passageIndex": 17,
+    "entryId": "entry-f580ddf3eb2471a9",
+    "senseId": "sense-d3359522184eb409",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "怡",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "434c777df4391601a49bdedf22819ea60a9da982763aab720bd16339c4601651",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1d4b594ef9d442da",
+    "bookId": "classic-dizigui",
+    "passageIndex": 17,
+    "entryId": "entry-2b3611f71ddd36fd",
+    "senseId": "sense-96535b8ed16828ce",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "色",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "434c777df4391601a49bdedf22819ea60a9da982763aab720bd16339c4601651",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fce6e7d9fd9d9cbe",
+    "bookId": "classic-dizigui",
+    "passageIndex": 17,
+    "entryId": "entry-7378c859ee825412",
+    "senseId": "sense-12c6f23754e9282a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "復",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "434c777df4391601a49bdedf22819ea60a9da982763aab720bd16339c4601651",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ec36bc6e1cdcc5e7",
+    "bookId": "classic-dizigui",
+    "passageIndex": 18,
+    "entryId": "entry-def693f401c31c12",
+    "senseId": "sense-baa92b7f637eb6b7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "號泣",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "63a62116fda2a9a427657956d9e5cc486d96f3c907e48038bf18161cccc8d7e8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c5c784438795f82c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 18,
+    "entryId": "entry-8cfcfdbba3b709c8",
+    "senseId": "sense-5b2589a4717bfb10",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "撻",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "63a62116fda2a9a427657956d9e5cc486d96f3c907e48038bf18161cccc8d7e8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6374f350d47b018e",
+    "bookId": "classic-dizigui",
+    "passageIndex": 18,
+    "entryId": "entry-1cba0068ed2989f2",
+    "senseId": "sense-1951e1be56dc2f24",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "疾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "63a62116fda2a9a427657956d9e5cc486d96f3c907e48038bf18161cccc8d7e8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-36d4bab889c80170",
+    "bookId": "classic-dizigui",
+    "passageIndex": 19,
+    "entryId": "entry-2784da8ea3e2a1a0",
+    "senseId": "sense-60a727b8cfc687d4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 3,
+        "surface": "喪三年",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1d616a67ced6ff1a95ad7ed46ff63223f597138eff937b9f651a1f71def0902f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-08f3fae3408c8b78",
+    "bookId": "classic-dizigui",
+    "passageIndex": 19,
+    "entryId": "entry-8e9623a33f0676da",
+    "senseId": "sense-5b798093adbc26cf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "悲咽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1d616a67ced6ff1a95ad7ed46ff63223f597138eff937b9f651a1f71def0902f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d880efc92651c418",
+    "bookId": "classic-dizigui",
+    "passageIndex": 20,
+    "entryId": "entry-04e01d555739f9be",
+    "senseId": "sense-5dbf8bcc6ed15b15",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "居處",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cd9a3462105985d01f78f53f154cb05f4fe5d60f84cf224469dbecda35394a3d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3f81dc1a61b77049",
+    "bookId": "classic-dizigui",
+    "passageIndex": 20,
+    "entryId": "entry-c5d5a1475ea64afe",
+    "senseId": "sense-a8cb545ea67d892f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "絕",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cd9a3462105985d01f78f53f154cb05f4fe5d60f84cf224469dbecda35394a3d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-19af94abd2725fbf",
+    "bookId": "classic-dizigui",
+    "passageIndex": 21,
+    "entryId": "entry-04a990cfa68416f0",
+    "senseId": "sense-ab087af5cc1a6e06",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "誠",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "83789bfabe45f23e1c54a9928ccaee55c8fc2998394f04a5b28ed979a739ce30",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-013cbe61a854e6d5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 22,
+    "entryId": "entry-1d9ed569515d4b88",
+    "senseId": "sense-2b7d9658892c3ee7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "事",
+        "relation": "literal"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "事",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "dc9eeee35d8b90cc4144d324c4fb2edf9db0009dc88de313e45ae9ab70366fb7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-513317e489ee3b14",
+    "bookId": "classic-dizigui",
+    "passageIndex": 23,
+    "entryId": "entry-23fa6f37cdf00853",
+    "senseId": "sense-be31f1a508d52ef6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "友",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cf9347f21e0842e9ec8159a945520a0911213762cc4ef44bb8d0df3c4fe842ad",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-082c7e3419d6cc50",
+    "bookId": "classic-dizigui",
+    "passageIndex": 23,
+    "entryId": "entry-246ce4df5c505f57",
+    "senseId": "sense-fa0773e0787f582f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "恭",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cf9347f21e0842e9ec8159a945520a0911213762cc4ef44bb8d0df3c4fe842ad",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4fc627913306785b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 24,
+    "entryId": "entry-229920a6b61eea3f",
+    "senseId": "sense-0d139bdbd2c625bb",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "睦",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "11b2c0221edef849615b51dc08a514eef8f8bc3d8170ed18a8fd22f544ecc8b0",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-08958046e7eb2877",
+    "bookId": "classic-dizigui",
+    "passageIndex": 25,
+    "entryId": "entry-9aa64abc364ad27a",
+    "senseId": "sense-dc85e7298ebc69b3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "輕",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7aeb0c27e4730b9316221fb9affb653dedfeb67279df6132eba02f0eb82957fa",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-90eaab7eabbf59ac",
+    "bookId": "classic-dizigui",
+    "passageIndex": 26,
+    "entryId": "entry-c5b4a0dc23734e2e",
+    "senseId": "sense-33a7d8080169ec3c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "忍",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b04bd060f5528538c939c0ea5a69d2db08ee34598f608e26960c3a07a62d5caa",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ba22384ef451d2c9",
+    "bookId": "classic-dizigui",
+    "passageIndex": 26,
+    "entryId": "entry-9a32e0ee0b98531e",
+    "senseId": "sense-8404b055ffc2508a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "忿",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b04bd060f5528538c939c0ea5a69d2db08ee34598f608e26960c3a07a62d5caa",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-60c3627ab66377e9",
+    "bookId": "classic-dizigui",
+    "passageIndex": 26,
+    "entryId": "entry-30dbfb8403e631b1",
+    "senseId": "sense-e3e6de25411c2c81",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "泯",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b04bd060f5528538c939c0ea5a69d2db08ee34598f608e26960c3a07a62d5caa",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-79546ec52fe599ba",
+    "bookId": "classic-dizigui",
+    "passageIndex": 27,
+    "entryId": "entry-a2123d69506f51ff",
+    "senseId": "sense-730f2adc9c927154",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "或",
+        "relation": "literal"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "或",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ccc01372912bc1cbe931b88f38174e2314bfd285944e3a046001eadf937b9099",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fc9085a351e200e5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 27,
+    "entryId": "entry-f66de6c4cd41cdff",
+    "senseId": "sense-437660861f5e8bd5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "走",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ccc01372912bc1cbe931b88f38174e2314bfd285944e3a046001eadf937b9099",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6b4c81610ee0a687",
+    "bookId": "classic-dizigui",
+    "passageIndex": 28,
+    "entryId": "entry-597ae23d84d4eac2",
+    "senseId": "sense-22a68a881f320ea4",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "長",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "00d7c0f96f836a84e245ad05962599e58a6769c613d0a4c32556da1b8ca8e947",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-42f3e8a8c2812188",
+    "bookId": "classic-dizigui",
+    "passageIndex": 29,
+    "entryId": "entry-ea1036170a279274",
+    "senseId": "sense-0c956931eb813850",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "尊長",
+        "relation": "literal"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "surface": "尊長",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "672fee1ac19f3bb0644b8593637e2086ef70d40486ec4bf761ab2175a9a4c555",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-93fc980f182bd2da",
+    "bookId": "classic-dizigui",
+    "passageIndex": 29,
+    "entryId": "entry-b1c57d1cf6573f2e",
+    "senseId": "sense-6b7797e252199dbf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "見",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "672fee1ac19f3bb0644b8593637e2086ef70d40486ec4bf761ab2175a9a4c555",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-37c4c1ca46693e3c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 29,
+    "entryId": "entry-413c06bcef7c934d",
+    "senseId": "sense-219bd9c68ea4aabe",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "能",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "672fee1ac19f3bb0644b8593637e2086ef70d40486ec4bf761ab2175a9a4c555",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6822a06f1f74b6d2",
+    "bookId": "classic-dizigui",
+    "passageIndex": 30,
+    "entryId": "entry-1cba0068ed2989f2",
+    "senseId": "sense-5dd041224508ee4c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "疾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b2805e0a2aedb9b8b55ad545b8e4a1e6403b797794114f10123db0bd67a74548",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2a53a4b4f4762ad2",
+    "bookId": "classic-dizigui",
+    "passageIndex": 30,
+    "entryId": "entry-ee27055d2c79c995",
+    "senseId": "sense-8621104ef2cc4d66",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "趨",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b2805e0a2aedb9b8b55ad545b8e4a1e6403b797794114f10123db0bd67a74548",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-145bfb72a8b9856b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 30,
+    "entryId": "entry-1cbd0ec95b17dee8",
+    "senseId": "sense-4b2d01bfc12b8d81",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "揖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b2805e0a2aedb9b8b55ad545b8e4a1e6403b797794114f10123db0bd67a74548",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-73658188ad8e564d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 31,
+    "entryId": "entry-d3ea6e17e3b572e9",
+    "senseId": "sense-c4ac7d7661ef96f5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "乘",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "60d835aca277673b552e837ac8dea253b028533aafa87a4e9040a7b2cac40c4d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f1d9bd0af8ec5473",
+    "bookId": "classic-dizigui",
+    "passageIndex": 31,
+    "entryId": "entry-48e60a61d0808c36",
+    "senseId": "sense-777ea32ab9ea9832",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "猶",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "60d835aca277673b552e837ac8dea253b028533aafa87a4e9040a7b2cac40c4d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bf891bb6448658aa",
+    "bookId": "classic-dizigui",
+    "passageIndex": 32,
+    "entryId": "entry-597ae23d84d4eac2",
+    "senseId": "sense-22a68a881f320ea4",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "長",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fbee0b4a5696668776de55ca27c4643cd2e487d35d32757abf312d8ce3e3e45e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-107b91fb81e26ac4",
+    "bookId": "classic-dizigui",
+    "passageIndex": 33,
+    "entryId": "entry-42abb81858b58c54",
+    "senseId": "sense-364aee6ea3126fb6",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "命",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b89b16f2d6bf611964151e8b83ed0ed4b868db62b85a5251f1e756e3ec872e01",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fb6f34960ff9a301",
+    "bookId": "classic-dizigui",
+    "passageIndex": 33,
+    "entryId": "entry-5d2dd4af1caadb47",
+    "senseId": "sense-1f627726210d4b3b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "乃",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b89b16f2d6bf611964151e8b83ed0ed4b868db62b85a5251f1e756e3ec872e01",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-59b57d423929beec",
+    "bookId": "classic-dizigui",
+    "passageIndex": 34,
+    "entryId": "entry-d0d15111b91dc840",
+    "senseId": "sense-29d1d1b0d4fc03f3",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "宜",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "87ec16f6c3134417760dd79fde87420236f691a0391e4f2d203460714c29f597",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d7f17195cfa484c8",
+    "bookId": "classic-dizigui",
+    "passageIndex": 35,
+    "entryId": "entry-ee27055d2c79c995",
+    "senseId": "sense-8621104ef2cc4d66",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "趨",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "771caefc20f6a3e70c139415418ed62f57357f711a3206fbc7491d41d227caa1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-487b09f1dbbcb6fb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 35,
+    "entryId": "entry-9be43c69abce82fc",
+    "senseId": "sense-b844c8ccf52b4a2b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "遲",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "771caefc20f6a3e70c139415418ed62f57357f711a3206fbc7491d41d227caa1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-36b7ba1dce78547e",
+    "bookId": "classic-dizigui",
+    "passageIndex": 36,
+    "entryId": "entry-74570c72706a38b1",
+    "senseId": "sense-5571ec64dac558d5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "對",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4378ce55bd39808d729534e4c8e8dc28771d66a17cfbf40a4eeff8e22da59758",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a20ac94510c1d434",
+    "bookId": "classic-dizigui",
+    "passageIndex": 37,
+    "entryId": "entry-ea35e78d4d710ff3",
+    "senseId": "sense-34c24e7556714f1d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "諸父",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f562b8acc26898753e1189ee1b0badd8634ec672701eeaca49ab8a6df27434dc",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0c996f1cb3bb12d5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 37,
+    "entryId": "entry-1d9ed569515d4b88",
+    "senseId": "sense-2b7d9658892c3ee7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "事",
+        "relation": "literal"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "事",
+        "relation": "literal"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "事",
+        "relation": "literal"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "事",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f562b8acc26898753e1189ee1b0badd8634ec672701eeaca49ab8a6df27434dc",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-041ed96225ae7fc2",
+    "bookId": "classic-dizigui",
+    "passageIndex": 38,
+    "entryId": "entry-649851cd2d1f1227",
+    "senseId": "sense-dae66f178a088805",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "眠",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b83691cc207167bc24c1017a540b4e004a8006879e7c0f0c0bd6cde8dc2d4e1a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a6693551b5952868",
+    "bookId": "classic-dizigui",
+    "passageIndex": 39,
+    "entryId": "entry-1df41792b542bac4",
+    "senseId": "sense-18155df93befe525",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "盥",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "04298e84682ad743a86c444b98d89e43ebf07f217a71e6dbcf1453be713a55fb",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7e830e08e70c512d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 40,
+    "entryId": "entry-328e2e3a8668ea90",
+    "senseId": "sense-cfe9ffefe6ef2ea4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "便溺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d3822537c9ba01cea4da3c9d6c2e408c80ddf9b961a0d9b2b60df7b0197cb896",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-735a68e002af51db",
+    "bookId": "classic-dizigui",
+    "passageIndex": 40,
+    "entryId": "entry-554506bfea731fb9",
+    "senseId": "sense-afda9c3fc0dbfcbf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "輒",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d3822537c9ba01cea4da3c9d6c2e408c80ddf9b961a0d9b2b60df7b0197cb896",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ebe0e50bfdcde707",
+    "bookId": "classic-dizigui",
+    "passageIndex": 41,
+    "entryId": "entry-b9ac9480719e9893",
+    "senseId": "sense-66bca25af5d40648",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "冠",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "020b6b16abb2843029c2aa55fa84ec1fe592db67385aa942de4885e3157aece3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e6131255317175eb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 41,
+    "entryId": "entry-06d0a38c6ba896ba",
+    "senseId": "sense-b58aaec2c7eff213",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "履",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "020b6b16abb2843029c2aa55fa84ec1fe592db67385aa942de4885e3157aece3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-34780b3177c44822",
+    "bookId": "classic-dizigui",
+    "passageIndex": 41,
+    "entryId": "entry-6567b1a739dd41c4",
+    "senseId": "sense-9b0d74bb3d839845",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 15,
+        "surface": "緊切",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "020b6b16abb2843029c2aa55fa84ec1fe592db67385aa942de4885e3157aece3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f3c39d59f69934eb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 42,
+    "entryId": "entry-5d1fbf4ce8ad0cb8",
+    "senseId": "sense-1fb41fc68a234d90",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "頓",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c15ff740597f4f9ddcac1a1f14b01228820f6ece16992c0b74c91ae2cc9d67a9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d90d8f7897b23722",
+    "bookId": "classic-dizigui",
+    "passageIndex": 43,
+    "entryId": "entry-4d26eba1d6d8cedb",
+    "senseId": "sense-d23de44a4294eee0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "華",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "af17a29968a68ef3b63b8e8ade1a717491feaa3a7bdd78aac5621d9308aea623",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-dc572fd28b003367",
+    "bookId": "classic-dizigui",
+    "passageIndex": 44,
+    "entryId": "entry-b6a993c256ef577a",
+    "senseId": "sense-ce9bd355f5c7a32d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "分",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb70f6eff99774e7afb2451762c236e136b54794cdc0323e84911b6b62c2ce0f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2e293b2aaf5d835e",
+    "bookId": "classic-dizigui",
+    "passageIndex": 44,
+    "entryId": "entry-2de164d9671b38af",
+    "senseId": "sense-f864a42267d7853a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "稱",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb70f6eff99774e7afb2451762c236e136b54794cdc0323e84911b6b62c2ce0f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3fc626aa5bcd2667",
+    "bookId": "classic-dizigui",
+    "passageIndex": 45,
+    "entryId": "entry-b1aeab2b7c94f694",
+    "senseId": "sense-1b4d50cf549c34e2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "揀擇",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a4f365cfb031eac11c2422c4a59d45a2d458950b613a22194640bb30efefff07",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d7bb65367f1418f0",
+    "bookId": "classic-dizigui",
+    "passageIndex": 45,
+    "entryId": "entry-c56c2ecd85dea44c",
+    "senseId": "sense-7f64aa651e9db07d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "則",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a4f365cfb031eac11c2422c4a59d45a2d458950b613a22194640bb30efefff07",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e1d01c6c1236ceb5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 46,
+    "entryId": "entry-4a5ff677e1dbd37c",
+    "senseId": "sense-d6cfa1521a0ee1fe",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "方",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5f9c6d01947fc37eeb750e076955e27fdbe67a289450e9dd2daeb3660d00064d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f0d7454b36448f5b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 47,
+    "entryId": "entry-5572bf6328a9efd1",
+    "senseId": "sense-bccea46a8ea87093",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "從容",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "897e2a5067700a74e08732e3029e93e7071fbcb935bc3012073bd90751db5fe2",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9a9bf1a70af8c3f2",
+    "bookId": "classic-dizigui",
+    "passageIndex": 48,
+    "entryId": "entry-1cbd0ec95b17dee8",
+    "senseId": "sense-4b2d01bfc12b8d81",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "揖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4044ef9660ac47185aaa67be4ff3f74e04bcb2080cfbca98fc4434aec3c6a457",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-aa1015526fb9e825",
+    "bookId": "classic-dizigui",
+    "passageIndex": 48,
+    "entryId": "entry-428cf29b5093d67d",
+    "senseId": "sense-c7415a5da99592d7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "拜",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4044ef9660ac47185aaa67be4ff3f74e04bcb2080cfbca98fc4434aec3c6a457",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-eb7234754a7c65af",
+    "bookId": "classic-dizigui",
+    "passageIndex": 49,
+    "entryId": "entry-1f235f8dc8c3872f",
+    "senseId": "sense-8cdc928228b7f318",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "閾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0047859169d48fb00378a1f0e0509e05aa57ad156704f10d8ffb3969ce4d07a9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-13c3f67207d69af8",
+    "bookId": "classic-dizigui",
+    "passageIndex": 49,
+    "entryId": "entry-2b49c7323dc59eb8",
+    "senseId": "sense-d43d7cc4f869c224",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "跛倚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0047859169d48fb00378a1f0e0509e05aa57ad156704f10d8ffb3969ce4d07a9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8c6481bfe3111209",
+    "bookId": "classic-dizigui",
+    "passageIndex": 49,
+    "entryId": "entry-29cbea07e7718fd5",
+    "senseId": "sense-82bb88020758166a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 11,
+        "surface": "箕踞",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0047859169d48fb00378a1f0e0509e05aa57ad156704f10d8ffb3969ce4d07a9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7253f029f0b35b72",
+    "bookId": "classic-dizigui",
+    "passageIndex": 49,
+    "entryId": "entry-d2928c894a45a596",
+    "senseId": "sense-9318fa0baf2aa6ae",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "髀",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0047859169d48fb00378a1f0e0509e05aa57ad156704f10d8ffb3969ce4d07a9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-405687bff0e8db1e",
+    "bookId": "classic-dizigui",
+    "passageIndex": 50,
+    "entryId": "entry-7abcaa0164b1d94a",
+    "senseId": "sense-1a79536a01bef96f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "揭",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "dd69c2b1f5278a9bafbb0877a3102bd75e34d9db5fe03ca4a83ba2fa4d186bbd",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-93a8ef60be95ce90",
+    "bookId": "classic-dizigui",
+    "passageIndex": 51,
+    "entryId": "entry-0bba026d2e0f86e2",
+    "senseId": "sense-6cceaf059ff7c875",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "棱",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e67070b136df6708cb379e04178e1b0c78d8f52840cf4bd643e1cfa3c0b8a232",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1adb55abc234107d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 52,
+    "entryId": "entry-4f011eaa1b9e20ca",
+    "senseId": "sense-7ed3444df6b63b7b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "虛",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb8bd2405977ccd7401ba23f422590b542ab722cbcee931353da56b722f3b043",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-521ef215e92a237c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 52,
+    "entryId": "entry-d7a960fd2ea606be",
+    "senseId": "sense-a90c098f2c46781c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "盈",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb8bd2405977ccd7401ba23f422590b542ab722cbcee931353da56b722f3b043",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-029799fa14c4e4c3",
+    "bookId": "classic-dizigui",
+    "passageIndex": 53,
+    "entryId": "entry-4f011eaa1b9e20ca",
+    "senseId": "sense-7ed3444df6b63b7b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "虛",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "117eed5e3ea79bc130968cd7644eae573a8355a8aefaf607a66cf40f4f54e28f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fd2d178f00df693f",
+    "bookId": "classic-dizigui",
+    "passageIndex": 54,
+    "entryId": "entry-6cbd0e31540a1e06",
+    "senseId": "sense-59ddaf36d798489d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 15,
+        "surface": "輕略",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7c7de99eeb3218dd5ba19df3af6366ffedfa585affbb59606e687b82824b4919",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a6c532dfa5d75f41",
+    "bookId": "classic-dizigui",
+    "passageIndex": 55,
+    "entryId": "entry-e3b65cddfbca953a",
+    "senseId": "sense-11949372924c8cf6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "鬥鬧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "3cb242cbdaf5e9ef8de0508bd2c84cbb29c99d3fc055d6de31524334c7cd214a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a018d096d6de0052",
+    "bookId": "classic-dizigui",
+    "passageIndex": 56,
+    "entryId": "entry-b92c351dc6fad585",
+    "senseId": "sense-22997b44d7906a9e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "邪僻",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4128a68224dc1708794b7b1ae7d33583f13a1f30b6d36cb180955bb01f8f98b7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d13e4cc34dc35e8c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 57,
+    "entryId": "entry-3015311a47b650e5",
+    "senseId": "sense-a3945ccbde462103",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "孰",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a6db8bb1bc9159f90c47bdd1733d6ddaafd9fa16cd442fb83f1cfe1953051d62",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3469f1037e190081",
+    "bookId": "classic-dizigui",
+    "passageIndex": 58,
+    "entryId": "entry-634336b84cbea371",
+    "senseId": "sense-a0df92f0b31002d6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "堂",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9efd9e1a97d419d43ecc2ca8616616bcb7199779ac6499c43f43509538715c6b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6150290c715ba247",
+    "bookId": "classic-dizigui",
+    "passageIndex": 58,
+    "entryId": "entry-d96dafffb41f2913",
+    "senseId": "sense-f13c6c01abff3d8c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "揚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9efd9e1a97d419d43ecc2ca8616616bcb7199779ac6499c43f43509538715c6b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d34271064ac34fcb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 59,
+    "entryId": "entry-74570c72706a38b1",
+    "senseId": "sense-5571ec64dac558d5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "對",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1ee8c6f16cb6c0ab93eeaa1c22eec695dd62bb746ca3c7b99c13da0ad9490962",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-844bfd8f59a1cdfc",
+    "bookId": "classic-dizigui",
+    "passageIndex": 59,
+    "entryId": "entry-003b6f14c4cf1f83",
+    "senseId": "sense-df3dcf1117926857",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "吾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1ee8c6f16cb6c0ab93eeaa1c22eec695dd62bb746ca3c7b99c13da0ad9490962",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fa73c5279555c073",
+    "bookId": "classic-dizigui",
+    "passageIndex": 60,
+    "entryId": "entry-38818d72f5eb39f3",
+    "senseId": "sense-3aa51df53a5d1efb",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "明求",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e292f99039cb2bed2d63b143f293d504495e95edc6a39037375c883685432431",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1b912465449841c8",
+    "bookId": "classic-dizigui",
+    "passageIndex": 61,
+    "entryId": "entry-7213948a346cedbb",
+    "senseId": "sense-f7860a220f4304f5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "倘",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2e5ba12dccbce15d0b416ed5a4f038d0d8f23fa0fe80abeff9ffe6812fc60c3a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e16eebac1c9f3377",
+    "bookId": "classic-dizigui",
+    "passageIndex": 61,
+    "entryId": "entry-9b847ee1fff1f7ce",
+    "senseId": "sense-28410b48f00ad02b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "偷",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2e5ba12dccbce15d0b416ed5a4f038d0d8f23fa0fe80abeff9ffe6812fc60c3a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cf41bb8d09debbe0",
+    "bookId": "classic-dizigui",
+    "passageIndex": 62,
+    "entryId": "entry-2b7f95d215c445a0",
+    "senseId": "sense-2ed76bbc0b704e88",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "急",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "6f04c8cfc4bd516f5b0e872247778f99f00daf1aebdd918dfca41a5cdaa5bc45",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-5139a311e77b75e3",
+    "bookId": "classic-dizigui",
+    "passageIndex": 63,
+    "entryId": "entry-8bd2ce70f64ffd5c",
+    "senseId": "sense-0f854c1f2d8c327b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "信",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "565688bd7c63b5355ba7f8d555839efb8cb4c9afea9d93abc2a4a29d4d4b0e43",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0ebef83702639a65",
+    "bookId": "classic-dizigui",
+    "passageIndex": 64,
+    "entryId": "entry-103c17dd2126f724",
+    "senseId": "sense-90d14b99805ed29d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "詐",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5a683edd6a1afdea1612042ad82b19262ef9a21a2ecacbf4dad5b606dc300862",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8e1d4ab09cdeda9d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 64,
+    "entryId": "entry-eaf3096e99b9aaaf",
+    "senseId": "sense-f1e21bf47e902a0b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "妄",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5a683edd6a1afdea1612042ad82b19262ef9a21a2ecacbf4dad5b606dc300862",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f30c3e5c1d3b4145",
+    "bookId": "classic-dizigui",
+    "passageIndex": 64,
+    "entryId": "entry-6054497e09b08fb6",
+    "senseId": "sense-0c299043990d48e3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "奚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5a683edd6a1afdea1612042ad82b19262ef9a21a2ecacbf4dad5b606dc300862",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2bb181f99d390a95",
+    "bookId": "classic-dizigui",
+    "passageIndex": 64,
+    "entryId": "entry-49fb5f40d2e8ae91",
+    "senseId": "sense-d96bcc7f2593ee20",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 21,
+        "end": 23,
+        "surface": "佞巧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5a683edd6a1afdea1612042ad82b19262ef9a21a2ecacbf4dad5b606dc300862",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8c8b21ca9078e17b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 65,
+    "entryId": "entry-b5b9d84abf042453",
+    "senseId": "sense-11af1bba5ca237bc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 10,
+        "surface": "市井",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1a254ac1aca8ab38244cf595f157cde0ecd2ba9b380d655f889f3143e5854327",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f2f20be751cfa25d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 66,
+    "entryId": "entry-8af2350cfd65805b",
+    "senseId": "sense-cce8e17b74049884",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "的",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "6205530ba03862bf83e029e497d20172a997a4d3f417a5d5997fcfcc9df36a21",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8349c333bc2dc59d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 67,
+    "entryId": "entry-785c3a49a6826aaa",
+    "senseId": "sense-091fdccb9df250cf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "諾",
+        "relation": "literal"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "諾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fd1ea9674e6195e63f567c23e110e4db29a414e4e7ed3b625aec4a4ae2d0ba10",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ab1d3c57294189ee",
+    "bookId": "classic-dizigui",
+    "passageIndex": 67,
+    "entryId": "entry-e9d38782f3cf6aa5",
+    "senseId": "sense-815c895979cfb4d4",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "苟",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fd1ea9674e6195e63f567c23e110e4db29a414e4e7ed3b625aec4a4ae2d0ba10",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-342ce4e6bf784946",
+    "bookId": "classic-dizigui",
+    "passageIndex": 68,
+    "entryId": "entry-0ac78f21fc93fffe",
+    "senseId": "sense-68bfc3463c346df7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "道字",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c2cfa89426731d84184979e0faf25647972c65ccf3688bba98e267bd74e655d9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-78c01859fb177f50",
+    "bookId": "classic-dizigui",
+    "passageIndex": 68,
+    "entryId": "entry-db7cc697ac180126",
+    "senseId": "sense-74b42bcea2141a6f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "舒",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c2cfa89426731d84184979e0faf25647972c65ccf3688bba98e267bd74e655d9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8043278adb3e115c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 69,
+    "entryId": "entry-467e6f1a92adccfb",
+    "senseId": "sense-30a2b4388d7f4e78",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 15,
+        "surface": "閒管",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ecbc5515238672aab836a5fc90a040fe4d3e35dc49ca5215df9e98868764d067",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1cf77e11274d04d2",
+    "bookId": "classic-dizigui",
+    "passageIndex": 70,
+    "entryId": "entry-ff86588d79b8bca3",
+    "senseId": "sense-870d26bfa37a58a4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "思齊",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "76895332031eef70a6cc67ffbf39628493e1e15fc5da7cee922fdc87701bd267",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6e2ad5ed7dc315b7",
+    "bookId": "classic-dizigui",
+    "passageIndex": 70,
+    "entryId": "entry-99ae21ea6c39ccc1",
+    "senseId": "sense-eda6beeb2f7dcf60",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "去",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "76895332031eef70a6cc67ffbf39628493e1e15fc5da7cee922fdc87701bd267",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ce6ff2cedef4318c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 70,
+    "entryId": "entry-77086e67bcfe4670",
+    "senseId": "sense-2cb22509cd171c72",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "躋",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "76895332031eef70a6cc67ffbf39628493e1e15fc5da7cee922fdc87701bd267",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-702387d5af14f154",
+    "bookId": "classic-dizigui",
+    "passageIndex": 71,
+    "entryId": "entry-84a02c0bc7268702",
+    "senseId": "sense-114e4bb601d3d567",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "內省",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f92b1598d5ba3605902e80a3082a1e5a727db1d0674c2814547cf45446679dc0",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c8db926488715fa2",
+    "bookId": "classic-dizigui",
+    "passageIndex": 72,
+    "entryId": "entry-b88b450e77537ccf",
+    "senseId": "sense-f1550d29343e9209",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "警",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4ca11f3886cbd51280f4775a1f3bc68feb286f02fa85fa069879ac0103c56801",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-27b2fbf6ac9e4e42",
+    "bookId": "classic-dizigui",
+    "passageIndex": 73,
+    "entryId": "entry-0b7ac5156d3b63a6",
+    "senseId": "sense-12e018f9047d47f8",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 15,
+        "surface": "自礪",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "13b9a75ef01f3f686c0df8271ea499b034935336dc3767b832a476be4b317a4f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bbcce7c78f5402fb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 74,
+    "entryId": "entry-74bb5cf448b8fbba",
+    "senseId": "sense-e61201bdcd70431d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "戚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "748b22532e7a6634cd420396fa2063b45a900fa9065900169ca8c3f47a73d32f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9953f631fc18b9a5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 75,
+    "entryId": "entry-a62ffb788fffbd0c",
+    "senseId": "sense-77c594e87ae7e1b4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "譽",
+        "relation": "literal"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "surface": "譽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c0a2a1f5896f08378690802b7a4ab67bfa061d92ef42e5bcbeb916fad8063351",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c44eeb467509b6fe",
+    "bookId": "classic-dizigui",
+    "passageIndex": 75,
+    "entryId": "entry-4dfed8798d9dd329",
+    "senseId": "sense-c7d26bee094369b3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 10,
+        "surface": "損友",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c0a2a1f5896f08378690802b7a4ab67bfa061d92ef42e5bcbeb916fad8063351",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f4e8e26f41903ff5",
+    "bookId": "classic-dizigui",
+    "passageIndex": 75,
+    "entryId": "entry-5dae698663e5f94b",
+    "senseId": "sense-1404376b7d083d75",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 14,
+        "surface": "益友",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c0a2a1f5896f08378690802b7a4ab67bfa061d92ef42e5bcbeb916fad8063351",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bc9b6b19477fc014",
+    "bookId": "classic-dizigui",
+    "passageIndex": 75,
+    "entryId": "entry-da153c5b45c51170",
+    "senseId": "sense-c3cfc9353ef1aaa5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "卻",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c0a2a1f5896f08378690802b7a4ab67bfa061d92ef42e5bcbeb916fad8063351",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-710bc51368805939",
+    "bookId": "classic-dizigui",
+    "passageIndex": 76,
+    "entryId": "entry-fdd07d77181a3d71",
+    "senseId": "sense-a94c26b2362613fc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "直諒",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e3951c67f2fb54348351cc131808e1566aeaa2a879d6062dea655c4ab2506ba6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-720a26f8aff90cbc",
+    "bookId": "classic-dizigui",
+    "passageIndex": 77,
+    "entryId": "entry-f48551bc8b4d466c",
+    "senseId": "sense-cfe27daa6c19e5c7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "非",
+        "relation": "literal"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "非",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0f98d05dbdc7195422230aead3355c74773ca31965f6c321cc0f0ca7aeeda2b3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-40e5a8b5901a87dc",
+    "bookId": "classic-dizigui",
+    "passageIndex": 78,
+    "entryId": "entry-f7778934807d1283",
+    "senseId": "sense-f396290d06a83fa0",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "過",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1cf8f2c70e80b066902567c91830048d6d79a0059c2707c5ccaa1976ebeb9e0b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4b4a62377065ca93",
+    "bookId": "classic-dizigui",
+    "passageIndex": 79,
+    "entryId": "entry-8ae8b87f92825324",
+    "senseId": "sense-ee33dbf71bec24da",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "揜飾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "aa991edc5a945134955661913aaf479da8265adbc567dee6e90da187f13eba9c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0e12bcfaa0a8189b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 79,
+    "entryId": "entry-8cbb166f8a5015fc",
+    "senseId": "sense-137085b938b5882f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "辜",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "aa991edc5a945134955661913aaf479da8265adbc567dee6e90da187f13eba9c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-80201cfb6d82120d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 80,
+    "entryId": "entry-75b9f9eb8a17abfd",
+    "senseId": "sense-c744a7256ade32a0",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "覆",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a9adbe858dd9ba2983a837d32fe4c28da23e35b3c210dd9dc01d37d7f4eb1bac",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c4288c341d95bcc6",
+    "bookId": "classic-dizigui",
+    "passageIndex": 80,
+    "entryId": "entry-42c209da45cb6571",
+    "senseId": "sense-06b06ac3bb35182c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "載",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a9adbe858dd9ba2983a837d32fe4c28da23e35b3c210dd9dc01d37d7f4eb1bac",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8db70c6221d62f67",
+    "bookId": "classic-dizigui",
+    "passageIndex": 81,
+    "entryId": "entry-4cc7b00050cb1c21",
+    "senseId": "sense-7364affe00fb458a",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "行",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4761f73d3cf95ce1a6f9a22aa8ed18a369fbefbaf633f9eab030852fe708575a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-20fbf1f5a5e5c2be",
+    "bookId": "classic-dizigui",
+    "passageIndex": 82,
+    "entryId": "entry-f93d7367ecb3121f",
+    "senseId": "sense-dcc73de91d47abdb",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "重",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4bcd16da476266cde646d40891f41595150d17229d285942b2756237727ac11e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0194eb346b3e8970",
+    "bookId": "classic-dizigui",
+    "passageIndex": 83,
+    "entryId": "entry-260bd8046266d9bc",
+    "senseId": "sense-727e0f3c909d500e",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "望",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "74f5924a9dcdd160e300dc16eefc40ec7abe6b2c7dc395b764e21e4a73fdfa0a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1ff64612415076de",
+    "bookId": "classic-dizigui",
+    "passageIndex": 83,
+    "entryId": "entry-4cf80999c7ff0af5",
+    "senseId": "sense-ca80687b991140ee",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "服",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "74f5924a9dcdd160e300dc16eefc40ec7abe6b2c7dc395b764e21e4a73fdfa0a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fa536140f27193cb",
+    "bookId": "classic-dizigui",
+    "passageIndex": 84,
+    "entryId": "entry-dbc879e139da5b0a",
+    "senseId": "sense-b78569540647d399",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "私",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b4a3c085036732837d8cb02416cffd9e119622bc2914d502ff7aa64c88437d05",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9d2522df338d5374",
+    "bookId": "classic-dizigui",
+    "passageIndex": 85,
+    "entryId": "entry-e6e71250800626fc",
+    "senseId": "sense-bc99917bb06f7d42",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "訾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4029caaaddc443e4165fb78f66ef5ba6d017a5816d80319130981b70906eb085",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-61249bb7b56672a0",
+    "bookId": "classic-dizigui",
+    "passageIndex": 86,
+    "entryId": "entry-1d58d53edd50deed",
+    "senseId": "sense-ff76a1041c3092aa",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "諂",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb178674788f48fb985dada17e7665847dc25fc511c0a1f8dda7d193a5b584b1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1965f3a8d7085648",
+    "bookId": "classic-dizigui",
+    "passageIndex": 86,
+    "entryId": "entry-fdd28197962233fd",
+    "senseId": "sense-333133904faee9c0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "驕",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb178674788f48fb985dada17e7665847dc25fc511c0a1f8dda7d193a5b584b1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ae46c17f07425d57",
+    "bookId": "classic-dizigui",
+    "passageIndex": 87,
+    "entryId": "entry-c5f4793feaddc76c",
+    "senseId": "sense-f43acd250c81692b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "故",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c24b68b9980a3b1384371a6881f0a681128ea35d21a1a0467ca85e85da63bcec",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cb50815864df532c",
+    "bookId": "classic-dizigui",
+    "passageIndex": 88,
+    "entryId": "entry-76a4eea000898647",
+    "senseId": "sense-828a7934bfd51570",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "擾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "87bcd25e24d7d896533d80b9511cda5a9d219dd09196cc21b8451da8e80324af",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a1c29d020a517da3",
+    "bookId": "classic-dizigui",
+    "passageIndex": 89,
+    "entryId": "entry-4ca8d4f77574e43a",
+    "senseId": "sense-4bd92d6ad3865266",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "短",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1d486d23f7c449170c9809965a5bdf524a0b7cdebc7c5a1618eab2388868ea4d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2e6b9f056f150b9f",
+    "bookId": "classic-dizigui",
+    "passageIndex": 89,
+    "entryId": "entry-dbc879e139da5b0a",
+    "senseId": "sense-13a5354291d0d3cf",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "私",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1d486d23f7c449170c9809965a5bdf524a0b7cdebc7c5a1618eab2388868ea4d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d9a136bdf53cbbbc",
+    "bookId": "classic-dizigui",
+    "passageIndex": 90,
+    "entryId": "entry-00a9d5bd97c269b4",
+    "senseId": "sense-a0284473b25a0505",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "道",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "874d05db63c1dab7218320b450636323153f11c64530869924e0a1df3ad1505a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b9109620b849773b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 90,
+    "entryId": "entry-fd20a9d09c45082d",
+    "senseId": "sense-13bf8bf668faa36c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "善",
+        "relation": "literal"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "善",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "874d05db63c1dab7218320b450636323153f11c64530869924e0a1df3ad1505a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-97e536c858ac1b62",
+    "bookId": "classic-dizigui",
+    "passageIndex": 91,
+    "entryId": "entry-b6636b03891de4b2",
+    "senseId": "sense-c714dc0ca7ae2744",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "勉",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "300a48670692e318304fa60ac886a93c97101fa977af4816666da366d1ae8ab9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0b43fd3148f8b6ab",
+    "bookId": "classic-dizigui",
+    "passageIndex": 92,
+    "entryId": "entry-d96dafffb41f2913",
+    "senseId": "sense-b10ad2d1c89add35",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "揚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "26f70e10a26711f5e231b9718435b802de8cb92ab8930a961aa950c62c41a10b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-066d0742266cca8a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 93,
+    "entryId": "entry-1cba0068ed2989f2",
+    "senseId": "sense-9e43802b13463312",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "疾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "51ebf91a67dc71bada8d3c5cb6bffbf25530a4446625f09e1362d4501779e033",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f1c97281fa599744",
+    "bookId": "classic-dizigui",
+    "passageIndex": 94,
+    "entryId": "entry-07986adb79821365",
+    "senseId": "sense-8da3b9acce62aa3c",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "規",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a507afa3f026400068020800715f68e922d8c2ac0bb7c9af3ad8366918d713b9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2c16ed75e8d005f3",
+    "bookId": "classic-dizigui",
+    "passageIndex": 94,
+    "entryId": "entry-4ebdccde613eef97",
+    "senseId": "sense-fb682d9893233002",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "虧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a507afa3f026400068020800715f68e922d8c2ac0bb7c9af3ad8366918d713b9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f66058b337d56537",
+    "bookId": "classic-dizigui",
+    "passageIndex": 95,
+    "entryId": "entry-fda74619ef264c28",
+    "senseId": "sense-32627587bda7a04b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "取與",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ee574452601cbe3c05b9ddbf49266bde74a5c2bd8c2f051f27bc5087358ab210",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-595092a759c9a9fa",
+    "bookId": "classic-dizigui",
+    "passageIndex": 95,
+    "entryId": "entry-de1d5dd076fb7a70",
+    "senseId": "sense-0026825443198e9f",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "與",
+        "relation": "literal"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "與",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ee574452601cbe3c05b9ddbf49266bde74a5c2bd8c2f051f27bc5087358ab210",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-abe8673083e62fc6",
+    "bookId": "classic-dizigui",
+    "passageIndex": 96,
+    "entryId": "entry-a3b445efc48f2835",
+    "senseId": "sense-8447cb015b30ec25",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "已",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ad6aca8898c63c6464e111b4e6a604188d4779cbc6b1bfbc25e93e8ee756154b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-01b0a57f3898165b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 97,
+    "entryId": "entry-b7f7d82724a400d5",
+    "senseId": "sense-8891f3d5b372cbbc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 17,
+        "end": 19,
+        "surface": "婢僕",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2d8290e6327d710853f004f670f1555e8306ed7cde7a829f30293e5fe420c122",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fb29dbc5fa8cfdca",
+    "bookId": "classic-dizigui",
+    "passageIndex": 97,
+    "entryId": "entry-74ec94a65d17bf0c",
+    "senseId": "sense-02bb453892342517",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 22,
+        "end": 23,
+        "surface": "端",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2d8290e6327d710853f004f670f1555e8306ed7cde7a829f30293e5fe420c122",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ed009ebf17cfdb6d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 98,
+    "entryId": "entry-4cf80999c7ff0af5",
+    "senseId": "sense-46e8037b70229ad9",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "服",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5c09644473d2b70c3beeeccf4409940a60c20280344fe88cc657ae2ff66f8659",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cd956be5bf9b91a1",
+    "bookId": "classic-dizigui",
+    "passageIndex": 99,
+    "entryId": "entry-4cf80999c7ff0af5",
+    "senseId": "sense-ca80687b991140ee",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "服",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c2966877bd5017bc9ddd5a55b5f6ba8ed415295fd1fa0d30ce40baee9b6327c2",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d0b8a2bcb283d69a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 100,
+    "entryId": "entry-8b192530f7002b32",
+    "senseId": "sense-147d382fecf1157d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 10,
+        "surface": "流俗",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "059678b0994770366e8602032a269740e65d86f4d5502413f49ce79cff89db08",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-112c1338b9bfdd25",
+    "bookId": "classic-dizigui",
+    "passageIndex": 100,
+    "entryId": "entry-b433a7ea39936c5c",
+    "senseId": "sense-699b40523cf5c199",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 13,
+        "surface": "仁",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "059678b0994770366e8602032a269740e65d86f4d5502413f49ce79cff89db08",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-92595da04525b5a1",
+    "bookId": "classic-dizigui",
+    "passageIndex": 100,
+    "entryId": "entry-256ddb977dcc59cd",
+    "senseId": "sense-594a7d52b3473562",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "希",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "059678b0994770366e8602032a269740e65d86f4d5502413f49ce79cff89db08",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e9062cde13124496",
+    "bookId": "classic-dizigui",
+    "passageIndex": 101,
+    "entryId": "entry-8becb01a0bf26f06",
+    "senseId": "sense-7a361398cbc3e1ad",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "諱",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ad690e6cc465bc50d12122837e112e6947b0c11c4deebd34356dd32b502ee44d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-54ae452de3527838",
+    "bookId": "classic-dizigui",
+    "passageIndex": 101,
+    "entryId": "entry-91d2868ec546827c",
+    "senseId": "sense-c620b6dc4108e9bf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "媚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ad690e6cc465bc50d12122837e112e6947b0c11c4deebd34356dd32b502ee44d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9e27fab3668285be",
+    "bookId": "classic-dizigui",
+    "passageIndex": 102,
+    "entryId": "entry-b433a7ea39936c5c",
+    "senseId": "sense-699b40523cf5c199",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "仁",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "11c8a51845b226adb05f172504163e0c5d2e7ed9f33179a51bd71f42af111e21",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a24d4b64b8725546",
+    "bookId": "classic-dizigui",
+    "passageIndex": 103,
+    "entryId": "entry-b433a7ea39936c5c",
+    "senseId": "sense-699b40523cf5c199",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "仁",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "96c50ac097f93d7befbec47fe7588ec5139fe74826d74c80149d114c020e976c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d5cfb4713cfed4f8",
+    "bookId": "classic-dizigui",
+    "passageIndex": 103,
+    "entryId": "entry-ad3f511ebc6c59fb",
+    "senseId": "sense-314657226e28a784",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 10,
+        "surface": "小人",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "96c50ac097f93d7befbec47fe7588ec5139fe74826d74c80149d114c020e976c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-eafac7b441fad55d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 104,
+    "entryId": "entry-1f863793c6f0460d",
+    "senseId": "sense-ce8078cb28ca4491",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "但",
+        "relation": "literal"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "surface": "但",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5bc3a70afa8da28fe2f214cf37c42e454ba5148d271dd24448c5742f5b726895",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9a52a58ad295184b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 104,
+    "entryId": "entry-6cb95ff81c211e03",
+    "senseId": "sense-8c5699775055abf7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "力行",
+        "relation": "literal"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "surface": "力行",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5bc3a70afa8da28fe2f214cf37c42e454ba5148d271dd24448c5742f5b726895",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1997d2a484af7f1a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 104,
+    "entryId": "entry-3677ef77b1574d16",
+    "senseId": "sense-cb0857e35d7df6a3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "文",
+        "relation": "literal"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "surface": "文",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5bc3a70afa8da28fe2f214cf37c42e454ba5148d271dd24448c5742f5b726895",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3b6c3e0a77ec8e4b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 104,
+    "entryId": "entry-073339e48a088f53",
+    "senseId": "sense-63058692ad3d3411",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 11,
+        "surface": "浮華",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5bc3a70afa8da28fe2f214cf37c42e454ba5148d271dd24448c5742f5b726895",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-879a0142601a4816",
+    "bookId": "classic-dizigui",
+    "passageIndex": 105,
+    "entryId": "entry-e6038edf67ef1060",
+    "senseId": "sense-30c2690cd0f27b5d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "昧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "39f9014af251852cd0f1c2013984ed7088371743a23f7e8412d5b7350b2f10ae",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-91b6ca046097445e",
+    "bookId": "classic-dizigui",
+    "passageIndex": 105,
+    "entryId": "entry-ff8afb16bbb0e109",
+    "senseId": "sense-45d6fa18f351940f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 15,
+        "surface": "三到",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "39f9014af251852cd0f1c2013984ed7088371743a23f7e8412d5b7350b2f10ae",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-5a235b9dd2efa4af",
+    "bookId": "classic-dizigui",
+    "passageIndex": 106,
+    "entryId": "entry-8bd2ce70f64ffd5c",
+    "senseId": "sense-5c713e44d91f6997",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "信",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "bf226e41f8ea5fde1be3c771a1fa683f4f46aeeb7b2fe9f765529b1006bb1301",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ce8fa2d9be8e6cd8",
+    "bookId": "classic-dizigui",
+    "passageIndex": 107,
+    "entryId": "entry-c244b639e8d8ccea",
+    "senseId": "sense-9cea301490a8c045",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "慕",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "091fd85afba306b0e2e3bb5be57cd4c1ce1cc5870d417bf22ed6c4d18c3babec",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ac2a959f60da005b",
+    "bookId": "classic-dizigui",
+    "passageIndex": 108,
+    "entryId": "entry-3d1712731d4454ef",
+    "senseId": "sense-ec1df1cdd6a15d96",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 14,
+        "surface": "滯塞",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "50d2358aa8caadcf5d563662008413dae41494a089b78ff95c40692837760da1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ddc23db6252e41bf",
+    "bookId": "classic-dizigui",
+    "passageIndex": 109,
+    "entryId": "entry-043f0974bed7d161",
+    "senseId": "sense-5c686c1774ef40b6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "札記",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7017c1265817a69ac8f90523431ee15732ad82dd77b37a863688622c666707c7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ae84c042cf4ed70a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 109,
+    "entryId": "entry-2f9d9872e5f920d0",
+    "senseId": "sense-6005c2e1215ab78c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "就",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7017c1265817a69ac8f90523431ee15732ad82dd77b37a863688622c666707c7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-702530710c56573d",
+    "bookId": "classic-dizigui",
+    "passageIndex": 110,
+    "entryId": "entry-64544422fb715836",
+    "senseId": "sense-27527af5155e5433",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 10,
+        "surface": "几案",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7ae313fd9886f540bafd7e1a963bd3b99b78dd6caed5b913ccf83f49dee82235",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bc2822c253ed074a",
+    "bookId": "classic-dizigui",
+    "passageIndex": 110,
+    "entryId": "entry-727cf371de888624",
+    "senseId": "sense-0d64704932648bb1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "硯",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7ae313fd9886f540bafd7e1a963bd3b99b78dd6caed5b913ccf83f49dee82235",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-45c131741be24fd1",
+    "bookId": "classic-dizigui",
+    "passageIndex": 111,
+    "entryId": "entry-bd0fd6c08f85085f",
+    "senseId": "sense-d55b9f376cab8b69",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "病",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "3dce635cb7a91c1283f60e0e24cac5c289f56844dc3d20a61a926164e1d9dad8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0dd12ba56b9a4d72",
+    "bookId": "classic-dizigui",
+    "passageIndex": 111,
+    "entryId": "entry-544440d5dd81d5f0",
+    "senseId": "sense-2858456ca7a5446d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 17,
+        "end": 19,
+        "surface": "典籍",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "3dce635cb7a91c1283f60e0e24cac5c289f56844dc3d20a61a926164e1d9dad8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-26ebc28bb2f30c09",
+    "bookId": "classic-dizigui",
+    "passageIndex": 112,
+    "entryId": "entry-8bdb6fcc19003e15",
+    "senseId": "sense-27dc7dbbf4e06559",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 14,
+        "surface": "卷束",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "de14ef55f8d8b63a04aefedcc97cab365d0e76204f4ffd911d8dd2c62c5a7eb5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0405dc3394387cdf",
+    "bookId": "classic-dizigui",
+    "passageIndex": 113,
+    "entryId": "entry-a8dd39a0a6cf6113",
+    "senseId": "sense-b4a3941c1b5d1fda",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "屏",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b9215b39420d56b0d1919daae24ca4d4e2b336aeb3c049d9fe2438ae17470e3f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-64a32e53efafaa14",
+    "bookId": "classic-dizigui",
+    "passageIndex": 113,
+    "entryId": "entry-9462fdc554725b0b",
+    "senseId": "sense-40371772c00d8491",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 11,
+        "surface": "聰明",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b9215b39420d56b0d1919daae24ca4d4e2b336aeb3c049d9fe2438ae17470e3f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d50d05fdad9f3ed1",
+    "bookId": "classic-dizigui",
+    "passageIndex": 114,
+    "entryId": "entry-6dd7ffe45c3d8fb5",
+    "senseId": "sense-2f2e0942e4b956c1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "自暴",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1383fb904a9ed55cac4e0338a54daa7782ee82d6def5372348268f2e525f9678",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9954b3d20623620e",
+    "bookId": "classic-dizigui",
+    "passageIndex": 114,
+    "entryId": "entry-cd09c26e5c5b724b",
+    "senseId": "sense-68f7e1f7a20e32b5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "自棄",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1383fb904a9ed55cac4e0338a54daa7782ee82d6def5372348268f2e525f9678",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6604895cbf04ba88",
+    "bookId": "classic-dizigui",
+    "passageIndex": 114,
+    "entryId": "entry-589f8a17013965f1",
+    "senseId": "sense-a9d176c06eba63f6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 15,
+        "surface": "馴致",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1383fb904a9ed55cac4e0338a54daa7782ee82d6def5372348268f2e525f9678",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  }
+]

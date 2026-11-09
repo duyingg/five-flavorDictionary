@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-guiguzi",
+  "title": "鬼谷子",
+  "passages": 294,
+  "annotatedPassages": 294,
+  "headwords": 307,
+  "selectedSenses": 323,
+  "references": 479,
+  "originalTranslationAndPinyinAssetSha256": "81e28d68265aae0871e7b67a3c39cb9fa86e6adb2fd0746b82bdf3773de158a2",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

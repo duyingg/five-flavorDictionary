@@ -1,0 +1,164 @@
+[
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 0,
+    "original": "夫萬物之數，從一而起。",
+    "translation": "万物的数目，都是从“一”开始推演的。",
+    "notes": "本篇以古代数术观念解释棋盘构造，属于历史性的象征说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 1,
+    "original": "局之路，三百六十有一。",
+    "translation": "棋盘上的交叉点，共有三百六十一个。",
+    "notes": "“路”在这里指纵横线的交叉点，不是纵线或横线的条数。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 2,
+    "original": "一者，生數之主，據其極而運四方也。",
+    "translation": "其中居中的那一点，是数目生发的枢纽：它占据中央，统摄四方。",
+    "notes": "“一”在此对应棋盘中央的一点，即天元；“生数”是古代数术用语，译文保留其生发、推演的意思。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 3,
+    "original": "三百六十，以象周天之數。",
+    "translation": "其余三百六十点，用来象征周天的度数。",
+    "notes": "这是作者采用的象数对应，不是现代天文学对一周天角度单位来历的考证。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 4,
+    "original": "分而為四，以象四時。",
+    "translation": "把它们分成四部分，用来象征四季。",
+    "notes": "承接前句三百六十点的象征体系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 5,
+    "original": "隅各九十路，以象其日。",
+    "translation": "每一部分各有九十点，用来象征一个季节的天数。",
+    "notes": "“隅”在此指四个分区；作者按每季九十日作象征性的配合。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 6,
+    "original": "外周七二路，以象其候。",
+    "translation": "最外一圈共有七十二点，用来象征一年里的七十二候。",
+    "notes": "十九路棋盘的外围交叉点为十九乘四再减去重复计算的四角，即七十二点。“候”是古代划分时令的单位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 7,
+    "original": "枯棋三百六十，白黑相半，以法陰陽。",
+    "translation": "棋子共有三百六十颗，白子、黑子各占一半，用来取法阴阳。",
+    "notes": "“枯棋”字面及版本有待校勘；这里按后文“白黑相半”理解为棋子。所述子数是本篇记载，不用来限定现代围棋用具。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 8,
+    "original": "局之線道，謂之枰。線道之間，謂之罫。",
+    "translation": "棋盘纵横布线的盘面，叫作“枰”；线条之间的格子，叫作“罫”。",
+    "notes": "“枰”通常指棋盘；“罫”指棋盘线道围成的格子，和交叉点不可混同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 9,
+    "original": "局方而靜，棋圓而動。",
+    "translation": "棋盘是方的，位置不动；棋子是圆的，可以落在盘上形成变化。",
+    "notes": "“动”是与棋盘的静止相对而言，不表示围棋落下的棋子可以任意移动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 10,
+    "original": "自古及今，弈者無同局。《",
+    "translation": "从古至今，下棋所形成的棋局，没有完全相同的。",
+    "notes": "这是作者强调棋局变化无穷的说法，并非经过穷举证明的数学结论。底本段末“《”与下一段连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 11,
+    "original": "傳》曰﹕“日日新。”",
+    "translation": "《传》说：“每天都要有所更新。”",
+    "notes": "承接上一段末的书名号。本处只解释引语，不据残缺的分段另造完整出处。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 12,
+    "original": "故宜用意深而存慮精，以求其勝負之由，則至其所未至矣。",
+    "translation": "所以，思考应当深入，筹虑应当精细，借此探求一局棋为什么获胜、为什么失败，才能达到自己过去未曾达到的境地。",
+    "notes": "“存虑精”强调思虑细密；“所未至”指此前未达到的理解或棋艺境界。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 13,
+    "original": "棋者，以正合其勢，以權製其敵。故計定於內而勢成於外。",
+    "translation": "下棋，要依靠合乎常理的布局建立局势，再根据变化灵活应对对手。因此，谋划先在心中确定，随后才在棋盘上形成相应的态势。",
+    "notes": "“正”与“权”相对：前者重常规、正法，后者重因时制宜。“内”“外”在这里分别落在心中筹划与盘上局势。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 14,
+    "original": "戰未合而算勝者，得算多也。",
+    "translation": "尚未交锋便能推算出胜势，是因为已经筹算到的有利条件多。",
+    "notes": "“得算”不只是算出手数，也包含比较双方可凭借的条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 15,
+    "original": "算不勝者，得算少也。",
+    "translation": "推算下来不能取胜，是因为筹算所得的有利条件少。",
+    "notes": "承接前句，说明胜负判断与事前筹划的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 16,
+    "original": "戰已合而不知勝負者，無算也。",
+    "translation": "已经交锋，却仍不知道胜负所趋，就是事先没有作好筹算。",
+    "notes": "这是作者对缺少预判的批评，不意味着对局中必须能够确知最终结果。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  },
+  {
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "original": "有沖，有斡，有綽，有約，有飛，有關，有劄，有粘，有頂，有尖，有覷，有門，有打，有斷，有行，有捺，有立，有點，有聚，有蹺，有夾，有拶，有避，有刺，有勒，有撲，有徵，有劫，有持，有殺，有松，有槃。",
+    "translation": "落子的手法，有称作冲、斡、绰、约、飞、关、劄、粘、顶、尖、觑、门、打、断、行、捺、立、点、聚、跷、夹、拶、避、刺、勒、扑、征、劫、持、杀、松、槃的。",
+    "notes": "本段列举三十二个古代棋术名称，不在原文中逐一定义。部分名称仍沿用，部分古今含义未必一致；斡、绰、约、劄、松、槃等暂保留古称，不能仅据字面编造现代棋形解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": []
+  }
+]

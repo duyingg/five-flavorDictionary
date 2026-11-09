@@ -1,11 +1,11 @@
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/features/data/preferences_store.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/dictionary/dictionary_pages.dart';
 import 'package:wuwei_dictionary/features/dictionary/stroke_order_view.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
 
 ChineseEntry _entry({
   String character = '龘',

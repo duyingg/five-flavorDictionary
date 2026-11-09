@@ -1,0 +1,16 @@
+{
+  "passages": 9,
+  "clearedPassages": [
+    3,
+    6
+  ],
+  "otherPassagesUnchanged": true,
+  "originalsAndHeadingsUnchanged": true,
+  "indexRows": 3667,
+  "heartIndexTranslationsEmpty": true,
+  "tests": {
+    "passed": 14,
+    "failed": 1,
+    "reason": "Existing any-translation assertion fails for classic-xinjing after quarantining its only two invalid translations; requirement not weakened"
+  }
+}

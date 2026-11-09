@@ -3,12 +3,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/language/pinyin_utils.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../data/word_repository.dart';
-import '../dictionary/single_han_validator.dart';
-import '../domain/models.dart';
+import '../../app/query_providers.dart';
+import '../../core/async/query_controller.dart';
+import 'application/word_search.dart';
 import 'favorite_item.dart';
 import 'favorite_feedback.dart';
 
@@ -23,31 +23,8 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
   final _text = TextEditingController();
   final _pinyin = TextEditingController();
   final _readings = <String>[];
-  Future<List<WordEntry>>? _results;
+  final _session = Object();
   String? _error;
-  String? _searchedText;
-  List<String>? _searchedPinyin;
-  var _limit = 50;
-  late final Future<List<String>> _pinyinOptions;
-
-  @override
-  void initState() {
-    super.initState();
-    _pinyinOptions = _loadPinyinOptions();
-  }
-
-  Future<List<String>> _loadPinyinOptions() async {
-    final entries = await ref.read(dictionaryRepositoryProvider).all();
-    final options = <String>{};
-    for (final entry in entries) {
-      for (final reading in entry.pinyin) {
-        if (PinyinUtils.isValidSyllable(reading)) {
-          options.add(PinyinUtils.normalize(reading));
-        }
-      }
-    }
-    return options.toList()..sort();
-  }
 
   @override
   void dispose() {
@@ -56,29 +33,14 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
     super.dispose();
   }
 
-  WordSearchRepository? get _repository {
-    final repository = ref.read(wordRepositoryProvider);
-    return repository is WordSearchRepository ? repository : null;
-  }
-
   void _searchText() {
-    final query = _text.text.trim();
-    final characters = query.characters.toList(growable: false);
-    if (characters.length < 2 ||
-        characters.length > 16 ||
-        !characters.every((value) =>
-            const SingleHanValidator().validate(value) is ValidHan)) {
-      setState(() => _error = '请输入 2—16 个连续汉字');
-      return;
+    try {
+      final query = WordQuery.text(_text.text);
+      setState(() => _error = null);
+      ref.read(wordSearchProvider(_session).notifier).search(query);
+    } on FormatException catch (error) {
+      setState(() => _error = error.message);
     }
-    setState(() {
-      _error = null;
-      _searchedText = query;
-      _searchedPinyin = null;
-      _limit = 50;
-      _results = _repository?.searchText(query, limit: _limit) ??
-          Future.value(const []);
-    });
   }
 
   bool _addReadings() {
@@ -102,25 +64,10 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
       setState(() => _error = '请先添加至少一个拼音');
       return;
     }
-    setState(() {
-      _error = null;
-      _searchedText = null;
-      _searchedPinyin = [..._readings];
-      _limit = 50;
-      _results = _repository?.searchPinyin(_searchedPinyin!, limit: _limit) ??
-          Future.value(const []);
-    });
-  }
-
-  void _loadMore() {
-    setState(() {
-      _limit += 50;
-      if (_searchedText case final query?) {
-        _results = _repository?.searchText(query, limit: _limit);
-      } else if (_searchedPinyin case final readings?) {
-        _results = _repository?.searchPinyin(readings, limit: _limit);
-      }
-    });
+    setState(() => _error = null);
+    ref
+        .read(wordSearchProvider(_session).notifier)
+        .search(WordQuery.pinyin(_readings));
   }
 
   void _selectReading(String reading) {
@@ -133,6 +80,9 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
 
   @override
   Widget build(BuildContext context) {
+    final search = ref.watch(wordSearchProvider(_session));
+    final operation = ref.read(wordSearchProvider(_session).notifier);
+    final searchedText = search.query?.query.text;
     final favorites = ref.watch(favoritesControllerProvider).valueOrNull ?? {};
     return Scaffold(
       appBar: AppBar(title: const Text('词语成语学习')),
@@ -178,8 +128,14 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
             ),
             if (_pinyin.text.trim().isNotEmpty)
               FutureBuilder<List<String>>(
-                future: _pinyinOptions,
+                future: ref.watch(wordPinyinOptionsProvider.future),
                 builder: (context, snapshot) {
+                  if (snapshot.hasError) {
+                    return TextButton(
+                        onPressed: () =>
+                            ref.invalidate(wordPinyinOptionsProvider),
+                        child: const Text('拼音候选加载失败，重试'));
+                  }
                   final prefix = PinyinUtils.normalize(
                       _pinyin.text.trim().split(RegExp(r'\s+')).last);
                   final matches = snapshot.data
@@ -225,21 +181,21 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
                   style: TextStyle(color: Theme.of(context).colorScheme.error)),
             ],
             const SizedBox(height: 18),
-            if (_results case final results?)
-              FutureBuilder<List<WordEntry>>(
-                future: results,
-                builder: (context, snapshot) {
-                  if (snapshot.hasError) {
-                    return const EmptyState(
-                        title: '查找失败', message: '请检查本地词语资源');
-                  }
-                  if (!snapshot.hasData) {
+            if (search.phase != QueryPhase.idle)
+              Builder(
+                builder: (context) {
+                  if (search.data == null) {
+                    if (search.error != null) {
+                      return TextButton(
+                          onPressed: operation.retry,
+                          child: const Text('查找失败，点击重试'));
+                    }
                     return const Center(child: CircularProgressIndicator());
                   }
-                  final items = snapshot.data!;
+                  final items = search.data!.items;
                   return Column(
                     children: [
-                      if (_searchedText case final query?)
+                      if (searchedText case final query?)
                         if (!items.any((entry) => entry.word == query))
                           Card(
                             child: ListTile(
@@ -249,7 +205,7 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
                               onTap: () => context.push(AppRoutes.word(query)),
                             ),
                           ),
-                      if (items.isEmpty && _searchedText == null)
+                      if (items.isEmpty && searchedText == null)
                         const EmptyState(title: '没有匹配的词语', message: '试试其他逐字拼音'),
                       for (final item in items)
                         Card(
@@ -286,9 +242,15 @@ class _WordStudyPageState extends ConsumerState<WordStudyPage> {
                                 : null,
                           ),
                         ),
-                      if (items.length == _limit)
+                      if (search.isLoading) const LinearProgressIndicator(),
+                      if (search.error != null)
                         TextButton(
-                          onPressed: _loadMore,
+                            onPressed: operation.retry,
+                            child: const Text('加载失败，重试')),
+                      if (search.data!.hasMore && search.error == null)
+                        TextButton(
+                          onPressed:
+                              search.isLoading ? null : operation.loadMore,
                           child: const Text('加载更多'),
                         ),
                     ],

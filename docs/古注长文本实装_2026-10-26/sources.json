@@ -1,0 +1,231 @@
+[
+  {
+    "id": "classic-lunyu",
+    "label": "朱熹《论语集注》全十卷（含底本校记）",
+    "characters": 111315,
+    "sources": [
+      {
+        "title": "四書章句集註/論語集注卷一",
+        "revision": 2598582,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%B8%80",
+        "wikitextSha256": "301790085da2a6216266973c79a70a0bf9562c792ae10051fccc206c0dfceb18"
+      },
+      {
+        "title": "四書章句集註/論語集注卷二",
+        "revision": 2063643,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%BA%8C",
+        "wikitextSha256": "86c3a98c695de4a4cee28c9ea68d58c7d10f64370089305e7ce5f0d13b10a4cb"
+      },
+      {
+        "title": "四書章句集註/論語集注卷三",
+        "revision": 2281474,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%B8%89",
+        "wikitextSha256": "e20cfbe03aed7cc77b3b34f7cb41af5f7e75d25251bc8011752e321b0773c936"
+      },
+      {
+        "title": "四書章句集註/論語集注卷四",
+        "revision": 2285801,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E5%9B%9B",
+        "wikitextSha256": "7065ad7d578f6127457e691e519aef359961bdd3d0e193fe7cd8174e85187af1"
+      },
+      {
+        "title": "四書章句集註/論語集注卷五",
+        "revision": 2018280,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%BA%94",
+        "wikitextSha256": "5d77454fa0cd791128cc405ff4fde6309f0d9b1db044a69f8125b45201bc5efe"
+      },
+      {
+        "title": "四書章句集註/論語集注卷六",
+        "revision": 2358541,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E5%85%AD",
+        "wikitextSha256": "27ed73245e41371c65482b0cbff9ea902814ed4b1d7007941e16cc8c450a6944"
+      },
+      {
+        "title": "四書章句集註/論語集注卷七",
+        "revision": 2412885,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%B8%83",
+        "wikitextSha256": "105d7b82679128e35a3a3d44ef5a5118228dc2dd900124806843ccd7af2b64be"
+      },
+      {
+        "title": "四書章句集註/論語集注卷八",
+        "revision": 2304542,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E5%85%AB",
+        "wikitextSha256": "714b6aa2a32732efc1dbeae614099b3a8e37eb535d80071e74d9995b3d97e101"
+      },
+      {
+        "title": "四書章句集註/論語集注卷九",
+        "revision": 2560458,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E4%B9%9D",
+        "wikitextSha256": "b4ff172d57e45917c6939a5ad388e721fccaa0158b79e18df2b53dfa75dbf738"
+      },
+      {
+        "title": "四書章句集註/論語集注卷十",
+        "revision": 2611553,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E8%AB%96%E8%AA%9E%E9%9B%86%E6%B3%A8%E5%8D%B7%E5%8D%81",
+        "wikitextSha256": "0f7430427ca319f19599ab45d11f0448e552600f286cb86c237b56c42c4d215e"
+      }
+    ]
+  },
+  {
+    "id": "classic-daxue",
+    "label": "朱熹《大学章句》（含章句本经文、传文与补传）",
+    "characters": 8437,
+    "sources": [
+      {
+        "title": "四書章句集註/大學章句",
+        "revision": 2647788,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E5%A4%A7%E5%AD%B8%E7%AB%A0%E5%8F%A5",
+        "wikitextSha256": "adc858af5bca1dbe36c1350d060eba60797e52ed898914b4fc5f584da7a2454c"
+      }
+    ]
+  },
+  {
+    "id": "classic-zhongyong",
+    "label": "朱熹《中庸章句》",
+    "characters": 18399,
+    "sources": [
+      {
+        "title": "四書章句集註/中庸章句",
+        "revision": 7904735,
+        "url": "https://zh.wikisource.org/wiki/%E5%9B%9B%E6%9B%B8%E7%AB%A0%E5%8F%A5%E9%9B%86%E8%A8%BB/%E4%B8%AD%E5%BA%B8%E7%AB%A0%E5%8F%A5",
+        "wikitextSha256": "e5859047b1c091b8cdb59c41a586eb18e9dba31c1a6c505785c6bd041c912139"
+      }
+    ]
+  },
+  {
+    "id": "classic-laozi",
+    "label": "王弼《老子道德经注》八十一章",
+    "characters": 25819,
+    "sources": [
+      {
+        "title": "道德經 (王弼本)",
+        "revision": 2354026,
+        "url": "https://zh.wikisource.org/wiki/%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29",
+        "wikitextSha256": "4827e5a84b37fdeaa99706b7505b3719b5eb40e2da8e7b8a0a499944051af611"
+      }
+    ]
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "label": "《十一家注孙子》十三篇（各家姓名保留于注中）",
+    "characters": 158660,
+    "sources": [
+      {
+        "title": "十一家注孫子/計篇",
+        "revision": 2135953,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E8%A8%88%E7%AF%87",
+        "wikitextSha256": "0d9827c10f14c6ed604214b1dd9c91eb16c487cdad7e36d30746f14b3d99082c"
+      },
+      {
+        "title": "十一家注孫子/作戰篇",
+        "revision": 2135037,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E4%BD%9C%E6%88%B0%E7%AF%87",
+        "wikitextSha256": "bdbd519245247de034395397d8c0a31b88246c29813e6b00aa4ab45830a77145"
+      },
+      {
+        "title": "十一家注孫子/謀攻篇",
+        "revision": 2135972,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E8%AC%80%E6%94%BB%E7%AF%87",
+        "wikitextSha256": "c790a7cc2367d3e4e6bdb8025ec7d7725d9d77b4517ba05c5cd4e4f132b75179"
+      },
+      {
+        "title": "十一家注孫子/形篇",
+        "revision": 2135940,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E5%BD%A2%E7%AF%87",
+        "wikitextSha256": "44dba63d3c392eae0affd145fade92471cedd23edae6a40bc0730618b2c10611"
+      },
+      {
+        "title": "十一家注孫子/勢篇",
+        "revision": 2135955,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E5%8B%A2%E7%AF%87",
+        "wikitextSha256": "0a6a5aa7f07f902f6c6a4ca6e5d415eabc5d67726c9a553da80b8414306b3a7f"
+      },
+      {
+        "title": "十一家注孫子/虛實篇",
+        "revision": 2135956,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E8%99%9B%E5%AF%A6%E7%AF%87",
+        "wikitextSha256": "80d39f0494c0e92753e8db52d790c0cc30cc86684c7199e5c66c49b87f5f1210"
+      },
+      {
+        "title": "十一家注孫子/軍爭篇",
+        "revision": 2135957,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E8%BB%8D%E7%88%AD%E7%AF%87",
+        "wikitextSha256": "7c31427b6673c2ec45b945e4bc65a1191843bbc0d567be9148a6b77f6ae42ba9"
+      },
+      {
+        "title": "十一家注孫子/九變篇",
+        "revision": 2135958,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E4%B9%9D%E8%AE%8A%E7%AF%87",
+        "wikitextSha256": "bdcb730fb9520f77113982992694ea154508b42f4d5692f62f2e24032106ca52"
+      },
+      {
+        "title": "十一家注孫子/行軍篇",
+        "revision": 2135975,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E8%A1%8C%E8%BB%8D%E7%AF%87",
+        "wikitextSha256": "7b3da8ebe280fd5768d492a2f84ab7ddfc7b75548fb9f275e7231390575fa002"
+      },
+      {
+        "title": "十一家注孫子/地形篇",
+        "revision": 2135976,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E5%9C%B0%E5%BD%A2%E7%AF%87",
+        "wikitextSha256": "64114e5931b198a196f3169c18716f34f8d73753188c2a0886c86be7b9b649e9"
+      },
+      {
+        "title": "十一家注孫子/九地篇",
+        "revision": 2136090,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E4%B9%9D%E5%9C%B0%E7%AF%87",
+        "wikitextSha256": "747d3614cfe1ab98234e2d460b3deea4cf1e23495bf12650b0579b82f6292557"
+      },
+      {
+        "title": "十一家注孫子/火攻篇",
+        "revision": 2136245,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+        "wikitextSha256": "0ca0aa5620b01a9ed0815dc3fc7416f28ea8a3035e8af2d8436f1006cadd5e3c"
+      },
+      {
+        "title": "十一家注孫子/用間篇",
+        "revision": 2136269,
+        "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%94%A8%E9%96%93%E7%AF%87",
+        "wikitextSha256": "06ba87c6615099a186a18dda19da44b6b90c5f6662b94123643912b2d1e0fdad"
+      }
+    ]
+  },
+  {
+    "id": "classic-guiguzi",
+    "label": "《鬼谷子》三卷旧注及底本校案（旧题陶弘景注）",
+    "characters": 37306,
+    "sources": [
+      {
+        "title": "鬼谷子/卷01",
+        "revision": 2276561,
+        "url": "https://zh.wikisource.org/wiki/%E9%AC%BC%E8%B0%B7%E5%AD%90/%E5%8D%B701",
+        "wikitextSha256": "d894ddd43295abf92a19107ef91d3d4e33ada688d0083726ab46f092a13e94da"
+      },
+      {
+        "title": "鬼谷子/卷02",
+        "revision": 2276562,
+        "url": "https://zh.wikisource.org/wiki/%E9%AC%BC%E8%B0%B7%E5%AD%90/%E5%8D%B702",
+        "wikitextSha256": "41d74471d80f3366e6357329d018a7b84b4f4bc28b9afcd64382a32ddd46c80b"
+      },
+      {
+        "title": "鬼谷子/卷03",
+        "revision": 2276563,
+        "url": "https://zh.wikisource.org/wiki/%E9%AC%BC%E8%B0%B7%E5%AD%90/%E5%8D%B703",
+        "wikitextSha256": "f43d8097411c9e740e1dac34f9a0bcec1e17204ac6d1e6626eed017598202c8c"
+      }
+    ]
+  },
+  {
+    "id": "classic-xinjing",
+    "label": "明宗泐、如玘《般若波罗蜜多心经注解》（含御制序）",
+    "characters": 3701,
+    "sources": [
+      {
+        "title": "般若波羅蜜多心經注解",
+        "revision": 2601426,
+        "url": "https://zh.wikisource.org/wiki/%E8%88%AC%E8%8B%A5%E6%B3%A2%E7%BE%85%E8%9C%9C%E5%A4%9A%E5%BF%83%E7%B6%93%E8%A8%BB%E8%A7%A3",
+        "wikitextSha256": "00b4219ff87321185a30fbfbb58c9d7344ea27b68fa28901b64e6d25bf136331"
+      }
+    ]
+  }
+]

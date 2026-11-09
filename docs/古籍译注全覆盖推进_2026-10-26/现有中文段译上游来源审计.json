@@ -1,0 +1,3012 @@
+[
+  {
+    "id": "classic-lunyu",
+    "title": "论语",
+    "passages": 1170,
+    "nonemptyTranslations": 1010,
+    "emptyTranslations": 160,
+    "referenceFiles": 20,
+    "upstreamHosts": {
+      "baike.baidu.com": 16,
+      "lunyu.5000yan.com": 20,
+      "www.360doc.com": 3,
+      "lunyu.baike.com": 4
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\为政篇\\数据来源.txt",
+        "sha256": "5aa3b067f3b6ac78a1d2c2e2d5857187d2d4936d84e5cab8e4d515f0b18053f9",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科.https://baike.baidu.com/item/论语·为政\n2、佚名.五千言.https://lunyu.5000yan.com\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·为政",
+          "https://lunyu.5000yan.com"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\乡党篇\\数据来源.txt",
+        "sha256": "53a638e7987b978d4bcc0716f78d2e812e6bfc28afa263aa6af6399c6a5a5f57",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·乡党\n2、五千言.https://lunyu.5000yan.com/\n3、360个人图书馆.http://www.360doc.com/content/20/0501/11/51511137_909581095.shtml\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·乡党",
+          "https://lunyu.5000yan.com/",
+          "http://www.360doc.com/content/20/0501/11/51511137_909581095.shtml"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\先进篇\\数据来源.txt",
+        "sha256": "58fa21fb3725ca3f92a8816fbc7be6841063a23c494cffb23d450b8d0f5d6f4d",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·乡党\n2、五千言.https://lunyu.5000yan.com/xianjin\n3、360个人图书馆.http://www.360doc.com/content/20/0502/16/56121542_909810107.shtml\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·乡党",
+          "https://lunyu.5000yan.com/xianjin",
+          "http://www.360doc.com/content/20/0502/16/56121542_909810107.shtml"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\八佾篇\\数据来源.txt",
+        "sha256": "6479ce2395a98d188f5503e3cf1e6c8ee4c46f06fd008b063b5fe36e967a3815",
+        "originalReferenceText": "参考资料：\n1、论语百科.http://lunyu.baike.com/article-29305.html\n2、佚名.五千言.https://lunyu.5000yan.com\n",
+        "urls": [
+          "http://lunyu.baike.com/article-29305.html",
+          "https://lunyu.5000yan.com"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\公冶长篇\\数据来源.txt",
+        "sha256": "56204bfa06f5e423778c2d3d1d8bb45402b51b5a037b8d0bdc3fca057e134c48",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科.https://baike.baidu.com/item/论语·公冶长\n2、佚名.五千言.https://lunyu.5000yan.com/\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·公冶长",
+          "https://lunyu.5000yan.com/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\卫灵公篇\\数据来源.txt",
+        "sha256": "9a93adec67eb7c1ebc5bf13df4c31741cc802c1bacee53970811e6ecaa2b54a4",
+        "originalReferenceText": "参考资料：\n1、佚名.论语百科.http://lunyu.baike.com/article-29416.html\n2、五千言.https://lunyu.5000yan.com/weilinggong\n",
+        "urls": [
+          "http://lunyu.baike.com/article-29416.html",
+          "https://lunyu.5000yan.com/weilinggong"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\子张篇\\数据来源.txt",
+        "sha256": "d0fff867202fba5706bacd792126dd1cb234fc55c7dd6b29b7e0cf2f1bfd2631",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·阳货篇\n2、五千言.https://lunyu.5000yan.com/zizhang\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·阳货篇",
+          "https://lunyu.5000yan.com/zizhang"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\子罕篇\\数据来源.txt",
+        "sha256": "3676cc30a6335815446b77995bb159bb8c0ca28dde7c0524567f859cb8d2d957",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科.https://baike.baidu.com/item/论语·述而篇\n2、五千言.https://lunyu.5000yan.com/\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·述而篇",
+          "https://lunyu.5000yan.com/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\子路篇\\数据来源.txt",
+        "sha256": "3e1a78fb25536e7d7e46956e7edfcefeaaaea9f8a4ffba51aa69b9d247b5f52e",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·子路\n2、五千言.https://lunyu.5000yan.com/zilu\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·子路",
+          "https://lunyu.5000yan.com/zilu"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\季氏篇\\数据来源.txt",
+        "sha256": "fb9953f267559b82190a1137d598eb1bbb342b07b17fd25e16c4c35ec4f2bfc9",
+        "originalReferenceText": "参考资料：\n1、佚名.论语百科.http://lunyu.baike.com/article-29406.html\n2、五千言.https://lunyu.5000yan.com/jishi\n",
+        "urls": [
+          "http://lunyu.baike.com/article-29406.html",
+          "https://lunyu.5000yan.com/jishi"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\学而篇\\数据来源.txt",
+        "sha256": "c2502fbde3eebc807f045c6e613f556a1d8424733b2881f42dffe8da06cdc335",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科.https://baike.baidu.com/item/论语·学而篇\n2、佚名.五千言.https://lunyu.5000yan.com/1-8.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·学而篇",
+          "https://lunyu.5000yan.com/1-8.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\宪问篇\\数据来源.txt",
+        "sha256": "eace676fdd9eb2ab0676082e11f832517106453df256fd48a1220b3f16c84e21",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·宪问\n2、五千言.https://lunyu.5000yan.com/xianwen\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·宪问",
+          "https://lunyu.5000yan.com/xianwen"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\尧曰篇\\数据来源.txt",
+        "sha256": "b7838ab37fe11c7e6e92467d90e4dfb292ace09ee27aa5e439ecac6ea530905c",
+        "originalReferenceText": "参考资料：\n1、论语百科.http://lunyu.baike.com/article-29417.html\n2、五千言.https://lunyu.5000yan.com/yaoyue\n",
+        "urls": [
+          "http://lunyu.baike.com/article-29417.html",
+          "https://lunyu.5000yan.com/yaoyue"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\微子篇\\数据来源.txt",
+        "sha256": "3df3797ffe15b209bbc2854c0a5641b7af1836491ebc15d73bfa4adb26c38764",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·阳货篇\n2、五千言.https://lunyu.5000yan.com/weizi\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·阳货篇",
+          "https://lunyu.5000yan.com/weizi"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\泰伯篇\\数据来源.txt",
+        "sha256": "3676cc30a6335815446b77995bb159bb8c0ca28dde7c0524567f859cb8d2d957",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科.https://baike.baidu.com/item/论语·述而篇\n2、五千言.https://lunyu.5000yan.com/\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·述而篇",
+          "https://lunyu.5000yan.com/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\述而篇\\数据来源.txt",
+        "sha256": "45e9cb772995d11b7667fed0886015435626a16f5f8194cbd5ae0d5333d9ba06",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·述而篇\n2、五千言.https://lunyu.5000yan.com/\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·述而篇",
+          "https://lunyu.5000yan.com/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\里仁篇\\数据来源.txt",
+        "sha256": "35454fe73e8bf91266acddaf1b17f821ac8dff84f6006fb49dcab3c0044f2a86",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科https://baike.baidu.com/item/论语·里仁篇\n2、佚名.五千言.https://lunyu.5000yan.com/\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·里仁篇",
+          "https://lunyu.5000yan.com/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\阳货篇\\数据来源.txt",
+        "sha256": "be43983ee8d1f1cfc085ebea21906b1b8211aaf421f4c205bbe8e2fc15cbc4a7",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·阳货篇\n2、五千言.https://lunyu.5000yan.com/yanghuo\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·阳货篇",
+          "https://lunyu.5000yan.com/yanghuo"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\雍也篇\\数据来源.txt",
+        "sha256": "3b00a8604673c461b6835aaea224675f7313709e5a022d18973a42f2f964a513",
+        "originalReferenceText": "参考资料：\n1、佚名.百度百科.https://baike.baidu.com/item/论语·雍也篇\n2、五千言.https://lunyu.5000yan.com/\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·雍也篇",
+          "https://lunyu.5000yan.com/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\论语\\颜渊篇\\数据来源.txt",
+        "sha256": "1d69043af0498ad16398556bf7e384944a41c4145775372731cd72d7d96f3f1b",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/论语·颜渊\n2、五千言.https://lunyu.5000yan.com/yanyuan\n3、360个人图书馆.http://www.360doc.com/content/20/0428/10/56121542_908862732.shtml\n",
+        "urls": [
+          "https://baike.baidu.com/item/论语·颜渊",
+          "https://lunyu.5000yan.com/yanyuan",
+          "http://www.360doc.com/content/20/0428/10/56121542_908862732.shtml"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-daxue",
+    "title": "大学",
+    "passages": 88,
+    "nonemptyTranslations": 74,
+    "emptyTranslations": 14,
+    "referenceFiles": 11,
+    "upstreamHosts": {},
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第一章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第七章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第三章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第九章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第二章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第五章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第八章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第六章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第十一章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第十章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\大学章句集注\\第四章\\数据来源.txt",
+        "sha256": "4d51e2fb0c712bcb4922d840497eb09972e32c0e02d70600b8b1c338d66d9521",
+        "originalReferenceText": "参考资料：\n1、《大学中庸（跟名家读经典）》钱逊译.北京：中华书局出版社，2018.10\n",
+        "urls": []
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-zhongyong",
+    "title": "中庸",
+    "passages": 215,
+    "nonemptyTranslations": 191,
+    "emptyTranslations": 24,
+    "referenceFiles": 33,
+    "upstreamHosts": {
+      "baike.baidu.com": 33,
+      "www.xzwyu.com": 32
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第一章\\数据来源.txt",
+        "sha256": "1e734091c79b40f3f5477f5ca38996bc1b84e4e999a395ffa2bae63045bd5992",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item《中庸》第一章原文及译注/18065164?fr=aladdin\n",
+        "urls": [
+          "https://baike.baidu.com/item《中庸》第一章原文及译注/18065164?fr=aladdin"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第七章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第三十一章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第三十三章\\数据来源.txt",
+        "sha256": "5c83518c5a6979bb3a2ec96264c3163d37dc0a052f442a1da133e016b66a1dc0",
+        "originalReferenceText": "参考资料：\n1、行者物语.http://www.xzwyu.com/renwen/22821.html\n2、百度百科.https://baike.baidu.com/item/中庸/5700593\n",
+        "urls": [
+          "http://www.xzwyu.com/renwen/22821.html",
+          "https://baike.baidu.com/item/中庸/5700593"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第三十二章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第三十章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第三章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第九章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十一章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十七章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十三章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十九章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十二章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十五章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十八章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十六章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十四章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二十章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第二章\\数据来源.txt",
+        "sha256": "5c83518c5a6979bb3a2ec96264c3163d37dc0a052f442a1da133e016b66a1dc0",
+        "originalReferenceText": "参考资料：\n1、行者物语.http://www.xzwyu.com/renwen/22821.html\n2、百度百科.https://baike.baidu.com/item/中庸/5700593\n",
+        "urls": [
+          "http://www.xzwyu.com/renwen/22821.html",
+          "https://baike.baidu.com/item/中庸/5700593"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第五章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第八章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第六章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十一章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十七章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十三章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十九章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十二章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十五章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十八章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十六章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十四章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第十章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\中庸\\第四章\\数据来源.txt",
+        "sha256": "434504de3ed43b5e877b88f64456385700f232b9e8a9aba4a4953386ebc5b135",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/中庸/5700593\n2、行者物语.http://www.xzwyu.com/renwen/22821.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/中庸/5700593",
+          "http://www.xzwyu.com/renwen/22821.html"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-sanzijing",
+    "title": "三字经",
+    "passages": 176,
+    "nonemptyTranslations": 74,
+    "emptyTranslations": 102,
+    "referenceFiles": 1,
+    "upstreamHosts": {
+      "ewenyan.com": 1
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\三字经\\全文\\数据来源.txt",
+        "sha256": "2e95fad64c89cf8d0fcf75b051d2ccb89576f102b49483b6fee3d1d1695b5369",
+        "originalReferenceText": "参考资料：\n1、李捷译注．百家姓．呼和浩特：远方出版社，2007.1：63-110\n2、易文言.http://ewenyan.com/articles/szj.html\n",
+        "urls": [
+          "http://ewenyan.com/articles/szj.html"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-qianziwen",
+    "title": "千字文",
+    "passages": 125,
+    "nonemptyTranslations": 73,
+    "emptyTranslations": 52,
+    "referenceFiles": 1,
+    "upstreamHosts": {
+      "baike.baidu.com": 1,
+      "guoxue.httpcn.com": 1
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\千字文\\全文\\数据来源.txt",
+        "sha256": "84775033f0ff2909df3426d78b08184c23bf800c955201f8c411dadf2ab32d7c",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/千字文/447586?fr=aladdin\n2、汉程国学.http://guoxue.httpcn.com/book/qianziwen/yiwen/\n",
+        "urls": [
+          "https://baike.baidu.com/item/千字文/447586?fr=aladdin",
+          "http://guoxue.httpcn.com/book/qianziwen/yiwen/"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "title": "孙子兵法",
+    "passages": 257,
+    "nonemptyTranslations": 208,
+    "emptyTranslations": 49,
+    "referenceFiles": 13,
+    "upstreamHosts": {
+      "www.eywedu.net": 13,
+      "zhidao.baidu.com": 2,
+      "sunzi.5000yan.com": 11,
+      "www.suinian.com": 2,
+      "iask.sina.com.cn": 1,
+      "www.zsbeike.com": 1,
+      "baike.baidu.com": 7,
+      "www.zuoyesou.com": 1,
+      "www.suiniann.com": 1
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\九变篇\\数据来源.txt",
+        "sha256": "e7f354eb497be71327b7eac11cd413e8167885b7ff4fdad3c57b1aeb909fce5c",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test007.htm\n2、百度知道.https://zhidao.baidu.com/question/412256194.html\n3、五千言.http://sunzi.5000yan.com/bingfa329.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test007.htm",
+          "https://zhidao.baidu.com/question/412256194.html",
+          "http://sunzi.5000yan.com/bingfa329.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\九地篇\\数据来源.txt",
+        "sha256": "dc327ab943cc3a995d1e7a1ed5fb34193a8fcfc6b5a2fff4092d8e59cde7b125",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test010.htm\n2、岁年网.https://www.suinian.com/book/1344/\n3、五千言.http://sunzi.5000yan.com/bingfa332.html\n4、爱问知识人.https://iask.sina.com.cn/b/3LUDJYsyEN.html\n5、知识贝壳.https://www.zsbeike.com/my/1112235.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test010.htm",
+          "https://www.suinian.com/book/1344/",
+          "http://sunzi.5000yan.com/bingfa332.html",
+          "https://iask.sina.com.cn/b/3LUDJYsyEN.html",
+          "https://www.zsbeike.com/my/1112235.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\作战篇\\数据来源.txt",
+        "sha256": "4370d8c39a2499f2e758ff9f92e3bab9a71b47948c709815dbc62cacbf5785f8",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test001.htm\n2、五千言.http://sunzi.5000yan.com/bingfa323.html\n3、百度百科.https://baike.baidu.com/item/孙子兵法·作战篇\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test001.htm",
+          "http://sunzi.5000yan.com/bingfa323.html",
+          "https://baike.baidu.com/item/孙子兵法·作战篇"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\兵势篇\\数据来源.txt",
+        "sha256": "4d5afc577cdfd09b92be06b263e3a6e681e9df05af544533a1c9e7fb275f498a",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test004.htm\n2、五千言.http://sunzi.5000yan.com/bingfa326.html\n3、百度百科.https://baike.baidu.com/item/孙子兵法·兵势篇\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test004.htm",
+          "http://sunzi.5000yan.com/bingfa326.html",
+          "https://baike.baidu.com/item/孙子兵法·兵势篇"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\军争篇\\数据来源.txt",
+        "sha256": "d5c7880909ae8626c315645512cf3bd75cde94a416429ac66b230e3895b3ed22",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test006.htm\n2、五千言.http://sunzi.5000yan.com/bingfa328.html\n3、百度百科.https://baike.baidu.com/item/疾如风，徐如林\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test006.htm",
+          "http://sunzi.5000yan.com/bingfa328.html",
+          "https://baike.baidu.com/item/疾如风，徐如林"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\军形篇\\数据来源.txt",
+        "sha256": "71aa20316b1543159573941de9c7bbedb596880554562ef77d7ad377e76b07a1",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test003.htm\n2、百度知道.https://zhidao.baidu.com/question/77138264.html\n3、五千言.http://sunzi.5000yan.com/bingfa325.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test003.htm",
+          "https://zhidao.baidu.com/question/77138264.html",
+          "http://sunzi.5000yan.com/bingfa325.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\地形篇\\数据来源.txt",
+        "sha256": "324090930a4e0621052ba466badda67f60e69574a2301325bb0eae7609b375f0",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test009.htm\n2、百度百科.https://baike.baidu.com/item/孙子兵法·地形篇\n3、作业搜.https://www.zuoyesou.com/question/fyxmwy8805977.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test009.htm",
+          "https://baike.baidu.com/item/孙子兵法·地形篇",
+          "https://www.zuoyesou.com/question/fyxmwy8805977.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\始计篇\\数据来源.txt",
+        "sha256": "d467394f88e45e29bf1b5c923a9f1ad0fbce440d2abd6adb369782d128cdff7e",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test000.htm\n2、百度百科.https://baike.baidu.com/item/兵者诡道也\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test000.htm",
+          "https://baike.baidu.com/item/兵者诡道也"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\火攻篇\\数据来源.txt",
+        "sha256": "1d26911cfcb25bfe848e833c8b4b893554ab6872b6cec38e4df82902348b6c24",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test010.htm\n2、岁年网.https://www.suinian.com/book/1344/\n3、五千言.http://sunzi.5000yan.com/bingfa333.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test010.htm",
+          "https://www.suinian.com/book/1344/",
+          "http://sunzi.5000yan.com/bingfa333.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\用间篇\\数据来源.txt",
+        "sha256": "9c4377bb507517567260299063876a8d59c3754d518fd58a5365b0b4ab8d2688",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test012.htm\n2、五千言.http://sunzi.5000yan.com/bingfa334.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test012.htm",
+          "http://sunzi.5000yan.com/bingfa334.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\虚实篇\\数据来源.txt",
+        "sha256": "e6e4709eb5b363a358db94d0b581caebb7542a0249d0beca251e3db159ce91c7",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test005.htm\n2、百度百科.https://baike.baidu.com/item/孙子兵法·虚实篇\n3、五千言.http://sunzi.5000yan.com/bingfa327.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test005.htm",
+          "https://baike.baidu.com/item/孙子兵法·虚实篇",
+          "http://sunzi.5000yan.com/bingfa327.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\行军篇\\数据来源.txt",
+        "sha256": "6d3ce28a6996cee1fe2e7d45de3be688e03319e2eb51880c43b5ced5bdeb36fc",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test008.htm\n2、岁年网.https://www.suiniann.com/book/1344/667121.html\n3、五千言.http://sunzi.5000yan.com/bingfa330.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test008.htm",
+          "https://www.suiniann.com/book/1344/667121.html",
+          "http://sunzi.5000yan.com/bingfa330.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\孙子兵法\\谋攻篇\\数据来源.txt",
+        "sha256": "2cec3e798149918c175f78da423266e5f8f95b4c5a6bf134b01076a0e9d5f225",
+        "originalReferenceText": "参考资料：\n1、数学备课大师.http://www.eywedu.net/sunzibingfa/test002.htm\n2、百度百科.https://baike.baidu.com/item/知彼知己，百战不殆\n3、五千言.http://sunzi.5000yan.com/bingfa324.html\n",
+        "urls": [
+          "http://www.eywedu.net/sunzibingfa/test002.htm",
+          "https://baike.baidu.com/item/知彼知己，百战不殆",
+          "http://sunzi.5000yan.com/bingfa324.html"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-dizigui",
+    "title": "弟子规",
+    "passages": 115,
+    "nonemptyTranslations": 112,
+    "emptyTranslations": 3,
+    "referenceFiles": 8,
+    "upstreamHosts": {
+      "baike.baidu.com": 8,
+      "ewenyan.com": 7,
+      "www.ewenyan.com": 1
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\亲仁\\数据来源.txt",
+        "sha256": "2edc30bb4507897be0cad7936573ec232e24fd24c45b5c3c5c21fb43e5e81281",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/7.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/7.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\余力学文\\数据来源.txt",
+        "sha256": "942398f6919ead401f5f6407b84deecc0c99ce59c997fb9b075fc7796cbc4718",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/8.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/8.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\信\\数据来源.txt",
+        "sha256": "7b24d830e9bc82650922626d66df65b2019a8a20d6d09eb6a0789292c2e79280",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/5.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/5.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\入则孝\\数据来源.txt",
+        "sha256": "0aecfc38d2735935beb9eed59aceda9a75ebe63c1c52ee0b8a651fa8b57fc4a1",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/2.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/2.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\出则悌\\数据来源.txt",
+        "sha256": "4e5049175f778d6a21ba19e4a9c1fc79033843679fae380f3093c94be2356945",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/3.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/3.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\总叙\\数据来源.txt",
+        "sha256": "32ed565293ee5a56b2165fbf824ff6cd5560237e0d627df64fbaa1c55102b270",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://www.ewenyan.com/articles/dzg/1.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://www.ewenyan.com/articles/dzg/1.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\泛爱众\\数据来源.txt",
+        "sha256": "51d78097c357f634e892103f8bd4953039a86185663394a866bc7b0dba3988b5",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/6.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/6.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\弟子规\\谨\\数据来源.txt",
+        "sha256": "4e5049175f778d6a21ba19e4a9c1fc79033843679fae380f3093c94be2356945",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/弟子规/26962?fr=aladdin\n2、易文言.http://ewenyan.com/articles/dzg/3.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/弟子规/26962?fr=aladdin",
+          "http://ewenyan.com/articles/dzg/3.html"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-xinjing",
+    "title": "心经",
+    "passages": 9,
+    "nonemptyTranslations": 0,
+    "emptyTranslations": 9,
+    "referenceFiles": 1,
+    "upstreamHosts": {
+      "www.xinjing.net": 1,
+      "baike.baidu.com": 1,
+      "www.jing668.cn": 1
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\心经\\心经\\数据来源.txt",
+        "sha256": "303ddad4bc72578066510dbcd687cb311a48e87db6df48f453d3b72384e04446",
+        "originalReferenceText": "参考资料：\n1、心经全文网.http://www.xinjing.net/\n2、百度百科.https://baike.baidu.com/item/摩诃般若波罗蜜多心经/fromid=6141\n3、fr=aladdin\n4、心经网.https://www.jing668.cn/yiw/246.html\n",
+        "urls": [
+          "http://www.xinjing.net/",
+          "https://baike.baidu.com/item/摩诃般若波罗蜜多心经/fromid=6141",
+          "https://www.jing668.cn/yiw/246.html"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "title": "棋经十三篇",
+    "passages": 119,
+    "nonemptyTranslations": 111,
+    "emptyTranslations": 8,
+    "referenceFiles": 13,
+    "upstreamHosts": {
+      "baike.baidu.com": 13
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\合战篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\名数篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\品格篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\审局篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\度情篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\得算篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\斜正篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\杂说篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\权舆篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\洞微篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\自知篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\虚实篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\棋经十三篇\\论局篇\\数据来源.txt",
+        "sha256": "bf7d9622f7397f0741acc6b9f9146e443f66c44d269a4885d506311c0d3c7568",
+        "originalReferenceText": "参考资料：\n1、百度百科.http://baike.baidu.com/view/69131.htm\n",
+        "urls": [
+          "http://baike.baidu.com/view/69131.htm"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-yizhuan",
+    "title": "易传",
+    "passages": 745,
+    "nonemptyTranslations": 592,
+    "emptyTranslations": 153,
+    "referenceFiles": 168,
+    "upstreamHosts": {},
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\序卦传\\上篇\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\序卦传\\下篇\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\临\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\乾\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\剥\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\同人\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\否\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\咸\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\噬嗑\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\坎\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\坤\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\复\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\大有\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\大畜\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\大过\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\小畜\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\履\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\屯\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\师\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\恒\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\无妄\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\比\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\泰\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\离\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\蒙\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\蛊\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\观\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\讼\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\谦\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\豫\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\贲\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\随\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\需\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传上\\颐\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\中孚\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\丰\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\井\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\兑\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\升\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\困\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\大壮\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\夬\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\姤\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\家人\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\小过\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\巽\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\归妹\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\损\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\旅\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\既济\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\明夷\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\晋\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\未济\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\涣\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\渐\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\益\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\睽\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\艮\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\节\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\萃\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\解\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\蹇\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\遯\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\震\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\革\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\彖传下\\鼎\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\文言传\\乾文言\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\文言传\\坤文言\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\杂卦传\\全文\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第一章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第七章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第三章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第九章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第二章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第五章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第八章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第六章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第十一章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第十二章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第十章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传上\\第四章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第一章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第七章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第三章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第九章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第二章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第五章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第八章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第六章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第十一章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第十二章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第十章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\系辞传下\\第四章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第一章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第七章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第三章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第九章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第二章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第五章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第八章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第六章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第十一章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第十章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\说卦传\\第四章\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\临\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\乾\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\剥\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\同人\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\否\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\咸\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\噬嗑\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\坎\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\坤\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\复\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\大有\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\大畜\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\大过\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\小畜\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\履\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\屯\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\师\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\恒\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\无妄\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\比\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\泰\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\离\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\蒙\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\蛊\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\观\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\讼\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\谦\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\豫\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\贲\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\随\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\需\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传上\\颐\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\中孚\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\丰\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\井\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\兑\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\升\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\困\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\大壮\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\夬\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\姤\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\家人\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\小过\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\巽\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\归妹\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\损\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\旅\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\既济\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\明夷\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\晋\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\未济\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\涣\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\渐\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\益\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\睽\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\艮\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\节\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\萃\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\解\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\蹇\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\遯\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\震\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\革\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\易传\\象传下\\鼎\\数据来源.txt",
+        "sha256": "f97d78b68f94fc5f4a9c880573389e2dc4da675826635282459dbb6bac5d1b25",
+        "originalReferenceText": "参考资料：\n1、《易经（中华国学经典精粹）》北京：北京联合出版公司.2015.07\n",
+        "urls": []
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-laozi",
+    "title": "老子",
+    "passages": 354,
+    "nonemptyTranslations": 267,
+    "emptyTranslations": 87,
+    "referenceFiles": 81,
+    "upstreamHosts": {
+      "www.douban.com": 76,
+      "www.5000yan.com": 45,
+      "www.zxuew.cn": 14,
+      "baike.baidu.com": 15,
+      "iask.sina.com.cn": 1,
+      "www.360doc.com": 6,
+      "zhidao.baidu.com": 1
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十一章\\数据来源.txt",
+        "sha256": "2e535bcb693225e49a68f76df72030d3f9acc28ef383242ee1082126b6e39e32",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/71.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/71.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十七章\\数据来源.txt",
+        "sha256": "4d0ead2a652e08af92e03a010e4e97ee5b5bbc9be5847878bd3a97cc60430e20",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/77.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/77.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十三章\\数据来源.txt",
+        "sha256": "56c4de1fa599682107f0769d02c29a5a4664c8018a41dcc3f5992f1a97466581",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/73.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/73.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十九章\\数据来源.txt",
+        "sha256": "4f1ac6f730ea481acc734e50ff507fed5013df315eea0c8d9b6fb51c5f6b8eba",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/79.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/79.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十二章\\数据来源.txt",
+        "sha256": "e8c5fead98f4f524d03dc87c8e4388aff97f121cd660f53691b6ad9470b529aa",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_72/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_72/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十五章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十八章\\数据来源.txt",
+        "sha256": "2adbb4cf195e82edc1d751a1f382360a0b3320b4334f7c0df3a06343dfd50cda",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/78.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/78.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十六章\\数据来源.txt",
+        "sha256": "5610a9feb4a38e9b00009a2fa07e8c43033bda0a046dfbf642b35bc7a12c44d8",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/76.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/76.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十四章\\数据来源.txt",
+        "sha256": "ff47c4feceb2c2eaea1915b6d0dec045bdccd69e51440e2e0b580379cc609d05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/民不畏死，奈何以死惧之\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/民不畏死，奈何以死惧之"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第七十章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第三十九章\\数据来源.txt",
+        "sha256": "922c8c3e921d105955dffd82f1bc4d4c62289b8c9fd4fe7398caee77846c8155",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/39.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/39.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第三十八章\\数据来源.txt",
+        "sha256": "4b13102f71fab5ee966997a46ef950b9e73a7d623389525b99624b7fec7be1e5",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/38.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/38.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十一章\\数据来源.txt",
+        "sha256": "70503343cb30d0c16857e157c566be9ccb771de8ab57a529f1397eef38b4ab82",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/道德经·道生之，德畜之，物形之，势成之\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/道德经·道生之，德畜之，物形之，势成之"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十七章\\数据来源.txt",
+        "sha256": "6cb92bad55acc5235e82a3e4a28103ad2154f3bdfcc29af0bbf4bd6d23304ae9",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/57.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/57.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十三章\\数据来源.txt",
+        "sha256": "2835c9f62ea247666a06c4cf19140876e51a9f44e1ccec2bd86e38917c0f2cce",
+        "originalReferenceText": "参考资料：\n1、佚名.豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/道德经·使我介然有知，行于大道，唯施是畏\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/道德经·使我介然有知，行于大道，唯施是畏"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十九章\\数据来源.txt",
+        "sha256": "cc1497cb15ca6bf27bef2cd9afd6dff1b594f5d55309fce9454d7743ab011db2",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/59.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/59.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十二章\\数据来源.txt",
+        "sha256": "7945f421abcefb68ca8876cf9d0f510b8d51ff718dc2ca6a1618c989f61d77ea",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/52.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/52.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十五章\\数据来源.txt",
+        "sha256": "69ba9343e1f098c1c36693487aecfe9b7a8be11a6c3c5f70bf24d7f315956a2e",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、爱问知识人.https://iask.sina.com.cn/b/kMuERcBvP.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://iask.sina.com.cn/b/kMuERcBvP.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十八章\\数据来源.txt",
+        "sha256": "8b832ecbd4cc333ee609379174d3cee797caa13c6c7e1c1ea712886c6be69ca4",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_58/\n3、五千言.https://www.5000yan.com/58.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_58/",
+          "https://www.5000yan.com/58.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十六章\\数据来源.txt",
+        "sha256": "93c088c8acc326183cb93de61ddd38171e1f527c2b0cd799f7df04a7fef6e1f5",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/百度百科.https://baike.baidu.com/item/知者不言，言者不知\n2、五千言.https://www.5000yan.com/56.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/百度百科.https://baike.baidu.com/item/知者不言，言者不知",
+          "https://www.5000yan.com/56.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十四章\\数据来源.txt",
+        "sha256": "13b9947231de41d9fd640f067530b32a6a935263f38e06d2b335209b399587d3",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/54.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/54.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第五十章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第八十一章\\数据来源.txt",
+        "sha256": "c0837188ba1c9986fc6aa6b85a6dccc7df36781f7f1dfa3ec8533c423757dcbc",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_81/\n3、五千言.https://www.5000yan.com/81.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_81/",
+          "https://www.5000yan.com/81.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第八十章\\数据来源.txt",
+        "sha256": "30f0d49b2b370f52588f9ad1c75712cc7fecf24e60ee243b87ae7fa535ed9428",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十一章\\数据来源.txt",
+        "sha256": "9ba60ca5d3bba651ee82ae625573f9781a00d7a71511dc0dfe62f0e9509e3e54",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/道德经·大邦者下流，天下之牝，天下之交也\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/道德经·大邦者下流，天下之牝，天下之交也"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十七章\\数据来源.txt",
+        "sha256": "112e6deabaec2e0e66449ef7285378e43722fcc46c1585f2ae26c85e207c778e",
+        "originalReferenceText": "参考资料：\n1、佚名.豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/德经·天下皆谓我“道”大，似不肖\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/德经·天下皆谓我“道”大，似不肖"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十三章\\数据来源.txt",
+        "sha256": "b0716a6236b7cda44e2ac9e96f284319cb2d6d8a633567402d4357b3e686e19b",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/道德经·为无为，事无事，味无味\n3、五千言.https://www.5000yan.com/63.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/道德经·为无为，事无事，味无味",
+          "https://www.5000yan.com/63.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十九章\\数据来源.txt",
+        "sha256": "6eba5f1d85f8e061f9190bd0773f718b3e32b790ec828456364ee349be4571c9",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/69.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/69.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十二章\\数据来源.txt",
+        "sha256": "3672c47be48a7559b759e377f1a45dd4a9c98c14825df0a43678715962310755",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/62.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/62.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十五章\\数据来源.txt",
+        "sha256": "8fb2e917e8c82357da2dc27bbc2defad62cf29b5ca97d8ea19ff09acb3dfb0da",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/65.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/65.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十八章\\数据来源.txt",
+        "sha256": "a1ee9725c5cfacddef3873bfe31bfad80ac530ca56aa15ba669effc495011ec3",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_68/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_68/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十六章\\数据来源.txt",
+        "sha256": "8ab1cdac20560db62d135a25e9a5f25811b7494328d6ed144d1f649f3450bd4b",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_66/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_66/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十四章\\数据来源.txt",
+        "sha256": "614c15423ba2ccd5ecbc7d2b79ad6d730972d7b07973c3a3ec7a5b2f8e8a27a5",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_64/\n3、https://baike.baidu.com/item/百度百科.道德经·其安易持，其未兆易谋\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_64/",
+          "https://baike.baidu.com/item/百度百科.道德经·其安易持，其未兆易谋"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第六十章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十一章\\数据来源.txt",
+        "sha256": "c160c0c01289f450e8888ed5eca2d9b2af71ad29cc712f1a56b144d62aa7b982",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/41.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/41.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十七章\\数据来源.txt",
+        "sha256": "4dc6501f33b7a633b8f58614befdfa159ad83f7d97a18020716b28818a117566",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/47.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/47.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十三章\\数据来源.txt",
+        "sha256": "d64e4e45101b3f10691c55f1f352232d358ced857499ba2ef4a2b25d26c61008",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/道德经·天下之至柔，驰骋天下之至坚\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/道德经·天下之至柔，驰骋天下之至坚"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十九章\\数据来源.txt",
+        "sha256": "6144d25c08e3e971ce9e2709b1d7d822766d6f74d2c9bcaed3db1f94d216ba6a",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/圣人无常心，以百姓心为心\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/圣人无常心，以百姓心为心"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十二章\\数据来源.txt",
+        "sha256": "254ea36179b3ac19399d866cdbca0d9c7d368ef93b5df89a7db682c19d5eb248",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/道生一，一生二，二生三，三生万物\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/道生一，一生二，二生三，三生万物"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十五章\\数据来源.txt",
+        "sha256": "df1c3533d0a1455162d0117070752a5ac8111200cd7fb69c29c15e40c5cc7028",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/45.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/45.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十八章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十六章\\数据来源.txt",
+        "sha256": "54c6d02154fdd362a9233b7ce0db4d896ab1f909341a564bb3366ee19abe68cf",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_46/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_46/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十四章\\数据来源.txt",
+        "sha256": "adeb376a17718713ea1e48f8a44dc4a4120463d68c2d617402e208889d05ad3e",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_44/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_44/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\德经\\第四十章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第一章\\数据来源.txt",
+        "sha256": "3f4d2aca980d13cc0d7541dfcc9c4378c82daf5d589bbbf40380e5908f0cf8f6",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/\n2、360个人图书馆.http://www.360doc.com/content/18/0505/07/16429962_751245405.shtml\n",
+        "urls": [
+          "http://www.douban.com/",
+          "http://www.360doc.com/content/18/0505/07/16429962_751245405.shtml"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第七章\\数据来源.txt",
+        "sha256": "06d6e55a745599664682965d009f275c50772540f09f447f545ab31bb969878b",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/7.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/7.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十一章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十七章\\数据来源.txt",
+        "sha256": "8ac1881def72cf9fa90d454192dba4ca8991d8959989d18421ab4d58acbeaa80",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_37/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_37/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十三章\\数据来源.txt",
+        "sha256": "8e3be414ae3ef57b1d83dafdb52f7195448007965d3894959f63f6eec2650e8f",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_33/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_33/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十二章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十五章\\数据来源.txt",
+        "sha256": "0041116212d62c1b006a41a26b33e5d93ca9460c3a77b390e9f9b2b968a0e1b8",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/35.html\n3、自学网.http://www.zxuew.cn/daodejing_35/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/35.html",
+          "http://www.zxuew.cn/daodejing_35/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十六章\\数据来源.txt",
+        "sha256": "6d24f7b961e7f003db37204aec33605eefe07c67aabf9b345d5302088e41a825",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/36.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/36.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十四章\\数据来源.txt",
+        "sha256": "ddd5b3faebc9fab339d0c11f0248927c9b751c035ee5ec0dd9f9c6ad3b64ee23",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/34.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/34.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三十章\\数据来源.txt",
+        "sha256": "f446254608bb80925208f2cb977ee59a961d7e256728967d188e76e81cafca00",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/30.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/30.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第三章\\数据来源.txt",
+        "sha256": "d9c3adfb2ae171e6e94adffef8fd047f32dfd7a9c74290515e992fafe0c5ddaf",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_3/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_3/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第九章\\数据来源.txt",
+        "sha256": "7b3155969625c01dd1fe27668025e599b84e8d046c1823d474bdfecf4edc7c08",
+        "originalReferenceText": "参考资料：\n1、360个人图书馆.http://www.360doc.com/content/18/0305/14/41930471_734457208.shtml\n2、五千言.https://www.5000yan.com/9.html\n",
+        "urls": [
+          "http://www.360doc.com/content/18/0305/14/41930471_734457208.shtml",
+          "https://www.5000yan.com/9.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十一章\\数据来源.txt",
+        "sha256": "56b682c260e34c0d763ea9ee5c64303b5cd8ac8295c7965301669bf481a0a183",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_21\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_21"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十七章\\数据来源.txt",
+        "sha256": "33b9358b90d6eb93496bc61356fdd4d1f727c7717333ebd3cd965ce42133d344",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/27.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/27.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十三章\\数据来源.txt",
+        "sha256": "f9e4fffc7f620bc8967fcbc39a8b36aa176b3bbef134aad9eefc73753116742a",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/23.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/23.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十九章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十二章\\数据来源.txt",
+        "sha256": "c07b4f4d5909a75d8523cdbd896eb7b1e3454755e1aa5580e5a1c0e3b935689a",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科.https://baike.baidu.com/item/曲则全\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/曲则全"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十五章\\数据来源.txt",
+        "sha256": "7124230a67fb56a317c0acc2a11f27950ea362a16a138845448425fb157a66e9",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、百度百科https://baike.baidu.com/item/有物混成，先天地生\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://baike.baidu.com/item/有物混成，先天地生"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十八章\\数据来源.txt",
+        "sha256": "f47adb6dc9e12ac8b85521579fd89ad53ea8ed510c103ceaef4be20aafbd690a",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、360个人图书馆.http://www.360doc.com/content/18/1212/18/51776407_801338959.shtml\n3、五千言.https://www.5000yan.com/28.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.360doc.com/content/18/1212/18/51776407_801338959.shtml",
+          "https://www.5000yan.com/28.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十六章\\数据来源.txt",
+        "sha256": "ccd6a0240b0f1e0a59bc925ec160c0bf3e80834a1bcd21063f93ac797bc0e95e",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/26.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/26.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十四章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二十章\\数据来源.txt",
+        "sha256": "145f7a2cce30f1d3763a82abd8137ff412a983cbd2ab571dea3e6c97309194f4",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、自学网.http://www.zxuew.cn/daodejing_20\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.zxuew.cn/daodejing_20"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第二章\\数据来源.txt",
+        "sha256": "c9d3988bf175f1703a0f8ea5a7291ba564d3b8307b01933acceec76a33c9ad1d",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/天下皆知美之为美\n2、360个人图书馆.http://www.360doc.com/content/17/1202/09/19693651_709153875.shtml\n",
+        "urls": [
+          "https://baike.baidu.com/item/天下皆知美之为美",
+          "http://www.360doc.com/content/17/1202/09/19693651_709153875.shtml"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第五章\\数据来源.txt",
+        "sha256": "8b5a9978b4ea85f0c1151358c02e40671c6181c739985e1614b3059ce0122aed",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/天地不仁，以万物为刍狗\n2、五千言.https://www.5000yan.com/5.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/天地不仁，以万物为刍狗",
+          "https://www.5000yan.com/5.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第八章\\数据来源.txt",
+        "sha256": "4a616a4b60320a5216f948109bc5dad49b7cad18705f3afb2d8ad68368f32221",
+        "originalReferenceText": "参考资料：\n1、百度百科.https://baike.baidu.com/item/上善若水\n2、五千言.https://www.5000yan.com/8.html\n",
+        "urls": [
+          "https://baike.baidu.com/item/上善若水",
+          "https://www.5000yan.com/8.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第六章\\数据来源.txt",
+        "sha256": "6a2cddbefb706fe5a2d69e51914add052989a84b527c62bba9a658eaabd6f662",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531\n2、五千言.https://www.5000yan.com/6.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531",
+          "https://www.5000yan.com/6.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十一章\\数据来源.txt",
+        "sha256": "38f83b22ef4738fb3b3f440f7ae53d31c68d8d9e6bba5677fe349a1fbfd55cbb",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/11.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/11.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十七章\\数据来源.txt",
+        "sha256": "9238e983ce398b86f92a53b6d8eaab07cdafe93c361a09630a11462a9b4b303c",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、360个人图书馆.http://www.360doc.com/content/19/0424/08/25354539_831063408.shtml\n3、五千言.https://www.5000yan.com/16.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.360doc.com/content/19/0424/08/25354539_831063408.shtml",
+          "https://www.5000yan.com/16.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十三章\\数据来源.txt",
+        "sha256": "ba13ad3eca9ba24f104de10a804f6d83169a89de822b5e487f43d393de1e946d",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/13.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/13.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十九章\\数据来源.txt",
+        "sha256": "bafaec2cf96961d1e69e460d4d2279f862e217d8e94a96936037b5197ac65e05",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十二章\\数据来源.txt",
+        "sha256": "dbb80951f0b7addff6b85c39f7d489bcbc180700932d8d13ffbb803b0d7cd0a6",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/12.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/12.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十五章\\数据来源.txt",
+        "sha256": "a5e1a25f570d6dda09d014036fca21d2e74213a8fae133fdcb15ee2db248f207",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、360个人图书馆.http://www.360doc.com/content/18/0707/12/6742906_768511133.shtml\n3、五千言.https://www.5000yan.com/15.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "http://www.360doc.com/content/18/0707/12/6742906_768511133.shtml",
+          "https://www.5000yan.com/15.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十八章\\数据来源.txt",
+        "sha256": "2462c7162818e8453406f8a4663e8dc5413a3082f5ce95f5f347b601c34b6c7c",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/18.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/18.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十六章\\数据来源.txt",
+        "sha256": "2c7911fc855f9db780720613810ed425f746d6722bd7baccd945f68aaea9b680",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/16.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/16.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十四章\\数据来源.txt",
+        "sha256": "5084651dd1ae7ba335d62bbe3494d56494aafb6910e0963ec4bd9fc4d9c2bb50",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/14.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/14.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第十章\\数据来源.txt",
+        "sha256": "543378d64464c9699293e3268bf0cf24842ebb5ea9ee35ed99dd09def689c026",
+        "originalReferenceText": "参考资料：\n1、豆瓣网.http://www.douban.com/group/topic/53070531/\n2、五千言.https://www.5000yan.com/10.html\n",
+        "urls": [
+          "http://www.douban.com/group/topic/53070531/",
+          "https://www.5000yan.com/10.html"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\老子\\道经\\第四章\\数据来源.txt",
+        "sha256": "8be8dde6bf077aa41cd1d3de9cfebfad032677d4232e7005e3281971c6b79de6",
+        "originalReferenceText": "参考资料：\n1、百度知道.https://zhidao.baidu.com/question/438738086.html\n2、五千言.https://www.5000yan.com/4.html\n",
+        "urls": [
+          "https://zhidao.baidu.com/question/438738086.html",
+          "https://www.5000yan.com/4.html"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  },
+  {
+    "id": "classic-guiguzi",
+    "title": "鬼谷子",
+    "passages": 294,
+    "nonemptyTranslations": 201,
+    "emptyTranslations": 93,
+    "referenceFiles": 21,
+    "upstreamHosts": {
+      "www.xinfajia.net": 9,
+      "guiguzi.5000yan.com": 15,
+      "baike.baidu.com": 13,
+      "www.ziyexing.com": 13
+    },
+    "references": [
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\中经\\全篇\\数据来源.txt",
+        "sha256": "9158bf78c0ae4d52b9d3f416085c4a7c954d3e6cf126a794e8befa9e5466d8d2",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2281.html\n2、五千言.http://guiguzi.5000yan.com/zhuanyuan/\n3、百度百科.https://baike.baidu.com/item/中经·全篇\n",
+        "urls": [
+          "http://www.xinfajia.net/2281.html",
+          "http://guiguzi.5000yan.com/zhuanyuan/",
+          "https://baike.baidu.com/item/中经·全篇"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\持枢\\持枢\\数据来源.txt",
+        "sha256": "2746583106e2ed609e072841c489c8ca906d12267b40f2dc526bfbc01ef4f722",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2280.html\n2、五千言.http://guiguzi.5000yan.com/zhuanyuan/\n",
+        "urls": [
+          "http://www.xinfajia.net/2280.html",
+          "http://guiguzi.5000yan.com/zhuanyuan/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\养志法灵龟\\数据来源.txt",
+        "sha256": "950995fb3a8c0bbb30a032465df2aa607e5c7786a1de69c8c3d94a9f9ae706fe",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2272.html\n2、五千言.http://guiguzi.5000yan.com/shengshen/\n",
+        "urls": [
+          "http://www.xinfajia.net/2272.html",
+          "http://guiguzi.5000yan.com/shengshen/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\分威法伏熊\\数据来源.txt",
+        "sha256": "51d18dd1a512d55d794f42871618e252087af65f0447e4ed0261f0045abe4c8a",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2274.html\n2、五千言.http://guiguzi.5000yan.com/shiyi/\n",
+        "urls": [
+          "http://www.xinfajia.net/2274.html",
+          "http://guiguzi.5000yan.com/shiyi/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\实意法腾蛇\\数据来源.txt",
+        "sha256": "fa106367d888c1613cc443a712b7aeb14d4f4a7445a9a5921a8e0458e85828c2",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2273.html\n2、五千言.http://guiguzi.5000yan.com/shiyi/\n",
+        "urls": [
+          "http://www.xinfajia.net/2273.html",
+          "http://guiguzi.5000yan.com/shiyi/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\损兑法灵蓍\\数据来源.txt",
+        "sha256": "d67e4f6dea4755643f23ff0de7056aea4de53a7ac38b48466c1e6127d915cb66",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2279.html\n2、百度百科.https://baike.baidu.com/item/本经阴符七术·损悦法灵蓍\n",
+        "urls": [
+          "http://www.xinfajia.net/2279.html",
+          "https://baike.baidu.com/item/本经阴符七术·损悦法灵蓍"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\散势法鸷鸟\\数据来源.txt",
+        "sha256": "72aeaa0c08ef45ad307a5584cc1e3729fb4e0749348beb4e8be6c19ceb573d9c",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2277.html\n2、百度百科.https://baike.baidu.com/item/本经阴符七术·散势法鸷鸟\n",
+        "urls": [
+          "http://www.xinfajia.net/2277.html",
+          "https://baike.baidu.com/item/本经阴符七术·散势法鸷鸟"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\盛神法五龙\\数据来源.txt",
+        "sha256": "e569b747aa4089e96eb40103bda0fc1966787829297c7b240a599741d1c1e5a1",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2271.html\n2、五千言.http://guiguzi.5000yan.com/shengshen/\n3、百度百科.https://baike.baidu.com/item/盛神法五龙\n",
+        "urls": [
+          "http://www.xinfajia.net/2271.html",
+          "http://guiguzi.5000yan.com/shengshen/",
+          "https://baike.baidu.com/item/盛神法五龙"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\本经阴符七术\\转圆法猛兽\\数据来源.txt",
+        "sha256": "ef0d2f7ca6f75c7a90a52e347b782f9676256fac615afca6c9635bd1315205c6",
+        "originalReferenceText": "参考资料：\n1、新法家.http://www.xinfajia.net/2278.html\n2、五千言.http://guiguzi.5000yan.com/zhuanyuan/\n3、百度百科.https://baike.baidu.com/item/本经阴符七术·转圆法猛兽\n",
+        "urls": [
+          "http://www.xinfajia.net/2278.html",
+          "http://guiguzi.5000yan.com/zhuanyuan/",
+          "https://baike.baidu.com/item/本经阴符七术·转圆法猛兽"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\内楗\\数据来源.txt",
+        "sha256": "a0cb77a5e98705bf62f5d8c5e70e1b96bc95f39d8759b057cc1b7fc441b65538",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、百度百科.https://baike.baidu.com/item/鬼谷子·内楗\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "https://baike.baidu.com/item/鬼谷子·内楗"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\决篇\\数据来源.txt",
+        "sha256": "b597f4c9acdc7dd17fb4f74e1abdd7b61884657095d587da928b0bd95ac78e8c",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言/http://guiguzi.5000yan.com/quanpian/\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/quanpian/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\反应\\数据来源.txt",
+        "sha256": "18067f8f7d4f04f6b77f959034fc984de7ffbc5329329852066278a982d83ad7",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、百度百科.https://baike.baidu.com/item/鬼谷子·反应\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "https://baike.baidu.com/item/鬼谷子·反应"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\忤合\\数据来源.txt",
+        "sha256": "b5eb5e2032f03ba1a1681b296d8287448b3f473e4b4b9c6118638ee8413534ed",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言.http://guiguzi.5000yan.com/wuhe/\n3、百度百科.https://baike.baidu.com/item/鬼谷子·忤合\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/wuhe/",
+          "https://baike.baidu.com/item/鬼谷子·忤合"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\抵巇\\数据来源.txt",
+        "sha256": "dba3e32d4b95089a6c481d79de0de35ad2287fbddaff061b4e05a44a0a6372ef",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、百度百科.https://baike.baidu.com/item/鬼谷子·抵巇第四\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "https://baike.baidu.com/item/鬼谷子·抵巇第四"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\捭阖\\数据来源.txt",
+        "sha256": "c7dc47955ffda3293c71f9ab0b019d35c5b5bd3437719ebbb1ddc747f47d4514",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、百度百科.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\揣篇\\数据来源.txt",
+        "sha256": "16776d0563f2b866b0f3ce248c91a5210ded91ae940bf6ced69e29c25eb46751",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言.http://guiguzi.5000yan.com/chuanpian/\n3、百度百科.https://baike.baidu.com/item/鬼谷子·揣篇\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/chuanpian/",
+          "https://baike.baidu.com/item/鬼谷子·揣篇"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\摩篇\\数据来源.txt",
+        "sha256": "ff982ab1150d780d561edd9153cfac68c147d791552bd69c8af56400d69a9e03",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言.http://guiguzi.5000yan.com/mopian/\n3、百度百科.https://baike.baidu.com/item/鬼谷子·摩篇\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/mopian/",
+          "https://baike.baidu.com/item/鬼谷子·摩篇"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\权篇\\数据来源.txt",
+        "sha256": "791d4c28108da41649ba1ac99bc93e8be71d23fede54e5b1c5bef4c845730c0a",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言.http://guiguzi.5000yan.com/quanpian/\n3、百度百科.https://baike.baidu.com/item/鬼谷子·权篇\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/quanpian/",
+          "https://baike.baidu.com/item/鬼谷子·权篇"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\符言\\数据来源.txt",
+        "sha256": "35161f6f6cc72758d2e5be088bf780b7a0f9fbc8104b6d98e5097fb35f89c9b2",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言.http://guiguzi.5000yan.com/fuyan/\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/fuyan/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\谋篇\\数据来源.txt",
+        "sha256": "f216aef257f3953a979e28f52ac6b2132dd5ab2cd0c8a2b34fba828d9bc6b0aa",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、五千言.http://guiguzi.5000yan.com/quanpian/\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "http://guiguzi.5000yan.com/quanpian/"
+        ]
+      },
+      {
+        "path": "Aatime\\Classical-Modern-data\\双语数据\\鬼谷子\\鬼谷子\\飞箝\\数据来源.txt",
+        "sha256": "df3f1d30cfe43cb1a3d2be29b27fe40882823455062e2803fa6c21c407cd7cfd",
+        "originalReferenceText": "参考资料：\n1、子夜星.http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm\n2、百度百科.https://baike.baidu.com/item/鬼谷子·飞箝\n3、五千言.http://guiguzi.5000yan.com/feiqian/\n",
+        "urls": [
+          "http://www.ziyexing.com/files-5/guiguzi/guiguzi_yiwen.htm",
+          "https://baike.baidu.com/item/鬼谷子·飞箝",
+          "http://guiguzi.5000yan.com/feiqian/"
+        ]
+      }
+    ],
+    "rightsStatus": "repository_MIT_does_not_confirm_upstream_translation_author_or_redistribution_rights",
+    "note": "Book/chapter references are not per-passage provenance or permission"
+  }
+]

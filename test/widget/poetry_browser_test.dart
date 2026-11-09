@@ -1,16 +1,24 @@
-import 'dart:typed_data';
+import 'package:wuwei_dictionary/features/domain/poetry_repository.dart';
+import 'package:wuwei_dictionary/features/data/codecs/poetry_vocabulary_codec.dart';
+import 'package:wuwei_dictionary/features/domain/poetry_item.dart';
+import 'dart:io';
+import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wuwei_dictionary/app/app_routes.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/culture/culture_pages.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/features/culture/poetry_browser.dart';
+import 'package:wuwei_dictionary/features/culture/poetry_detail_page.dart';
 import 'package:wuwei_dictionary/features/data/poetry_binary_codec.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/han_script_converter.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
+import 'package:wuwei_dictionary/features/domain/poetry_vocabulary.dart';
+import 'package:wuwei_dictionary/app/poetry_vocabulary_providers.dart';
 
 class _SinglePoetryRepository implements PoetryRepository {
   const _SinglePoetryRepository(this.item);
@@ -48,6 +56,13 @@ Future<void> pumpUntilFound(
 }
 
 void main() {
+  const transactions =
+      MethodChannel('com.duyingg.fiveflavordictionary/preference_transactions');
+  setUp(() => TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, (_) async => null));
+  tearDown(() => TestDefaultBinaryMessengerBinding
+      .instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, null));
   setUp(() => SharedPreferences.setMockInitialValues({
         PreferencesKeys.bundledSkinsSeeded: true,
       }));
@@ -69,6 +84,14 @@ void main() {
     addTearDown(router.dispose);
     await tester.pumpWidget(ProviderScope(
       overrides: [
+        poetryVocabularySelectionsProvider.overrideWith((_) async =>
+            PoetryVocabularyCodec.selections(
+                Uint8List.fromList(gzip.encode(utf8.encode('{}'))))),
+        poetryVocabularyProvider.overrideWith((_) async => PoetryVocabulary([
+              (term: '雎鸠', definitions: ['一种水鸟。']),
+              (term: '第一句', definitions: ['第一注。']),
+              (term: '第二句', definitions: ['第二注。']),
+            ])),
         poetryRepositoryProvider.overrideWithValue(
           const _SinglePoetryRepository(
             PoetryItem(
@@ -140,6 +163,14 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          poetryVocabularySelectionsProvider.overrideWith((_) async =>
+              PoetryVocabularyCodec.selections(
+                  Uint8List.fromList(gzip.encode(utf8.encode('{}'))))),
+          poetryVocabularyProvider.overrideWith((_) async => PoetryVocabulary([
+                (term: '雎鸠', definitions: ['一种水鸟。']),
+                (term: '第一句', definitions: ['第一注。']),
+                (term: '第二句', definitions: ['第二注。']),
+              ])),
           poetryRepositoryProvider.overrideWithValue(
             const _SinglePoetryRepository(item),
           ),
@@ -171,17 +202,17 @@ void main() {
     expect(find.text('收藏成功'), findsOneWidget);
     expect(find.byTooltip('取消收藏诗词'), findsOneWidget);
 
-    await tester.tap(find.text('注释'));
-    await tester.pump();
     await tester.tap(find.text('翻译'));
-    await tester.pump();
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('注释'));
+    await tester.pumpAndSettle();
 
     expect(find.textContaining('关关雎鸠'), findsWidgets);
     expect(find.text('注释'), findsWidgets);
     expect(find.text('翻译'), findsWidgets);
     expect(
       find.descendant(
-        of: find.byType(ListView),
+        of: find.byType(CustomScrollView),
         matching: find.textContaining('雎鸠'),
       ),
       findsWidgets,
@@ -190,7 +221,7 @@ void main() {
     await tester.pumpAndSettle();
   });
 
-  testWidgets('逐行注释翻译紧跟对应诗句', (tester) async {
+  testWidgets('诗词分屏分别显示对应注释与逐行译文', (tester) async {
     await tester.binding.setSurfaceSize(const Size(900, 1400));
     addTearDown(() => tester.binding.setSurfaceSize(null));
     const item = PoetryItem(
@@ -212,6 +243,14 @@ void main() {
     );
     await tester.pumpWidget(ProviderScope(
       overrides: [
+        poetryVocabularySelectionsProvider.overrideWith((_) async =>
+            PoetryVocabularyCodec.selections(
+                Uint8List.fromList(gzip.encode(utf8.encode('{}'))))),
+        poetryVocabularyProvider.overrideWith((_) async => PoetryVocabulary([
+              (term: '雎鸠', definitions: ['一种水鸟。']),
+              (term: '第一句', definitions: ['第一注。']),
+              (term: '第二句', definitions: ['第二注。']),
+            ])),
         poetryRepositoryProvider
             .overrideWithValue(const _SinglePoetryRepository(item)),
         hanScriptConverterProvider.overrideWith(
@@ -221,15 +260,18 @@ void main() {
       child: const MaterialApp(home: PoetryDetailPage(id: 'poetry-parallel')),
     ));
     await pumpUntilFound(tester, find.textContaining('第一句'));
-    await tester.tap(find.text('注释'));
-    await tester.pump();
     await tester.tap(find.text('翻译'));
     await tester.pumpAndSettle();
+    await tester.tap(find.text('注释'));
+    await tester.pumpAndSettle();
     expect(find.textContaining('第一注'), findsOneWidget);
-    expect(find.textContaining('第一译'), findsOneWidget);
     expect(find.textContaining('第二注'), findsOneWidget);
+    await tester.tap(find.widgetWithText(Tab, '译文'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('第一译'), findsOneWidget);
     expect(find.textContaining('第二译'), findsOneWidget);
+    expect(find.textContaining('第一句'), findsWidgets);
     expect(tester.getTopLeft(find.textContaining('第一译')).dy,
-        lessThan(tester.getTopLeft(find.textContaining('第二句')).dy));
+        lessThan(tester.getTopLeft(find.textContaining('第二译')).dy));
   });
 }

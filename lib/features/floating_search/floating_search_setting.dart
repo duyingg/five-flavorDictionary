@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'floating_preferences.dart';
+import '../../app/floating_preferences_provider.dart';
 import 'floating_search_platform.dart';
 
 class FloatingSearchSetting extends ConsumerStatefulWidget {

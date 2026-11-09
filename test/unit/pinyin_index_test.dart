@@ -1,7 +1,7 @@
+import 'package:wuwei_dictionary/features/domain/script.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:wuwei_dictionary/core/language/pinyin_utils.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/dictionary_repository.dart';
 import 'package:wuwei_dictionary/features/index_search/index_catalog.dart';
 
 void main() {
@@ -35,7 +35,10 @@ void main() {
   test('索引目录包含全部导入数据并按层级查询', () async {
     final entries = await AssetDictionaryRepository().all();
     final catalog = IndexCatalog(entries);
-    expect(entries.length, 21056);
+    expect(entries.length, 21076);
+    expect(
+        catalog.entriesForSyllable('jun')[4]?.map((entry) => entry.character),
+        contains('㕙'));
     expect(catalog.pronunciationsByInitial.values, everyElement(isNotEmpty));
     expect(
         catalog.pronunciationsByInitial.keys,

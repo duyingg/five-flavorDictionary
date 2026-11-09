@@ -1,0 +1,2368 @@
+[
+  {
+    "original": "弟子規、聖人訓、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "弟子",
+        "referenceId": "ref-68dfb0193efa5997",
+        "senseId": "sense-c1ec904c1a476c1c",
+        "senseNumber": 1,
+        "text": "“弟子”〔义项1〕：接受教育、从事学习的后辈，也可指老师所教的学生。古代称谓的范围可宽于某位老师的亲传门人。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "規",
+        "referenceId": "ref-fb2b38375f4618ff",
+        "senseId": "sense-12966da516b0179a",
+        "senseNumber": 1,
+        "text": "“规”〔义项1〕：法度、规范、应当遵循的准则。由校正圆形的器具“规”引申而来。"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "聖人",
+        "referenceId": "ref-6f9e86b2de7482a7",
+        "senseId": "sense-170d0cc52e0842fc",
+        "senseNumber": 1,
+        "text": "“圣人”〔义项1〕：古代思想中智慧、德行达到最高境界的理想人物称谓；各家所赋予的能力与政治角色并不完全相同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "訓",
+        "referenceId": "ref-94aaa0b817cf989f",
+        "senseId": "sense-cb8df5b42bc50c21",
+        "senseNumber": 1,
+        "text": "“训”〔义项1〕：教导、训诫，也可指教导的话语，与单纯的责骂不同。"
+      }
+    ]
+  },
+  {
+    "original": "首孝弟、次謹信",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "弟",
+        "referenceId": "ref-205bf83f1b393b5b",
+        "senseId": "sense-c74148ef611b3fbb",
+        "senseNumber": 1,
+        "text": "“弟”〔义项1〕：通“悌”，指敬爱兄长、敬顺年长者的德行。与表示弟弟的名词用法应分开。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "謹",
+        "referenceId": "ref-370dd0aa30faf0a9",
+        "senseId": "sense-4176dd4c8e3bfb13",
+        "senseNumber": 1,
+        "text": "“谨”〔义项1〕：谨慎、不轻忽，可用于言语、行为及处理事务的态度。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "信",
+        "referenceId": "ref-14adcbf6a69ac758",
+        "senseId": "sense-0f854c1f2d8c327b",
+        "senseNumber": 1,
+        "text": "“信”〔义项1〕：诚实、可靠，能够遵守所说的话与承担的约定。"
+      }
+    ]
+  },
+  {
+    "original": "汎愛眾、而親仁、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "汎",
+        "referenceId": "ref-25092ef3c8ecc499",
+        "senseId": "sense-9df1b7cada5916ce",
+        "senseNumber": 1,
+        "text": "“汎”〔义项1〕：同“泛”，广泛、普遍；古书中可修饰爱人、交往等行为。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "仁",
+        "referenceId": "ref-fa4c0122171e6329",
+        "senseId": "sense-699b40523cf5c199",
+        "senseNumber": 1,
+        "text": "“仁”〔义项1〕：具有仁德的人。“仁”由德目名词转为人物称谓，可作亲近、取法等动词的宾语。"
+      }
+    ]
+  },
+  {
+    "original": "有餘力、則學文",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "文",
+        "referenceId": "ref-1cc4fbdee06ac19f",
+        "senseId": "sense-cb0857e35d7df6a3",
+        "senseNumber": 1,
+        "text": "“文”〔义项1〕：古代的典籍、礼乐制度及相关学问。劝学文献中的“学文”一般不专指作文或文学作品。"
+      }
+    ]
+  },
+  {
+    "original": "父母呼、應勿緩、",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "應",
+        "referenceId": "ref-1934c1fc1a22cd3a",
+        "senseId": "sense-46cfb95a815d409e",
+        "senseNumber": 1,
+        "text": "“应”〔义项1〕：回答、应声，表示对呼唤、询问等作出回应。"
+      }
+    ]
+  },
+  {
+    "original": "父母命、行勿懶",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "命",
+        "referenceId": "ref-e9d9e3e76860c9b5",
+        "senseId": "sense-364aee6ea3126fb6",
+        "senseNumber": 3,
+        "text": "“命”〔义项3〕：命令、吩咐，也可指具体的指示。与天命、生命等用法分开。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "行",
+        "referenceId": "ref-bf0eada319a3f251",
+        "senseId": "sense-4d00380718fd51cf",
+        "senseNumber": 1,
+        "text": "“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "懶",
+        "referenceId": "ref-d316df8437c23355",
+        "senseId": "sense-033b99c2a43b558c",
+        "senseNumber": 1,
+        "text": "“懒”〔义项1〕：懈怠、不勤于行动，形容执行事情时迟缓而不尽力。"
+      }
+    ]
+  },
+  {
+    "original": "父母教、須敬聽、",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "敬",
+        "referenceId": "ref-9d4cca4b2cdbc1fe",
+        "senseId": "sense-6014f9afcdec44cc",
+        "senseNumber": 1,
+        "text": "“敬”〔义项1〕：态度恭敬、做事认真，含专心履行职分而不轻慢之意。"
+      }
+    ]
+  },
+  {
+    "original": "父母責、須順承",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "順承",
+        "referenceId": "ref-1beb83d0fbc9ae42",
+        "senseId": "sense-f19e5a70fc5b0ebe",
+        "senseNumber": 1,
+        "text": "“顺承”〔义项1〕：顺从地接受或承受，“承”有承受、接纳之义，常用于长幼相处的礼仪表述。"
+      }
+    ]
+  },
+  {
+    "original": "冬則温、夏則凊、晨則省、昏則定",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "凊",
+        "referenceId": "ref-c4824ffb1b482711",
+        "senseId": "sense-cd6e6686fb6a4c61",
+        "senseNumber": 1,
+        "text": "“凊”〔义项1〕：凉、使凉；古代侍亲礼语中与冬日温暖相对，表示炎夏使居处凉爽。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "省",
+        "referenceId": "ref-ff1422d91e11a051",
+        "senseId": "sense-4455163efdc82441",
+        "senseNumber": 1,
+        "text": "“省”〔义项1〕：省视、问候，古代家庭礼仪中可指向父母、尊长问安；与审察、自省等义分开。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "定",
+        "referenceId": "ref-b1987fc75c51175c",
+        "senseId": "sense-de1920b76e12bfa6",
+        "senseNumber": 2,
+        "text": "“定”〔义项2〕：使安定、安顿；古代侍亲礼语中可指晚间照料父母安寝。"
+      }
+    ]
+  },
+  {
+    "original": "出必告、反必面、",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "反",
+        "referenceId": "ref-509b353429c734fb",
+        "senseId": "sense-224c6c5d5fb4820e",
+        "senseNumber": 2,
+        "text": "“反”〔义项2〕：同“返”，返回原处；与反对、相反以及反求自身等用法分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "面",
+        "referenceId": "ref-12f5733586f685a4",
+        "senseId": "sense-ce8af769740a5b47",
+        "senseNumber": 1,
+        "text": "“面”〔义项1〕：当面告见、亲见，名词“面”用作动词，古代礼语中可用于向尊长回报行止。"
+      }
+    ]
+  },
+  {
+    "original": "居有常、業無變\n事雖小、勿擅為、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "居",
+        "referenceId": "ref-956e546d77780156",
+        "senseId": "sense-decbc8a0df095ecd",
+        "senseNumber": 1,
+        "text": "“居”〔义项1〕：居住、日常起居，也可指居处的地点与状态。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "擅",
+        "referenceId": "ref-1848c8f58f8d9f9b",
+        "senseId": "sense-6f049ffd4c709412",
+        "senseNumber": 1,
+        "text": "“擅”〔义项1〕：未经同意而自行决定、处理，常与为、作、取等动词相连。"
+      }
+    ]
+  },
+  {
+    "original": "苟擅為、子道虧\n物雖小、勿私藏、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "苟",
+        "referenceId": "ref-9ad75f835c4ce882",
+        "senseId": "sense-815c895979cfb4d4",
+        "senseNumber": 2,
+        "text": "“苟”〔义项2〕：如果、假使，提出一种假设条件；与诚然、姑且、苟且等古代用法分义。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "虧",
+        "referenceId": "ref-b120afeeab3f3f84",
+        "senseId": "sense-fb682d9893233002",
+        "senseNumber": 1,
+        "text": "“虧”〔义项1〕：亏损、欠缺，使原有的完整受到损伤；可用于数量，也可用于德行、责任等抽象事物。"
+      }
+    ]
+  },
+  {
+    "original": "苟私藏、親心傷\n親所好、力為具、",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "好",
+        "referenceId": "ref-853e69c51aff1464",
+        "senseId": "sense-894febd38b7f969a",
+        "senseNumber": 1,
+        "text": "“好”〔义项1〕：喜爱、喜好，作动词。与形容美好、良好的“好”分义。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "具",
+        "referenceId": "ref-258e63e9a3719138",
+        "senseId": "sense-494a551ecf788296",
+        "senseNumber": 2,
+        "text": "“具”〔义项2〕：准备、备办，使所需物品齐备。与副词“都、皆”属于不同用法。"
+      }
+    ]
+  },
+  {
+    "original": "親所惡、謹為去",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "惡",
+        "referenceId": "ref-4db10416f5967f73",
+        "senseId": "sense-812d8dbc5f7368a9",
+        "senseNumber": 1,
+        "text": "“恶”〔义项1〕：憎恶、厌弃，作动词；与表示坏、恶劣的形容词义分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "去",
+        "referenceId": "ref-a43362615c462c25",
+        "senseId": "sense-157281409cb81914",
+        "senseNumber": 1,
+        "text": "“去”〔义项1〕：除去、使不再存在。与离开某地的“去”义分开。"
+      }
+    ]
+  },
+  {
+    "original": "身有傷、貽親憂、",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "貽",
+        "referenceId": "ref-cb8f0e2c08473237",
+        "senseId": "sense-56345881940cc3f9",
+        "senseNumber": 1,
+        "text": "“贻”〔义项1〕：留给、造成，使某种结果落在别人身上；可用于忧、羞、祸等，也可用于赠与、留传。"
+      }
+    ]
+  },
+  {
+    "original": "德有傷、貽親羞\n親愛我、孝何難、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "德",
+        "referenceId": "ref-d05b29d80e896800",
+        "senseId": "sense-140f9045ce14731f",
+        "senseNumber": 1,
+        "text": "“德”〔义项1〕：人的品行、操守及由此表现出的伦理品质。古代政治论述中也可涉及施政给人的恩惠及影响。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "貽",
+        "referenceId": "ref-e32ae9c0ae11bc04",
+        "senseId": "sense-56345881940cc3f9",
+        "senseNumber": 1,
+        "text": "“贻”〔义项1〕：留给、造成，使某种结果落在别人身上；可用于忧、羞、祸等，也可用于赠与、留传。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "羞",
+        "referenceId": "ref-75a991fe022ba2de",
+        "senseId": "sense-278abcaae23a21d8",
+        "senseNumber": 1,
+        "text": "“羞”〔义项1〕：羞耻、羞辱，名词用法可指令人惭愧的情形；与进献食物的古义不同。"
+      }
+    ]
+  },
+  {
+    "original": "親憎我、孝方賢\n親有過、諫使更、",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "賢",
+        "referenceId": "ref-2b3ad0135b722a5a",
+        "senseId": "sense-9eb776b834365cd0",
+        "senseNumber": 2,
+        "text": "“贤”〔义项2〕：有德行、值得称许，古代伦理叙述中可形容人的行为或品质。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "過",
+        "referenceId": "ref-ab36ec4bee12a289",
+        "senseId": "sense-f396290d06a83fa0",
+        "senseNumber": 2,
+        "text": "“过”〔义项2〕：错误、过失，作名词；与超过限度、经过等动词用法不同。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "諫",
+        "referenceId": "ref-7f987a8fcb440104",
+        "senseId": "sense-7e61471c1eb00e2e",
+        "senseNumber": 1,
+        "text": "“谏”〔义项1〕：向尊长或在上位者指出过失、劝其改正。古代可涉及亲子关系，也可涉及君臣政治关系。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "更",
+        "referenceId": "ref-80f7f09590ebe41d",
+        "senseId": "sense-59f9324e3fbe9ab2",
+        "senseNumber": 1,
+        "text": "“更”〔义项1〕：更改、改正，使原先的行为或状态发生改变。与再次、更为等副词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "怡吾色、柔吾聲\n諫不入、悅復諫、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "怡",
+        "referenceId": "ref-1d547d9740cda0c8",
+        "senseId": "sense-d3359522184eb409",
+        "senseNumber": 1,
+        "text": "“怡”〔义项1〕：使和悦、使平和，常用于容色、心情。与单纯形容愉快的状态义相联系。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "色",
+        "referenceId": "ref-1d4b594ef9d442da",
+        "senseId": "sense-96535b8ed16828ce",
+        "senseNumber": 1,
+        "text": "“色”〔义项1〕：面色、神情、外在表情；与泛指颜色或男女容貌之美的用法有交集而侧重点不同。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "復",
+        "referenceId": "ref-fce6e7d9fd9d9cbe",
+        "senseId": "sense-12c6f23754e9282a",
+        "senseNumber": 1,
+        "text": "“复”〔义项1〕：又、再一次，表示同一行为重复发生；与返回、恢复等用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "號泣隨、撻無怨\n親有疾、藥先嘗、晝夜侍、不離床",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "號泣",
+        "referenceId": "ref-ec36bc6e1cdcc5e7",
+        "senseId": "sense-baa92b7f637eb6b7",
+        "senseNumber": 1,
+        "text": "“号泣”〔义项1〕：大声呼哭。“号”侧重哭喊出声，“泣”是哭泣，合用加强哭诉的程度。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "撻",
+        "referenceId": "ref-c5c784438795f82c",
+        "senseId": "sense-5b2589a4717bfb10",
+        "senseNumber": 1,
+        "text": "“挞”〔义项1〕：用鞭、杖等打人，古代礼书、训诫文献可用于责罚的叙述。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "疾",
+        "referenceId": "ref-6374f350d47b018e",
+        "senseId": "sense-1951e1be56dc2f24",
+        "senseNumber": 2,
+        "text": "“疾”〔义项2〕：疾病、生病的状态，也可泛指身体不适；与迅速、憎恨等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "喪三年、常悲咽、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "喪三年",
+        "referenceId": "ref-36d4bab889c80170",
+        "senseId": "sense-60a727b8cfc687d4",
+        "senseNumber": 1,
+        "text": "“丧三年”〔义项1〕：传统为父母服丧的三年之丧，包含居处、衣食和礼仪的变化。礼制中的“三年”按跨年计算，并不简单等于三十六个月；具体服期与禫祭安排存在不同说法。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "悲咽",
+        "referenceId": "ref-08f3fae3408c8b78",
+        "senseId": "sense-5b798093adbc26cf",
+        "senseNumber": 1,
+        "text": "“悲咽”〔义项1〕：因悲伤而声音阻塞、不能畅言。“咽”形容声音哽住，不取吞咽的动词义。"
+      }
+    ]
+  },
+  {
+    "original": "居處變、酒肉絕",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "居處",
+        "referenceId": "ref-d880efc92651c418",
+        "senseId": "sense-5dbf8bcc6ed15b15",
+        "senseNumber": 1,
+        "text": "“居处”〔义项1〕：居住与日常起居，也可包括所处的环境；古代丧礼文献用来说明服丧期间生活方式的变化。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "絕",
+        "referenceId": "ref-3f81dc1a61b77049",
+        "senseId": "sense-a8cb545ea67d892f",
+        "senseNumber": 1,
+        "text": "“绝”〔义项1〕：断绝、停止，使某种行为或供给不再继续。与极点、特别等用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "喪盡禮、祭盡誠、",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "誠",
+        "referenceId": "ref-19af94abd2725fbf",
+        "senseId": "sense-ab087af5cc1a6e06",
+        "senseNumber": 2,
+        "text": "“诚”〔义项2〕：真切、诚敬的心意，祭祀、待人等礼仪叙述常用来说明内心不虚伪。"
+      }
+    ]
+  },
+  {
+    "original": "事死者、如事生",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "事",
+        "referenceId": "ref-013cbe61a854e6d5",
+        "senseId": "sense-2b7d9658892c3ee7",
+        "senseNumber": 1,
+        "text": "“事”〔义项1〕：侍奉、服务于，可用于对君主、父母、长辈等的奉事。"
+      }
+    ]
+  },
+  {
+    "original": "兄道友、弟道恭、",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "友",
+        "referenceId": "ref-513317e489ee3b14",
+        "senseId": "sense-be31f1a508d52ef6",
+        "senseNumber": 1,
+        "text": "“友”〔义项1〕：友爱、亲爱，古代常以“友”称兄对弟的亲爱，与弟对兄的敬顺相对。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "恭",
+        "referenceId": "ref-082c7e3419d6cc50",
+        "senseId": "sense-fa0773e0787f582f",
+        "senseNumber": 1,
+        "text": "“恭”〔义项1〕：态度庄重而有礼，重在待人、行事不轻慢。"
+      }
+    ]
+  },
+  {
+    "original": "兄弟睦、孝在中",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "睦",
+        "referenceId": "ref-4fc627913306785b",
+        "senseId": "sense-0d139bdbd2c625bb",
+        "senseNumber": 1,
+        "text": "“睦”〔义项1〕：亲善、和睦，常用于亲属、邻里等相处关系。"
+      }
+    ]
+  },
+  {
+    "original": "財物輕、怨何生、",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "輕",
+        "referenceId": "ref-08958046e7eb2877",
+        "senseId": "sense-dc85e7298ebc69b3",
+        "senseNumber": 1,
+        "text": "“轻”〔义项1〕：把某事物看得较轻，不以为最重要；是形容词用作动词，与分量小的性质义不同。"
+      }
+    ]
+  },
+  {
+    "original": "言語忍、忿自泯",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "忍",
+        "referenceId": "ref-90eaab7eabbf59ac",
+        "senseId": "sense-33a7d8080169ec3c",
+        "senseNumber": 1,
+        "text": "“忍”〔义项1〕：抑制、克制某种情绪或冲动，古代修养论可用于对言语、忿怒等的节制；与忍心、残忍等义分开。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "忿",
+        "referenceId": "ref-ba22384ef451d2c9",
+        "senseId": "sense-8404b055ffc2508a",
+        "senseNumber": 1,
+        "text": "“忿”〔义项1〕：愤怒、怨怒，多指因不平或受触犯而生的怒气。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "泯",
+        "referenceId": "ref-60c3627ab66377e9",
+        "senseId": "sense-e3e6de25411c2c81",
+        "senseNumber": 1,
+        "text": "“泯”〔义项1〕：消失、消除，使原有的迹象或情绪不再存在。"
+      }
+    ]
+  },
+  {
+    "original": "或飲食、或坐走、長者先、幼者後",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "或",
+        "referenceId": "ref-79546ec52fe599ba",
+        "senseId": "sense-730f2adc9c927154",
+        "senseNumber": 1,
+        "text": "“或”〔义项1〕：或者、无论，列举几种可能的情形。古代短语中连续使用时常起分举的作用。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "走",
+        "referenceId": "ref-fc9085a351e200e5",
+        "senseId": "sense-437660861f5e8bd5",
+        "senseNumber": 1,
+        "text": "“走”〔义项1〕：移动、行走；古书常用为跑，在某些起居对举中也可概括行走，须保留时代与搭配差别。"
+      }
+    ]
+  },
+  {
+    "original": "長呼人、即代叫、人不在、己即到",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "長",
+        "referenceId": "ref-6b4c81610ee0a687",
+        "senseId": "sense-22a68a881f320ea4",
+        "senseNumber": 2,
+        "text": "“长”〔义项2〕：年长的人、长辈。作为人物称呼时与幼者相对，不是长短的形容词。"
+      }
+    ]
+  },
+  {
+    "original": "稱尊長、勿呼名、對尊長、勿見能",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "尊長",
+        "referenceId": "ref-42f3e8a8c2812188",
+        "senseId": "sense-0c956931eb813850",
+        "senseNumber": 1,
+        "text": "“尊长”〔义项1〕：辈分、年龄或地位较高而受到尊重的人，常见于家庭与社会礼仪的论述。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "見",
+        "referenceId": "ref-93fc980f182bd2da",
+        "senseId": "sense-6b7797e252199dbf",
+        "senseNumber": 1,
+        "text": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "能",
+        "referenceId": "ref-37c4c1ca46693e3c",
+        "senseId": "sense-219bd9c68ea4aabe",
+        "senseNumber": 1,
+        "text": "“能”〔义项1〕：能力、才干，作名词时可指个人所擅长的本领。"
+      }
+    ]
+  },
+  {
+    "original": "路遇長、疾趨揖、長無言、退恭立",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "疾",
+        "referenceId": "ref-6822a06f1f74b6d2",
+        "senseId": "sense-5dd041224508ee4c",
+        "senseNumber": 1,
+        "text": "“疾”〔义项1〕：快、迅速，形容办事、行动的速度；与疾病、痛苦等名词义不同。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "趨",
+        "referenceId": "ref-2a53a4b4f4762ad2",
+        "senseId": "sense-8621104ef2cc4d66",
+        "senseNumber": 1,
+        "text": "“趋”〔义项1〕：小步快走、快步趋前。古代礼仪中向尊长进见等活动可用趋步表示恭敬，与奔跑、慌乱不完全相同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "揖",
+        "referenceId": "ref-145bfb72a8b9856b",
+        "senseId": "sense-4b2d01bfc12b8d81",
+        "senseNumber": 1,
+        "text": "“揖”〔义项1〕：两手相合举在身前，并随礼节俯身致敬的动作。古代见面礼中的一种，与跪拜礼不同，具体姿式依时代礼制而异。"
+      }
+    ]
+  },
+  {
+    "original": "騎下馬、乘下車、過猶待、百步餘",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "乘",
+        "referenceId": "ref-73658188ad8e564d",
+        "senseId": "sense-c4ac7d7661ef96f5",
+        "senseNumber": 1,
+        "text": "“乘”〔义项1〕：乘坐车、船等交通工具，作动词；与计数车辆的量词“乘”分义。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "猶",
+        "referenceId": "ref-f1d9bd0af8ec5473",
+        "senseId": "sense-777ea32ab9ea9832",
+        "senseNumber": 1,
+        "text": "“猶”〔义项1〕：还、仍然，表示某种状态继续存在；另有如同、尚且等用法，需要按关系区分。"
+      }
+    ]
+  },
+  {
+    "original": "長者立、幼勿坐、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "長",
+        "referenceId": "ref-bf891bb6448658aa",
+        "senseId": "sense-22a68a881f320ea4",
+        "senseNumber": 2,
+        "text": "“长”〔义项2〕：年长的人、长辈。作为人物称呼时与幼者相对，不是长短的形容词。"
+      }
+    ]
+  },
+  {
+    "original": "長者坐、命乃坐",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "命",
+        "referenceId": "ref-107b91fb81e26ac4",
+        "senseId": "sense-364aee6ea3126fb6",
+        "senseNumber": 3,
+        "text": "“命”〔义项3〕：命令、吩咐，也可指具体的指示。与天命、生命等用法分开。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "乃",
+        "referenceId": "ref-fb6f34960ff9a301",
+        "senseId": "sense-1f627726210d4b3b",
+        "senseNumber": 1,
+        "text": "“乃”〔义项1〕：才、这才，表示后一行为须在某种条件具备之后发生。"
+      }
+    ]
+  },
+  {
+    "original": "尊長前、聲要低、低不聞、卻非宜",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 15,
+        "term": "宜",
+        "referenceId": "ref-59b57d423929beec",
+        "senseId": "sense-29d1d1b0d4fc03f3",
+        "senseNumber": 2,
+        "text": "“宜”〔义项2〕：合宜、适当，形容行为、安排符合相应的情境或准则；与使家庭和顺的使动义不同。"
+      }
+    ]
+  },
+  {
+    "original": "進必趨、退必遲、",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "趨",
+        "referenceId": "ref-d7f17195cfa484c8",
+        "senseId": "sense-8621104ef2cc4d66",
+        "senseNumber": 1,
+        "text": "“趋”〔义项1〕：小步快走、快步趋前。古代礼仪中向尊长进见等活动可用趋步表示恭敬，与奔跑、慌乱不完全相同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "遲",
+        "referenceId": "ref-487b09f1dbbcb6fb",
+        "senseId": "sense-b844c8ccf52b4a2b",
+        "senseNumber": 1,
+        "text": "“迟”〔义项1〕：慢、缓缓而行；与时间迟晚的意义相关而侧重点不同。"
+      }
+    ]
+  },
+  {
+    "original": "問起對、視勿移",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "對",
+        "referenceId": "ref-36b7ba1dce78547e",
+        "senseId": "sense-5571ec64dac558d5",
+        "senseNumber": 1,
+        "text": "“对”〔义项1〕：回答、应答，古代常用于对尊长、在上位者的答话，与现代一般表示面向、对应的用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "事諸父、如事父、事諸兄、如事兄",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "事",
+        "referenceId": "ref-0c996f1cb3bb12d5",
+        "senseId": "sense-2b7d9658892c3ee7",
+        "senseNumber": 1,
+        "text": "“事”〔义项1〕：侍奉、服务于，可用于对君主、父母、长辈等的奉事。"
+      },
+      {
+        "start": 1,
+        "end": 3,
+        "term": "諸父",
+        "referenceId": "ref-a20ac94510c1d434",
+        "senseId": "sense-34c24e7556714f1d",
+        "senseNumber": 1,
+        "text": "“诸父”〔义项1〕：父亲同辈的亲属长辈，如伯父、叔父等。“诸”有众、各位之义，不是“之于”的合音。"
+      }
+    ]
+  },
+  {
+    "original": "朝起早、夜眠遲、老易至、惜此時",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "眠",
+        "referenceId": "ref-041ed96225ae7fc2",
+        "senseId": "sense-dae66f178a088805",
+        "senseNumber": 1,
+        "text": "“眠”〔义项1〕：睡、就寝，古代日常起居的常用词。"
+      }
+    ]
+  },
+  {
+    "original": "晨必盥、兼漱口、",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "盥",
+        "referenceId": "ref-a6693551b5952868",
+        "senseId": "sense-18155df93befe525",
+        "senseNumber": 1,
+        "text": "“盥”〔义项1〕：洗手，古代也可连同洗脸等洁身活动一并称说。“盥”本与水在器皿之间浇洗双手的动作有关。"
+      }
+    ]
+  },
+  {
+    "original": "便溺回、輒淨手",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "便溺",
+        "referenceId": "ref-7e830e08e70c512d",
+        "senseId": "sense-cfe9ffefe6ef2ea4",
+        "senseNumber": 1,
+        "text": "“便溺”〔义项1〕：排泄大小便的合称，古代卫生、起居文献中的用语。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "輒",
+        "referenceId": "ref-735a68e002af51db",
+        "senseId": "sense-afda9c3fc0dbfcbf",
+        "senseNumber": 1,
+        "text": "“辄”〔义项1〕：就、总是随即，表示前一情形发生后，后一行为立即或惯常发生。"
+      }
+    ]
+  },
+  {
+    "original": "冠必正、紐必結、襪與履、俱緊切",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "冠",
+        "referenceId": "ref-ebe0e50bfdcde707",
+        "senseId": "sense-66bca25af5d40648",
+        "senseNumber": 1,
+        "text": "“冠”〔义项1〕：古代男子戴的冠帽，常与身份、礼仪和成年礼有关；不同于动词戴帽的用法。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "履",
+        "referenceId": "ref-e6131255317175eb",
+        "senseId": "sense-b58aaec2c7eff213",
+        "senseNumber": 1,
+        "text": "“履”〔义项1〕：鞋，古代足衣的一种称呼。与践履、实行的动词义不同。"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "term": "緊切",
+        "referenceId": "ref-34780b3177c44822",
+        "senseId": "sense-9b0d74bb3d839845",
+        "senseNumber": 1,
+        "text": "“紧切”〔义项1〕：紧密、贴合牢固，可用于衣着系结等状态；不只表示事情紧迫。"
+      }
+    ]
+  },
+  {
+    "original": "置冠服、有定位、勿亂頓、致污穢",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "頓",
+        "referenceId": "ref-f3c39d59f69934eb",
+        "senseId": "sense-1fb41fc68a234d90",
+        "senseNumber": 1,
+        "text": "“顿”〔义项1〕：安置、放置，古文中可用于衣物、器具的摆放；与停顿、顿首等用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "衣貴潔、不貴華、",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "華",
+        "referenceId": "ref-d90d8f7897b23722",
+        "senseId": "sense-d23de44a4294eee0",
+        "senseNumber": 1,
+        "text": "“华”〔义项1〕：华丽、装饰繁美，可用于服饰、文辞、礼仪等。"
+      }
+    ]
+  },
+  {
+    "original": "上循分、下稱家",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "分",
+        "referenceId": "ref-dc572fd28b003367",
+        "senseId": "sense-ce9bd355f5c7a32d",
+        "senseNumber": 1,
+        "text": "“分”〔义项1〕：身份、职分及与之相应的限度。古代礼制用来安排待遇、服饰等，反映当时的等级关系。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "稱",
+        "referenceId": "ref-2e293b2aaf5d835e",
+        "senseId": "sense-f864a42267d7853a",
+        "senseNumber": 1,
+        "text": "“称”〔义项1〕：与某种尺度相合、相称，强调分量或待遇与工作、身份等相适应。"
+      }
+    ]
+  },
+  {
+    "original": "對飲食、勿揀擇、食適可、勿過則",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "揀擇",
+        "referenceId": "ref-3fc626aa5bcd2667",
+        "senseId": "sense-1b4d50cf549c34e2",
+        "senseNumber": 1,
+        "text": "“揀择”〔义项1〕：挑拣、选择，表示从若干对象中取舍。“揀”亦写作“拣”。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "則",
+        "referenceId": "ref-d7bb65367f1418f0",
+        "senseId": "sense-7f64aa651e9db07d",
+        "senseNumber": 1,
+        "text": "“则”〔义项1〕：法则、标准、可供取法的样式。与连接分句表示结果的连词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "年方少、勿飲酒、飲酒醉、最為醜",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "方",
+        "referenceId": "ref-e1d01c6c1236ceb5",
+        "senseId": "sense-d6cfa1521a0ee1fe",
+        "senseNumber": 1,
+        "text": "“方”〔义项1〕：正、正在，表示事情处于某一阶段；与方位、方法等名词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "步從容、立端正、",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "從容",
+        "referenceId": "ref-f0d7454b36448f5b",
+        "senseId": "sense-bccea46a8ea87093",
+        "senseNumber": 2,
+        "text": "“从容”〔义项2〕：舒缓、不急迫，常用于步态、言谈等外在举止；与修养论中自然不勉强的境地义相关而侧重点不同。"
+      }
+    ]
+  },
+  {
+    "original": "揖深圓、拜恭敬",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "揖",
+        "referenceId": "ref-9a9bf1a70af8c3f2",
+        "senseId": "sense-4b2d01bfc12b8d81",
+        "senseNumber": 1,
+        "text": "“揖”〔义项1〕：两手相合举在身前，并随礼节俯身致敬的动作。古代见面礼中的一种，与跪拜礼不同，具体姿式依时代礼制而异。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "拜",
+        "referenceId": "ref-aa1015526fb9e825",
+        "senseId": "sense-c7415a5da99592d7",
+        "senseNumber": 1,
+        "text": "“拜”〔义项1〕：古代表示敬意的跪拜礼，随不同场合有稽首、顿首等不同礼式；不能一律等同于现代鞠躬。"
+      }
+    ]
+  },
+  {
+    "original": "勿踐閾、勿跛倚、勿箕踞、勿搖髀",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "閾",
+        "referenceId": "ref-eb7234754a7c65af",
+        "senseId": "sense-8cdc928228b7f318",
+        "senseNumber": 1,
+        "text": "“阈”〔义项1〕：门槛，门下横木。古代礼仪常对进出门、跨越门槛的动作作出规定。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "跛倚",
+        "referenceId": "ref-13c3f67207d69af8",
+        "senseId": "sense-d43d7cc4f869c224",
+        "senseNumber": 1,
+        "text": "“跛倚”〔义项1〕：偏重一足、歪身倚立的姿态。“跛”与两脚用力不均有关，“倚”是斜靠；词条描述古代站姿礼语，不作身体障碍评价。"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "箕踞",
+        "referenceId": "ref-8c6481bfe3111209",
+        "senseId": "sense-82bb88020758166a",
+        "senseNumber": 1,
+        "text": "“箕踞”〔义项1〕：两腿向前伸开而坐，形状像簸箕。古代礼仪常视这一坐姿为不敬；它是特定礼制下的姿式名称。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "髀",
+        "referenceId": "ref-7253f029f0b35b72",
+        "senseId": "sense-9318fa0baf2aa6ae",
+        "senseNumber": 1,
+        "text": "“髀”〔义项1〕：大腿，亦可指股骨部位，古代身体部位名称。"
+      }
+    ]
+  },
+  {
+    "original": "緩揭簾、勿有聲、",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "揭",
+        "referenceId": "ref-405687bff0e8db1e",
+        "senseId": "sense-1a79536a01bef96f",
+        "senseNumber": 1,
+        "text": "“揭”〔义项1〕：举起、掀起，可用于帘幕、器物等。与揭发、展示文字等用法相联系而不完全相同。"
+      }
+    ]
+  },
+  {
+    "original": "寬轉彎、勿觸棱",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "棱",
+        "referenceId": "ref-93a8ef60be95ce90",
+        "senseId": "sense-6cceaf059ff7c875",
+        "senseNumber": 1,
+        "text": "“棱”〔义项1〕：器物、墙壁等相交形成的凸起棱角。"
+      }
+    ]
+  },
+  {
+    "original": "執虛器、如執盈、",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "虛",
+        "referenceId": "ref-1adb55abc234107d",
+        "senseId": "sense-7ed3444df6b63b7b",
+        "senseNumber": 1,
+        "text": "“虚”〔义项1〕：空着、其中没有人或物；与虚假、不实等用法分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "盈",
+        "referenceId": "ref-521ef215e92a237c",
+        "senseId": "sense-a90c098f2c46781c",
+        "senseNumber": 1,
+        "text": "“盈”〔义项1〕：满、充满，可形容器物所盛东西的状态；与获利、盈余的用法有关而不相同。"
+      }
+    ]
+  },
+  {
+    "original": "入虛室、如有人",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "虛",
+        "referenceId": "ref-029799fa14c4e4c3",
+        "senseId": "sense-7ed3444df6b63b7b",
+        "senseNumber": 1,
+        "text": "“虚”〔义项1〕：空着、其中没有人或物；与虚假、不实等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "事勿忙、忙多錯、勿畏難、勿輕略",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 15,
+        "term": "輕略",
+        "referenceId": "ref-fd2d178f00df693f",
+        "senseId": "sense-59ddaf36d798489d",
+        "senseNumber": 1,
+        "text": "“轻略”〔义项1〕：轻视而草率处置，不认真对待。“略”有简略、忽略之意。"
+      }
+    ]
+  },
+  {
+    "original": "鬥鬧場、絕勿近、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "鬥鬧",
+        "referenceId": "ref-a6c532dfa5d75f41",
+        "senseId": "sense-11949372924c8cf6",
+        "senseNumber": 1,
+        "text": "“斗闹”〔义项1〕：争斗、喧闹，合用可指发生冲突、秩序纷乱的场面。"
+      }
+    ]
+  },
+  {
+    "original": "邪僻事、絕勿問",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "邪僻",
+        "referenceId": "ref-a018d096d6de0052",
+        "senseId": "sense-22997b44d7906a9e",
+        "senseNumber": 1,
+        "text": "“邪僻”〔义项1〕：偏离所认可的准则、不正当，古代训诫文献中的规范性用语。词义的具体指涉需按文献时代辨别。"
+      }
+    ]
+  },
+  {
+    "original": "將入門、問孰存、",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "孰",
+        "referenceId": "ref-d13e4cc34dc35e8c",
+        "senseId": "sense-a3945ccbde462103",
+        "senseNumber": 1,
+        "text": "“孰”〔义项1〕：谁，疑问代词；也可问哪一个、哪一种，依所问对象而定。"
+      }
+    ]
+  },
+  {
+    "original": "將上堂、聲必揚",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "堂",
+        "referenceId": "ref-3469f1037e190081",
+        "senseId": "sense-a0df92f0b31002d6",
+        "senseNumber": 1,
+        "text": "“堂”〔义项1〕：传统建筑正屋前部或主要会客、行礼的空间。古代“上堂”指进入这一空间，与现代楼层概念不同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "揚",
+        "referenceId": "ref-6150290c715ba247",
+        "senseId": "sense-f13c6c01abff3d8c",
+        "senseNumber": 1,
+        "text": "“扬”〔义项1〕：提高、使响亮，形容把声音发出来使别人听到；与宣扬某事的用法分义。"
+      }
+    ]
+  },
+  {
+    "original": "人問誰、對以名、吾與我、不分明",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "對",
+        "referenceId": "ref-d34271064ac34fcb",
+        "senseId": "sense-5571ec64dac558d5",
+        "senseNumber": 1,
+        "text": "“对”〔义项1〕：回答、应答，古代常用于对尊长、在上位者的答话，与现代一般表示面向、对应的用法不同。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "吾",
+        "referenceId": "ref-844bfd8f59a1cdfc",
+        "senseId": "sense-df3dcf1117926857",
+        "senseNumber": 1,
+        "text": "“吾”〔义项1〕：第一人称代词，我、我的。古代叙述、对话和诗文中常见。"
+      }
+    ]
+  },
+  {
+    "original": "用人物、須明求、",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "明求",
+        "referenceId": "ref-fa73c5279555c073",
+        "senseId": "sense-3aa51df53a5d1efb",
+        "senseNumber": 1,
+        "text": "“明求”〔义项1〕：明白地请求、先说明所求之物，强调取用前使对方知晓。"
+      }
+    ]
+  },
+  {
+    "original": "倘不問、即為偷",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "倘",
+        "referenceId": "ref-1b912465449841c8",
+        "senseId": "sense-f7860a220f4304f5",
+        "senseNumber": 1,
+        "text": "“倘”〔义项1〕：如果、假使，表示假设条件。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "偷",
+        "referenceId": "ref-e16eebac1c9f3377",
+        "senseId": "sense-28410b48f00ad02b",
+        "senseNumber": 1,
+        "text": "“偷”〔义项1〕：未经允许私自取用、占有别人的东西；与偷闲、苟且等义分开。"
+      }
+    ]
+  },
+  {
+    "original": "借人物、及時還、後有急、借不難",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "急",
+        "referenceId": "ref-cf41bb8d09debbe0",
+        "senseId": "sense-2ed76bbc0b704e88",
+        "senseNumber": 1,
+        "text": "“急”〔义项1〕：急迫的事情、临时的需要，古文中可名词化指待救助的困境。"
+      }
+    ]
+  },
+  {
+    "original": "凡出言、信為先、",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "信",
+        "referenceId": "ref-5139a311e77b75e3",
+        "senseId": "sense-0f854c1f2d8c327b",
+        "senseNumber": 1,
+        "text": "“信”〔义项1〕：诚实、可靠，能够遵守所说的话与承担的约定。"
+      }
+    ]
+  },
+  {
+    "original": "詐與妄、奚可焉\n話說多、不如少、惟其是、勿佞巧",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "詐",
+        "referenceId": "ref-0ebef83702639a65",
+        "senseId": "sense-90d14b99805ed29d",
+        "senseNumber": 1,
+        "text": "“诈”〔义项1〕：欺骗、假托，表示有意使别人误认事实。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "妄",
+        "referenceId": "ref-8e1d4ab09cdeda9d",
+        "senseId": "sense-f1e21bf47e902a0b",
+        "senseNumber": 1,
+        "text": "“妄”〔义项1〕：虚妄、没有根据地说或做，含轻率失实的意思。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "奚",
+        "referenceId": "ref-f30c3e5c1d3b4145",
+        "senseId": "sense-0c299043990d48e3",
+        "senseNumber": 1,
+        "text": "“奚”〔义项1〕：何、为什么、怎么，古代疑问代词或疑问副词，具体取义由句法决定。"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "term": "佞巧",
+        "referenceId": "ref-2bb181f99d390a95",
+        "senseId": "sense-d96bcc7f2593ee20",
+        "senseNumber": 1,
+        "text": "“佞巧”〔义项1〕：以巧饰的言辞讨好、取悦别人。“佞”常用于批评善辩而不诚实的言行。"
+      }
+    ]
+  },
+  {
+    "original": "奸巧語、穢污詞、市井氣、切戒之",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "市井",
+        "referenceId": "ref-8c8b21ca9078e17b",
+        "senseId": "sense-11af1bba5ca237bc",
+        "senseNumber": 1,
+        "text": "“市井”〔义项1〕：本指街市，古代评价性用语中有时借指被视为庸俗的习气。这种引申带有当时文献的社会立场，与实际商贩身份不能直接画等号。"
+      }
+    ]
+  },
+  {
+    "original": "見未真、勿輕言、知未的、勿輕傳",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "的",
+        "referenceId": "ref-f2f20be751cfa25d",
+        "senseId": "sense-cce8e17b74049884",
+        "senseNumber": 1,
+        "text": "“的”〔义项1〕：真实、确切，古代可用于说明认识、消息是否可靠，与结构助词“的”分义。"
+      }
+    ]
+  },
+  {
+    "original": "事非宜、勿輕諾、苟輕諾、進退錯",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "諾",
+        "referenceId": "ref-8349c333bc2dc59d",
+        "senseId": "sense-091fdccb9df250cf",
+        "senseNumber": 1,
+        "text": "“诺”〔义项1〕：答应、允诺，也可指答应后承担的事情；应声的“诺”与承诺义有联系。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "苟",
+        "referenceId": "ref-ab1d3c57294189ee",
+        "senseId": "sense-815c895979cfb4d4",
+        "senseNumber": 2,
+        "text": "“苟”〔义项2〕：如果、假使，提出一种假设条件；与诚然、姑且、苟且等古代用法分义。"
+      }
+    ]
+  },
+  {
+    "original": "凡道字、重且舒、勿急疾、勿模糊",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "道字",
+        "referenceId": "ref-342ce4e6bf784946",
+        "senseId": "sense-68bfc3463c346df7",
+        "senseNumber": 1,
+        "text": "“道字”〔义项1〕：说出字词、清楚地发声。“道”取言说义，合用关涉说话时的吐字、声音。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "舒",
+        "referenceId": "ref-78c01859fb177f50",
+        "senseId": "sense-74b42bcea2141a6f",
+        "senseNumber": 1,
+        "text": "“舒”〔义项1〕：舒缓、从容、不急迫；形容用度时也可指有节制、不急于耗尽。"
+      }
+    ]
+  },
+  {
+    "original": "彼說長、此說短、不關己、莫閒管",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 15,
+        "term": "閒管",
+        "referenceId": "ref-8043278adb3e115c",
+        "senseId": "sense-30a2b4388d7f4e78",
+        "senseNumber": 1,
+        "text": "“闲管”〔义项1〕：插手与自己无关的事务。“闲”指与正事无关或没有必要介入的方面。"
+      }
+    ]
+  },
+  {
+    "original": "見人善、即思齊、縱去遠、以漸躋",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "思齊",
+        "referenceId": "ref-1cf77e11274d04d2",
+        "senseId": "sense-870d26bfa37a58a4",
+        "senseNumber": 1,
+        "text": "“思齐”〔义项1〕：想到向有德行者学习、使自己达到相应的境地。《论语·里仁》有“见贤思齐”的表述，后成为修养、劝学常用语。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "去",
+        "referenceId": "ref-6e2ad5ed7dc315b7",
+        "senseId": "sense-eda6beeb2f7dcf60",
+        "senseNumber": 2,
+        "text": "“去”〔义项2〕：相距、距离，表示彼此隔着多远或相差多少；与离去、除掉的动词义不同。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "躋",
+        "referenceId": "ref-ce6ff2cedef4318c",
+        "senseId": "sense-2cb22509cd171c72",
+        "senseNumber": 1,
+        "text": "“躋”〔义项1〕：登上、逐步上升，引申为逐渐达到某种境界。“跻”是其简体字形。"
+      }
+    ]
+  },
+  {
+    "original": "見人惡、即內省、",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "內省",
+        "referenceId": "ref-702387d5af14f154",
+        "senseId": "sense-114e4bb601d3d567",
+        "senseNumber": 1,
+        "text": "“内省”〔义项1〕：向内反省、审察自身的心意和行为。“省”是审察，不是省略。"
+      }
+    ]
+  },
+  {
+    "original": "有則改、無加警",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "警",
+        "referenceId": "ref-c8db926488715fa2",
+        "senseId": "sense-f1550d29343e9209",
+        "senseNumber": 1,
+        "text": "“警”〔义项1〕：警惕、自我提醒，注意避免可能出现的过失。"
+      }
+    ]
+  },
+  {
+    "original": "唯德學、唯才藝、不如人、當自礪",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 15,
+        "term": "自礪",
+        "referenceId": "ref-27b2fbf6ac9e4e42",
+        "senseId": "sense-12e018f9047d47f8",
+        "senseNumber": 1,
+        "text": "“自砺”〔义项1〕：磨炼自身、勉励自己。“砺”本指磨刀石及磨砺，借喻增进品行与能力。"
+      }
+    ]
+  },
+  {
+    "original": "若衣服、若飲食、不如人、勿生戚",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 15,
+        "term": "戚",
+        "referenceId": "ref-bbcce7c78f5402fb",
+        "senseId": "sense-e61201bdcd70431d",
+        "senseNumber": 1,
+        "text": "“戚”〔义项1〕：忧愁、悲伤，常见于人的情绪描述；与亲戚、亲近等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "聞過怒、聞譽樂、損友來、益友卻\n聞譽恐、聞過欣、",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "譽",
+        "referenceId": "ref-9953f631fc18b9a5",
+        "senseId": "sense-77c594e87ae7e1b4",
+        "senseNumber": 1,
+        "text": "“誉”〔义项1〕：称赞、赞誉，也可指由称赞形成的名声。与“过”对举时常指别人对自己的赞扬。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "損友",
+        "referenceId": "ref-c44eeb467509b6fe",
+        "senseId": "sense-c7d26bee094369b3",
+        "senseNumber": 1,
+        "text": "“损友”〔义项1〕：对品行、学业等产生不良影响的朋友，是古代伦理论述中的评价性称谓，与“益友”相对。"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "益友",
+        "referenceId": "ref-f4e8e26f41903ff5",
+        "senseId": "sense-1404376b7d083d75",
+        "senseNumber": 1,
+        "text": "“益友”〔义项1〕：对品行、学业等有所帮助的朋友，是古代伦理论述中的称谓，与“损友”相对。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "卻",
+        "referenceId": "ref-bc9b6b19477fc014",
+        "senseId": "sense-c3cfc9353ef1aaa5",
+        "senseNumber": 1,
+        "text": "“却”〔义项1〕：退去、退避，表示向后或离开，与转折副词的用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "直諒士、漸相親",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "直諒",
+        "referenceId": "ref-710bc51368805939",
+        "senseId": "sense-a94c26b2362613fc",
+        "senseNumber": 1,
+        "text": "“直谅”〔义项1〕：正直、诚实。“谅”取信实之义，不是宽谅、体谅；古代论朋友、士人时常用。"
+      }
+    ]
+  },
+  {
+    "original": "無心非、名為錯、有心非、名為惡",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "非",
+        "referenceId": "ref-720a26f8aff90cbc",
+        "senseId": "sense-cfe27daa6c19e5c7",
+        "senseNumber": 1,
+        "text": "“非”〔义项1〕：错误、不当之事，名词化时可指所犯的过失。与否定词“不是”的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "過能改、歸於無、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "過",
+        "referenceId": "ref-40e5a8b5901a87dc",
+        "senseId": "sense-f396290d06a83fa0",
+        "senseNumber": 2,
+        "text": "“过”〔义项2〕：错误、过失，作名词；与超过限度、经过等动词用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "倘揜飾、增一辜",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "揜飾",
+        "referenceId": "ref-4b4a62377065ca93",
+        "senseId": "sense-ee33dbf71bec24da",
+        "senseNumber": 1,
+        "text": "“揜饰”〔义项1〕：掩盖真实情况，借外在表现遮住过失。“揜”同“掩”。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "辜",
+        "referenceId": "ref-0e12bcfaa0a8189b",
+        "senseId": "sense-137085b938b5882f",
+        "senseNumber": 1,
+        "text": "“辜”〔义项1〕：罪、过错，古代法律、伦理论述皆可使用；不只指已经定罪的刑事犯罪。"
+      }
+    ]
+  },
+  {
+    "original": "凡是人、皆須愛、天同覆、地同載",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "覆",
+        "referenceId": "ref-80201cfb6d82120d",
+        "senseId": "sense-c744a7256ade32a0",
+        "senseNumber": 2,
+        "text": "“覆”〔义项2〕：从上面遮盖、覆盖，可用于天地庇覆、遮护等意象；与倾覆的动词义不同。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "載",
+        "referenceId": "ref-c4288c341d95bcc6",
+        "senseId": "sense-06b06ac3bb35182c",
+        "senseNumber": 1,
+        "text": "“载”〔义项1〕：承托、容纳，使人或物有所依托。可用于实物，也可用于抽象事理的容载比喻。"
+      }
+    ]
+  },
+  {
+    "original": "行高者、名自高、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "行",
+        "referenceId": "ref-8db70c6221d62f67",
+        "senseId": "sense-7364affe00fb458a",
+        "senseNumber": 2,
+        "text": "“行”〔义项2〕：人的行为、操守，作名词，与行走、施行等动词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "人所重、非貌高",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "重",
+        "referenceId": "ref-20fbf1f5a5e5c2be",
+        "senseId": "sense-dcc73de91d47abdb",
+        "senseNumber": 1,
+        "text": "“重”〔义项1〕：重视、以为重要，形容词用作动词。"
+      }
+    ]
+  },
+  {
+    "original": "才大者、望自大、人所服、非言大",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "望",
+        "referenceId": "ref-0194eb346b3e8970",
+        "senseId": "sense-727e0f3c909d500e",
+        "senseNumber": 2,
+        "text": "“望”〔义项2〕：声望、名望，指因才德、地位等受到社会认可的名声；与仰望、期望的动词义分开。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "服",
+        "referenceId": "ref-1ff64612415076de",
+        "senseId": "sense-ca80687b991140ee",
+        "senseNumber": 1,
+        "text": "“服”〔义项1〕：信从、心中认可并愿意接受，与外在迫使服从的用法分义。"
+      }
+    ]
+  },
+  {
+    "original": "己有能、勿自私、",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "私",
+        "referenceId": "ref-fa536140f27193cb",
+        "senseId": "sense-b78569540647d399",
+        "senseNumber": 1,
+        "text": "“私”〔义项1〕：据为己有、只顾自己，形容能力、利益等不与他人分享；与个人隐私的名词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "人所能、勿輕訾",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "訾",
+        "referenceId": "ref-9d2522df338d5374",
+        "senseId": "sense-bc99917bb06f7d42",
+        "senseNumber": 1,
+        "text": "“訾”〔义项1〕：诋毁、非议，古代可用于轻率批评他人的才能、行为等。"
+      }
+    ]
+  },
+  {
+    "original": "勿諂富、勿驕貧、",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "諂",
+        "referenceId": "ref-61249bb7b56672a0",
+        "senseId": "sense-ff76a1041c3092aa",
+        "senseNumber": 1,
+        "text": "“谄”〔义项1〕：用迎合、讨好的态度求取别人欢心，常与趋附权势或利益相联系。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "驕",
+        "referenceId": "ref-1965f3a8d7085648",
+        "senseId": "sense-333133904faee9c0",
+        "senseNumber": 1,
+        "text": "“骄”〔义项1〕：傲慢地对待、轻视别人，动词义常见于贫富、尊卑等对举。"
+      }
+    ]
+  },
+  {
+    "original": "勿厭故、勿喜新",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "故",
+        "referenceId": "ref-ae46c17f07425d57",
+        "senseId": "sense-f43acd250c81692b",
+        "senseNumber": 1,
+        "text": "“故”〔义项1〕：旧有的人或事物，可指故交、旧习等，常与“新”相对；与原因、事故的名词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "人不閒、勿事攪、人不安、勿話擾",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 15,
+        "term": "擾",
+        "referenceId": "ref-cb50815864df532c",
+        "senseId": "sense-828a7934bfd51570",
+        "senseNumber": 1,
+        "text": "“扰”〔义项1〕：打扰、使不能安定。可用于人的休息、心绪或事务的进行。"
+      }
+    ]
+  },
+  {
+    "original": "人有短、切莫揭、人有私、切莫說",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "短",
+        "referenceId": "ref-a1c29d020a517da3",
+        "senseId": "sense-4bd92d6ad3865266",
+        "senseNumber": 1,
+        "text": "“短”〔义项1〕：缺点、不足之处，由长短之短引申，古代可名词化指人的缺陷。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "私",
+        "referenceId": "ref-2e6b9f056f150b9f",
+        "senseId": "sense-13a5354291d0d3cf",
+        "senseNumber": 2,
+        "text": "“私”〔义项2〕：不公开的个人事情、私密之事，作名词；与私自占有的动词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "道人善、即是善、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "道",
+        "referenceId": "ref-d9a136bdf53cbbbc",
+        "senseId": "sense-a0284473b25a0505",
+        "senseNumber": 2,
+        "text": "“道”〔义项2〕：说、讲述、说明。用作动词，可引出所说的道理或内容；与道路、道义的名词义不同。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "善",
+        "referenceId": "ref-b9109620b849773b",
+        "senseId": "sense-13bf8bf668faa36c",
+        "senseNumber": 1,
+        "text": "“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。"
+      }
+    ]
+  },
+  {
+    "original": "人知之、愈思勉",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "勉",
+        "referenceId": "ref-97e536c858ac1b62",
+        "senseId": "sense-c714dc0ca7ae2744",
+        "senseNumber": 1,
+        "text": "“勉”〔义项1〕：努力、勉励自己，可用于增进学业与品行。"
+      }
+    ]
+  },
+  {
+    "original": "揚人惡、即是惡、",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "揚",
+        "referenceId": "ref-0b43fd3148f8b6ab",
+        "senseId": "sense-b10ad2d1c89add35",
+        "senseNumber": 2,
+        "text": "“扬”〔义项2〕：使传开、宣扬，让别人知道；与举起、飞扬的本义相联系。"
+      }
+    ]
+  },
+  {
+    "original": "疾之甚、禍且作",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "疾",
+        "referenceId": "ref-066d0742266cca8a",
+        "senseId": "sense-9e43802b13463312",
+        "senseNumber": 3,
+        "text": "“疾”〔义项3〕：憎恨、厌恶，可用作及物动词指向人或行为；与疾病、迅速义分开。"
+      }
+    ]
+  },
+  {
+    "original": "善相勸、德皆建、過不規、道兩虧",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "規",
+        "referenceId": "ref-f1c97281fa599744",
+        "senseId": "sense-8da3b9acce62aa3c",
+        "senseNumber": 2,
+        "text": "“规”〔义项2〕：指出问题、劝人改正。“规”由规范、法度的意义引申为以准则劝正的行为。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "虧",
+        "referenceId": "ref-2c16ed75e8d005f3",
+        "senseId": "sense-fb682d9893233002",
+        "senseNumber": 1,
+        "text": "“虧”〔义项1〕：亏损、欠缺，使原有的完整受到损伤；可用于数量，也可用于德行、责任等抽象事物。"
+      }
+    ]
+  },
+  {
+    "original": "凡取與、貴分曉、與宜多、取宜少",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "取與",
+        "referenceId": "ref-f66058b337d56537",
+        "senseId": "sense-32627587bda7a04b",
+        "senseNumber": 1,
+        "text": "“取与”〔义项1〕：接受和给予、取入和付出，合用可泛指财物往来。“与”取给予之义。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "與",
+        "referenceId": "ref-595092a759c9a9fa",
+        "senseId": "sense-0026825443198e9f",
+        "senseNumber": 3,
+        "text": "“与”〔义项3〕：给予、付给别人，可用于财物、帮助或机会等；与参与、赞许及句末语气词分义。"
+      }
+    ]
+  },
+  {
+    "original": "將加人、先問己、己不欲、即速已",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 15,
+        "term": "已",
+        "referenceId": "ref-abe8673083e62fc6",
+        "senseId": "sense-8447cb015b30ec25",
+        "senseNumber": 1,
+        "text": "“已”〔义项1〕：停止、止住，古代常用作动词；与表示动作完成的副词“已经”不同。"
+      }
+    ]
+  },
+  {
+    "original": "恩欲報、怨欲忘、報怨短、報恩長\n待婢僕、身貴端、",
+    "annotations": [
+      {
+        "start": 17,
+        "end": 19,
+        "term": "婢僕",
+        "referenceId": "ref-01b0a57f3898165b",
+        "senseId": "sense-8891f3d5b372cbbc",
+        "senseNumber": 1,
+        "text": "“婢仆”〔义项1〕：旧时供人役使的女仆与男仆，是特定社会制度下的身份称呼；不作为现代人群的等级评价。"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "term": "端",
+        "referenceId": "ref-fb29dbc5fa8cfdca",
+        "senseId": "sense-02bb453892342517",
+        "senseNumber": 1,
+        "text": "“端”〔义项1〕：端正、庄重，形容仪容、举止或态度有整肃的样子。"
+      }
+    ]
+  },
+  {
+    "original": "雖貴端、慈而寬\n勢服人、心不然、",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "服",
+        "referenceId": "ref-ed009ebf17cfdb6d",
+        "senseId": "sense-46e8037b70229ad9",
+        "senseNumber": 2,
+        "text": "“服”〔义项2〕：使服从、使屈服，用作使动；可指凭权势使别人听从，与发自内心的信服须区分。"
+      }
+    ]
+  },
+  {
+    "original": "理服人、方無言",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "服",
+        "referenceId": "ref-cd956be5bf9b91a1",
+        "senseId": "sense-ca80687b991140ee",
+        "senseNumber": 1,
+        "text": "“服”〔义项1〕：信从、心中认可并愿意接受，与外在迫使服从的用法分义。"
+      }
+    ]
+  },
+  {
+    "original": "同是人、類不齊、流俗眾、仁者希",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "流俗",
+        "referenceId": "ref-d0b8a2bcb283d69a",
+        "senseId": "sense-147d382fecf1157d",
+        "senseNumber": 1,
+        "text": "“流俗”〔义项1〕：社会上流行的习气、世俗的风尚，也可指随从这些风气的人；古代论述中常带与理想德行相对的意味。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "仁",
+        "referenceId": "ref-112c1338b9bfdd25",
+        "senseId": "sense-699b40523cf5c199",
+        "senseNumber": 1,
+        "text": "“仁”〔义项1〕：具有仁德的人。“仁”由德目名词转为人物称谓，可作亲近、取法等动词的宾语。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "希",
+        "referenceId": "ref-92595da04525b5a1",
+        "senseId": "sense-594a7d52b3473562",
+        "senseNumber": 1,
+        "text": "“希”〔义项1〕：通“稀”，少、不多；与希望、希求的动词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "果仁者、人多畏、言不諱、色不媚",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "諱",
+        "referenceId": "ref-e9062cde13124496",
+        "senseId": "sense-7a361398cbc3e1ad",
+        "senseNumber": 1,
+        "text": "“讳”〔义项1〕：因有所顾忌而不说、避而不谈；古代也有关于君亲名字的专门避讳制度，应另分义项。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "媚",
+        "referenceId": "ref-54ae452de3527838",
+        "senseId": "sense-c620b6dc4108e9bf",
+        "senseNumber": 1,
+        "text": "“媚”〔义项1〕：以迎合的神色、行为取悦别人；与妩媚、美好的形容词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "能親仁、無限好、德日進、過日少",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "仁",
+        "referenceId": "ref-9e27fab3668285be",
+        "senseId": "sense-699b40523cf5c199",
+        "senseNumber": 1,
+        "text": "“仁”〔义项1〕：具有仁德的人。“仁”由德目名词转为人物称谓，可作亲近、取法等动词的宾语。"
+      }
+    ]
+  },
+  {
+    "original": "不親仁、無限害、小人進、百事壞",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "仁",
+        "referenceId": "ref-a24d4b64b8725546",
+        "senseId": "sense-699b40523cf5c199",
+        "senseNumber": 1,
+        "text": "“仁”〔义项1〕：具有仁德的人。“仁”由德目名词转为人物称谓，可作亲近、取法等动词的宾语。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "小人",
+        "referenceId": "ref-d5cfb4713cfed4f8",
+        "senseId": "sense-314657226e28a784",
+        "senseNumber": 2,
+        "text": "“小人”〔义项2〕：古代伦理论述中对偏离所推崇道德准则者的称谓，常与“君子”对举；表示的是文献中的伦理分类，不是固定的社会身份。"
+      }
+    ]
+  },
+  {
+    "original": "不力行、但學文、長浮華、成何人\n但力行、不學文、",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "力行",
+        "referenceId": "ref-9a52a58ad295184b",
+        "senseId": "sense-8c5699775055abf7",
+        "senseNumber": 1,
+        "text": "“力行”〔义项1〕：努力实行、切实践行，强调付诸行动而不只停于言说。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "但",
+        "referenceId": "ref-eafac7b441fad55d",
+        "senseId": "sense-ce8078cb28ca4491",
+        "senseNumber": 1,
+        "text": "“但”〔义项1〕：只、仅仅，表示范围限制；与转折连词“但是”的用法不同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "文",
+        "referenceId": "ref-1997d2a484af7f1a",
+        "senseId": "sense-cb0857e35d7df6a3",
+        "senseNumber": 1,
+        "text": "“文”〔义项1〕：古代的典籍、礼乐制度及相关学问。劝学文献中的“学文”一般不专指作文或文学作品。"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "浮華",
+        "referenceId": "ref-3b6c3e0a77ec8e4b",
+        "senseId": "sense-63058692ad3d3411",
+        "senseNumber": 1,
+        "text": "“浮华”〔义项1〕：外在华美而缺少实质，古代劝学、伦理文献常用于批评言辞、表现与实际学养不相称。"
+      }
+    ]
+  },
+  {
+    "original": "任己見、昧理真\n讀書法、有三到、",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "昧",
+        "referenceId": "ref-879a0142601a4816",
+        "senseId": "sense-30c2690cd0f27b5d",
+        "senseNumber": 1,
+        "text": "“昧”〔义项1〕：不明白、不了解，与明白、通晓相对；由昏暗的本义引申。"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "term": "三到",
+        "referenceId": "ref-91b6ca046097445e",
+        "senseId": "sense-45d6fa18f351940f",
+        "senseNumber": 1,
+        "text": "“三到”〔义项1〕：读书时心到、眼到、口到三方面的专注。传统劝学用语，用来分别说明思考、观察文字与诵读的作用。"
+      }
+    ]
+  },
+  {
+    "original": "心眼口、信皆要",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "信",
+        "referenceId": "ref-5a235b9dd2efa4af",
+        "senseId": "sense-5c713e44d91f6997",
+        "senseNumber": 3,
+        "text": "“信”〔义项3〕：确实、的确，作副词加强对事实的肯定；与诚信、书信等名词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "方讀此、勿慕彼、此未終、彼勿起",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "慕",
+        "referenceId": "ref-ce8fa2d9be8e6cd8",
+        "senseId": "sense-9cea301490a8c045",
+        "senseNumber": 1,
+        "text": "“慕”〔义项1〕：向往、羡慕，想亲近某种人或追求某种事物。"
+      }
+    ]
+  },
+  {
+    "original": "寬為限、緊用功、工夫到、滯塞通",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 14,
+        "term": "滯塞",
+        "referenceId": "ref-ac2a959f60da005b",
+        "senseId": "sense-ec1df1cdd6a15d96",
+        "senseNumber": 1,
+        "text": "“滞塞”〔义项1〕：阻滞、不通，古代谈学习时可借指理解上的障碍与疑难。"
+      }
+    ]
+  },
+  {
+    "original": "心有疑、隨札記、就人問、求確義",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "札記",
+        "referenceId": "ref-ddc23db6252e41bf",
+        "senseId": "sense-5c686c1774ef40b6",
+        "senseNumber": 1,
+        "text": "“札记”〔义项1〕：随手记下要点、疑问等短记录。“札”原指书写用的小木片，后可泛称书札、短简；“札记”也可指记录的动作。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "就",
+        "referenceId": "ref-ae84c042cf4ed70a",
+        "senseId": "sense-6005c2e1215ab78c",
+        "senseNumber": 1,
+        "text": "“就”〔义项1〕：接近、趋向某人或某地，可用于向人请教、取法等行为；与完成、即将等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "房室清、牆壁淨、几案潔、筆硯正",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "几案",
+        "referenceId": "ref-702530710c56573d",
+        "senseId": "sense-27527af5155e5433",
+        "senseNumber": 1,
+        "text": "“几案”〔义项1〕：古代承放物品、凭倚或书写用的几与案，合用也可泛指桌案。形制、用途与现代桌子不完全相同。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "硯",
+        "referenceId": "ref-bc2822c253ed074a",
+        "senseId": "sense-0d64704932648bb1",
+        "senseNumber": 1,
+        "text": "“砚”〔义项1〕：研磨墨锭、盛放墨汁的文具，常以石等材料制成，是传统书写工具之一。"
+      }
+    ]
+  },
+  {
+    "original": "墨磨偏、心不端、字不敬、心先病\n列典籍、有定處、",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 15,
+        "term": "病",
+        "referenceId": "ref-45c131741be24fd1",
+        "senseId": "sense-d55b9f376cab8b69",
+        "senseNumber": 1,
+        "text": "“病”〔义项1〕：毛病、缺点，指事理、言行中不完善或失当的地方，由疾病义引申而来，不等同于医学诊断。"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "term": "典籍",
+        "referenceId": "ref-0dd12ba56b9a4d72",
+        "senseId": "sense-2858456ca7a5446d",
+        "senseNumber": 1,
+        "text": "“典籍”〔义项1〕：古代书籍、文献的合称。“典”常含典章、经典之义，“籍”本指编册，后泛指书籍。"
+      }
+    ]
+  },
+  {
+    "original": "讀看畢、還原處\n雖有急、卷束齊、有缺壞、就補之",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 14,
+        "term": "卷束",
+        "referenceId": "ref-26ebc28bb2f30c09",
+        "senseId": "sense-27dc7dbbf4e06559",
+        "senseNumber": 1,
+        "text": "“卷束”〔义项1〕：卷起、束好并整理书籍等物，“卷”与“束”分别指收卷和捆束；可泛指妥善收置。"
+      }
+    ]
+  },
+  {
+    "original": "非聖書、屏勿視、蔽聰明、壞心志",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "屏",
+        "referenceId": "ref-0405dc3394387cdf",
+        "senseId": "sense-b4a3941c1b5d1fda",
+        "senseNumber": 1,
+        "text": "“屏”〔义项1〕：排除、弃置，使不进入眼前或所处范围；与屏障、屏风的名词义不同。"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "聰明",
+        "referenceId": "ref-64a32e53efafaa14",
+        "senseId": "sense-40371772c00d8491",
+        "senseNumber": 1,
+        "text": "“聪明”〔义项1〕：听觉灵敏与视觉明察，古代也由此引申为认识能力、明辨事理的能力；不专指现代智力评价。"
+      }
+    ]
+  },
+  {
+    "original": "勿自暴、勿自棄、聖與賢、可馴致",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "自暴",
+        "referenceId": "ref-d50d05fdad9f3ed1",
+        "senseId": "sense-2f2e0942e4b956c1",
+        "senseNumber": 1,
+        "text": "“自暴”〔义项1〕：自我损害、自轻自贱，古代修养论用来描述拒绝修养、不能善用自身资质的状态。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "自棄",
+        "referenceId": "ref-9954b3d20623620e",
+        "senseId": "sense-68f7e1f7a20e32b5",
+        "senseNumber": 1,
+        "text": "“自弃”〔义项1〕：放弃自身可以达到的德行或学业，不再向前求取。古代儒家常与“自暴”并举。"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "term": "馴致",
+        "referenceId": "ref-6604895cbf04ba88",
+        "senseId": "sense-a9d176c06eba63f6",
+        "senseNumber": 1,
+        "text": "“驯致”〔义项1〕：逐渐达到、循序而进。“驯”在这里取顺、渐进之义，与驯服动物的动作义不同。"
+      }
+    ]
+  }
+]

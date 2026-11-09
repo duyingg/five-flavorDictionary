@@ -1,0 +1,4929 @@
+[
+  {
+    "original": "天命之謂性，率性之謂道，修道之謂教。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "性",
+        "referenceId": "ref-388560e3ee5cb894",
+        "senseId": "sense-50e53c35e45b2159",
+        "senseNumber": 1,
+        "text": "“性”〔义项1〕：人或事物禀有的性质、资质。古代人性论讨论人的情感、德性与天命时，常以“性”为核心概念，各家对其本原与善恶有不同解释。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "率",
+        "referenceId": "ref-8926591eb170ecd5",
+        "senseId": "sense-2595b8cc63275768",
+        "senseNumber": 2,
+        "text": "“率”〔义项2〕：遵循、顺着某种性质或准则行事。与率领、轻率、比率等义分开。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "道",
+        "referenceId": "ref-1992e6fbab59ff7c",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "修",
+        "referenceId": "ref-56cc5ad621c25260",
+        "senseId": "sense-dea7eb2de3526313",
+        "senseNumber": 1,
+        "text": "“修”〔义项1〕：修治、整顿，使事物达到适当的状态；可用于道德、礼制、政事等。"
+      }
+    ]
+  },
+  {
+    "original": "道也者，不可須臾離也，可離非道也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "道",
+        "referenceId": "ref-7f875af87cf03e44",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "term": "須臾",
+        "referenceId": "ref-37f398c0ef3d907b",
+        "senseId": "sense-f5cd53137095eac3",
+        "senseNumber": 1,
+        "text": "“须臾”〔义项1〕：很短的一段时间，用来表示片刻、瞬间，不是固定长度的计时单位。"
+      }
+    ]
+  },
+  {
+    "original": "是故君子戒慎乎其所不睹，恐懼乎其所不聞。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "君子",
+        "referenceId": "ref-2187c6680ad2d118",
+        "senseId": "sense-f944fc09fb778b8a",
+        "senseNumber": 2,
+        "text": "“君子”〔义项2〕：儒家文献对具有理想德行、能自我修养者的称谓。这是伦理评价意义的用法，应与贵族、在位者的身份义区分。"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "戒慎",
+        "referenceId": "ref-82233e4ae34b8ccc",
+        "senseId": "sense-34dda27ac3d9929e",
+        "senseNumber": 1,
+        "text": "“戒慎”〔义项1〕：警戒而谨慎，注意防止自身行为发生偏差。“戒”重警惕，“慎”重不轻忽。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "睹",
+        "referenceId": "ref-16cbb093e2028f7a",
+        "senseId": "sense-8d155800b9e160c2",
+        "senseNumber": 1,
+        "text": "“睹”〔义项1〕：看见、观察到，与“闻”相对时分别指视觉与听觉所及。"
+      }
+    ]
+  },
+  {
+    "original": "莫見乎隱，莫顯乎微，",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "見",
+        "referenceId": "ref-ff4a6a4360471f73",
+        "senseId": "sense-6b7797e252199dbf",
+        "senseNumber": 1,
+        "text": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "隱",
+        "referenceId": "ref-bea9b71a30f9ba82",
+        "senseId": "sense-079e1a42e5fffbc1",
+        "senseNumber": 1,
+        "text": "“隐”〔义项1〕：隐蔽、不显露的情形或地方，也可指不为他人知晓的细微事情。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "微",
+        "referenceId": "ref-7aa7793dbace8300",
+        "senseId": "sense-0bdf0402bf966691",
+        "senseNumber": 1,
+        "text": "“微”〔义项1〕：细小、隐微，不易察觉。伦理论述中可指尚未明显表现的心念或行为端绪。"
+      }
+    ]
+  },
+  {
+    "original": "故君子慎其獨也。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 6,
+        "term": "慎其獨",
+        "referenceId": "ref-2c2c27fbf165f959",
+        "senseId": "sense-c5694859ecd1a6ce",
+        "senseNumber": 1,
+        "text": "“慎独”〔义项1〕：在独处或只有自己知道的内心活动中谨慎自守。儒家修养论用来强调行为未显于人前时仍保持诚实、不自欺。"
+      }
+    ]
+  },
+  {
+    "original": "喜怒哀樂之未發，謂之中；發而皆中節，謂之和。中也者，天下之大本也；和也者，天下之達道也。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "中",
+        "referenceId": "ref-80ad17004e23b778",
+        "senseId": "sense-c75bf07bf567e758",
+        "senseNumber": 3,
+        "text": "“中”〔义项3〕：儒家心性论对喜怒哀乐等情感尚未发动、未偏向某一端时状态的名称，与情感发动后合于节度的“和”相对。"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "term": "中節",
+        "referenceId": "ref-687500b71cc9e127",
+        "senseId": "sense-4277297f16f13c17",
+        "senseNumber": 1,
+        "text": "“中节”〔义项1〕：符合适当的分寸与节度。“中”作动词，表示符合；“节”是节度、准则。"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "term": "和",
+        "referenceId": "ref-e9339bd94d6412de",
+        "senseId": "sense-874294f541aafa1b",
+        "senseNumber": 1,
+        "text": "“和”〔义项1〕：情感发动而合乎应有节度的状态。儒家修养论以此描述情感表达与伦理准则的协调。"
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "term": "達道",
+        "referenceId": "ref-eba698a43c699d10",
+        "senseId": "sense-5fa290f3eebeb802",
+        "senseNumber": 1,
+        "text": "“达道”〔义项1〕：普遍通行的道理、常行的伦理关系。“达”有通达、共同遵行之义，不特指某一地的习俗。"
+      }
+    ]
+  },
+  {
+    "original": "致中和，天地位焉，萬物育焉。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "位",
+        "referenceId": "ref-370ae3876212ab42",
+        "senseId": "sense-f08c7c620d8ef01e",
+        "senseNumber": 1,
+        "text": "“位”〔义项1〕：安于适当位置，使秩序各得其宜。“位”由位置名词用作动词。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "育",
+        "referenceId": "ref-989420116dba5f22",
+        "senseId": "sense-2cc663be798b98dc",
+        "senseNumber": 1,
+        "text": "“育”〔义项1〕：生长、养育或化育，使生命、事物得以成长。"
+      }
+    ]
+  },
+  {
+    "original": "仲尼曰：「君子中庸，小人反中庸。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "仲尼",
+        "referenceId": "ref-371efb24e5dc917e",
+        "senseId": "sense-ee5edea234f38ffb",
+        "senseNumber": 1,
+        "text": "“仲尼”〔义项1〕：孔子的字。孔子名丘，春秋末年鲁国人，是儒家学派的重要奠基者；古籍以“仲尼”称其人。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "君子",
+        "referenceId": "ref-d1f459a476fbcdcd",
+        "senseId": "sense-f944fc09fb778b8a",
+        "senseNumber": 2,
+        "text": "“君子”〔义项2〕：儒家文献对具有理想德行、能自我修养者的称谓。这是伦理评价意义的用法，应与贵族、在位者的身份义区分。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "中庸",
+        "referenceId": "ref-761315168e96ada7",
+        "senseId": "sense-ba371be16a46bf65",
+        "senseNumber": 1,
+        "text": "“中庸”〔义项1〕：儒家关于适中、合宜且可常行的伦理准则。“中”重不偏与合于时宜，“庸”有常、用等解释；并不等于任何事情都取折中数值。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "小人",
+        "referenceId": "ref-fed16e80f285ddde",
+        "senseId": "sense-314657226e28a784",
+        "senseNumber": 2,
+        "text": "“小人”〔义项2〕：古代伦理论述中对偏离所推崇道德准则者的称谓，常与“君子”对举；表示的是文献中的伦理分类，不是固定的社会身份。"
+      }
+    ]
+  },
+  {
+    "original": "君子之中庸也，君子而時中；小人之中庸也，小人而無忌憚也。」",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 12,
+        "term": "時中",
+        "referenceId": "ref-4ba17730636df09b",
+        "senseId": "sense-4727ee7eba3e8849",
+        "senseNumber": 1,
+        "text": "“时中”〔义项1〕：随具体时势与情境保持恰当的分寸。“时”指时宜，“中”指合乎正当的标准。"
+      },
+      {
+        "start": 24,
+        "end": 26,
+        "term": "忌憚",
+        "referenceId": "ref-0ec664ffb0da200c",
+        "senseId": "sense-81536c5ea473003a",
+        "senseNumber": 1,
+        "text": "“忌惮”〔义项1〕：顾忌、畏惧，指因有所敬畏而不敢任意行事。“无忌惮”即无所顾忌。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「中庸其至矣乎！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "中庸",
+        "referenceId": "ref-8c9c9b9be4b3844e",
+        "senseId": "sense-ba371be16a46bf65",
+        "senseNumber": 1,
+        "text": "“中庸”〔义项1〕：儒家关于适中、合宜且可常行的伦理准则。“中”重不偏与合于时宜，“庸”有常、用等解释；并不等于任何事情都取折中数值。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "至",
+        "referenceId": "ref-ecd75f013f51e5e6",
+        "senseId": "sense-6360e5064af322e6",
+        "senseNumber": 1,
+        "text": "“至”〔义项1〕：最高的程度、极处。也可用于感叹，称述某种状态达到极点。"
+      }
+    ]
+  },
+  {
+    "original": "民鮮能久矣！」",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "鮮",
+        "referenceId": "ref-dafdc43ec5d14edf",
+        "senseId": "sense-1d9095258e2375c1",
+        "senseNumber": 1,
+        "text": "“鲜”〔义项1〕：少、不多。古书中常用来说明数量或某种情形不常出现，与“新鲜”的“鲜”分义。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "久",
+        "referenceId": "ref-77fb9fa484cbbcc5",
+        "senseId": "sense-0a36d010df0b99d0",
+        "senseNumber": 1,
+        "text": "“久”〔义项1〕：长久、持续；用在德行实践的叙述中，可表示长期保持而不间断。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「道之不行也，我知之矣：知者過之，愚者不及也。",
+    "annotations": [
+      {
+        "start": 15,
+        "end": 16,
+        "term": "知",
+        "referenceId": "ref-6d3867bb30307540",
+        "senseId": "sense-a5734dab44422ea3",
+        "senseNumber": 1,
+        "text": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "term": "過",
+        "referenceId": "ref-1690b3628cf23e54",
+        "senseId": "sense-454576517c7794be",
+        "senseNumber": 1,
+        "text": "“过”〔义项1〕：超过适当的程度、越过应有的分寸。“过之”与“不及”相对时，分别指过头与不足。"
+      }
+    ]
+  },
+  {
+    "original": "道之不明也，我知之矣：賢者過之，不肖者不及也。",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 14,
+        "term": "過",
+        "referenceId": "ref-7a649454e9a0b749",
+        "senseId": "sense-454576517c7794be",
+        "senseNumber": 1,
+        "text": "“过”〔义项1〕：超过适当的程度、越过应有的分寸。“过之”与“不及”相对时，分别指过头与不足。"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "不肖",
+        "referenceId": "ref-3e846e6137544c5e",
+        "senseId": "sense-cfd09d60f42d8674",
+        "senseNumber": 1,
+        "text": "“不肖”〔义项1〕：才德不够好、不贤。“肖”本有相似之义，“不肖”在伦理论述中用于与贤者相对，也可用作自谦称谓。"
+      }
+    ]
+  },
+  {
+    "original": "人莫不飲食也，鮮能知味也。」",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "鮮",
+        "referenceId": "ref-10c228c84b6219fc",
+        "senseId": "sense-1d9095258e2375c1",
+        "senseNumber": 1,
+        "text": "“鲜”〔义项1〕：少、不多。古书中常用来说明数量或某种情形不常出现，与“新鲜”的“鲜”分义。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "味",
+        "referenceId": "ref-8eeea87bf0d56315",
+        "senseId": "sense-f77b9406a344b0ff",
+        "senseNumber": 1,
+        "text": "“味”〔义项1〕：食物的滋味，引申也可表示事理的意味、意趣。饮食比喻中常由辨味联系到对道理的体认。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「道其不行矣夫！」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "道",
+        "referenceId": "ref-02aa886185850780",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "夫",
+        "referenceId": "ref-25053cdcf879d4ea",
+        "senseId": "sense-d73def52ff40f48e",
+        "senseNumber": 1,
+        "text": "“夫”〔义项1〕：放在句末表示感叹、推想等语气。与句首发语词、丈夫和成年男子等用法应区分。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「舜其大知也與！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "舜",
+        "referenceId": "ref-7b0b057e0a19cd58",
+        "senseId": "sense-6d58a0cd82e5d233",
+        "senseNumber": 1,
+        "text": "“舜”〔义项1〕：传说中的古代君主，名重华。儒家经典常称述其孝行、选贤与执中之政；有关生平属于古史传说体系。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "知",
+        "referenceId": "ref-b5d254543ad50499",
+        "senseId": "sense-a5734dab44422ea3",
+        "senseNumber": 1,
+        "text": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "與",
+        "referenceId": "ref-bd4b9a844d9e4430",
+        "senseId": "sense-42624b3b1d1a88f1",
+        "senseNumber": 1,
+        "text": "“与”〔义项1〕：通“欤”，放在句末表示疑问、反问或感叹。与表示给予、参与等动词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "舜好問而好察邇言，隱惡而揚善，",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "邇言",
+        "referenceId": "ref-fbee143dda84f70b",
+        "senseId": "sense-fb27e9d644b7c5c6",
+        "senseNumber": 1,
+        "text": "“迩言”〔义项1〕：浅近、日常或近处人的言论。“迩”是近；与遥远、高深之言相对。"
+      }
+    ]
+  },
+  {
+    "original": "執其兩端，用其中於民，",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "兩端",
+        "referenceId": "ref-6d2d42e8b2e4f5cd",
+        "senseId": "sense-3765b9269f69d02b",
+        "senseNumber": 1,
+        "text": "“两端”〔义项1〕：事情或意见的两个端点、相对的两面。常用于比较、权衡后求得适当准则的论述。"
+      }
+    ]
+  },
+  {
+    "original": "其斯以爲舜乎！」",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "斯",
+        "referenceId": "ref-d1f8746c80114064",
+        "senseId": "sense-e3110756b86a5f33",
+        "senseNumber": 1,
+        "text": "“斯”〔义项1〕：此、这个、这样，指代前面提到的人、事或道理；有时也兼起承接作用。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "舜",
+        "referenceId": "ref-0693eeb3b2ccce09",
+        "senseId": "sense-6d58a0cd82e5d233",
+        "senseNumber": 1,
+        "text": "“舜”〔义项1〕：传说中的古代君主，名重华。儒家经典常称述其孝行、选贤与执中之政；有关生平属于古史传说体系。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「人皆曰予知，驅而納諸罟擭陷阱之中，而莫之知辟也。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "予",
+        "referenceId": "ref-2d88f3db2d63595d",
+        "senseId": "sense-0fbe89c77b1ea55e",
+        "senseNumber": 1,
+        "text": "“予”〔义项1〕：第一人称代词，我。古代诗文及引语中常用作自称。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "罟",
+        "referenceId": "ref-2393aace08467cc6",
+        "senseId": "sense-2ac2620d8d3ac03d",
+        "senseNumber": 1,
+        "text": "“罟”〔义项1〕：捕捉鸟兽或鱼的网，古文中可与陷阱、捕兽机关等名物并列。"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "term": "擭",
+        "referenceId": "ref-53420fd9091826af",
+        "senseId": "sense-cbdccebfcc0859a7",
+        "senseNumber": 1,
+        "text": "“擭”〔义项1〕：捕兽用的机关装置，通常以能发动、夹取或压捕兽类的器具解释；具体形制随时代而异。"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "term": "辟",
+        "referenceId": "ref-33c2a9e2ab871a4a",
+        "senseId": "sense-722029ddbd8bd513",
+        "senseNumber": 2,
+        "text": "“辟”〔义项2〕：通“避”，躲开、避让。古书中与偏邪、君主、开辟等义属于不同用法。"
+      }
+    ]
+  },
+  {
+    "original": "人皆曰予知，擇乎中庸，而不能期月守也。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "知",
+        "referenceId": "ref-f588443d5393a670",
+        "senseId": "sense-a5734dab44422ea3",
+        "senseNumber": 1,
+        "text": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "term": "期月",
+        "referenceId": "ref-04fae0932bee464c",
+        "senseId": "sense-edd9cf147cbf8bb8",
+        "senseNumber": 1,
+        "text": "“期月”〔义项1〕：满一个月、整整一个月。“期”表示一轮时间已满；与另有满一年解释的用法须按文献区分。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「回之爲人也，擇乎中庸，得一善，則拳拳服膺而弗失之矣。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "回",
+        "referenceId": "ref-df17e7f0a0089b30",
+        "senseId": "sense-1853d83276efb594",
+        "senseNumber": 1,
+        "text": "“回”〔义项1〕：颜回，字子渊，亦称颜渊，春秋时期鲁国人，孔子弟子。古籍引语中的单名“回”常用来称他。"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "term": "拳拳",
+        "referenceId": "ref-d57d7f872e1b1997",
+        "senseId": "sense-335890b83a8eb1b1",
+        "senseNumber": 1,
+        "text": "“拳拳”〔义项1〕：恳切、郑重而牢牢持守的样子；叠用强调诚恳不懈。"
+      },
+      {
+        "start": 22,
+        "end": 24,
+        "term": "服膺",
+        "referenceId": "ref-7d4809fbcc3a4da9",
+        "senseId": "sense-040566fc06b62494",
+        "senseNumber": 1,
+        "text": "“服膺”〔义项1〕：牢记在心、始终持守。“膺”是胸，合用取承受于胸中的形象。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「天下國家可均也，爵禄可辭也，白刃可蹈也，中庸不可能也。」",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "均",
+        "referenceId": "ref-7601f83e50001c57",
+        "senseId": "sense-691badf8c3bbf8dd",
+        "senseNumber": 1,
+        "text": "“均”〔义项1〕：治理、平治，使政治事务得到安排。与均分、平均的常见用法有联系，但不必解释为平均分配领土。"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "爵禄",
+        "referenceId": "ref-54a81c0ec7612467",
+        "senseId": "sense-505fd36a281a32ed",
+        "senseNumber": 1,
+        "text": "“爵禄”〔义项1〕：官爵与俸禄。爵位标示身份等级，俸禄是任职所得的待遇，合用也可泛指仕宦利益。"
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "term": "白刃",
+        "referenceId": "ref-b07cb65cc0af49f4",
+        "senseId": "sense-99badb3befc05ea7",
+        "senseNumber": 1,
+        "text": "“白刃”〔义项1〕：明亮锋利的刀刃，常借指兵刃或临兵刃的危险处境。“白”形容刃面的亮色。"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "term": "蹈",
+        "referenceId": "ref-1f38884b6064ad12",
+        "senseId": "sense-50d98f923ffb1fda",
+        "senseNumber": 1,
+        "text": "“蹈”〔义项1〕：踏、踩，也可引申为亲身履行、置身某种处境。"
+      }
+    ]
+  },
+  {
+    "original": "子路問強。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "子路",
+        "referenceId": "ref-9b31d04993e17d66",
+        "senseId": "sense-a6df3f4fd1939352",
+        "senseNumber": 1,
+        "text": "“子路”〔义项1〕：仲由，字子路，又称季路，春秋时期鲁国人，孔子弟子，古代儒家文献多记其勇直与政治活动。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「南方之強與？北方之強與？抑而強與？",
+    "annotations": [
+      {
+        "start": 16,
+        "end": 17,
+        "term": "抑",
+        "referenceId": "ref-b79da36ce3b8187e",
+        "senseId": "sense-655b0592544e5de8",
+        "senseNumber": 1,
+        "text": "“抑”〔义项1〕：表示转折选择，相当于“还是”“或者”，常用来提出另一种可能。"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "term": "而",
+        "referenceId": "ref-64344da84faa55c1",
+        "senseId": "sense-e4e93766a583ecfb",
+        "senseNumber": 1,
+        "text": "“而”〔义项1〕：你、你的，古书中可作第二人称代词。与连接前后语句的连词“而”不同。"
+      }
+    ]
+  },
+  {
+    "original": "寬柔以教，不報無道，南方之強也，",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "報",
+        "referenceId": "ref-aff236fdc4795ab1",
+        "senseId": "sense-4e34adeea120637a",
+        "senseNumber": 1,
+        "text": "“报”〔义项1〕：以相应行为回应所受的待遇，特别可指对怨害加以报复；与告知、报答等用法应分开。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "無道",
+        "referenceId": "ref-7932f565e94a686f",
+        "senseId": "sense-41aebe44342cae4e",
+        "senseNumber": 1,
+        "text": "“无道”〔义项1〕：不合于所论的正当准则。可用于行为，也可用于形容政治失序、施政违背道义的状态。"
+      }
+    ]
+  },
+  {
+    "original": "君子居之。衽金革，死而不厭，北方之強也，",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 8,
+        "term": "衽金革",
+        "referenceId": "ref-e3cf3768b9f723a4",
+        "senseId": "sense-2fe6ac798d356006",
+        "senseNumber": 1,
+        "text": "“衽金革”〔义项1〕：以兵器、甲革为卧具，形容尚武、以战斗为常。“衽”由卧席、寝卧之义引申为以……为卧具；“金”指金属兵器，“革”指皮甲。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "厭",
+        "referenceId": "ref-46074a608a37fac0",
+        "senseId": "sense-87fe5dc482c3eeb5",
+        "senseNumber": 1,
+        "text": "“厌”〔义项1〕：厌恶、厌弃、以为可憎。与饱足、满足以及掩藏之貌等古代用法分义。"
+      }
+    ]
+  },
+  {
+    "original": "而強者居之。故君子和而不流，強哉矯！",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 13,
+        "term": "流",
+        "referenceId": "ref-f58ca1fa30ac1365",
+        "senseId": "sense-f5530bd1f58f0d24",
+        "senseNumber": 1,
+        "text": "“流”〔义项1〕：随流而动，引申为随俗迁移、失去自身的准则。伦理论述中常与和合但不随俗偏移相对。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "矯",
+        "referenceId": "ref-094da48c7475973c",
+        "senseId": "sense-ffbff048b5211450",
+        "senseNumber": 1,
+        "text": "“矫”〔义项1〕：强健、刚强的样子。古文赞叹“强哉矫”一类表达，用以形容意志与操守的坚强。"
+      }
+    ]
+  },
+  {
+    "original": "中立而不倚，強哉矯！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "倚",
+        "referenceId": "ref-9eea49c4653774b8",
+        "senseId": "sense-644f15a507fd8de1",
+        "senseNumber": 1,
+        "text": "“倚”〔义项1〕：倾斜、偏向一边，用于立身处世时表示偏离中正。与倚靠、凭借义有关而不相同。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "矯",
+        "referenceId": "ref-ae6b8edfc16f81c6",
+        "senseId": "sense-ffbff048b5211450",
+        "senseNumber": 1,
+        "text": "“矫”〔义项1〕：强健、刚强的样子。古文赞叹“强哉矫”一类表达，用以形容意志与操守的坚强。"
+      }
+    ]
+  },
+  {
+    "original": "國有道，不變塞焉，強哉矯！",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "塞",
+        "referenceId": "ref-9ab60e099af7500c",
+        "senseId": "sense-ee1834784f2d050d",
+        "senseNumber": 1,
+        "text": "“塞”〔义项1〕：困顿不通达，仕途或处境不顺。与道路阻塞的本义相联系。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "矯",
+        "referenceId": "ref-c224e37b9c5f8de2",
+        "senseId": "sense-ffbff048b5211450",
+        "senseNumber": 1,
+        "text": "“矫”〔义项1〕：强健、刚强的样子。古文赞叹“强哉矫”一类表达，用以形容意志与操守的坚强。"
+      }
+    ]
+  },
+  {
+    "original": "國無道，至死不變，強哉矯！」",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "無道",
+        "referenceId": "ref-bd2cba7691f40397",
+        "senseId": "sense-41aebe44342cae4e",
+        "senseNumber": 1,
+        "text": "“无道”〔义项1〕：不合于所论的正当准则。可用于行为，也可用于形容政治失序、施政违背道义的状态。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "矯",
+        "referenceId": "ref-1c1ebf256df581eb",
+        "senseId": "sense-ffbff048b5211450",
+        "senseNumber": 1,
+        "text": "“矫”〔义项1〕：强健、刚强的样子。古文赞叹“强哉矫”一类表达，用以形容意志与操守的坚强。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「素隱行怪，後世有述焉，吾弗爲之矣。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "素隱",
+        "referenceId": "ref-ced933239ed12978",
+        "senseId": "sense-29520cd28bfec921",
+        "senseNumber": 1,
+        "text": "“素隐”〔义项1〕：古书有“素隐”“索隐”的异文、释读差别。“索隐”是探求隐僻难知之事；“素”是否应读作“索”，须按相关传本与古注核定。"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "term": "行怪",
+        "referenceId": "ref-f91544119911450a",
+        "senseId": "sense-1973a1bfdb847c47",
+        "senseNumber": 1,
+        "text": "“行怪”〔义项1〕：行为怪异、故意采取异于常人的做法。在古代伦理论述中常与追求隐僻、求名于后世等语意相联系。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "述",
+        "referenceId": "ref-9397e7c03255aa0a",
+        "senseId": "sense-e9edcd339df35f6b",
+        "senseNumber": 1,
+        "text": "“述”〔义项1〕：记述、传述，也可表示承续、实行先人的事业；须与具体的宾语搭配辨别。"
+      }
+    ]
+  },
+  {
+    "original": "君子遵道而行，半塗而廢，吾弗能已矣。君子依乎中庸，遯世不見知而不悔，唯聖者能之。",
+    "annotations": [
+      {
+        "start": 22,
+        "end": 24,
+        "term": "中庸",
+        "referenceId": "ref-3d23a4fa90e6c3dc",
+        "senseId": "sense-ba371be16a46bf65",
+        "senseNumber": 1,
+        "text": "“中庸”〔义项1〕：儒家关于适中、合宜且可常行的伦理准则。“中”重不偏与合于时宜，“庸”有常、用等解释；并不等于任何事情都取折中数值。"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "term": "遯",
+        "referenceId": "ref-40d6f07fbb061312",
+        "senseId": "sense-0ead77855068c8ce",
+        "senseNumber": 1,
+        "text": "“遯”〔义项1〕：同“遁”，逃避、隐退。古书可用来描述退处世外、不求仕进。"
+      }
+    ]
+  },
+  {
+    "original": "君子之道費而隱。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "費",
+        "referenceId": "ref-3a478e7da4e9623c",
+        "senseId": "sense-5d80817c95e1cd34",
+        "senseNumber": 1,
+        "text": "“费”〔义项1〕：广大、作用广泛。用于论道时可形容其无处不在的功用，与隐微不显的方面相对；不同于耗费义。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "隱",
+        "referenceId": "ref-719de0c121fce8f6",
+        "senseId": "sense-079e1a42e5fffbc1",
+        "senseNumber": 1,
+        "text": "“隐”〔义项1〕：隐蔽、不显露的情形或地方，也可指不为他人知晓的细微事情。"
+      }
+    ]
+  },
+  {
+    "original": "夫婦之愚，可以與知焉，及其至也，雖聖人亦有所不知焉；",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "夫婦",
+        "referenceId": "ref-da406e6a239ad03e",
+        "senseId": "sense-bc20ac4009f77322",
+        "senseNumber": 1,
+        "text": "“夫妇”〔义项1〕：本指丈夫与妻子，古代论述中也可借指普通的成年男女，强调并非少数圣贤所独有的认识与实践能力。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "與",
+        "referenceId": "ref-27bdc8ebec347a4f",
+        "senseId": "sense-e7dc5070827e48e5",
+        "senseNumber": 2,
+        "text": "“与”〔义项2〕：参与、能够加入某项活动。与给予、赞许及句末语气词的用法应分义。"
+      }
+    ]
+  },
+  {
+    "original": "夫婦之不肖，可以能行焉，及其至也，雖聖人亦有所不能焉。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 5,
+        "term": "不肖",
+        "referenceId": "ref-1e27e24d68fb31da",
+        "senseId": "sense-cfd09d60f42d8674",
+        "senseNumber": 1,
+        "text": "“不肖”〔义项1〕：才德不够好、不贤。“肖”本有相似之义，“不肖”在伦理论述中用于与贤者相对，也可用作自谦称谓。"
+      }
+    ]
+  },
+  {
+    "original": "天地之大也，人猶有所憾。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "憾",
+        "referenceId": "ref-6577740dbc78f352",
+        "senseId": "sense-827a95059cb1d177",
+        "senseNumber": 1,
+        "text": "“憾”〔义项1〕：不足、缺憾、不满意之处。与怨恨义相关而不完全相同。"
+      }
+    ]
+  },
+  {
+    "original": "故君子語大，天下莫能載焉；語小，天下莫能破焉。詩云：『鳶飛戾天，魚躍于淵。』",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "語",
+        "referenceId": "ref-3b7cd0187b5170c8",
+        "senseId": "sense-b9129c555fcee966",
+        "senseNumber": 1,
+        "text": "“语”〔义项1〕：谈论、论说，可用于对某种事物的规模、性质或范围作出说明。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "載",
+        "referenceId": "ref-7f153d5019704b73",
+        "senseId": "sense-06b06ac3bb35182c",
+        "senseNumber": 1,
+        "text": "“载”〔义项1〕：承托、容纳，使人或物有所依托。可用于实物，也可用于抽象事理的容载比喻。"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "term": "破",
+        "referenceId": "ref-d8d30de87af94e3e",
+        "senseId": "sense-a97139cee9e5d9cb",
+        "senseNumber": 1,
+        "text": "“破”〔义项1〕：分开、剖分，指将某物再加以分解。与毁坏、击破等用法分义。"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "term": "鳶",
+        "referenceId": "ref-5e748d85bbe44177",
+        "senseId": "sense-9b6a2f626d19887b",
+        "senseNumber": 1,
+        "text": "“鸢”〔义项1〕：鸢类猛禽，古代诗文中常与高飞、仰望等景象相联系，不是通常所说的燕子。"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "term": "戾",
+        "referenceId": "ref-5f07c98b77e4801e",
+        "senseId": "sense-99662ca69e10ae9d",
+        "senseNumber": 1,
+        "text": "“戾”〔义项1〕：到、至，用于到达某处。与暴戾、乖违等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "言其上下察也。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "察",
+        "referenceId": "ref-1e82e9a670b60ca7",
+        "senseId": "sense-5dbb534607b5a8e4",
+        "senseNumber": 1,
+        "text": "“察”〔义项1〕：显明、昭著。与审察、细看的动词义不同，古书论事物显现时可用。"
+      }
+    ]
+  },
+  {
+    "original": "君子之道，造端乎夫婦，及其至也，察乎天地。」",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "造端",
+        "referenceId": "ref-27524cdf411a3a71",
+        "senseId": "sense-ca8832f2ad34ddd3",
+        "senseNumber": 1,
+        "text": "“造端”〔义项1〕：开始、发端。“造”有始、创立之义，“端”是开端。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "夫婦",
+        "referenceId": "ref-2b541c634098a801",
+        "senseId": "sense-bc20ac4009f77322",
+        "senseNumber": 1,
+        "text": "“夫妇”〔义项1〕：本指丈夫与妻子，古代论述中也可借指普通的成年男女，强调并非少数圣贤所独有的认识与实践能力。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "察",
+        "referenceId": "ref-51247c9868848276",
+        "senseId": "sense-5dbb534607b5a8e4",
+        "senseNumber": 1,
+        "text": "“察”〔义项1〕：显明、昭著。与审察、细看的动词义不同，古书论事物显现时可用。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「道不遠人。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "遠",
+        "referenceId": "ref-1def02bb8caa7f16",
+        "senseId": "sense-63fbab73daf3360c",
+        "senseNumber": 1,
+        "text": "“远”〔义项1〕：远离、疏远，作动词；可表示离开某种人事范围，与形容距离远的用法区分。"
+      }
+    ]
+  },
+  {
+    "original": "人之爲道而遠人，不可以爲道。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "道",
+        "referenceId": "ref-8815e8297b385207",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "遠",
+        "referenceId": "ref-932bfe1f9a4183ee",
+        "senseId": "sense-63fbab73daf3360c",
+        "senseNumber": 1,
+        "text": "“远”〔义项1〕：远离、疏远，作动词；可表示离开某种人事范围，与形容距离远的用法区分。"
+      }
+    ]
+  },
+  {
+    "original": "詩云：『伐柯伐柯，其則不遠。』",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "柯",
+        "referenceId": "ref-8257af25560239de",
+        "senseId": "sense-d8cfde73cea4127e",
+        "senseNumber": 1,
+        "text": "“柯”〔义项1〕：斧头的木柄。古代诗文常借制柄须取法于手中已有斧柄的形象，说明准则可以近取。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "則",
+        "referenceId": "ref-0da29b8d1dc385e6",
+        "senseId": "sense-7f64aa651e9db07d",
+        "senseNumber": 1,
+        "text": "“则”〔义项1〕：法则、标准、可供取法的样式。与连接分句表示结果的连词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "執柯以伐柯，睨而視之，猶以爲遠。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "柯",
+        "referenceId": "ref-65a950581abf48a5",
+        "senseId": "sense-d8cfde73cea4127e",
+        "senseNumber": 1,
+        "text": "“柯”〔义项1〕：斧头的木柄。古代诗文常借制柄须取法于手中已有斧柄的形象，说明准则可以近取。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "睨",
+        "referenceId": "ref-86be47552e2fd380",
+        "senseId": "sense-75a16374705b2000",
+        "senseNumber": 1,
+        "text": "“睨”〔义项1〕：斜着眼睛看、侧目看，古文中也可表示有意察看。"
+      }
+    ]
+  },
+  {
+    "original": "故君子以人治人，改而止。忠恕違道不遠，",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 14,
+        "term": "忠恕",
+        "referenceId": "ref-bb45bef6877982dd",
+        "senseId": "sense-6febb258f1da16c9",
+        "senseNumber": 1,
+        "text": "“忠恕”〔义项1〕：尽己之心而推己及人。“忠”重尽心无欺，“恕”重设身处地理解别人，是儒家伦理的重要用语。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "違",
+        "referenceId": "ref-acc5e984480627f2",
+        "senseId": "sense-a72cff87dd4112f1",
+        "senseNumber": 1,
+        "text": "“违”〔义项1〕：离开、相距，也可表示背离。论距离时不一定含有违犯规则的意思。"
+      }
+    ]
+  },
+  {
+    "original": "施諸己而不願，亦勿施於人。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "施",
+        "referenceId": "ref-979cb14fea88b9c3",
+        "senseId": "sense-c912644f92ba87a9",
+        "senseNumber": 1,
+        "text": "“施”〔义项1〕：施行、加于，表示把某种行为、待遇或措施作用于他人。"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "term": "諸",
+        "referenceId": "ref-338bd1999a2ade40",
+        "senseId": "sense-75dc8e39b39d920b",
+        "senseNumber": 1,
+        "text": "“诸”〔义项1〕：“之于”的合音兼词，兼有代词“之”与介词“于”的作用；可用于施加对象、处所等结构。"
+      }
+    ]
+  },
+  {
+    "original": "君子之道四，丘未能一焉：所求乎子，以事父，未能也；所求乎臣，以事君，未能也；所求乎弟，以事兄，未能也；所求乎朋友，先施之，未能也。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "丘",
+        "referenceId": "ref-ab4d58cf0b143d00",
+        "senseId": "sense-28e2f25b4bd5efd2",
+        "senseNumber": 1,
+        "text": "“丘”〔义项1〕：孔子的名。古文中孔子以“丘”自称，是用本名作自谦称呼的形式。"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "term": "事",
+        "referenceId": "ref-e75456dee00a914f",
+        "senseId": "sense-2b7d9658892c3ee7",
+        "senseNumber": 1,
+        "text": "“事”〔义项1〕：侍奉、服务于，可用于对君主、父母、长辈等的奉事。"
+      }
+    ]
+  },
+  {
+    "original": "庸德之行，庸言之謹。有所不足，不敢不勉；有餘，不敢盡。言顧行，行顧言，",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "庸",
+        "referenceId": "ref-226f5f13ba819755",
+        "senseId": "sense-0735b7fdd1a1b9c4",
+        "senseNumber": 1,
+        "text": "“庸”〔义项1〕：平常、日常，可以修饰德行、言语等，说明并非特殊时刻或非常之事。"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "term": "顧",
+        "referenceId": "ref-16d2825e4bdffc0c",
+        "senseId": "sense-053afd25009a0573",
+        "senseNumber": 1,
+        "text": "“顾”〔义项1〕：顾及、相互照应，强调言语、行动等彼此有相应关系。"
+      }
+    ]
+  },
+  {
+    "original": "君子胡不慥慥爾！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "慥慥",
+        "referenceId": "ref-ae35cc5d54777f22",
+        "senseId": "sense-7e3f3d18ae511b1f",
+        "senseNumber": 1,
+        "text": "“慥慥”〔义项1〕：笃实、诚恳踏实的样子，形容人的品行与实践态度。"
+      }
+    ]
+  },
+  {
+    "original": "君子素其位而行，不願乎其外。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "素",
+        "referenceId": "ref-c367e22ca1253b60",
+        "senseId": "sense-9a7d056a27f91ee3",
+        "senseNumber": 1,
+        "text": "“素”〔义项1〕：现居、处在某种地位或境遇之中，也有据平素所处之位理解的解释。与白色、本来、空无等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "素富貴，行乎富貴；素貧賤，行乎貧賤；素夷狄，行乎夷狄；素患難，行乎患難：",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "素",
+        "referenceId": "ref-4a574603e81db102",
+        "senseId": "sense-9a7d056a27f91ee3",
+        "senseNumber": 1,
+        "text": "“素”〔义项1〕：现居、处在某种地位或境遇之中，也有据平素所处之位理解的解释。与白色、本来、空无等义不同。"
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "term": "夷狄",
+        "referenceId": "ref-19b079c0af6125a6",
+        "senseId": "sense-7978697bbf274d2c",
+        "senseNumber": 1,
+        "text": "“夷狄”〔义项1〕：古代中原文献对周边部分族群的概称。不同文献的指涉范围不一，带有当时政治文化分类的背景。"
+      }
+    ]
+  },
+  {
+    "original": "君子無入而不自得焉。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "自得",
+        "referenceId": "ref-dd650af254307c80",
+        "senseId": "sense-cdd0ae4f7a9dbbe7",
+        "senseNumber": 1,
+        "text": "“自得”〔义项1〕：安于所处、内心有所持守而自适。与获得某物、因成就而得意的用法有所区别。"
+      }
+    ]
+  },
+  {
+    "original": "在上位不陵下，在下位不援上，正己而不求於人，則無怨。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "陵",
+        "referenceId": "ref-c85f63b8b553b3a7",
+        "senseId": "sense-b3b73dfdd41c606f",
+        "senseNumber": 1,
+        "text": "“陵”〔义项1〕：欺凌、轻侮，古书中与“凌”有通用关系。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "援",
+        "referenceId": "ref-339bee8051e64c33",
+        "senseId": "sense-d1486a774e55a615",
+        "senseNumber": 1,
+        "text": "“援”〔义项1〕：攀援、依附，常借自攀取高处的动作，表示求援或依附有地位的人。"
+      }
+    ]
+  },
+  {
+    "original": "上不怨天，下不尤人。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "尤",
+        "referenceId": "ref-d5f13cae10d357f8",
+        "senseId": "sense-ac3808668c00a865",
+        "senseNumber": 1,
+        "text": "“尤”〔义项1〕：责怪、归罪，作动词；与过失、特别突出的其他用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "故君子居易以俟命，小人行險以徼幸。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "易",
+        "referenceId": "ref-049eb8df22da0122",
+        "senseId": "sense-b1fb79e499cf296b",
+        "senseNumber": 1,
+        "text": "“易”〔义项1〕：平坦、平易，引申为安稳而合于常道的处境或行事方式，常与“险”相对。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "俟",
+        "referenceId": "ref-e33aeb823b6ef364",
+        "senseId": "sense-353f710db44a9a50",
+        "senseNumber": 1,
+        "text": "“俟”〔义项1〕：等待、等候某种时机或结果。"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "term": "徼幸",
+        "referenceId": "ref-492cf7bdcdfa968c",
+        "senseId": "sense-c13d79f1f09ae302",
+        "senseNumber": 1,
+        "text": "“徼幸”〔义项1〕：侥幸求得好处，希望以不可靠或冒险的方式获得有利结果。“徼”有求取之义，后多作“侥”。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「射有似乎君子，",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "射",
+        "referenceId": "ref-28f64e338607b2dd",
+        "senseId": "sense-ea2f35a5ec38d141",
+        "senseNumber": 1,
+        "text": "“射”〔义项1〕：使用弓箭射击的技艺，也是古代礼仪、教育活动中的项目。礼射还包含揖让、进退等规范。"
+      }
+    ]
+  },
+  {
+    "original": "失諸正鵠，反求諸其身。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "正鵠",
+        "referenceId": "ref-4085fdcabcbaf420",
+        "senseId": "sense-fe82be7a51ed5ff2",
+        "senseNumber": 1,
+        "text": "“正鹄”〔义项1〕：箭靶中央的目标部位。古代礼射所用靶名、部位有不同制度，“正”“鹄”可分别指其标志。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "反",
+        "referenceId": "ref-c7aa34b22ed6a166",
+        "senseId": "sense-f4e417143e47685c",
+        "senseNumber": 1,
+        "text": "“反”〔义项1〕：回转、返回，引申为回到自身加以审察。与违反、反对等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "君子之道，譬如行遠必自邇，譬如登高必自卑。",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 12,
+        "term": "邇",
+        "referenceId": "ref-df70a06b280d5111",
+        "senseId": "sense-b1d71c5a5976c51a",
+        "senseNumber": 1,
+        "text": "“迩”〔义项1〕：近，表示空间、时间或关系上的接近，与“远”相对。"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "term": "卑",
+        "referenceId": "ref-fbeb147413f7d96c",
+        "senseId": "sense-5311e0905f3456a7",
+        "senseNumber": 1,
+        "text": "“卑”〔义项1〕：位置低、低处，常与登高、由低及高的比喻相联系。与身份卑下的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：『妻子好合，如鼓瑟琴。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "妻子",
+        "referenceId": "ref-ee2b1d9b96fb28b0",
+        "senseId": "sense-d239d0b78d7b39c4",
+        "senseNumber": 1,
+        "text": "“妻子”〔义项1〕：妻子和儿女，古代“子”可指子女。与现代汉语专指配偶一方的“妻子”不同。"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "term": "好合",
+        "referenceId": "ref-181712930d8924b8",
+        "senseId": "sense-0ef6c8689dd99726",
+        "senseNumber": 1,
+        "text": "“好合”〔义项1〕：和睦相合、情意协调，常用于家庭成员间的关系。"
+      }
+    ]
+  },
+  {
+    "original": "兄弟既翕，和樂且耽。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "翕",
+        "referenceId": "ref-24a25b6aa0df2615",
+        "senseId": "sense-557e83ac68b9c524",
+        "senseNumber": 1,
+        "text": "“翕”〔义项1〕：和合、聚合，形容关系协调、亲密相处。与收敛、合拢的本义有关。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "耽",
+        "referenceId": "ref-f96c35533b00d8cd",
+        "senseId": "sense-3d253ce43b511ab3",
+        "senseNumber": 1,
+        "text": "“耽”〔义项1〕：乐于某事而久处其中，或形容欢乐持久；古代诗语中不必含沉迷过度的贬义。"
+      }
+    ]
+  },
+  {
+    "original": "宜爾室家，樂爾妻帑。』」",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "宜",
+        "referenceId": "ref-f99f4de7eb8c1202",
+        "senseId": "sense-30ed0957fe325c0c",
+        "senseNumber": 1,
+        "text": "“宜”〔义项1〕：使相处和顺、关系适当，可用来形容亲属、家庭之间的和睦。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "帑",
+        "referenceId": "ref-ab0deaea2cc22bfd",
+        "senseId": "sense-6a590a85d6e53876",
+        "senseNumber": 1,
+        "text": "“帑”〔义项1〕：通“孥”，指子女。“妻帑”即妻与子女；与钱库、官库的“帑”义不同。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「父母其順矣乎！」",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "順",
+        "referenceId": "ref-63632667dddc3ee8",
+        "senseId": "sense-9afa5dd4c5b27fec",
+        "senseNumber": 1,
+        "text": "“顺”〔义项1〕：安适、顺心，形容事情符合心愿、没有不顺之感。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「鬼神之爲德，其盛矣乎！",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "德",
+        "referenceId": "ref-f1e37ee0b558196f",
+        "senseId": "sense-c2d57f4f056bd1e2",
+        "senseNumber": 2,
+        "text": "“德”〔义项2〕：事物所具有的作用、功效或特性，古代哲学论述可用于鬼神、天地等，不仅指人的伦理品行。"
+      }
+    ]
+  },
+  {
+    "original": "視之而弗見，聽之而弗聞，體物而不可遺。",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 14,
+        "term": "體物",
+        "referenceId": "ref-c0b75f7358bbe49e",
+        "senseId": "sense-a95b66f93a01087b",
+        "senseNumber": 1,
+        "text": "“体物”〔义项1〕：构成、体现于万物，使万物得以存在的作用。“体”可作体具、体现解释，是古代鬼神、诚等论说中的用语。"
+      }
+    ]
+  },
+  {
+    "original": "使天下之人齊明盛服，以承祭祀，",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "齊明",
+        "referenceId": "ref-6fe20cd06e1caf85",
+        "senseId": "sense-a352dcfa967ee208",
+        "senseNumber": 1,
+        "text": "“齐明”〔义项1〕：斋戒而洁净身心，为祭祀或重要礼仪作准备。“齐”通“斋”，“明”有洁净、明洁的解释。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "盛服",
+        "referenceId": "ref-68d793b2da92f363",
+        "senseId": "sense-337a95445fd2334b",
+        "senseNumber": 1,
+        "text": "“盛服”〔义项1〕：穿着正式而完备的礼服，也可指所穿的礼服。用于祭祀、朝会等重大仪式。"
+      }
+    ]
+  },
+  {
+    "original": "洋洋乎如在其上，如在其左右。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "洋洋",
+        "referenceId": "ref-3957136e5df057e3",
+        "senseId": "sense-ac832d71c973bccf",
+        "senseNumber": 1,
+        "text": "“洋洋”〔义项1〕：广大、充满而流行的样子，可形容气象、德行或作用的盛大。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "如",
+        "referenceId": "ref-c7cdb59d0c6546d7",
+        "senseId": "sense-74cae3d9db0f28c4",
+        "senseNumber": 1,
+        "text": "“如”〔义项1〕：如同、好像、仿佛，用于比较或描述某种感受，不必表示两者实为同一事物。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：『神之格思，不可度思！矧可射思！』",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "格",
+        "referenceId": "ref-9a752ab639c7cd72",
+        "senseId": "sense-ff002ee38757f2c6",
+        "senseNumber": 1,
+        "text": "“格”〔义项1〕：到、来，古代祭祀文献可用来描述神灵的降临；与格物、格拒、标准等义分开。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "思",
+        "referenceId": "ref-79ce392859fcb639",
+        "senseId": "sense-6fe790fcc83f25d7",
+        "senseNumber": 1,
+        "text": "“思”〔义项1〕：古代诗语中的语气词，常用于句末舒缓、延长语气，不按思考、思念的动词义理解。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "矧",
+        "referenceId": "ref-0e1c4dc2ddd07f2b",
+        "senseId": "sense-fa2e2d6943490f32",
+        "senseNumber": 1,
+        "text": "“矧”〔义项1〕：何况、况且，用来在前一层陈述的基础上加重语势。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "射",
+        "referenceId": "ref-d9d737251f51ba2b",
+        "senseId": "sense-9a3d3090c577bc67",
+        "senseNumber": 2,
+        "text": "“射”〔义项2〕：古代诗语中可通“斁”，训为厌倦、怠慢。与射箭的“射”属于不同用法。"
+      }
+    ]
+  },
+  {
+    "original": "夫微之顯，誠之不可揜，如此夫！」",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "誠",
+        "referenceId": "ref-efec5b5001c2dc78",
+        "senseId": "sense-b8c0b1b7b446b8af",
+        "senseNumber": 1,
+        "text": "“诚”〔义项1〕：真实而无虚假。在儒家修养论中，既可表示真实的心意，也可表示使心意达到真实无妄的工夫。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "揜",
+        "referenceId": "ref-ab4aca816d48e6de",
+        "senseId": "sense-825f681218b31456",
+        "senseNumber": 1,
+        "text": "“揜”〔义项1〕：同“掩”，遮盖、隐瞒。古书中两种字形可通用。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「舜其大孝也與！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "舜",
+        "referenceId": "ref-0a25608380eee888",
+        "senseId": "sense-6d58a0cd82e5d233",
+        "senseNumber": 1,
+        "text": "“舜”〔义项1〕：传说中的古代君主，名重华。儒家经典常称述其孝行、选贤与执中之政；有关生平属于古史传说体系。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "孝",
+        "referenceId": "ref-9a397270ba85d030",
+        "senseId": "sense-69e1206f900a0da7",
+        "senseNumber": 1,
+        "text": "“孝”〔义项1〕：敬爱并奉养父母，古代儒家还把继承先人志业、丧祭等纳入孝的论述，具体礼制随时代而异。"
+      }
+    ]
+  },
+  {
+    "original": "德爲聖人，尊爲天子，富有四海之内。宗廟饗之，子孫保之。",
+    "annotations": [
+      {
+        "start": 17,
+        "end": 19,
+        "term": "宗廟",
+        "referenceId": "ref-9e77d3742292e549",
+        "senseId": "sense-b410e317d9bf5a66",
+        "senseNumber": 1,
+        "text": "“宗庙”〔义项1〕：祭祀祖先的庙宇，也是古代宗法、礼制的重要空间。贵族宗庙的数量、祭礼规格与身份等级相联系。"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "term": "饗",
+        "referenceId": "ref-5da569df360b47df",
+        "senseId": "sense-f786483314dc959c",
+        "senseNumber": 1,
+        "text": "“飨”〔义项1〕：接受、享用祭祀供奉；古书也写作“享”。与宴飨宾客的用法相关而有别。"
+      }
+    ]
+  },
+  {
+    "original": "故大德必得其位，必得其禄，必得其名，必得其壽。",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 12,
+        "term": "禄",
+        "referenceId": "ref-bce1d28c7d92aeab",
+        "senseId": "sense-54af417411430b3d",
+        "senseNumber": 1,
+        "text": "“禄”〔义项1〕：任官或受封所获得的收入、待遇，古代可以粮食、田邑收益或财货等形式给付。"
+      }
+    ]
+  },
+  {
+    "original": "故天之生物，必因其材而篤焉。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "材",
+        "referenceId": "ref-8c4112fbdde22411",
+        "senseId": "sense-7a47b012df1304a8",
+        "senseNumber": 1,
+        "text": "“材”〔义项1〕：自身所具的资质、禀赋。由木材、材料的本义引申而来，与人的才能义相联系。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "篤",
+        "referenceId": "ref-f574f7d0a540c68a",
+        "senseId": "sense-b8cad2513a25852b",
+        "senseNumber": 1,
+        "text": "“笃”〔义项1〕：增厚、使更加充实。用作动词时可表示在已有基础上加以培育、加强。"
+      }
+    ]
+  },
+  {
+    "original": "故栽者培之，傾者覆之。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "培",
+        "referenceId": "ref-6a8609a0a28c3823",
+        "senseId": "sense-66fe7c072a870509",
+        "senseNumber": 1,
+        "text": "“培”〔义项1〕：给草木根部加土、护养，引申为扶助其生长。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "覆",
+        "referenceId": "ref-23461ceb8f95c0c8",
+        "senseId": "sense-0a9ac37f45c774cc",
+        "senseNumber": 1,
+        "text": "“覆”〔义项1〕：倾覆、倒下，或使其倾倒。与覆盖、遮护的“覆”分义。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：『嘉樂君子，憲憲令德。宜民宜人，受禄于天。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 11,
+        "term": "憲憲",
+        "referenceId": "ref-2ce6359f57fa5246",
+        "senseId": "sense-73fb4e16d2e73bd3",
+        "senseNumber": 1,
+        "text": "“宪宪”〔义项1〕：古代诗语中形容德行光明显盛的词，相关诗句亦有“显显”等传本字形。“宪”是否通“显”，应依具体文本校核。"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "令德",
+        "referenceId": "ref-b7f3612959d668f9",
+        "senseId": "sense-1df0edb8fed904ee",
+        "senseNumber": 1,
+        "text": "“令德”〔义项1〕：美好的德行。“令”表示善、美好，不取命令的意思。"
+      }
+    ]
+  },
+  {
+    "original": "保佑命之，自天申之。』",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "申",
+        "referenceId": "ref-2b6809e3385cbe86",
+        "senseId": "sense-ebd53fec92d9c78a",
+        "senseNumber": 1,
+        "text": "“申”〔义项1〕：重复、再加，也可表示进一步加重某种赐予、命令或申告。"
+      }
+    ]
+  },
+  {
+    "original": "故大德者必受命。」",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "受命",
+        "referenceId": "ref-a60f5ec858953711",
+        "senseId": "sense-7017570c2798fb28",
+        "senseNumber": 1,
+        "text": "“受命”〔义项1〕：承受天的授命。古代政治观念用来说明君主获得统治资格，也可涉及德行与政治责任的联系。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「無憂者，其唯文王乎！以王季爲父，以武王爲子，父作之，子述之。武王纘大王、王季、文王之緒，壹戎衣而有天下，",
+    "annotations": [
+      {
+        "start": 15,
+        "end": 17,
+        "term": "王季",
+        "referenceId": "ref-26ec189cf34e75bb",
+        "senseId": "sense-d68982b18e820289",
+        "senseNumber": 1,
+        "text": "“王季”〔义项1〕：季历，周文王之父，古公亶父之子。周代追尊为王季，是周族先世的重要人物。"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "term": "武王",
+        "referenceId": "ref-de4776b39f7eaa7b",
+        "senseId": "sense-15fbe1d16bfe30ea",
+        "senseNumber": 1,
+        "text": "“武王”〔义项1〕：姬发，周文王之子，率军灭商并建立周王朝。古代文献常称述其克商与分封事业。"
+      },
+      {
+        "start": 36,
+        "end": 37,
+        "term": "纘",
+        "referenceId": "ref-bc2fd14199444fcd",
+        "senseId": "sense-3f27b1323d98ed84",
+        "senseNumber": 1,
+        "text": "“纘”〔义项1〕：继承、接续先人的功业或世系，古代颂赞、礼制文献常用。"
+      },
+      {
+        "start": 37,
+        "end": 39,
+        "term": "大王",
+        "referenceId": "ref-6e72d5294802253e",
+        "senseId": "sense-d91a2b9a8876b8f0",
+        "senseNumber": 1,
+        "text": "“大王”〔义项1〕：古公亶父，周族先世领袖，周文王的祖父，后世尊称太王；古书中“大王”与“太王”有通写情形。"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "term": "緒",
+        "referenceId": "ref-04f308af09d1fef7",
+        "senseId": "sense-51e87b38bffcaef3",
+        "senseNumber": 1,
+        "text": "“绪”〔义项1〕：端绪、线索，引申为先人留下而待承续的事业。"
+      },
+      {
+        "start": 49,
+        "end": 51,
+        "term": "戎衣",
+        "referenceId": "ref-0e4554e0dc87b45e",
+        "senseId": "sense-98be54edef06e544",
+        "senseNumber": 1,
+        "text": "“戎衣”〔义项1〕：军服、作战所穿的服装，古文也可借指军事行动。“戎”表示军旅、兵事。"
+      }
+    ]
+  },
+  {
+    "original": "身不失天下之顯名。尊爲天子，富有四海之内。宗廟饗之，子孫保之。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "顯名",
+        "referenceId": "ref-3c26ecaecef00467",
+        "senseId": "sense-ad588a00e67d81b6",
+        "senseNumber": 1,
+        "text": "“显名”〔义项1〕：显著的声名、受到广泛称誉的名声。"
+      },
+      {
+        "start": 21,
+        "end": 23,
+        "term": "宗廟",
+        "referenceId": "ref-8f0683f1f051aba6",
+        "senseId": "sense-b410e317d9bf5a66",
+        "senseNumber": 1,
+        "text": "“宗庙”〔义项1〕：祭祀祖先的庙宇，也是古代宗法、礼制的重要空间。贵族宗庙的数量、祭礼规格与身份等级相联系。"
+      }
+    ]
+  },
+  {
+    "original": "武王末受命，周公成文、武之德，追王大王、王季，上祀先公以天子之禮。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "周公",
+        "referenceId": "ref-cf9d2c0ae9935560",
+        "senseId": "sense-f3b92d1fda8d641c",
+        "senseNumber": 1,
+        "text": "“周公”〔义项1〕：姬旦，周文王之子、周武王之弟，周初重要政治人物。古代文献多把周初辅政、制礼作乐等事业与其相联系。"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "term": "追王",
+        "referenceId": "ref-49d5d897f11e118b",
+        "senseId": "sense-9b8b9f58c1a6dc62",
+        "senseNumber": 1,
+        "text": "“追王”〔义项1〕：对已经去世的先人追尊王号。“王”用作动词，指尊其为王；不是追随君王的意思。"
+      },
+      {
+        "start": 25,
+        "end": 27,
+        "term": "先公",
+        "referenceId": "ref-649dd6b91e49ba73",
+        "senseId": "sense-e2594205070b6142",
+        "senseNumber": 1,
+        "text": "“先公”〔义项1〕：先世未称王的祖先，宗庙礼制中可与追尊的先王相区别。"
+      }
+    ]
+  },
+  {
+    "original": "斯禮也，達乎諸侯、大夫，及士、庶人。父爲大夫，子爲士，葬以大夫，祭以士。父爲士，子爲大夫，葬以士，祭以大夫。期之喪達乎大夫，三年之喪達乎天子。父母之喪，無貴賤，一也。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "達",
+        "referenceId": "ref-1a7a07a86f645dbb",
+        "senseId": "sense-d3e9133de356f9ea",
+        "senseNumber": 1,
+        "text": "“达”〔义项1〕：通行、普遍适用，可用来说明某项礼制适用于不同身份等级。"
+      },
+      {
+        "start": 15,
+        "end": 17,
+        "term": "庶人",
+        "referenceId": "ref-d45e2e147ca0e827",
+        "senseId": "sense-7f83b33a6b26d521",
+        "senseNumber": 1,
+        "text": "“庶人”〔义项1〕：古代没有贵族身份和官职的一般民众，是与天子、诸侯、卿大夫等相对的身份称谓。"
+      },
+      {
+        "start": 54,
+        "end": 55,
+        "term": "期",
+        "referenceId": "ref-7265493f6067bcf7",
+        "senseId": "sense-68ea17979c5f8759",
+        "senseNumber": 1,
+        "text": "“期”〔义项1〕：满一个周期，丧礼、纪年等语境中常指满一年。与预定时日的“日期”及满一月的“期月”用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「武王、周公，其達孝矣乎！",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "周公",
+        "referenceId": "ref-3910845bfa5565b4",
+        "senseId": "sense-f3b92d1fda8d641c",
+        "senseNumber": 1,
+        "text": "“周公”〔义项1〕：姬旦，周文王之子、周武王之弟，周初重要政治人物。古代文献多把周初辅政、制礼作乐等事业与其相联系。"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "達孝",
+        "referenceId": "ref-83c6c8d5060ae19e",
+        "senseId": "sense-0a9205eced17c007",
+        "senseNumber": 1,
+        "text": "“达孝”〔义项1〕：深通孝道并能妥善实行。通常把继志、述事、礼制等实践纳入其说明。"
+      }
+    ]
+  },
+  {
+    "original": "夫孝者，善繼人之志，善述人之事者也。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "繼",
+        "referenceId": "ref-8f48359d682d29d2",
+        "senseId": "sense-6d1f2cd88d5d4a82",
+        "senseNumber": 1,
+        "text": "“继”〔义项1〕：接续、继承，可用于先人的志愿、事业或世系。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "述",
+        "referenceId": "ref-bef5e7e28dec9106",
+        "senseId": "sense-e9edcd339df35f6b",
+        "senseNumber": 1,
+        "text": "“述”〔义项1〕：记述、传述，也可表示承续、实行先人的事业；须与具体的宾语搭配辨别。"
+      }
+    ]
+  },
+  {
+    "original": "春秋脩其祖廟，陳其宗器，設其裳衣，薦其時食。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 11,
+        "term": "宗器",
+        "referenceId": "ref-1754b33115966fed",
+        "senseId": "sense-4acc82ba110e2692",
+        "senseNumber": 1,
+        "text": "“宗器”〔义项1〕：宗庙祭祀所陈列或使用的礼器、宝器，也可包括祖先所传的重要器物。"
+      },
+      {
+        "start": 19,
+        "end": 21,
+        "term": "時食",
+        "referenceId": "ref-8d4ef2b3e734a23c",
+        "senseId": "sense-5f52477ee471aa03",
+        "senseNumber": 1,
+        "text": "“时食”〔义项1〕：按季节供献的食品，是古代宗庙祭祀中随时令备办的供品。"
+      }
+    ]
+  },
+  {
+    "original": "宗廟之禮，所以序昭穆也；",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "昭穆",
+        "referenceId": "ref-77860ed9e084513f",
+        "senseId": "sense-3fd39c44deec05b1",
+        "senseNumber": 1,
+        "text": "“昭穆”〔义项1〕：宗庙中按祖先世代安排左右次序的制度。以始祖居中，其后世代递为昭、穆，用以区分辈分与祭位；具体安排随礼制而有差异。"
+      }
+    ]
+  },
+  {
+    "original": "序爵，所以辨貴賤也；序事，所以辨賢也；旅酬下爲上，所以逮賤也；燕毛，所以序齒也。",
+    "annotations": [
+      {
+        "start": 19,
+        "end": 21,
+        "term": "旅酬",
+        "referenceId": "ref-e0525545444cb49a",
+        "senseId": "sense-96e5801e745b4818",
+        "senseNumber": 1,
+        "text": "“旅酬”〔义项1〕：古代宴饮礼中众人依次举酒相酬的礼节。“旅”有众、依次遍及之义，“酬”指劝饮、回敬。"
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "term": "燕毛",
+        "referenceId": "ref-1e86973df64c8298",
+        "senseId": "sense-986f45b80339b576",
+        "senseNumber": 1,
+        "text": "“燕毛”〔义项1〕：宴饮时依年长年幼安排次序的礼节。“燕”通“宴”，“毛”借发色、毛发所见的年齿表示长幼。"
+      },
+      {
+        "start": 37,
+        "end": 38,
+        "term": "齒",
+        "referenceId": "ref-2530221cd68793ee",
+        "senseId": "sense-da03b9292fa185cc",
+        "senseNumber": 1,
+        "text": "“齿”〔义项1〕：年龄、年齿。古人可由牙齿、发色等身体征象称说年岁，故有序齿、年齿等用语。"
+      }
+    ]
+  },
+  {
+    "original": "踐其位，行其禮，奏其樂，敬其所尊，愛其所親，事死如事生，事亡如事存，孝之至也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "踐",
+        "referenceId": "ref-50769d6b7410848e",
+        "senseId": "sense-2ffbebaa9e77379c",
+        "senseNumber": 1,
+        "text": "“践”〔义项1〕：登上、处于某个位置，或承继某种地位，由践踏、履行的本义引申。"
+      },
+      {
+        "start": 29,
+        "end": 30,
+        "term": "亡",
+        "referenceId": "ref-8cee0764d322b629",
+        "senseId": "sense-044f642bfb512e27",
+        "senseNumber": 1,
+        "text": "“亡”〔义项1〕：已经去世的人，与活着、存在相对。古代丧祭文献常作这种用法。"
+      }
+    ]
+  },
+  {
+    "original": "郊社之禮，所以事上帝也。宗廟之禮，所以祀乎其先也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "郊",
+        "referenceId": "ref-f04a00214529517d",
+        "senseId": "sense-1bbdb42bda813a28",
+        "senseNumber": 1,
+        "text": "“郊”〔义项1〕：古代在都城郊外举行的祭天礼，亦可指该祭礼。礼制的地点、时节与对象历代有变化。"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "term": "社",
+        "referenceId": "ref-7aa52d893a0fb1ac",
+        "senseId": "sense-f1fe48224e209e7e",
+        "senseNumber": 1,
+        "text": "“社”〔义项1〕：土地神及祭祀土地神的场所、礼仪；古代国家以社稷象征政权，因此又可借指邦国。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "上帝",
+        "referenceId": "ref-e187b68e9039e966",
+        "senseId": "sense-45a94f870ba3ead3",
+        "senseNumber": 1,
+        "text": "“上帝”〔义项1〕：古代观念中居于至高地位的天帝，常与天命、王权及祭祀相联系。这里作为历史宗教观念的名称，不预设其与后世宗教神名相同。"
+      }
+    ]
+  },
+  {
+    "original": "明乎郊社之禮，禘嘗之義，治國其如示諸掌乎！」",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "禘",
+        "referenceId": "ref-f64b2e75f053a8cc",
+        "senseId": "sense-5282f3831f2ef1f6",
+        "senseNumber": 1,
+        "text": "“禘”〔义项1〕：古代重要宗庙祭名，涉及祭祖与追溯先祖所自出等解释；祭期、祭法在经学中有不同说法，不宜仅用一个现代祭名代替。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "嘗",
+        "referenceId": "ref-afb0bfd60ace1c7b",
+        "senseId": "sense-eb99cdfb5fb647ab",
+        "senseNumber": 1,
+        "text": "“尝”〔义项1〕：古代秋季宗庙祭礼的名称，与四时祭祀的安排相联系。不同礼书的四时祭名、时月记载并不完全一致。"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "term": "諸",
+        "referenceId": "ref-9eae0c4041a1e991",
+        "senseId": "sense-75dc8e39b39d920b",
+        "senseNumber": 1,
+        "text": "“诸”〔义项1〕：“之于”的合音兼词，兼有代词“之”与介词“于”的作用；可用于施加对象、处所等结构。"
+      }
+    ]
+  },
+  {
+    "original": "哀公問政。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "哀公",
+        "referenceId": "ref-4c81bfdf51495a13",
+        "senseId": "sense-7bf62e16d9779dc8",
+        "senseNumber": 1,
+        "text": "“哀公”〔义项1〕：春秋末年鲁国君主，名蒋，谥哀。儒家文献中多见其向孔子、弟子问政问礼的记述。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「文武之政，布在方策。",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 13,
+        "term": "方策",
+        "referenceId": "ref-429b98cea643282e",
+        "senseId": "sense-a5d99e3c449f6ac3",
+        "senseNumber": 1,
+        "text": "“方策”〔义项1〕：木板、简策等书写材料，合称时可借指记载制度、政令的文献。“策”指编连的简册。"
+      }
+    ]
+  },
+  {
+    "original": "其人存，則其政舉；其人亡，則其政息。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "舉",
+        "referenceId": "ref-b7bb5748d3c3b14b",
+        "senseId": "sense-6c4ca986cd3783bc",
+        "senseNumber": 2,
+        "text": "“举”〔义项2〕：兴起、施行，使某种制度或政事得以开展；与举荐人才义不同。"
+      }
+    ]
+  },
+  {
+    "original": "人道敏政，地道敏樹。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "敏",
+        "referenceId": "ref-58c2c1c595bdce7e",
+        "senseId": "sense-26e7e0db1456cb2b",
+        "senseNumber": 1,
+        "text": "“敏”〔义项1〕：勤敏、迅速，形容施行事务能够有效开展，也可由此联系易成、见效快之义。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "樹",
+        "referenceId": "ref-18da603ba2297424",
+        "senseId": "sense-7ec8c83555aa4c8c",
+        "senseNumber": 1,
+        "text": "“树”〔义项1〕：种植、栽培。古文中作动词，不专指树木这一类植物。"
+      }
+    ]
+  },
+  {
+    "original": "夫政也者，蒲盧也。故爲政在人，",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "蒲盧",
+        "referenceId": "ref-256ee852c315d55a",
+        "senseId": "sense-00fc7ae38daa149f",
+        "senseNumber": 1,
+        "text": "“蒲卢”〔义项1〕：古代名物，注家一说为蜾蠃，一说为蒲苇；前说联系化育，后说联系易于滋长。两说所指并非同物，应作为异释保留，不能并称为确定的单一释义。"
+      }
+    ]
+  },
+  {
+    "original": "取人以身，脩身以道，脩道以仁。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "脩",
+        "referenceId": "ref-173d069700a6fdfe",
+        "senseId": "sense-a9fb9bfbe2331ea1",
+        "senseNumber": 1,
+        "text": "“脩”〔义项1〕：修治、修养。古书常与“修”相通，可用于品行、学问等方面的自我整治。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "道",
+        "referenceId": "ref-abaa2459975fa94d",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      }
+    ]
+  },
+  {
+    "original": "仁者人也，親親爲大；",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "親親",
+        "referenceId": "ref-f25fbe9301e5c4a4",
+        "senseId": "sense-d1f477d85fda4998",
+        "senseNumber": 1,
+        "text": "“亲亲”〔义项1〕：亲爱自己的亲属。前一个“亲”是动词，后一个“亲”指亲人，属于同字复用而词性有别的结构。"
+      }
+    ]
+  },
+  {
+    "original": "義者宜也，尊賢爲大。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "義",
+        "referenceId": "ref-6b5cecdbacaccb95",
+        "senseId": "sense-e86675a616804bd6",
+        "senseNumber": 1,
+        "text": "“义”〔义项1〕：行为或处事合乎应有的正当原则。儒家常将“义”与只计较个人所得的“利”相对举。"
+      }
+    ]
+  },
+  {
+    "original": "親親之殺，尊賢之等，禮所生也。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "殺",
+        "referenceId": "ref-19c86613cc57b209",
+        "senseId": "sense-589fd0018f21b452",
+        "senseNumber": 1,
+        "text": "“杀”〔义项1〕：减等、递减，古代礼制中常用来说明亲疏、服制或待遇随关系远近而分层减轻；与杀害的用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "在下位不獲乎上，民不可得而治矣。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "獲",
+        "referenceId": "ref-87498e06a90c88fb",
+        "senseId": "sense-acc98e1aaf6d7a05",
+        "senseNumber": 1,
+        "text": "“获”〔义项1〕：得到认可、信任或支持，常见于“获乎上”一类结构，与捕获实物的本义相联系。"
+      }
+    ]
+  },
+  {
+    "original": "故君子不可以不脩身；",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "脩",
+        "referenceId": "ref-0df12c7f4e6e8176",
+        "senseId": "sense-a9fb9bfbe2331ea1",
+        "senseNumber": 1,
+        "text": "“脩”〔义项1〕：修治、修养。古书常与“修”相通，可用于品行、学问等方面的自我整治。"
+      }
+    ]
+  },
+  {
+    "original": "思脩身，不可以不事親；思事親，不可以不知人；思知人，不可以不知天。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "事",
+        "referenceId": "ref-5935c24cfc9e0714",
+        "senseId": "sense-2b7d9658892c3ee7",
+        "senseNumber": 1,
+        "text": "“事”〔义项1〕：侍奉、服务于，可用于对君主、父母、长辈等的奉事。"
+      },
+      {
+        "start": 31,
+        "end": 32,
+        "term": "天",
+        "referenceId": "ref-61f570979c5f0ba6",
+        "senseId": "sense-fba2754da0b33d5b",
+        "senseNumber": 1,
+        "text": "“天”〔义项1〕：古代思想中的天、天道或天命，可涉及自然秩序、人的禀性及政治伦理依据。不同学派、篇章对其含义的安排有别。"
+      }
+    ]
+  },
+  {
+    "original": "天下之達道五，所以行之者三。曰君臣也，父子也，夫婦也，昆弟也，朋友之交也，五者天下之達道也。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 5,
+        "term": "達道",
+        "referenceId": "ref-52a1205f930e1c1d",
+        "senseId": "sense-5fa290f3eebeb802",
+        "senseNumber": 1,
+        "text": "“达道”〔义项1〕：普遍通行的道理、常行的伦理关系。“达”有通达、共同遵行之义，不特指某一地的习俗。"
+      },
+      {
+        "start": 27,
+        "end": 29,
+        "term": "昆弟",
+        "referenceId": "ref-6cefe47f70c041bc",
+        "senseId": "sense-a2d08ea303f015a4",
+        "senseNumber": 1,
+        "text": "“昆弟”〔义项1〕：兄弟。“昆”本有兄之义，合用泛称同辈兄弟。"
+      }
+    ]
+  },
+  {
+    "original": "知、仁、勇三者，天下之達德也，",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "知",
+        "referenceId": "ref-e1ab28eda5cd164f",
+        "senseId": "sense-a5734dab44422ea3",
+        "senseNumber": 1,
+        "text": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。"
+      },
+      {
+        "start": 11,
+        "end": 13,
+        "term": "達德",
+        "referenceId": "ref-d4d0cad4b3821c99",
+        "senseId": "sense-b0ba4839a6f6a421",
+        "senseNumber": 1,
+        "text": "“达德”〔义项1〕：被认为普遍应当实行的德行、德目。“达”有通行、共同遵行之义。"
+      }
+    ]
+  },
+  {
+    "original": "所以行之者一也。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "一",
+        "referenceId": "ref-9baa54427d362a9f",
+        "senseId": "sense-f906d2e13bf0d83c",
+        "senseNumber": 1,
+        "text": "“一”〔义项1〕：用以指称统贯多种德行、实践的同一根本，在儒家诚论中通常联系真实无妄的“诚”。属于特定学术用语，不与数目字的一混同。"
+      }
+    ]
+  },
+  {
+    "original": "或生而知之，或學而知之，或困而知之，及其知之，一也。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "知",
+        "referenceId": "ref-9bb32193f7ced472",
+        "senseId": "sense-386c0316a54a15ec",
+        "senseNumber": 2,
+        "text": "“知”〔义项2〕：知道、理解、认识。既可指获得知识，也可指辨明人物、事理，与通“智”的智慧义应分开。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "困",
+        "referenceId": "ref-6d31a2f4f9c16a3a",
+        "senseId": "sense-a15f236a7519d70b",
+        "senseNumber": 1,
+        "text": "“困”〔义项1〕：困惑、遭遇理解上的阻碍，因而意识到需要求知。与贫困、被围困等用法应分开。"
+      }
+    ]
+  },
+  {
+    "original": "或安而行之，或利而行之，或勉強而行之；及其成功，一也。」",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 15,
+        "term": "勉強",
+        "referenceId": "ref-f709698d8eb8dd5e",
+        "senseId": "sense-6f4aaa8675a126d6",
+        "senseNumber": 1,
+        "text": "“勉强”〔义项1〕：努力勉励自己去做，需要用功而后实行。古代修养论中与安然而行、因利而行相对，不专表示现代汉语勉强答应的非自愿语感。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「好學近乎知，力行近乎仁，知恥近乎勇。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "知",
+        "referenceId": "ref-a566a4e7c53fb177",
+        "senseId": "sense-a5734dab44422ea3",
+        "senseNumber": 1,
+        "text": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "力行",
+        "referenceId": "ref-329fe1f4c138c159",
+        "senseId": "sense-8c5699775055abf7",
+        "senseNumber": 1,
+        "text": "“力行”〔义项1〕：努力实行、切实践行，强调付诸行动而不只停于言说。"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "知恥",
+        "referenceId": "ref-6440652e673ee1e4",
+        "senseId": "sense-55357283ea4e03fe",
+        "senseNumber": 1,
+        "text": "“知耻”〔义项1〕：能够辨认不合道义的行为并感到羞耻，是古代儒家论勇、论修养的用语。"
+      }
+    ]
+  },
+  {
+    "original": "知斯三者，則知所以脩身；知所以脩身，則知所以治人；知所以治人，則知所以治天下國家矣。「",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "脩",
+        "referenceId": "ref-368869bac539fd61",
+        "senseId": "sense-a9fb9bfbe2331ea1",
+        "senseNumber": 1,
+        "text": "“脩”〔义项1〕：修治、修养。古书常与“修”相通，可用于品行、学问等方面的自我整治。"
+      },
+      {
+        "start": 38,
+        "end": 40,
+        "term": "國家",
+        "referenceId": "ref-736beaeb7bc71d07",
+        "senseId": "sense-f00cd16f2421a1d5",
+        "senseNumber": 1,
+        "text": "“国家”〔义项1〕：古代文献中可兼指诸侯之国与卿大夫之家；也可概指政治共同体。须按时代、上下文区分，不宜一律套用现代民族国家的含义。"
+      }
+    ]
+  },
+  {
+    "original": "凡爲天下國家有九經，曰脩身也，尊賢也，親親也，敬大臣也，體羣臣也，子庶民也，來百工也，柔遠人也，懷諸侯也。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "經",
+        "referenceId": "ref-3f87e839d96345af",
+        "senseId": "sense-754990f24995ae08",
+        "senseNumber": 1,
+        "text": "“经”〔义项1〕：常行的法则、治理的基本准则。由经线、常道等意义引申，与经典篇籍的名词义有关而不相同。"
+      },
+      {
+        "start": 28,
+        "end": 29,
+        "term": "體",
+        "referenceId": "ref-09f4451e7a764488",
+        "senseId": "sense-d42b7fcfb065716b",
+        "senseNumber": 1,
+        "text": "“体”〔义项1〕：设身处地体察、体恤别人；用作动词时可带臣属等人物群体为宾语。"
+      },
+      {
+        "start": 33,
+        "end": 34,
+        "term": "子",
+        "referenceId": "ref-b00de2ddbb71f4c1",
+        "senseId": "sense-3a026463f4f11eae",
+        "senseNumber": 1,
+        "text": "“子”〔义项1〕：把……当作子女而爱护。“子”由子女名词转作动词，是古代政治伦理中的比拟用法。"
+      },
+      {
+        "start": 38,
+        "end": 39,
+        "term": "來",
+        "referenceId": "ref-2e8c2d8c8581cf21",
+        "senseId": "sense-c065c7ed57492303",
+        "senseNumber": 1,
+        "text": "“来”〔义项1〕：招来、使到来，作使动词，可用于招徕人才、工匠或远方来者。"
+      },
+      {
+        "start": 39,
+        "end": 41,
+        "term": "百工",
+        "referenceId": "ref-bf1c524e35bfa336",
+        "senseId": "sense-ca95ad9078ab2134",
+        "senseNumber": 1,
+        "text": "“百工”〔义项1〕：从事各类制作、营造等技艺的工匠。“百”泛指众多，并非固定计数为一百种。"
+      },
+      {
+        "start": 43,
+        "end": 44,
+        "term": "柔",
+        "referenceId": "ref-27a9e4c17224f932",
+        "senseId": "sense-9546f51b31c502d2",
+        "senseNumber": 1,
+        "text": "“柔”〔义项1〕：安抚、怀柔，采取使对方安定、亲附的方式相待；与柔弱的性质义不同。"
+      },
+      {
+        "start": 48,
+        "end": 49,
+        "term": "懷",
+        "referenceId": "ref-ea06a3e3d0d5d177",
+        "senseId": "sense-cb46c97235791ebe",
+        "senseNumber": 1,
+        "text": "“怀”〔义项1〕：安抚、使人归附，古代政治文献中常用于诸侯、远方来者等。"
+      }
+    ]
+  },
+  {
+    "original": "脩身則道立，尊賢則不惑，親親則諸父昆弟不怨，敬大臣則不眩，體羣臣則士之報禮重，子庶民則百姓勸，來百工則財用足，柔遠人則四方歸之，懷諸侯則天下畏之。「",
+    "annotations": [
+      {
+        "start": 27,
+        "end": 28,
+        "term": "眩",
+        "referenceId": "ref-6e75a5e1939ff9c2",
+        "senseId": "sense-e0dacf9dfdccaccd",
+        "senseNumber": 1,
+        "text": "“眩”〔义项1〕：迷乱、不明判断，也可表示受惑而不能辨明事情。"
+      },
+      {
+        "start": 45,
+        "end": 46,
+        "term": "勸",
+        "referenceId": "ref-91799ed1879db015",
+        "senseId": "sense-8c70c07068293c38",
+        "senseNumber": 1,
+        "text": "“劝”〔义项1〕：受到勉励、因而努力行事；也可作及物动词表示勉励别人，不专指用话语劝说。"
+      }
+    ]
+  },
+  {
+    "original": "齊明盛服，非禮不動，所以脩身也；去讒遠色，賤貨而貴德，所以勸賢也；尊其位，重其禄，同其好惡，所以勸親親也；官盛任使，所以勸大臣也；忠信重禄，所以勸士也；時使薄斂，所以勸百姓也；",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "齊明",
+        "referenceId": "ref-5f74754d89645f86",
+        "senseId": "sense-a352dcfa967ee208",
+        "senseNumber": 1,
+        "text": "“齐明”〔义项1〕：斋戒而洁净身心，为祭祀或重要礼仪作准备。“齐”通“斋”，“明”有洁净、明洁的解释。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "盛服",
+        "referenceId": "ref-0c3f3798f06ec91f",
+        "senseId": "sense-337a95445fd2334b",
+        "senseNumber": 1,
+        "text": "“盛服”〔义项1〕：穿着正式而完备的礼服，也可指所穿的礼服。用于祭祀、朝会等重大仪式。"
+      },
+      {
+        "start": 53,
+        "end": 57,
+        "term": "官盛任使",
+        "referenceId": "ref-13cfe09645394b8f",
+        "senseId": "sense-88010ce67b0f81bf",
+        "senseNumber": 1,
+        "text": "“官盛任使”〔义项1〕：备足属官供任用、使令，古代论述对大臣的支持方式时可用。此四字是官署组织与用人安排的紧缩表达。"
+      },
+      {
+        "start": 78,
+        "end": 80,
+        "term": "薄斂",
+        "referenceId": "ref-76eefbe1e5ce28d7",
+        "senseId": "sense-25be8cb9a6e82069",
+        "senseNumber": 1,
+        "text": "“薄敛”〔义项1〕：减轻赋税、征敛。“薄”表示轻，“敛”是收取财物的征收行为。"
+      }
+    ]
+  },
+  {
+    "original": "日省月試，既廩稱事，所以勸百工也；",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "日省月試",
+        "referenceId": "ref-807f315e6816041c",
+        "senseId": "sense-b33d33eff988eb75",
+        "senseNumber": 1,
+        "text": "“日省月试”〔义项1〕：按日察看、按月考核，形容对工作成果进行持续检验。“省”是审察，“试”是考察、检验。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "既廩",
+        "referenceId": "ref-eb606eeab2223830",
+        "senseId": "sense-60a560e623a178cf",
+        "senseNumber": 1,
+        "text": "“既廪”〔义项1〕：给发禄食、粮食。“既”古注常读如“饩”，给付食物；“廪”与粮食、禄食有关。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "稱",
+        "referenceId": "ref-63234acc65de2037",
+        "senseId": "sense-f864a42267d7853a",
+        "senseNumber": 1,
+        "text": "“称”〔义项1〕：与某种尺度相合、相称，强调分量或待遇与工作、身份等相适应。"
+      }
+    ]
+  },
+  {
+    "original": "送往迎來，嘉善而矜不能，所以柔遠人也，",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "矜",
+        "referenceId": "ref-865819e4f33677d2",
+        "senseId": "sense-bfaff1d417b7d627",
+        "senseNumber": 1,
+        "text": "“矜”〔义项1〕：怜惜、体谅，对处境困难或力有不及者加以关怀。与庄重、夸耀等义分开。"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "不能",
+        "referenceId": "ref-4a661611a23168eb",
+        "senseId": "sense-cd6b5695262f183a",
+        "senseNumber": 1,
+        "text": "“不能”〔义项1〕：能力不足、某些事情做不到；古文中可名词化，指有此种困难的人。"
+      }
+    ]
+  },
+  {
+    "original": "繼絶世，舉廢國，治亂持危，朝聘以時，厚往而薄來，所以懷諸侯也。「",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "繼絶世",
+        "referenceId": "ref-ff1a64e7faa3d10a",
+        "senseId": "sense-4b1d5e67bcd38757",
+        "senseNumber": 1,
+        "text": "“继绝世”〔义项1〕：使已经断绝的世系得到延续，古代可涉及为绝后者立后、恢复受封家族等政治礼制行为。"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "term": "朝聘",
+        "referenceId": "ref-8e65bb229427465a",
+        "senseId": "sense-9d48895aa20b16c6",
+        "senseNumber": 1,
+        "text": "“朝聘”〔义项1〕：朝见和聘问。通常“朝”指诸侯朝见天子或相互朝见，“聘”指遣使访问，是古代诸侯交往的礼制形式。"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "term": "厚往而薄來",
+        "referenceId": "ref-8e2e302fd8cb55f1",
+        "senseId": "sense-e9cbf1caa2cfc0eb",
+        "senseNumber": 1,
+        "text": "“厚往薄来”〔义项1〕：赠送给对方的礼物丰厚，收受对方的礼物从薄。常见于古代怀柔诸侯、远人的政治交往论述。"
+      }
+    ]
+  },
+  {
+    "original": "凡爲天下國家有九經，所以行之者一也。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "經",
+        "referenceId": "ref-52c40fb9a5c88679",
+        "senseId": "sense-754990f24995ae08",
+        "senseNumber": 1,
+        "text": "“经”〔义项1〕：常行的法则、治理的基本准则。由经线、常道等意义引申，与经典篇籍的名词义有关而不相同。"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "term": "一",
+        "referenceId": "ref-b6f851faa17548d9",
+        "senseId": "sense-f906d2e13bf0d83c",
+        "senseNumber": 1,
+        "text": "“一”〔义项1〕：用以指称统贯多种德行、实践的同一根本，在儒家诚论中通常联系真实无妄的“诚”。属于特定学术用语，不与数目字的一混同。"
+      }
+    ]
+  },
+  {
+    "original": "凡事豫則立，不豫則廢。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "豫",
+        "referenceId": "ref-85cdbea6475c4cfb",
+        "senseId": "sense-0673e46a413d6b38",
+        "senseNumber": 1,
+        "text": "“豫”〔义项1〕：同“预”，预先准备、事先筹划。与安乐、犹豫等义分开。"
+      }
+    ]
+  },
+  {
+    "original": "言前定則不跲，事前定則不困，行前定則不疚，道前定則不窮。「",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "跲",
+        "referenceId": "ref-afff90749ba6d551",
+        "senseId": "sense-25cfb1b269a10b72",
+        "senseNumber": 1,
+        "text": "“跲”〔义项1〕：绊住、受到阻碍，引申为言语窘迫、说不下去。"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "term": "疚",
+        "referenceId": "ref-be95fb9744f69da4",
+        "senseId": "sense-880942dfae317f56",
+        "senseNumber": 1,
+        "text": "“疚”〔义项1〕：内心惭愧、悔恨或不安，古文修养论中常用于自省后是否有愧。"
+      }
+    ]
+  },
+  {
+    "original": "在下位不獲乎上，民不可得而治矣；",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "獲",
+        "referenceId": "ref-bb7b2266bc65a68d",
+        "senseId": "sense-acc98e1aaf6d7a05",
+        "senseNumber": 1,
+        "text": "“获”〔义项1〕：得到认可、信任或支持，常见于“获乎上”一类结构，与捕获实物的本义相联系。"
+      }
+    ]
+  },
+  {
+    "original": "獲乎上有道，不信乎朋友，不獲乎上矣；信乎朋友有道，不順乎親，不信乎朋友矣；順乎親有道，反諸身不誠，不順乎親矣；誠身有道，不明乎善，不誠乎身矣。「",
+    "annotations": [
+      {
+        "start": 43,
+        "end": 44,
+        "term": "反",
+        "referenceId": "ref-e402a8ea6b9e2d8e",
+        "senseId": "sense-f4e417143e47685c",
+        "senseNumber": 1,
+        "text": "“反”〔义项1〕：回转、返回，引申为回到自身加以审察。与违反、反对等义不同。"
+      },
+      {
+        "start": 44,
+        "end": 45,
+        "term": "諸",
+        "referenceId": "ref-d3457662ec9c20df",
+        "senseId": "sense-75dc8e39b39d920b",
+        "senseNumber": 1,
+        "text": "“诸”〔义项1〕：“之于”的合音兼词，兼有代词“之”与介词“于”的作用；可用于施加对象、处所等结构。"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "term": "誠",
+        "referenceId": "ref-c2e0dd1cbc4af240",
+        "senseId": "sense-b8c0b1b7b446b8af",
+        "senseNumber": 1,
+        "text": "“诚”〔义项1〕：真实而无虚假。在儒家修养论中，既可表示真实的心意，也可表示使心意达到真实无妄的工夫。"
+      }
+    ]
+  },
+  {
+    "original": "誠者，天之道也；誠之者，人之道也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "誠",
+        "referenceId": "ref-85e47fd6a9f8cfe5",
+        "senseId": "sense-b8c0b1b7b446b8af",
+        "senseNumber": 1,
+        "text": "“诚”〔义项1〕：真实而无虚假。在儒家修养论中，既可表示真实的心意，也可表示使心意达到真实无妄的工夫。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "道",
+        "referenceId": "ref-769313c3041a2ae0",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "誠之",
+        "referenceId": "ref-3043cabcc9ff702e",
+        "senseId": "sense-2a8e674680c24210",
+        "senseNumber": 1,
+        "text": "“诚之”〔义项1〕：使自身的心意与行为达到真实无妄。“诚”用作动词，是儒家诚论中对主动修养工夫的表述。"
+      }
+    ]
+  },
+  {
+    "original": "誠者不勉而中，不思而得，從容中道，聖人也。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "中",
+        "referenceId": "ref-508d6a0437ab4caf",
+        "senseId": "sense-edccbcfd8b080f6a",
+        "senseNumber": 2,
+        "text": "“中”〔义项2〕：符合目标、标准或恰当的分寸。用作动词，与方位词“中间”、名词“内心”等义不同。"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "從容",
+        "referenceId": "ref-71837dcf3ac6cc0c",
+        "senseId": "sense-23fe24cd18fd1fa4",
+        "senseNumber": 1,
+        "text": "“从容”〔义项1〕：不急迫、不勉强，行动自然合宜；与单纯速度缓慢或无所事事不同。"
+      }
+    ]
+  },
+  {
+    "original": "誠之者，擇善而固執之者也。「",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "固執",
+        "referenceId": "ref-e9827d4b63b78fa9",
+        "senseId": "sense-178b795e02e00673",
+        "senseNumber": 1,
+        "text": "“固执”〔义项1〕：坚定地持守，不轻易放弃。“固”是牢固，“执”是持守；古代劝学文献中常取褒义，与现代拒绝合理意见的贬义用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "博學之，審問之，慎思之，明辨之，篤行之。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "博學",
+        "referenceId": "ref-dc476b7a42568b58",
+        "senseId": "sense-d2f71e587e5311e4",
+        "senseNumber": 1,
+        "text": "“博学”〔义项1〕：广泛地学习、涉猎知识；既可说学习方式，也可形容知识广博。"
+      },
+      {
+        "start": 4,
+        "end": 6,
+        "term": "審問",
+        "referenceId": "ref-e0e8e5d1860aeb1a",
+        "senseId": "sense-3faad209837393a2",
+        "senseNumber": 1,
+        "text": "“审问”〔义项1〕：详细地询问、审察疑难，是古代学习方法用语；不专指司法机关对人的讯问。"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "篤行",
+        "referenceId": "ref-a8672c360a149437",
+        "senseId": "sense-be06a49471efa169",
+        "senseNumber": 1,
+        "text": "“笃行”〔义项1〕：坚定而切实地实行。“笃”重笃实、坚厚，强调把所学落实为行动。"
+      }
+    ]
+  },
+  {
+    "original": "有弗學，學之弗能弗措也；有弗問，問之弗知弗措也；有弗思，思之弗得弗措也；有弗辨，辨之弗明弗措也；有弗行，行之弗篤弗措也。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "措",
+        "referenceId": "ref-0b760ca844cf909c",
+        "senseId": "sense-94ae312db41a0db3",
+        "senseNumber": 1,
+        "text": "“措”〔义项1〕：放下、停止。古代劝学语句中可指暂且搁置某项探求或实践，常与否定词连用。"
+      },
+      {
+        "start": 55,
+        "end": 56,
+        "term": "篤",
+        "referenceId": "ref-7d8db55ed7d885f5",
+        "senseId": "sense-429583bca0df0763",
+        "senseNumber": 2,
+        "text": "“笃”〔义项2〕：笃实、切实而坚定，可形容行为、学问或心志；与增厚、加重的动词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "人一能之，己百之；人十能之，己千之。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "百",
+        "referenceId": "ref-64cdd83eb3ef90e2",
+        "senseId": "sense-cfe1bccfddb93685",
+        "senseNumber": 1,
+        "text": "“百”〔义项1〕：数词用作动词，表示用百倍的努力或做上百次。常以夸张的倍数强调用功的程度，不必当作精确计量。"
+      }
+    ]
+  },
+  {
+    "original": "果能此道矣，雖愚必明，雖柔必強。「",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "明",
+        "referenceId": "ref-f56f73b8ffff6404",
+        "senseId": "sense-449df196424fab07",
+        "senseNumber": 2,
+        "text": "“明”〔义项2〕：明白、通晓、能辨明事理；可形容认识清晰，也可作动词表示理解。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "柔",
+        "referenceId": "ref-fa49c9d773c72e5b",
+        "senseId": "sense-f19f2dbe154ac0ee",
+        "senseNumber": 2,
+        "text": "“柔”〔义项2〕：柔弱、不强，与强、刚相对。用于人的资质、性格时不必带有道德贬义。"
+      }
+    ]
+  },
+  {
+    "original": "自誠明，謂之性。自明誠，謂之教。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "自",
+        "referenceId": "ref-c9eb9d97c90d334a",
+        "senseId": "sense-677681270a51fb0e",
+        "senseNumber": 1,
+        "text": "“自”〔义项1〕：从、由，表示来源、起点或途径。与指称自身的代词义不同。"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "term": "誠",
+        "referenceId": "ref-0f1f365f20c946b3",
+        "senseId": "sense-b8c0b1b7b446b8af",
+        "senseNumber": 1,
+        "text": "“诚”〔义项1〕：真实而无虚假。在儒家修养论中，既可表示真实的心意，也可表示使心意达到真实无妄的工夫。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "明",
+        "referenceId": "ref-88ae8782cbda35f9",
+        "senseId": "sense-449df196424fab07",
+        "senseNumber": 2,
+        "text": "“明”〔义项2〕：明白、通晓、能辨明事理；可形容认识清晰，也可作动词表示理解。"
+      }
+    ]
+  },
+  {
+    "original": "誠則明矣，明則誠矣。「",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "誠",
+        "referenceId": "ref-628a98c9868b6864",
+        "senseId": "sense-b8c0b1b7b446b8af",
+        "senseNumber": 1,
+        "text": "“诚”〔义项1〕：真实而无虚假。在儒家修养论中，既可表示真实的心意，也可表示使心意达到真实无妄的工夫。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "明",
+        "referenceId": "ref-75dfbd89c2ec746e",
+        "senseId": "sense-449df196424fab07",
+        "senseNumber": 2,
+        "text": "“明”〔义项2〕：明白、通晓、能辨明事理；可形容认识清晰，也可作动词表示理解。"
+      }
+    ]
+  },
+  {
+    "original": "唯天下至誠，爲能盡其性；能盡其性，則能盡人之性；能盡人之性，則能盡物之性；能盡物之性，則可以贊天地之化育；可以贊天地之化育，則可以與天地參矣。「",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "盡",
+        "referenceId": "ref-1ea70c6f9cfac2f8",
+        "senseId": "sense-c6b964ad43d72bfe",
+        "senseNumber": 1,
+        "text": "“尽”〔义项1〕：使充分实现、达到应有的程度。与耗尽、终结等常见用法有关而侧重点不同。"
+      },
+      {
+        "start": 46,
+        "end": 47,
+        "term": "贊",
+        "referenceId": "ref-e7b902f1aebc60b5",
+        "senseId": "sense-702b904846a8ba49",
+        "senseNumber": 1,
+        "text": "“赞”〔义项1〕：辅助、助成，使某种事业或作用得以完成。与称赞、赞美的用法不同。"
+      },
+      {
+        "start": 68,
+        "end": 69,
+        "term": "參",
+        "referenceId": "ref-275a939c963c5704",
+        "senseId": "sense-3a93527040d1a30e",
+        "senseNumber": 1,
+        "text": "“参”〔义项1〕：参与并列，形成三方相参的关系。用于天、地、人之论时，常表示人与天地相参而立。"
+      }
+    ]
+  },
+  {
+    "original": "其次致曲。曲能有誠，",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "曲",
+        "referenceId": "ref-b64962a4bf01a353",
+        "senseId": "sense-adb12f8e469e6e76",
+        "senseNumber": 1,
+        "text": "“曲”〔义项1〕：局部、一端，不是完整的全部。古代修养论可用来讨论从某一方面的善行逐步扩充。"
+      }
+    ]
+  },
+  {
+    "original": "誠則形，形則著，著則明，明則動，動則變，變則化。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "形",
+        "referenceId": "ref-fdde4a2d184afe4c",
+        "senseId": "sense-5f3ee1bb5f87b8eb",
+        "senseNumber": 1,
+        "text": "“形”〔义项1〕：显现、表现出来。可说内在情状通过外在言行显现。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "著",
+        "referenceId": "ref-8effd414e05e0cc3",
+        "senseId": "sense-43dc8a451682502a",
+        "senseNumber": 1,
+        "text": "“著”〔义项1〕：显明、显露；也可用作使动，表示使人看见、使其突出。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "動",
+        "referenceId": "ref-4aca0462f367b24a",
+        "senseId": "sense-6fb0c864c61920cf",
+        "senseNumber": 1,
+        "text": "“动”〔义项1〕：使人受到感动、影响，或使事物发生变动。与身体移动的用法分义。"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "term": "化",
+        "referenceId": "ref-c087f851298a5c9f",
+        "senseId": "sense-eefa22e0875022c5",
+        "senseNumber": 1,
+        "text": "“化”〔义项1〕：使人或事物发生转变，伦理论述中常指德行产生的感化作用，也可广指变化。"
+      }
+    ]
+  },
+  {
+    "original": "唯天下至誠爲能化。「",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "化",
+        "referenceId": "ref-92c07004f683ca11",
+        "senseId": "sense-eefa22e0875022c5",
+        "senseNumber": 1,
+        "text": "“化”〔义项1〕：使人或事物发生转变，伦理论述中常指德行产生的感化作用，也可广指变化。"
+      }
+    ]
+  },
+  {
+    "original": "至誠之道，可以前知。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "前知",
+        "referenceId": "ref-37bc1a35f043313d",
+        "senseId": "sense-99177ab54eefc95b",
+        "senseNumber": 1,
+        "text": "“前知”〔义项1〕：预先知道尚未发生或尚未显明的事情。“前”用来表示时间在先。"
+      }
+    ]
+  },
+  {
+    "original": "國家將興，必有禎祥；國家將亡，必有妖孽。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "禎祥",
+        "referenceId": "ref-0f661df45cfd2777",
+        "senseId": "sense-e2e96508bc45a3d6",
+        "senseNumber": 1,
+        "text": "“祯祥”〔义项1〕：古人认为预示吉庆的祥瑞征兆，是传统灾祥观的用语，不等同于经过验证的预测方法。"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "term": "妖孽",
+        "referenceId": "ref-b2a3dcb9539200cd",
+        "senseId": "sense-b6f17734a6ee1a6f",
+        "senseNumber": 1,
+        "text": "“妖孽”〔义项1〕：古人认为预示灾祸、政治变乱的异常现象，属于传统灾异解释体系。此义不指现代口语对人的辱称。"
+      }
+    ]
+  },
+  {
+    "original": "見乎蓍龜，動乎四體。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "蓍龜",
+        "referenceId": "ref-3a6f00cf53d94eac",
+        "senseId": "sense-863ac33100add45b",
+        "senseNumber": 1,
+        "text": "“蓍龟”〔义项1〕：蓍草和龟甲，借指古代筮与卜的方法。筮以蓍草等推演数象，卜以龟甲等灼裂取兆，是不同的占问形式。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "四體",
+        "referenceId": "ref-e07ff859a2e53df2",
+        "senseId": "sense-34178eaefa422bf6",
+        "senseNumber": 1,
+        "text": "“四体”〔义项1〕：四肢、身体的外在举止。古代观察言行的论述可用来指人的仪态所表现的情状。"
+      }
+    ]
+  },
+  {
+    "original": "禍福將至，善，必先知之；不善，必先知之。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "善",
+        "referenceId": "ref-32382685cc568a57",
+        "senseId": "sense-13bf8bf668faa36c",
+        "senseNumber": 1,
+        "text": "“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。"
+      }
+    ]
+  },
+  {
+    "original": "故至誠如神。「",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "如",
+        "referenceId": "ref-e1a1a3b73de4d6f2",
+        "senseId": "sense-74cae3d9db0f28c4",
+        "senseNumber": 1,
+        "text": "“如”〔义项1〕：如同、好像、仿佛，用于比较或描述某种感受，不必表示两者实为同一事物。"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "term": "神",
+        "referenceId": "ref-f3e805a99143f853",
+        "senseId": "sense-736f6d58a5ce9add",
+        "senseNumber": 1,
+        "text": "“神”〔义项1〕：神妙、难以察知而作用显著，用来形容能力或变化的不可测知；与神灵实体的名词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "誠者自成也；而道，自道也。「",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "誠",
+        "referenceId": "ref-609629395de7a577",
+        "senseId": "sense-b8c0b1b7b446b8af",
+        "senseNumber": 1,
+        "text": "“诚”〔义项1〕：真实而无虚假。在儒家修养论中，既可表示真实的心意，也可表示使心意达到真实无妄的工夫。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "道",
+        "referenceId": "ref-d86e6b0a3f4a8c0b",
+        "senseId": "sense-b00cc35354e2d114",
+        "senseNumber": 3,
+        "text": "“道”〔义项3〕：通“导”，引导、使循某种方向行进。与言说、道路及道义的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "誠者，物之終始，不誠無物。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "物",
+        "referenceId": "ref-9412a5f2a57b0edc",
+        "senseId": "sense-0a927429d78574cb",
+        "senseNumber": 1,
+        "text": "“物”〔义项1〕：事物，既可指具体存在，也可包括人、事务与行为。在哲学论述中，其范围通常比现代“物品”宽广。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "終始",
+        "referenceId": "ref-a17eee252235b30f",
+        "senseId": "sense-fc883d92994165e3",
+        "senseNumber": 1,
+        "text": "“终始”〔义项1〕：结束与开始，合指事情从开始到完成的过程。“终始”与“始终”都可见于古文。"
+      }
+    ]
+  },
+  {
+    "original": "是故君子誠之爲貴。「",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "誠之",
+        "referenceId": "ref-ae859656e72553d1",
+        "senseId": "sense-2a8e674680c24210",
+        "senseNumber": 1,
+        "text": "“诚之”〔义项1〕：使自身的心意与行为达到真实无妄。“诚”用作动词，是儒家诚论中对主动修养工夫的表述。"
+      }
+    ]
+  },
+  {
+    "original": "誠者非自成己而已也，",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "成己",
+        "referenceId": "ref-16f52a3ad137ab28",
+        "senseId": "sense-e5e5fbebf0c3f3ef",
+        "senseNumber": 1,
+        "text": "“成己”〔义项1〕：成就自身的德性与修养，是古代儒家诚论中与“成物”相对而相贯通的用语。"
+      }
+    ]
+  },
+  {
+    "original": "所以成物也。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "成物",
+        "referenceId": "ref-0f11de88da8f5a69",
+        "senseId": "sense-2ef27d5b6adfba53",
+        "senseNumber": 1,
+        "text": "“成物”〔义项1〕：帮助他人或事物成就其应有的性质、作用，儒家诚论中常与“成己”并举。"
+      }
+    ]
+  },
+  {
+    "original": "成己，仁也；成物，知也。性之德也，合外内之道也。「故時措之宜也。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "知",
+        "referenceId": "ref-cf5cffb6fccef8d1",
+        "senseId": "sense-a5734dab44422ea3",
+        "senseNumber": 1,
+        "text": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。"
+      },
+      {
+        "start": 26,
+        "end": 28,
+        "term": "時措",
+        "referenceId": "ref-ae289d911d4367c9",
+        "senseId": "sense-b83c908252070d8f",
+        "senseNumber": 1,
+        "text": "“时措”〔义项1〕：依适当的时机施行、措置。“时”是合于时宜，“措”是施置。"
+      }
+    ]
+  },
+  {
+    "original": "故至誠無息。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "息",
+        "referenceId": "ref-ab7bf52fee53ef0f",
+        "senseId": "sense-8097fecf718e5c2f",
+        "senseNumber": 1,
+        "text": "“息”〔义项1〕：停止、间断。与呼吸、休息、生长等用法应按搭配区分。"
+      }
+    ]
+  },
+  {
+    "original": "不息則久，久則徵，",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "徵",
+        "referenceId": "ref-c33ee755b1aec261",
+        "senseId": "sense-0a75afdeb8a4a0ef",
+        "senseNumber": 1,
+        "text": "“徵”〔义项1〕：证据、验证，也可指能够观察到的征验。古书常用来说明制度或道理须有可考之据。"
+      }
+    ]
+  },
+  {
+    "original": "徵則悠遠，悠遠則博厚，博厚則高明。「",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "悠遠",
+        "referenceId": "ref-3d7c58f779b0e339",
+        "senseId": "sense-61119b5f86dd340c",
+        "senseNumber": 1,
+        "text": "“悠远”〔义项1〕：长久、深远，可形容时间延续或德行影响的范围。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "博厚",
+        "referenceId": "ref-8b6d0ab95a0da86b",
+        "senseId": "sense-b02c6ebc3976358e",
+        "senseNumber": 1,
+        "text": "“博厚”〔义项1〕：广大而深厚，既可形容地域、容量，也可比喻德行、功用的深广。"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "term": "高明",
+        "referenceId": "ref-793325a0046d15b5",
+        "senseId": "sense-5829f94183cc7b93",
+        "senseNumber": 1,
+        "text": "“高明”〔义项1〕：高大而光明，古代天地、德行论述可取此复合意义；与现代单纯称赞技艺高明的用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "博厚，所以載物也；高明，所以覆物也；悠久，所以成物也。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "載",
+        "referenceId": "ref-d754affec6ef7f3c",
+        "senseId": "sense-06b06ac3bb35182c",
+        "senseNumber": 1,
+        "text": "“载”〔义项1〕：承托、容纳，使人或物有所依托。可用于实物，也可用于抽象事理的容载比喻。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "覆",
+        "referenceId": "ref-45124de33fbc7df3",
+        "senseId": "sense-c744a7256ade32a0",
+        "senseNumber": 2,
+        "text": "“覆”〔义项2〕：从上面遮盖、覆盖，可用于天地庇覆、遮护等意象；与倾覆的动词义不同。"
+      },
+      {
+        "start": 23,
+        "end": 25,
+        "term": "成物",
+        "referenceId": "ref-449a812665ecf9f4",
+        "senseId": "sense-2ef27d5b6adfba53",
+        "senseNumber": 1,
+        "text": "“成物”〔义项1〕：帮助他人或事物成就其应有的性质、作用，儒家诚论中常与“成己”并举。"
+      }
+    ]
+  },
+  {
+    "original": "博厚配地，高明配天，悠久無疆。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "配",
+        "referenceId": "ref-443ba1a66531c419",
+        "senseId": "sense-986d141bdd1d493a",
+        "senseNumber": 1,
+        "text": "“配”〔义项1〕：相配、相参，与某种对象在德行、功用或地位上相应。"
+      }
+    ]
+  },
+  {
+    "original": "如此者，不見而章，不動而變，無爲而成。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "見",
+        "referenceId": "ref-8d6587dff945ea30",
+        "senseId": "sense-6b7797e252199dbf",
+        "senseNumber": 1,
+        "text": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "章",
+        "referenceId": "ref-a47de9b5abdf6f29",
+        "senseId": "sense-b4a27ba761d4c371",
+        "senseNumber": 1,
+        "text": "“章”〔义项1〕：通“彰”，显明、彰著。与篇章、纹章的名词义不同。"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "term": "無爲",
+        "referenceId": "ref-c88cca2075142efc",
+        "senseId": "sense-b7eb3ae7cf245c47",
+        "senseNumber": 1,
+        "text": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。"
+      }
+    ]
+  },
+  {
+    "original": "天地之道，可壹言而盡也。其爲物不貳，則其生物不測。「",
+    "annotations": [
+      {
+        "start": 16,
+        "end": 17,
+        "term": "貳",
+        "referenceId": "ref-6e8d09a620ad1312",
+        "senseId": "sense-5e392677339bf7d5",
+        "senseNumber": 1,
+        "text": "“贰”〔义项1〕：二、两样，引申为不专一、有二心或前后不一；须按具体搭配确定。"
+      }
+    ]
+  },
+  {
+    "original": "天地之道：博也，厚也，高也，明也，悠也，久也。",
+    "annotations": [
+      {
+        "start": 17,
+        "end": 18,
+        "term": "悠",
+        "referenceId": "ref-84e70e078eaf83e7",
+        "senseId": "sense-66012d15632eb9a8",
+        "senseNumber": 1,
+        "text": "“悠”〔义项1〕：长、远，形容时间绵延或距离辽远。"
+      }
+    ]
+  },
+  {
+    "original": "今夫天，斯昭昭之多，及其無窮也，日月星辰繫焉，萬物覆焉。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "昭昭",
+        "referenceId": "ref-f02b238c44e7b671",
+        "senseId": "sense-ddac63ecb6e1747a",
+        "senseNumber": 1,
+        "text": "“昭昭”〔义项1〕：明亮、显明的样子。叠用强调其可见、可察的状态。"
+      },
+      {
+        "start": 25,
+        "end": 26,
+        "term": "覆",
+        "referenceId": "ref-e55a0475d58447fc",
+        "senseId": "sense-c744a7256ade32a0",
+        "senseNumber": 2,
+        "text": "“覆”〔义项2〕：从上面遮盖、覆盖，可用于天地庇覆、遮护等意象；与倾覆的动词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "今夫地，一撮土之多，及其廣厚，載華嶽而不重，振河海而不洩，萬物載焉。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "撮",
+        "referenceId": "ref-8b9de41b6cb1ab57",
+        "senseId": "sense-f3025aa6220e70ef",
+        "senseNumber": 1,
+        "text": "“撮”〔义项1〕：一小撮土，以手指撮取的一点土。古代比喻可由少量与广大相对，强调积小成大或整体作用。"
+      },
+      {
+        "start": 22,
+        "end": 23,
+        "term": "振",
+        "referenceId": "ref-20ddb208f41a0e8a",
+        "senseId": "sense-8ec9898048dc21e4",
+        "senseNumber": 1,
+        "text": "“振”〔义项1〕：收摄、容纳，古书用于大地容纳江河等表述；与振动、奋起及赈济等义应分开。"
+      }
+    ]
+  },
+  {
+    "original": "今夫山，一卷石之多，及其廣大，草木生之，禽獸居之，寶藏興焉。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "卷石",
+        "referenceId": "ref-8e1e5e108c9e0a93",
+        "senseId": "sense-2ddbe0cab0496ff0",
+        "senseNumber": 1,
+        "text": "“卷石”〔义项1〕：拳头大小或一小块的石头，古注常由卷曲、拳握的形象解释其小。与卷轴的“卷”用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "今夫水，一勺之多，及其不測，黿鼉、鮫龍、魚鼈生焉，貨財殖焉。詩曰：『惟天之命，於穆不已』",
+    "annotations": [
+      {
+        "start": 14,
+        "end": 16,
+        "term": "黿鼉",
+        "referenceId": "ref-662bfd2aee364cb7",
+        "senseId": "sense-8adeeff2c5ab6682",
+        "senseNumber": 1,
+        "text": "“黿鼉”〔义项1〕：鼋与鼍两类水生动物的合称。鼋属大型鳖类，鼍通常联系扬子鳄一类，古书用其列举水中生物。"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "term": "殖",
+        "referenceId": "ref-3cf472042ab0e8e7",
+        "senseId": "sense-3f80ee56805c0b9d",
+        "senseNumber": 1,
+        "text": "“殖”〔义项1〕：生长、增多、积聚，可用于生物繁殖，也可用于财货的增殖。"
+      }
+    ]
+  },
+  {
+    "original": "蓋曰天之所以爲天也。『於乎不顯，文王之德之純！』",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 15,
+        "term": "不顯",
+        "referenceId": "ref-7270991a251dc4ab",
+        "senseId": "sense-6260c8d33ae86732",
+        "senseNumber": 1,
+        "text": "“不显”〔义项1〕：古代诗语可把“不显”理解为反诘赞叹，即“岂不显明”；另有“不”作发语、不取否定的解释。与通常否定显露之义须区分。"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "term": "純",
+        "referenceId": "ref-b6ae26aae2ccef43",
+        "senseId": "sense-48f5c76917102313",
+        "senseNumber": 1,
+        "text": "“纯”〔义项1〕：纯一、无杂，古代修养论常形容德行或诚心始终如一。"
+      }
+    ]
+  },
+  {
+    "original": "蓋曰文王之所以爲文也，純亦不已。「",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 12,
+        "term": "純",
+        "referenceId": "ref-4e41e2cc1feea3d1",
+        "senseId": "sense-48f5c76917102313",
+        "senseNumber": 1,
+        "text": "“纯”〔义项1〕：纯一、无杂，古代修养论常形容德行或诚心始终如一。"
+      }
+    ]
+  },
+  {
+    "original": "大哉聖人之道！",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "聖人",
+        "referenceId": "ref-f2bfe735bf3a1508",
+        "senseId": "sense-170d0cc52e0842fc",
+        "senseNumber": 1,
+        "text": "“圣人”〔义项1〕：古代思想中智慧、德行达到最高境界的理想人物称谓；各家所赋予的能力与政治角色并不完全相同。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "道",
+        "referenceId": "ref-90db6f70968aa74f",
+        "senseId": "sense-9f88d7627dad0e39",
+        "senseNumber": 1,
+        "text": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。"
+      }
+    ]
+  },
+  {
+    "original": "洋洋乎發育萬物，峻極于天。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "洋洋",
+        "referenceId": "ref-4c1fd90e8fd97d1f",
+        "senseId": "sense-ac832d71c973bccf",
+        "senseNumber": 1,
+        "text": "“洋洋”〔义项1〕：广大、充满而流行的样子，可形容气象、德行或作用的盛大。"
+      },
+      {
+        "start": 8,
+        "end": 10,
+        "term": "峻極",
+        "referenceId": "ref-bc24dab7a52ee6e4",
+        "senseId": "sense-d8334933cb601e03",
+        "senseNumber": 1,
+        "text": "“峻极”〔义项1〕：高大而达到极点。“峻”是高，“极”是至，常用于赞叹道、德或山岳的崇高。"
+      }
+    ]
+  },
+  {
+    "original": "優優大哉！禮儀三百，威儀三千，",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "優優",
+        "referenceId": "ref-d8dd430efd592e66",
+        "senseId": "sense-e88250c608221e9d",
+        "senseNumber": 1,
+        "text": "“优优”〔义项1〕：宽裕、盛大的样子，古代颂赞文辞常用叠词加强其充足、广大之意。"
+      },
+      {
+        "start": 10,
+        "end": 12,
+        "term": "威儀",
+        "referenceId": "ref-a37e10f5595a4251",
+        "senseId": "sense-42765aab24f17f91",
+        "senseNumber": 1,
+        "text": "“威仪”〔义项1〕：具有礼仪规范的仪容和举止，包括姿态、进退、容貌等，不只是外表的威势。"
+      }
+    ]
+  },
+  {
+    "original": "待其人然後行。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "行",
+        "referenceId": "ref-c8179a8640ee823f",
+        "senseId": "sense-4d00380718fd51cf",
+        "senseNumber": 1,
+        "text": "“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "故曰：苟不至德，至道不凝焉。」\n「",
+    "annotations": [
+      {
+        "start": 11,
+        "end": 12,
+        "term": "凝",
+        "referenceId": "ref-541d2f5e34ee06b6",
+        "senseId": "sense-69531c6d966001d6",
+        "senseNumber": 1,
+        "text": "“凝”〔义项1〕：凝聚、成就、落实；由物质凝结的意象引申为道理、事业得以形成。"
+      }
+    ]
+  },
+  {
+    "original": "故君子尊德性而道問學，致廣大而盡精微，極高明而道中庸。温故而知新，敦厚以崇禮。「",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "道",
+        "referenceId": "ref-8ec9665b977f807b",
+        "senseId": "sense-2748af8a619e0c08",
+        "senseNumber": 4,
+        "text": "“道”〔义项4〕：循着、通过某种途径，用来表示达到某种认识或境地的方法；与引导、言说等义分开。"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "精微",
+        "referenceId": "ref-2cc5ab2944ab83a9",
+        "senseId": "sense-bad86dd79bef9457",
+        "senseNumber": 1,
+        "text": "“精微”〔义项1〕：精细而幽微，不容易粗略看出的细节与道理。"
+      },
+      {
+        "start": 33,
+        "end": 35,
+        "term": "敦厚",
+        "referenceId": "ref-30ba4f62cd1df965",
+        "senseId": "sense-8d006fd0fe5f8d2b",
+        "senseNumber": 1,
+        "text": "“敦厚”〔义项1〕：笃实、厚重，形容德行、学养或待人的态度不轻薄。"
+      }
+    ]
+  },
+  {
+    "original": "是故居上不驕，爲下不倍；國有道，其言足以興；國無道，其默足以容。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "倍",
+        "referenceId": "ref-6394e30c9241de07",
+        "senseId": "sense-4eef7cef596629a4",
+        "senseNumber": 1,
+        "text": "“倍”〔义项1〕：通“背”，背离、违背；与数量加倍之义不同。"
+      },
+      {
+        "start": 20,
+        "end": 21,
+        "term": "興",
+        "referenceId": "ref-f1df0cb5c139ae84",
+        "senseId": "sense-2b51bb06057a1ae9",
+        "senseNumber": 1,
+        "text": "“兴”〔义项1〕：兴起、被举用，政治修养论中可表示得到任用、施展才德；与单纯产生兴致的义项不同。"
+      },
+      {
+        "start": 30,
+        "end": 31,
+        "term": "容",
+        "referenceId": "ref-64b65a3f61d140e7",
+        "senseId": "sense-6c8f2850f21c15d2",
+        "senseNumber": 1,
+        "text": "“容”〔义项1〕：容纳、使有安身之处；用于人的处境时可表示能够存身、不受排斥。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：『既明且哲，以保其身。』",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "哲",
+        "referenceId": "ref-2effbecf0b239039",
+        "senseId": "sense-da5b5af4dfb1e477",
+        "senseNumber": 1,
+        "text": "“哲”〔义项1〕：聪明而有识见，能够辨明事理。古文可单用，也常与“明”连用。"
+      }
+    ]
+  },
+  {
+    "original": "其此之謂與！」",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 4,
+        "term": "此之謂",
+        "referenceId": "ref-0cae12752a414d53",
+        "senseId": "sense-34f3aa79612ce3db",
+        "senseNumber": 1,
+        "text": "“此之谓”〔义项1〕：“谓此”的倒置形式，即说的就是这个。“之”帮助构成宾语前置，不按领属的“的”理解。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「愚而好自用，賤而好自專，",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "自用",
+        "referenceId": "ref-3936f3c29069f71f",
+        "senseId": "sense-163143db9e7ea9fa",
+        "senseNumber": 1,
+        "text": "“自用”〔义项1〕：专任自己的见解、才能，不肯审察他人的意见；“用”指采用、任用。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "賤",
+        "referenceId": "ref-cb810b35c6f71679",
+        "senseId": "sense-8a5461a87a7a5af4",
+        "senseNumber": 1,
+        "text": "“贱”〔义项1〕：古代社会等级中地位较低，与“贵”相对。用于身份描述时反映当时的等级制度，不等同于词库对人的价值评定。"
+      }
+    ]
+  },
+  {
+    "original": "生乎今之世，反古之道。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "反古",
+        "referenceId": "ref-3e0aca4a661c2fb1",
+        "senseId": "sense-b531da1932b4b22e",
+        "senseNumber": 1,
+        "text": "“反古”〔义项1〕：返回、恢复古代的制度或做法。“反”通“返”；与反对古代的意思相反。"
+      }
+    ]
+  },
+  {
+    "original": "如此者，烖及其身者也。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "烖",
+        "referenceId": "ref-db194d3f55a6be57",
+        "senseId": "sense-d052858aae185947",
+        "senseNumber": 1,
+        "text": "“烖”〔义项1〕：同“灾”，灾祸、灾害。古籍中“烖”“灾”“災”存在不同传写字形。"
+      }
+    ]
+  },
+  {
+    "original": "非天子不議禮，不制度，不考文。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "制度",
+        "referenceId": "ref-bc3ca402d2c27f00",
+        "senseId": "sense-3f6d48c55d5be292",
+        "senseNumber": 1,
+        "text": "“制度”〔义项1〕：制定法度、规定制度。“制”作动词，“度”是法度；与现代作为一个整体名词的“制度”应分开。"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "考文",
+        "referenceId": "ref-65965b551527c8b8",
+        "senseId": "sense-7fcacebfa8ef2de2",
+        "senseNumber": 1,
+        "text": "“考文”〔义项1〕：考订、统一文字书写的规范，古代政治礼制论述中可与议礼、制度并列。"
+      }
+    ]
+  },
+  {
+    "original": "今天下車同軌，書同文，行同倫。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "軌",
+        "referenceId": "ref-7ee54f7f23994913",
+        "senseId": "sense-99208d49768ac2b4",
+        "senseNumber": 1,
+        "text": "“轨”〔义项1〕：车两轮之间的距离，也可指车轮留下的辙迹。古代“同轨”常用来说明车制、交通规范的统一。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "倫",
+        "referenceId": "ref-840511032a763ccc",
+        "senseId": "sense-bc617f62c8fe961a",
+        "senseNumber": 1,
+        "text": "“伦”〔义项1〕：人际关系的条理、共同遵循的伦理准则；与“同类”的伦在用法上不同。"
+      }
+    ]
+  },
+  {
+    "original": "雖有其位，苟無其德，不敢作禮樂焉；雖有其德，苟無其位，亦不敢作禮樂焉。」",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 13,
+        "term": "作",
+        "referenceId": "ref-bfdc3e63f4232be5",
+        "senseId": "sense-5fb933a14d101bb8",
+        "senseNumber": 1,
+        "text": "“作”〔义项1〕：创制、制作，使原先没有的礼制、器物或事业建立起来。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「吾説夏禮，杞不足徵也。吾學殷禮，有宋存焉。吾學周禮，今用之，吾從周。",
+    "annotations": [
+      {
+        "start": 9,
+        "end": 10,
+        "term": "杞",
+        "referenceId": "ref-f0da3eaafa4bb8ff",
+        "senseId": "sense-63d607358d4d1dd2",
+        "senseNumber": 1,
+        "text": "“杞”〔义项1〕：古代诸侯国名，传统以为夏王后裔的封国，古籍讨论夏礼时常提到其保存先代礼制的情况。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "徵",
+        "referenceId": "ref-4e0bf90239cebbac",
+        "senseId": "sense-0a75afdeb8a4a0ef",
+        "senseNumber": 1,
+        "text": "“徵”〔义项1〕：证据、验证，也可指能够观察到的征验。古书常用来说明制度或道理须有可考之据。"
+      },
+      {
+        "start": 21,
+        "end": 22,
+        "term": "宋",
+        "referenceId": "ref-65ba462090cefe2c",
+        "senseId": "sense-20d2db2acc925d08",
+        "senseNumber": 1,
+        "text": "“宋”〔义项1〕：古代诸侯国名，传统以为殷商后裔的封国。讨论殷礼时可指其所传的制度与文献。"
+      }
+    ]
+  },
+  {
+    "original": "王天下有三重焉，其寡過矣乎！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "三重",
+        "referenceId": "ref-f1ff5b1ec770d50e",
+        "senseId": "sense-0ca0b97bf5f7f3e0",
+        "senseNumber": 1,
+        "text": "“三重”〔义项1〕：古代王者治理中三项受到重视的事务，传统多联系议礼、制度、考文。“重”表示重大，具体释说应与所在礼制论述对读。"
+      }
+    ]
+  },
+  {
+    "original": "上焉者雖善無徵，",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "上焉者",
+        "referenceId": "ref-1161b0c6a26d208e",
+        "senseId": "sense-d30bec1806738f4f",
+        "senseNumber": 1,
+        "text": "“上焉者”〔义项1〕：处于前代、上古的制度或人物。在有关礼制考证的论述中可取时间在前之义，与居上位者义须区分。"
+      }
+    ]
+  },
+  {
+    "original": "無徵不信，不信民弗從；",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "徵",
+        "referenceId": "ref-31fae06fb28c270d",
+        "senseId": "sense-0a75afdeb8a4a0ef",
+        "senseNumber": 1,
+        "text": "“徵”〔义项1〕：证据、验证，也可指能够观察到的征验。古书常用来说明制度或道理须有可考之据。"
+      }
+    ]
+  },
+  {
+    "original": "下焉者雖善不尊，不尊不信，不信民弗從。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "尊",
+        "referenceId": "ref-efe5374db137f81a",
+        "senseId": "sense-4149aa2e3dd99288",
+        "senseNumber": 1,
+        "text": "“尊”〔义项1〕：受到尊崇、具有公认的地位或权威；与尊敬他人的及物动词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "故君子之道，本諸身，徵諸庶民，",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "徵",
+        "referenceId": "ref-9e2ff83db8ce991b",
+        "senseId": "sense-0a75afdeb8a4a0ef",
+        "senseNumber": 1,
+        "text": "“徵”〔义项1〕：证据、验证，也可指能够观察到的征验。古书常用来说明制度或道理须有可考之据。"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "庶民",
+        "referenceId": "ref-620acb61167c3ac4",
+        "senseId": "sense-f055ced305ee05ef",
+        "senseNumber": 1,
+        "text": "“庶民”〔义项1〕：一般民众、众百姓。“庶”有众、多的意思；古代社会身份论述中常与贵族、在位者相对。"
+      }
+    ]
+  },
+  {
+    "original": "考諸三王而不繆，建諸天地而不悖，質諸鬼神而無疑，百世以俟聖人而不惑。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "三王",
+        "referenceId": "ref-4e736fc9549e65b4",
+        "senseId": "sense-753bf60209613886",
+        "senseNumber": 1,
+        "text": "“三王”〔义项1〕：夏、商、周三代受称述的王者，通常联系夏禹、商汤、周文王或武王。不同文献的具体名单可能有差异，应保留三代之总称义。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "繆",
+        "referenceId": "ref-e195b91f7ff976a8",
+        "senseId": "sense-7ddda315e55bdbd6",
+        "senseNumber": 1,
+        "text": "“缪”〔义项1〕：通“谬”，差错、不合，常见于考证礼制、义理是否相合的古代论述。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "悖",
+        "referenceId": "ref-5dc4be5dd2d7eec3",
+        "senseId": "sense-52dc33097fd347fe",
+        "senseNumber": 2,
+        "text": "“悖”〔义项2〕：违背、相抵触，形容事物或原则之间不能相容的关系。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "質",
+        "referenceId": "ref-bf3a3e7a28a5f2ed",
+        "senseId": "sense-1926bcb5024ff778",
+        "senseNumber": 1,
+        "text": "“质”〔义项1〕：质询、求证、验证，向某种对象或准则考核其是否合当；与质朴、性质等名词义不同。"
+      },
+      {
+        "start": 27,
+        "end": 28,
+        "term": "俟",
+        "referenceId": "ref-4430be77fb4fa6d2",
+        "senseId": "sense-353f710db44a9a50",
+        "senseNumber": 1,
+        "text": "“俟”〔义项1〕：等待、等候某种时机或结果。"
+      }
+    ]
+  },
+  {
+    "original": "質諸鬼神而無疑，知天也；百世以俟聖人而不惑，知人也。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "質",
+        "referenceId": "ref-60de5b3f8f0d598b",
+        "senseId": "sense-1926bcb5024ff778",
+        "senseNumber": 1,
+        "text": "“质”〔义项1〕：质询、求证、验证，向某种对象或准则考核其是否合当；与质朴、性质等名词义不同。"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "term": "俟",
+        "referenceId": "ref-e43463976fd2464e",
+        "senseId": "sense-353f710db44a9a50",
+        "senseNumber": 1,
+        "text": "“俟”〔义项1〕：等待、等候某种时机或结果。"
+      }
+    ]
+  },
+  {
+    "original": "是故君子動而世爲天下道，行而世爲天下法，言而世爲天下則。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "道",
+        "referenceId": "ref-727f8528e3ac049e",
+        "senseId": "sense-b00cc35354e2d114",
+        "senseNumber": 3,
+        "text": "“道”〔义项3〕：通“导”，引导、使循某种方向行进。与言说、道路及道义的用法分开。"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "term": "法",
+        "referenceId": "ref-0ebe17f53f81eabc",
+        "senseId": "sense-111dc19c8c1862fe",
+        "senseNumber": 1,
+        "text": "“法”〔义项1〕：以……为榜样，仿效、取法。用作动词，与法律、法度的名词义不同。"
+      },
+      {
+        "start": 26,
+        "end": 27,
+        "term": "則",
+        "referenceId": "ref-4349b77bc8dafa7d",
+        "senseId": "sense-7f64aa651e9db07d",
+        "senseNumber": 1,
+        "text": "“则”〔义项1〕：法则、标准、可供取法的样式。与连接分句表示结果的连词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "遠之則有望，近之則不厭。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "望",
+        "referenceId": "ref-783ec1192ef6dde9",
+        "senseId": "sense-2669bec7da6e6478",
+        "senseNumber": 1,
+        "text": "“望”〔义项1〕：仰望、敬仰，指对人物的德行、声名有所向慕；与希望、看望的用法不同。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "厭",
+        "referenceId": "ref-fee7d5d005556c49",
+        "senseId": "sense-4a66b7745133d06e",
+        "senseNumber": 2,
+        "text": "“厌”〔义项2〕：厌倦、感到满足而不再愿意接近某事物；可用于论学习、交往等。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：『在彼無惡，在此無射。庶幾夙夜，以永終譽。』",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 13,
+        "term": "射",
+        "referenceId": "ref-26ae0ae8cea33aad",
+        "senseId": "sense-9a3d3090c577bc67",
+        "senseNumber": 2,
+        "text": "“射”〔义项2〕：古代诗语中可通“斁”，训为厌倦、怠慢。与射箭的“射”属于不同用法。"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "term": "庶幾",
+        "referenceId": "ref-7d2d5e8c42d3bfec",
+        "senseId": "sense-7a8c14e8608eca54",
+        "senseNumber": 1,
+        "text": "“庶几”〔义项1〕：希望、但愿，古代诗文中可用于表达愿望；另有近于、差不多的用法，须分义。"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "夙夜",
+        "referenceId": "ref-1fa47e2e1caa6c38",
+        "senseId": "sense-ce6f31d36e69fbff",
+        "senseNumber": 1,
+        "text": "“夙夜”〔义项1〕：早与晚，常合指日夜、不间断。“夙”是早，古代诗文常借此形容勤勉。"
+      }
+    ]
+  },
+  {
+    "original": "君子未有不如此而蚤有譽於天下者也。」",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "蚤",
+        "referenceId": "ref-924831325822ebf9",
+        "senseId": "sense-1fc66d56264bab35",
+        "senseNumber": 1,
+        "text": "“蚤”〔义项1〕：通“早”，时间在先、很早；与昆虫跳蚤的名词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "仲尼祖述堯舜，憲章文武，上律天時，下襲水土。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "仲尼",
+        "referenceId": "ref-162d792d7796a5d5",
+        "senseId": "sense-ee5edea234f38ffb",
+        "senseNumber": 1,
+        "text": "“仲尼”〔义项1〕：孔子的字。孔子名丘，春秋末年鲁国人，是儒家学派的重要奠基者；古籍以“仲尼”称其人。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "祖述",
+        "referenceId": "ref-8d6b0da3ddf545fb",
+        "senseId": "sense-5dc1bffad04d8d21",
+        "senseNumber": 1,
+        "text": "“祖述”〔义项1〕：遵循并传述先人的道与事业。“祖”有以为本始、尊而法之的意思，“述”是传述、承续。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "憲章",
+        "referenceId": "ref-d67ec5ed7acbfc9e",
+        "senseId": "sense-5ca72ab75dd0621d",
+        "senseNumber": 1,
+        "text": "“宪章”〔义项1〕：以为法则而遵行。“宪”“章”均与法度、明定的规范相联系，古文中可连用作动词。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "律",
+        "referenceId": "ref-b830ff878e93928a",
+        "senseId": "sense-cd6604ebe1295944",
+        "senseNumber": 1,
+        "text": "“律”〔义项1〕：以……为法则、遵循，古文可用于取法天时等关系；与律令、音律的名词义不同。"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "term": "襲",
+        "referenceId": "ref-5c2ce7cee24f5e55",
+        "senseId": "sense-02e2471e9effa039",
+        "senseNumber": 1,
+        "text": "“袭”〔义项1〕：承袭、因循，表示顺承已有的条件或准则；与突然袭击的动词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "譬如天地之無不持載，無不覆幬，譬如四時之錯行，如日月之代明。",
+    "annotations": [
+      {
+        "start": 12,
+        "end": 14,
+        "term": "覆幬",
+        "referenceId": "ref-1190d139675f84e3",
+        "senseId": "sense-2d88f599e9384809",
+        "senseNumber": 1,
+        "text": "“覆帱”〔义项1〕：覆盖、庇护。“帱”有覆盖之义，合用可形容天地广被万物的作用。"
+      },
+      {
+        "start": 20,
+        "end": 22,
+        "term": "錯行",
+        "referenceId": "ref-cd4f363fd3789518",
+        "senseId": "sense-d73ad6b67b50223e",
+        "senseNumber": 1,
+        "text": "“错行”〔义项1〕：交错、轮流运行，常用于四时等按次序变化的现象；“错”不取错误义。"
+      }
+    ]
+  },
+  {
+    "original": "萬物並育而不相害，道並行而不相悖。",
+    "annotations": [
+      {
+        "start": 15,
+        "end": 16,
+        "term": "悖",
+        "referenceId": "ref-7f42010d7f460b62",
+        "senseId": "sense-52dc33097fd347fe",
+        "senseNumber": 2,
+        "text": "“悖”〔义项2〕：违背、相抵触，形容事物或原则之间不能相容的关系。"
+      }
+    ]
+  },
+  {
+    "original": "小德川流，大德敦化，",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "敦化",
+        "referenceId": "ref-79302ba250208ac4",
+        "senseId": "sense-a54496cda40fb8e6",
+        "senseNumber": 1,
+        "text": "“敦化”〔义项1〕：深厚而能化育、使变化，是古代论德与天地功用时的用语。“敦”取厚、笃实之义。"
+      }
+    ]
+  },
+  {
+    "original": "此天地之所以爲大也。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "大",
+        "referenceId": "ref-a5ee8ecd334b20c6",
+        "senseId": "sense-3110609225db5fda",
+        "senseNumber": 1,
+        "text": "“大”〔义项1〕：广大、规模宏阔，也可用来赞叹德行、作用的深广；与年长、重要等义按具体搭配区分。"
+      }
+    ]
+  },
+  {
+    "original": "唯天下至聖，爲能聰明叡知，足以有臨也；寬裕温柔，足以有容也；發強剛毅，足以有執也；齊莊中正，足以有敬也；文理密察，足以有别也。",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 12,
+        "term": "叡知",
+        "referenceId": "ref-8e475864b3e62e06",
+        "senseId": "sense-ee30ad39de724e8e",
+        "senseNumber": 1,
+        "text": "“叡知”〔义项1〕：聪明睿智。“叡”同“睿”，“知”通“智”，合用形容认识深明、判断通达。"
+      },
+      {
+        "start": 16,
+        "end": 17,
+        "term": "臨",
+        "referenceId": "ref-b8ef10907b0ad6d1",
+        "senseId": "sense-7ab1f426516ef918",
+        "senseNumber": 1,
+        "text": "“临”〔义项1〕：居上而治理、面对并主持事务；与临近、到来等用法分开。"
+      },
+      {
+        "start": 41,
+        "end": 43,
+        "term": "齊莊",
+        "referenceId": "ref-ad64d72a2b20b4f5",
+        "senseId": "sense-559ad60490b6c116",
+        "senseNumber": 1,
+        "text": "“齐庄”〔义项1〕：严整庄重、专一恭敬的样子。“齐”可联系斋戒、整肃之义，与数量整齐的常见用法不同。"
+      },
+      {
+        "start": 52,
+        "end": 54,
+        "term": "文理",
+        "referenceId": "ref-407be1ae628bbfb6",
+        "senseId": "sense-c42e3b8ad79756c1",
+        "senseNumber": 1,
+        "text": "“文理”〔义项1〕：条理与文采、细密而有分别的组织；古代形容人的德性、辨别能力时常用。"
+      }
+    ]
+  },
+  {
+    "original": "溥博淵泉，而時出之。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "溥博",
+        "referenceId": "ref-e740344de91fbc85",
+        "senseId": "sense-016e65d5e949072d",
+        "senseNumber": 1,
+        "text": "“溥博”〔义项1〕：广大、遍及。“溥”有遍布之义，可形容知识、德行与影响范围。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "淵泉",
+        "referenceId": "ref-065c5099e74844d7",
+        "senseId": "sense-84d2d4e32faeb429",
+        "senseNumber": 1,
+        "text": "“渊泉”〔义项1〕：本指深水、泉源，古代论德时借以形容内在蓄积深厚、作用有本源而不竭。"
+      }
+    ]
+  },
+  {
+    "original": "溥博如天，淵泉如淵。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "溥博",
+        "referenceId": "ref-d9d4d96a1c42c346",
+        "senseId": "sense-016e65d5e949072d",
+        "senseNumber": 1,
+        "text": "“溥博”〔义项1〕：广大、遍及。“溥”有遍布之义，可形容知识、德行与影响范围。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "淵泉",
+        "referenceId": "ref-614568721b0fc984",
+        "senseId": "sense-84d2d4e32faeb429",
+        "senseNumber": 1,
+        "text": "“渊泉”〔义项1〕：本指深水、泉源，古代论德时借以形容内在蓄积深厚、作用有本源而不竭。"
+      }
+    ]
+  },
+  {
+    "original": "見而民莫不敬，言而民莫不信，行而民莫不説。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "見",
+        "referenceId": "ref-321ff8862d1bcaa3",
+        "senseId": "sense-6b7797e252199dbf",
+        "senseNumber": 1,
+        "text": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "term": "説",
+        "referenceId": "ref-5a97c4af517b4d53",
+        "senseId": "sense-ef3f247c924d7819",
+        "senseNumber": 1,
+        "text": "“说”〔义项1〕：通“悦”，喜悦、乐于。与言说、游说等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "是以聲名洋溢乎中國，施及蠻貃。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "中國",
+        "referenceId": "ref-a3a3778252edb88e",
+        "senseId": "sense-71fe8d1f9b3d602d",
+        "senseNumber": 1,
+        "text": "“中国”〔义项1〕：古代指王都、诸夏或中原地区，与周边地区相对；具体范围随时代、文献而变化，不等同于现代国家疆域概念。"
+      },
+      {
+        "start": 12,
+        "end": 14,
+        "term": "蠻貃",
+        "referenceId": "ref-104f6a029c282f73",
+        "senseId": "sense-1b07ddaa460baf28",
+        "senseNumber": 1,
+        "text": "“蛮貊”〔义项1〕：古代中原文献对南方、北方部分族群的概称，具体指涉随时代而变化。词条记录其历史称谓性质，不承袭族群高下的判断。"
+      }
+    ]
+  },
+  {
+    "original": "舟車所至，人力所通，天之所覆，地之所載，日月所照，霜露所隊，凡有血氣者，莫不尊親，故曰配天。",
+    "annotations": [
+      {
+        "start": 28,
+        "end": 29,
+        "term": "隊",
+        "referenceId": "ref-73aca36aefa86e5f",
+        "senseId": "sense-250c8fddf0d34605",
+        "senseNumber": 1,
+        "text": "“队”〔义项1〕：通“坠”，降落、下坠。古代描述霜露等降下时可用，与队伍的名词义不同。"
+      },
+      {
+        "start": 32,
+        "end": 34,
+        "term": "血氣",
+        "referenceId": "ref-fa16258406b876b0",
+        "senseId": "sense-2228fe95af6a0a39",
+        "senseNumber": 1,
+        "text": "“血气”〔义项1〕：本指血液与气息，古代也用来概称具有生命活动的人。“有血气者”常泛指人群，不限定某一身份。"
+      }
+    ]
+  },
+  {
+    "original": "唯天下至誠，爲能經綸天下之大經，立天下之大本，知天地之化育。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 10,
+        "term": "經綸",
+        "referenceId": "ref-eb579126df5c4763",
+        "senseId": "sense-2c4402af2115ff0d",
+        "senseNumber": 1,
+        "text": "“经纶”〔义项1〕：“经”与“纶”本与整理丝线有关，合用借指规划、组织、治理复杂事务，使之有条理。"
+      },
+      {
+        "start": 13,
+        "end": 15,
+        "term": "大經",
+        "referenceId": "ref-a0c8d181f7f0cd7d",
+        "senseId": "sense-7c9bfb667d26c233",
+        "senseNumber": 1,
+        "text": "“大经”〔义项1〕：天下人事所遵循的根本准则、重要伦理常道。“经”取常行的准则义。"
+      }
+    ]
+  },
+  {
+    "original": "夫焉有所倚？肫肫其仁！",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "倚",
+        "referenceId": "ref-87b6f6022dfe43fb",
+        "senseId": "sense-2981e76cc45dc6ef",
+        "senseNumber": 2,
+        "text": "“倚”〔义项2〕：依靠、凭借，表示以某种外在条件为支持；与偏倚的用法分义。"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "term": "肫肫",
+        "referenceId": "ref-4ae19eb6e4ee9bf7",
+        "senseId": "sense-8bdfdb9a4ab54d44",
+        "senseNumber": 1,
+        "text": "“肫肫”〔义项1〕：诚恳而笃厚的样子，叠用形容内心的真切厚实。"
+      }
+    ]
+  },
+  {
+    "original": "淵淵其淵！",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "淵淵",
+        "referenceId": "ref-2da049aff8d36431",
+        "senseId": "sense-a39d3d2679d89932",
+        "senseNumber": 1,
+        "text": "“渊渊”〔义项1〕：深沉、深远的样子，由深水之“渊”引申形容德性或认识的深厚。"
+      }
+    ]
+  },
+  {
+    "original": "浩浩其天！",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "浩浩",
+        "referenceId": "ref-24901e388c79a18e",
+        "senseId": "sense-d66fa5da6498fb5f",
+        "senseNumber": 1,
+        "text": "“浩浩”〔义项1〕：广大无际的样子，既可形容水势、天空，也可用作德量广大的比喻。"
+      }
+    ]
+  },
+  {
+    "original": "苟不固聰明聖知達天德者，其孰能知之？",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "固",
+        "referenceId": "ref-6be8fdcea523c32c",
+        "senseId": "sense-fc9d2770ba6417ba",
+        "senseNumber": 1,
+        "text": "“固”〔义项1〕：确实、本来如此，作副词加强肯定语气；与坚固、固执、顽固等用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰「衣錦尚絅」，惡其文之著也。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 7,
+        "term": "衣錦尚絅",
+        "referenceId": "ref-19390ab26dd47cf1",
+        "senseId": "sense-588a18a278d99976",
+        "senseNumber": 1,
+        "text": "“衣锦尚絅”〔义项1〕：穿有文彩的锦衣而外加薄罩衣。古代诗文借衣服的层次比喻有内在美质而不以外在炫耀为先；“衣”作动词，“尚”有加在上面之义，“絅”是薄单衣。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "著",
+        "referenceId": "ref-b4af973d57055728",
+        "senseId": "sense-43dc8a451682502a",
+        "senseNumber": 1,
+        "text": "“著”〔义项1〕：显明、显露；也可用作使动，表示使人看见、使其突出。"
+      }
+    ]
+  },
+  {
+    "original": "故君子之道，闇然而日章；小人之道，的然而日亡。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 8,
+        "term": "闇然",
+        "referenceId": "ref-b263c86f0f451ce1",
+        "senseId": "sense-0bf8dff0e7c02045",
+        "senseNumber": 1,
+        "text": "“闇然”〔义项1〕：暗淡、不显露的样子，古代伦理论述中可用来描述内在积蓄而不外炫的状态。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "章",
+        "referenceId": "ref-47c0645907bedca1",
+        "senseId": "sense-b4a27ba761d4c371",
+        "senseNumber": 1,
+        "text": "“章”〔义项1〕：通“彰”，显明、彰著。与篇章、纹章的名词义不同。"
+      },
+      {
+        "start": 17,
+        "end": 19,
+        "term": "的然",
+        "referenceId": "ref-e36f43670dc25291",
+        "senseId": "sense-4b39b4c42f6f1347",
+        "senseNumber": 1,
+        "text": "“的然”〔义项1〕：鲜明、显露的样子，与暗淡不显相对；“的”有明白、显著之义。"
+      }
+    ]
+  },
+  {
+    "original": "君子之道：淡而不厭，簡而文，温而理，知遠之近，知風之自，知微之顯，可與入德矣。",
+    "annotations": [
+      {
+        "start": 26,
+        "end": 27,
+        "term": "自",
+        "referenceId": "ref-e17d8e3a0802b813",
+        "senseId": "sense-e0290e5157a6d0f0",
+        "senseNumber": 2,
+        "text": "“自”〔义项2〕：来源、所从来之处。古文中也可由介词“从”引申为名词性用法。"
+      }
+    ]
+  },
+  {
+    "original": "詩云：「潛雖伏矣，亦孔之昭。」",
+    "annotations": [
+      {
+        "start": 10,
+        "end": 11,
+        "term": "孔",
+        "referenceId": "ref-257c35ff53fc7f1c",
+        "senseId": "sense-731f9b1ec57a6c20",
+        "senseNumber": 1,
+        "text": "“孔”〔义项1〕：很、甚，作程度副词；与孔穴的名词义不同。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "昭",
+        "referenceId": "ref-8ef5a2f55d1919e5",
+        "senseId": "sense-0a9250f6038006d0",
+        "senseNumber": 1,
+        "text": "“昭”〔义项1〕：明亮、显明、容易看见。可用于事实、德行或人的声名。"
+      }
+    ]
+  },
+  {
+    "original": "故君子内省不疚，無惡於志。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 5,
+        "term": "内省",
+        "referenceId": "ref-784cf514d586f623",
+        "senseId": "sense-114e4bb601d3d567",
+        "senseNumber": 1,
+        "text": "“内省”〔义项1〕：向内反省、审察自身的心意和行为。“省”是审察，不是省略。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "疚",
+        "referenceId": "ref-c2cd52217b0d2cfc",
+        "senseId": "sense-880942dfae317f56",
+        "senseNumber": 1,
+        "text": "“疚”〔义项1〕：内心惭愧、悔恨或不安，古文修养论中常用于自省后是否有愧。"
+      }
+    ]
+  },
+  {
+    "original": "君子所不可及者，其唯人之所不見乎！",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "及",
+        "referenceId": "ref-dbb168047847078e",
+        "senseId": "sense-8b2ee5ae508b3c20",
+        "senseNumber": 1,
+        "text": "“及”〔义项1〕：赶得上、达到某种程度。与时间接续、牵涉到的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "詩云：「相在爾室，尚不愧于屋漏。」",
+    "annotations": [
+      {
+        "start": 13,
+        "end": 15,
+        "term": "屋漏",
+        "referenceId": "ref-a38a0bd107a28bac",
+        "senseId": "sense-b0fbfec79bf83968",
+        "senseNumber": 1,
+        "text": "“屋漏”〔义项1〕：古代房屋内的西北角落，传统解释为较隐蔽之处。诗文常借其形象说明独处时的心行，不能按现代屋顶漏水理解。"
+      }
+    ]
+  },
+  {
+    "original": "故君子不動而敬，不言而信。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "敬",
+        "referenceId": "ref-2567d703c6743405",
+        "senseId": "sense-b4b361c80ca6f6bd",
+        "senseNumber": 2,
+        "text": "“敬”〔义项2〕：使人敬重、受到敬重；与自身持恭敬态度的意义区分。"
+      },
+      {
+        "start": 11,
+        "end": 12,
+        "term": "信",
+        "referenceId": "ref-0edf5579a2a413bc",
+        "senseId": "sense-40388d106db5b92e",
+        "senseNumber": 2,
+        "text": "“信”〔义项2〕：使人信任、受到信任；词语取结果或使动的意义，与自己诚实守约的德目义不同。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：「奏假無言，時靡有争。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "奏假",
+        "referenceId": "ref-7f99073951f976d2",
+        "senseId": "sense-3142c3533a29ac1d",
+        "senseNumber": 1,
+        "text": "“奏假”〔义项1〕：进达、到达，古代祭祀诗文可用来形容礼仪奏进而神灵感格。“假”有至、格的解释，与虚假的“假”不同。"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "term": "靡",
+        "referenceId": "ref-250a1a327690f330",
+        "senseId": "sense-963877ccf1e47d38",
+        "senseNumber": 1,
+        "text": "“靡”〔义项1〕：无、没有，古代否定词，可置于动词前；与奢靡、倾倒等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "是故君子不賞而民勸，不怒而民威於鈇鉞。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "勸",
+        "referenceId": "ref-48ee09f37adee66d",
+        "senseId": "sense-8c70c07068293c38",
+        "senseNumber": 1,
+        "text": "“劝”〔义项1〕：受到勉励、因而努力行事；也可作及物动词表示勉励别人，不专指用话语劝说。"
+      },
+      {
+        "start": 16,
+        "end": 18,
+        "term": "鈇鉞",
+        "referenceId": "ref-4dd7a1463573819f",
+        "senseId": "sense-99667e97696fea78",
+        "senseNumber": 1,
+        "text": "“鈇钺”〔义项1〕：鈇与钺均为斧类兵器、刑具，古代也作为征伐和刑罚权威的象征，合用可借指严厉的刑威。"
+      }
+    ]
+  },
+  {
+    "original": "詩曰：「不顯惟德，百辟其刑之。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "不顯",
+        "referenceId": "ref-2eb8e5ee220aac66",
+        "senseId": "sense-6260c8d33ae86732",
+        "senseNumber": 1,
+        "text": "“不显”〔义项1〕：古代诗语可把“不显”理解为反诘赞叹，即“岂不显明”；另有“不”作发语、不取否定的解释。与通常否定显露之义须区分。"
+      },
+      {
+        "start": 9,
+        "end": 11,
+        "term": "百辟",
+        "referenceId": "ref-a7d517a8f8712ffa",
+        "senseId": "sense-78d85fa6cdfe1c22",
+        "senseNumber": 1,
+        "text": "“百辟”〔义项1〕：众诸侯、群臣。“百”泛指众多，“辟”是君主、君长的古称。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "刑",
+        "referenceId": "ref-d2064c509689a0e4",
+        "senseId": "sense-18e6e4c264d2f0c9",
+        "senseNumber": 1,
+        "text": "“刑”〔义项1〕：通“型”，作为法式而效法。与刑罚、杀戮的名词或动词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "是故君子篤恭而天下平。",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "篤恭",
+        "referenceId": "ref-9dcd84666afee45e",
+        "senseId": "sense-7c48e87b32e34b9a",
+        "senseNumber": 1,
+        "text": "“笃恭”〔义项1〕：笃实、深厚而恭敬，古代修养论中可用来概括内在德行与外在敬慎相合的状态。"
+      }
+    ]
+  },
+  {
+    "original": "詩云：「予懷明德，不大聲以色。」",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 5,
+        "term": "予",
+        "referenceId": "ref-a52b158458bb7072",
+        "senseId": "sense-0fbe89c77b1ea55e",
+        "senseNumber": 1,
+        "text": "“予”〔义项1〕：第一人称代词，我。古代诗文及引语中常用作自称。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "懷",
+        "referenceId": "ref-20733a6ebaca9a92",
+        "senseId": "sense-4ddcc962e571ef64",
+        "senseNumber": 2,
+        "text": "“怀”〔义项2〕：怀念、珍重、心中持有，与安抚归附的政治用法分开。"
+      },
+      {
+        "start": 6,
+        "end": 8,
+        "term": "明德",
+        "referenceId": "ref-44c321dc1842dda2",
+        "senseId": "sense-6e7466c06105d11c",
+        "senseNumber": 1,
+        "text": "“明德”〔义项1〕：光明正大的德行。儒家修养论常把彰显、保持这种德行作为学习的目标；“明”修饰“德”。"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "term": "色",
+        "referenceId": "ref-1b5c9d2e1b6f0f4e",
+        "senseId": "sense-96535b8ed16828ce",
+        "senseNumber": 1,
+        "text": "“色”〔义项1〕：面色、神情、外在表情；与泛指颜色或男女容貌之美的用法有交集而侧重点不同。"
+      }
+    ]
+  },
+  {
+    "original": "子曰：「聲色之於以化民，末也。詩曰『德輶如毛』，",
+    "annotations": [
+      {
+        "start": 4,
+        "end": 6,
+        "term": "聲色",
+        "referenceId": "ref-ab7965674795daa8",
+        "senseId": "sense-0a71a0b1e1680e62",
+        "senseNumber": 1,
+        "text": "“声色”〔义项1〕：说话的声音与面部表情，合指外在表现；与音乐、女色等其他古代用法分开。"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "term": "末",
+        "referenceId": "ref-8855c9f63d97b8d8",
+        "senseId": "sense-7d562996ee63f294",
+        "senseNumber": 1,
+        "text": "“末”〔义项1〕：树木的梢头，引申为事物的枝节、次要部分，与“本”相对。"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "term": "輶",
+        "referenceId": "ref-b0b66a9cd1284121",
+        "senseId": "sense-ca3bb871d13dd928",
+        "senseNumber": 1,
+        "text": "“輶”〔义项1〕：轻，形容分量小；古代诗文也可用来比喻德行作用的轻微、无形而不费力。"
+      }
+    ]
+  },
+  {
+    "original": "毛猶有倫；『上天之載，無聲無臭』，",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "倫",
+        "referenceId": "ref-8ed9a20ffc7599bd",
+        "senseId": "sense-d2dced68641e5ad2",
+        "senseNumber": 2,
+        "text": "“伦”〔义项2〕：同类、可相比的事物，由类属、条理的意义引申；与人伦关系的用法分义。"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "term": "載",
+        "referenceId": "ref-480b423758b1ed5c",
+        "senseId": "sense-d26c2d66f76b8455",
+        "senseNumber": 2,
+        "text": "“载”〔义项2〕：事情、作为，古代诗语有此解释；与承载、记载、计年的常见用法分义。"
+      },
+      {
+        "start": 14,
+        "end": 15,
+        "term": "臭",
+        "referenceId": "ref-517593fc0d62484b",
+        "senseId": "sense-2b4d43864623ac88",
+        "senseNumber": 1,
+        "text": "“臭”〔义项1〕：气味的总称，古代可用于香气和难闻气味，不专指恶臭。"
+      }
+    ]
+  },
+  {
+    "original": "至矣！」",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "至",
+        "referenceId": "ref-2056fe8d6eea21d9",
+        "senseId": "sense-6360e5064af322e6",
+        "senseNumber": 1,
+        "text": "“至”〔义项1〕：最高的程度、极处。也可用于感叹，称述某种状态达到极点。"
+      }
+    ]
+  }
+]

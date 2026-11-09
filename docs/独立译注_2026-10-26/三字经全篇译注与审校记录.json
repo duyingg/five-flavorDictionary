@@ -1,0 +1,2571 @@
+[
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 0,
+    "original": "人之初，性本善。",
+    "translation": "人刚出生的时候，本性原是善的。",
+    "notes": "“性”〔义项1〕：人或事物禀有的性质、资质。古代人性论讨论人的情感、德性与天命时，常以“性”为核心概念，各家对其本原与善恶有不同解释。\n“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-82a10f9dd07415be",
+      "ref-18c7e1d827ca7e05"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 1,
+    "original": "性相近，習相遠。",
+    "translation": "人的本性原本相近，后天习惯却使彼此逐渐不同。",
+    "notes": "“习”〔义项1〕：学习、反复实践以及在环境中长期形成的习惯，古代人性论也用来说明后天经历对人的影响；不专指个人爱好。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d872b7d8c81c62fe"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 2,
+    "original": "苟不教，性乃遷。",
+    "translation": "如果缺少教育，本性就可能随外界影响而改变。",
+    "notes": "“苟”〔义项2〕：如果、假使，提出一种假设条件；与诚然、姑且、苟且等古代用法分义。\n“迁”〔义项1〕：迁移、改变，古代讨论习性、风俗时可指性质或行为发生变化。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3137d7a1f6fa8893",
+      "ref-799e8b7a0f249e81"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 3,
+    "original": "教之道，貴以專。",
+    "translation": "教育的方法，贵在专心而持续。",
+    "notes": "“专”〔义项1〕：专一、集中而不分散，可用于学习、处理事务的态度，也可表示力量、意志集中。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f31798019fd2b223"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 4,
+    "original": "昔孟母，擇隣處。",
+    "translation": "从前孟子的母亲，为了适宜的环境选择住处。",
+    "notes": "“孟母”〔义项1〕：孟子的母亲，传统记述多以择邻、断织等故事说明其教子之道；具体事迹属于古代人物传记与劝学叙事。\n“择邻”〔义项1〕：传统孟母教子故事中，因居住环境影响孩子的学习行为而迁居择邻，后来概括为孟母三迁。诗文常借以称述环境与教育的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3427e56fe4c7d3a3",
+      "ref-981959f9118bcb99"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 5,
+    "original": "子不學，斷機杼。",
+    "translation": "孩子不肯学习，她便割断织机上的织物来劝诫。",
+    "notes": "“断机杼”〔义项1〕：传统记述孟子一度怠学，孟母中断正在织的布，以半途而废的织作比喻学业中断。“机”是织机，“杼”是织梭，后用作劝学典故。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f3cf1bfd1f50bb89"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 6,
+    "original": "竇燕山，有義方。",
+    "translation": "窦燕山教导孩子，有合宜而守义的方法。",
+    "notes": "“窦燕山”〔义项1〕：五代时期窦禹钧的别称，传统因其居燕山一带而称“燕山”。教子故事称其五子相继登科，后成为家庭教育题材的常见典故。\n“义方”〔义项1〕：合乎道义的方正准则、教养方式。《左传》有以“义方”教子的表述，后常用于家庭教育，不是单指某一种固定教学方法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5f8120891a57cc56",
+      "ref-5bfec52d064dd572"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 7,
+    "original": "教五子，名俱揚。",
+    "translation": "他教导的五个儿子，后来都声名显扬。",
+    "notes": "“俱”〔义项1〕：都、全，表示所列对象无一例外。\n“扬”〔义项3〕：传播、使名声显扬，古文常用在成名、扬名等关系中；与举起、提高声音的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1e2ffd9c778257fc",
+      "ref-773a35baee98ad67"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 8,
+    "original": "養不教，父之過。",
+    "translation": "只养育而不教育，是父亲的失责。",
+    "notes": "“过”〔义项2〕：错误、过失，作名词；与超过限度、经过等动词用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5c601545e47b1aca"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 9,
+    "original": "教不嚴，師之惰。",
+    "translation": "教导却不认真严格，是老师的怠忽。",
+    "notes": "“惰”〔义项1〕：懈怠、疏忽，指应当尽力的事务未认真办理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c6a8f962977e5c7b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 10,
+    "original": "子不學，非所宜。",
+    "translation": "做学生却不肯学习，是不应当的。",
+    "notes": "“宜”〔义项2〕：合宜、适当，形容行为、安排符合相应的情境或准则；与使家庭和顺的使动义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-798cf060e51a68c9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 11,
+    "original": "幼不學，老何為。",
+    "translation": "年幼时不学习，年老后又凭什么有所作为呢？",
+    "notes": "“何”〔义项2〕：什么、为什么、怎么，古代疑问代词或疑问副词。与“为”等词相连时，常构成对行为或原因的询问。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b4f3e0ce5dc52b09"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 12,
+    "original": "玉不琢，不成器。",
+    "translation": "玉石未经琢磨，就难成有用的器物。",
+    "notes": "“琢”〔义项1〕：雕治、加工玉石，也可借喻学习、修养中反复改进。\n“器”〔义项2〕：经过制作、可供使用的器物，古代以玉成器等比喻说明材料需要加工；与人的器量才识义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cd2219d89498ad49",
+      "ref-f0f0b86019443592"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 13,
+    "original": "人不學，不知義。",
+    "translation": "人若不学习，就难以明白应有的道理与义理。",
+    "notes": "“义”〔义项1〕：行为或处事合乎应有的正当原则。儒家常将“义”与只计较个人所得的“利”相对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a1bacc3eca9a09f1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 14,
+    "original": "為人子，方少時。",
+    "translation": "做子女的，在年纪还小的时候，",
+    "notes": "“方”〔义项1〕：正、正在，表示事情处于某一阶段；与方位、方法等名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cc5b10b2aefc9c2c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 15,
+    "original": "親師友，習禮儀。",
+    "translation": "应亲近老师、朋友，学习待人接物的礼仪。",
+    "notes": "“亲”〔义项1〕：亲近、爱护。用作动词时可带亲属、民众等宾语。\n“礼仪”〔义项1〕：礼的规范与相应仪节，涉及行礼、交往、服饰、祭祀等方面；具体内容因时代、身份而不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b8d5a975188857fa",
+      "ref-1b20224c631b8144"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 16,
+    "original": "香九齡，能溫席。",
+    "translation": "黄香九岁时，就会为父亲温暖寝席。",
+    "notes": "“香”〔义项1〕：黄香，东汉人物，古代传记与孝行故事多记其少年奉养父亲、冬温夏凉等事。以单名“香”称人须依故事辨认。\n“温席”〔义项1〕：传统黄香孝行故事中的冬日暖席，常与夏日扇凉连称，后用以表示奉养父母的体贴。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cd8af31fe988a108",
+      "ref-3756dfb550dd0b47"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 17,
+    "original": "孝於親，所當執。",
+    "translation": "对父母尽心关怀，是应当坚持的。",
+    "notes": "“执”〔义项1〕：执持、坚守，古文可用来表示把某种准则、德行保持下去。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d5f1704898003ad0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 18,
+    "original": "融四歲，能讓梨。",
+    "translation": "孔融四岁时，便知道把较大的梨让给别人。",
+    "notes": "“融”〔义项1〕：孔融，字文举，东汉末年文学家、官员，孔子后裔。传统的让梨故事写其幼年谦让兄长，故事年龄需与史传层次区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cd50ebe85c56b1a1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 19,
+    "original": "弟於長，宜先知。",
+    "translation": "尊重年长者的道理，应当早些懂得。",
+    "notes": "“弟”〔义项1〕：通“悌”，指敬爱兄长、敬顺年长者的德行。与表示弟弟的名词用法应分开。\n“长”〔义项2〕：年长的人、长辈。作为人物称呼时与幼者相对，不是长短的形容词。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1f14bb7caa9311ab",
+      "ref-c1dac21ae78cfe9c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 20,
+    "original": "首孝弟，次見聞。",
+    "translation": "先学孝敬父母、敬爱兄长，再扩充见闻。",
+    "notes": "“弟”〔义项1〕：通“悌”，指敬爱兄长、敬顺年长者的德行。与表示弟弟的名词用法应分开。\n“见闻”〔义项1〕：眼睛所见、耳朵所闻，合指经验、知识，也可指学习所得的广博程度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6c133507e3da1c1e",
+      "ref-208f56320b8d004e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 21,
+    "original": "知某數，識某文。",
+    "translation": "明白基本数目，识得基本文字。",
+    "notes": "“某”〔义项1〕：用来泛指未具体说明的人、事或名目，相当于某一个、某一种，不必对应一个已经确定的专名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-62773e4d9e88a151"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 22,
+    "original": "一而十，十而百。",
+    "translation": "从一数到十，从十推进到一百。",
+    "notes": "“而”〔义项2〕：连接前后动作、状态或数量层次，表示接续、递进等关系；须与转折、并列以及第二人称代词义区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6892d1da35daba96"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 23,
+    "original": "百而千，千而萬。",
+    "translation": "从百推进到千，再从千推进到万。",
+    "notes": "“而”〔义项2〕：连接前后动作、状态或数量层次，表示接续、递进等关系；须与转折、并列以及第二人称代词义区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-97f9131fe5689aef"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 24,
+    "original": "三才者，天地人。",
+    "translation": "所谓三才，就是天、地、人。",
+    "notes": "“三才”〔义项1〕：天、地、人三者的合称。“才”与“材”等字的古义相联系，传统宇宙与人事论用以说明三者的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f2162b4b87583add"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 25,
+    "original": "三光者，日月星。",
+    "translation": "所谓三光，就是太阳、月亮和星辰。",
+    "notes": "“三光”〔义项1〕：太阳、月亮、星辰的合称，“光”取它们发光或呈现光明的意象，是古代天象分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-08b58cdec0105e18"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 26,
+    "original": "三綱者，君臣義。",
+    "translation": "所谓三纲，首先有君臣之间的义分。",
+    "notes": "“三纲”〔义项1〕：传统伦理中君臣、父子、夫妇三组关系的纲纪，相关理论强调各自的主从责任，反映古代等级秩序；与三种自然规律不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5a2176051cbc1ac8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 27,
+    "original": "父子親，夫婦別。",
+    "translation": "还有父子之间的亲情，以及夫妇之间的角色区分。",
+    "notes": "“别”〔义项1〕：分别、差异，古代伦理论述可用于区分角色、职分等。其具体分工内容属于相应历史制度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-348194efd8870f1d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 28,
+    "original": "曰春夏，曰秋冬。",
+    "translation": "有春季、夏季，也有秋季、冬季。",
+    "notes": "“曰”〔义项1〕：叫作、称为，用于列举名称、类别；与人物说话时表示“说”的用法有联系而句法功能不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-16592f22b4c2162c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 29,
+    "original": "此四時，運不窮。",
+    "translation": "这四个季节，循环往复，不断运行。",
+    "notes": "“四时”〔义项1〕：春、夏、秋、冬四季的合称，古代农事、礼仪和天文记述常按四时安排。\n“穷”〔义项1〕：到尽头、穷尽，常与否定词连用表示不止息或无尽。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0395ca5a95c25f7e",
+      "ref-b82433148a262b63"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 30,
+    "original": "曰南北，曰西東。",
+    "translation": "有南方、北方，也有西方、东方。",
+    "notes": "“曰”〔义项1〕：叫作、称为，用于列举名称、类别；与人物说话时表示“说”的用法有联系而句法功能不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-84979eebac83b4c5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 31,
+    "original": "此四方，應乎中。",
+    "translation": "这四个方向，都相对于中央的位置。",
+    "notes": "“四方”〔义项1〕：东、南、西、北四个基本方向，合用也可泛指各地；不一定实指四个邦国。\n“中”〔义项4〕：中央、中心，地理和方位表述中常用作判断四方的相对基准；与合于标准的动词义及心性论中的术语分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-61d9263c4edb7603",
+      "ref-641bddb5512fb94a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 32,
+    "original": "曰水火，木金土。",
+    "translation": "有水、火，以及木、金、土。",
+    "notes": "“曰”〔义项1〕：叫作、称为，用于列举名称、类别；与人物说话时表示“说”的用法有联系而句法功能不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7bd9d8c498ad854b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 33,
+    "original": "此五行，本乎數。",
+    "translation": "这叫五行，是古人用一定数序组织的分类。",
+    "notes": "“五行”〔义项1〕：木、火、土、金、水五类，古代用以解释时令、物类与事物关系的分类体系。不同理论还安排相生相胜等关系，不是现代化学元素表。\n“数”〔义项1〕：数量、次序及由数字建立的对应关系，古代象数论可用来安排时令、方位、物类等；与计算次数的用法有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6dd8c95256bebdf0",
+      "ref-00d753298272621c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 34,
+    "original": "曰仁義，禮智信。",
+    "translation": "有仁、义、礼、智、信。",
+    "notes": "“仁”〔义项2〕：关爱他人并处理好人与人关系的德行，儒家核心概念之一。不同篇章还从亲亲、忠恕、克己等角度加以说明。\n“义”〔义项1〕：行为或处事合乎应有的正当原则。儒家常将“义”与只计较个人所得的“利”相对举。\n“礼”〔义项1〕：古代社会有关交往、祭祀、政治与日常行为的规范及仪式，也涉及如何合宜地待人处事；具体制度与伦理层面应区分。\n“智”〔义项1〕：辨别、理解事理并作出适当判断的能力，儒家常把它列为德目之一；古书也可写作“知”。\n“信”〔义项1〕：诚实、可靠，能够遵守所说的话与承担的约定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-28af819d3982eaaf",
+      "ref-356527d477aa13fd",
+      "ref-e8ca536729273886",
+      "ref-eafd07edfafef029",
+      "ref-946e3fb554ebc7d1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 35,
+    "original": "此五常，不容紊。",
+    "translation": "这叫五常，不应随意搅乱其准则。",
+    "notes": "“五常”〔义项1〕：仁、义、礼、智、信五项被视为常行准则的德目。古代儒家以其说明人际关系与自我修养的基本要求。\n“紊”〔义项1〕：混乱、失去条理，也可作动词表示使次序混乱。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cded694e0400409e",
+      "ref-3379dc99cebdb5d2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 36,
+    "original": "稻粱菽，麥黍稷。",
+    "translation": "稻、粱、豆，以及麦、黍、稷，",
+    "notes": "“粱”〔义项1〕：古代优良粟类粮食的名称，与稻、麦、黍等并列，不能按桥梁或屋梁解释。\n“菽”〔义项1〕：豆类的古称，古代粮食分类常将其列入谷类，范围与现代仅指禾本科谷物的分类不同。\n“黍稷”〔义项1〕：古代重要粮食作物的合称。黍通常指黏性的黍类，稷有粟、黍等不同古今解释，也可泛称谷物，不宜逐一等同现代单一品种。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-24c4e8fba03e8e22",
+      "ref-b6f879f7d74f1ede",
+      "ref-c5d4cc892de0a713"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 37,
+    "original": "此六穀，人所食。",
+    "translation": "这六类谷物，是人们的食粮。",
+    "notes": "“六谷”〔义项1〕：古代粮食分类之一，常见所列为稻、粱、菽、麦、黍、稷。不同古籍也有其他列法，数目是传统分类。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3d64fe4bde0d8083"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 38,
+    "original": "馬牛羊，雞犬豕。",
+    "translation": "马、牛、羊，以及鸡、狗、猪，",
+    "notes": "“豕”〔义项1〕：猪的古称，常见于古代畜牧、祭牲和农业文献。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-559880c72d4265cb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 39,
+    "original": "此六畜，人所飼。",
+    "translation": "这六类牲畜家禽，是人们饲养的。",
+    "notes": "“六畜”〔义项1〕：古代常养的六类动物，通常指马、牛、羊、鸡、狗、猪。分类包含禽类，不与现代狭义哺乳家畜概念完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e4d92656a86d7f47"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 40,
+    "original": "曰喜怒，曰哀懼。",
+    "translation": "有喜悦、愤怒，也有悲哀、恐惧，",
+    "notes": "“哀”〔义项1〕：悲伤、哀痛，是古代情感分类中常见的情绪名称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8750be333433e6a0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 41,
+    "original": "愛惡慾，七情具。",
+    "translation": "加上爱、厌恶和欲求，七种情感就列全了。",
+    "notes": "“七情”〔义项1〕：古代对人的情感所作分类，常见一说为喜、怒、哀、惧、爱、恶、欲；不同文献有不同列目，不应当作唯一的情绪分类。\n“恶”〔义项1〕：憎恶、厌弃，作动词；与表示坏、恶劣的形容词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-12e9e10b34c41ec1",
+      "ref-56a38b70cc2684f8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 42,
+    "original": "匏土革，木石金。",
+    "translation": "有匏、土、革、木、石、金，",
+    "notes": "“匏”〔义项1〕：葫芦类植物，也指以匏为主要材料或笙斗的乐器门类，传统八音分类中的一类。\n“土”〔义项1〕：传统八音中以陶土制作的乐器门类，如埙等；是按制作材料进行的古代分类。\n“革”〔义项1〕：传统八音中以皮革发声面为特征的乐器门类，如鼓等，不表示所有皮革制品。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6c25e8f0b79bc25c",
+      "ref-e02e298319c5a29b",
+      "ref-ffd9793725df67c6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 43,
+    "original": "與絲竹，乃八音。",
+    "translation": "再加丝、竹，便称为八音。",
+    "notes": "“丝竹”〔义项1〕：弦乐器与竹管乐器的合称，也可泛指音乐。“丝”取弦的材料，“竹”取管的材料，是古代以材料代称乐器的方式。\n“八音”〔义项1〕：古代按主要制作材料将乐器分为金、石、土、革、丝、木、匏、竹八类，如钟、磬、埙、鼓、琴瑟、柷敔、笙、箫笛等；不是八个固定音高。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-163cb8a7fa52c233",
+      "ref-3c896a7f1df5341a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 44,
+    "original": "高曾祖，父而身。",
+    "translation": "从高祖、曾祖、祖父、父亲，一直到自己，",
+    "notes": "“高曾祖”〔义项1〕：高祖、曾祖、祖父的合称。由自身向上，父之父为祖父，祖父之父为曾祖，曾祖之父为高祖。\n“身”〔义项1〕：自己、自身，古代称述世系时可用来标示本人所在的一代，与父、子等亲属称谓相配。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-04d615b559715787",
+      "ref-43e4a8de32ea1ed0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 45,
+    "original": "身而子，子而孫。",
+    "translation": "从自己到儿子，从儿子到孙子，",
+    "notes": "“身”〔义项1〕：自己、自身，古代称述世系时可用来标示本人所在的一代，与父、子等亲属称谓相配。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f57ff995dc2b6665"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 46,
+    "original": "自子孫，至曾玄。",
+    "translation": "再从子孙下推，到曾孙、玄孙，",
+    "notes": "“曾玄”〔义项1〕：曾孙与玄孙的合称。由自身向下，孙之子为曾孙，曾孙之子为玄孙。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bfa2b168df373dcd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 47,
+    "original": "廼九族，人之倫。",
+    "translation": "这便是所说的九族，是亲属间的世代关系。",
+    "notes": "“九族”〔义项1〕：由自身上推至高祖、下推至玄孙，共九代亲属，是“九族”的传统解释之一；另有从父族、母族、妻族范围计算的解释，应与九代说分开。\n“伦”〔义项4〕：人与人之间有条理的关系及相应责任，古代伦理学常用来讨论父子、君臣、兄弟、夫妇、朋友等关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-77ac376cb2e52e9c",
+      "ref-8728d3e8b1ecde4c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 48,
+    "original": "父子恩，夫婦從。",
+    "translation": "父子之间应有恩爱，夫妇之间应相顺相和。",
+    "notes": "“从”〔义项1〕：跟随、顺从，古代夫妻关系论述可用来表示传统的从属安排；词条只描述历史用语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-332e26c604adfb5e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 49,
+    "original": "兄則友，弟則恭。",
+    "translation": "兄长应友爱，弟弟应恭敬。",
+    "notes": "“友”〔义项1〕：友爱、亲爱，古代常以“友”称兄对弟的亲爱，与弟对兄的敬顺相对。\n“恭”〔义项1〕：态度庄重而有礼，重在待人、行事不轻慢。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e0f7a2c19f6800f1",
+      "ref-e76339bd95dbdae3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 50,
+    "original": "長幼序，友與朋。",
+    "translation": "年长与年幼相处有次序，朋友之间也有应守的道义。",
+    "notes": "“序”〔义项1〕：次序、秩序，礼制论述可指按年龄、辈分排列的先后关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4fe236020709e0c5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 51,
+    "original": "君則敬，臣則忠。",
+    "translation": "君主应敬慎，臣子应忠诚。",
+    "notes": "“敬”〔义项1〕：态度恭敬、做事认真，含专心履行职分而不轻慢之意。\n“忠”〔义项1〕：尽己之心、认真履行所承担的职责。古代可用于待人、谋事、君臣关系，不专指对君主的服从。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4eb1e7c33e195e6b",
+      "ref-a4e768985522b139"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 52,
+    "original": "此十義，人所同。",
+    "translation": "这十方面的义理，是本书认为人们共同应当遵守的。",
+    "notes": "“十义”〔义项1〕：古代对人伦角色应有之义的概称。《礼记·礼运》列父慈、子孝、兄良、弟弟、夫义、妇听、长惠、幼顺、君仁、臣忠等，其他撮要文献的表述可有增省与侧重。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0ae0d3fb2753619f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 53,
+    "original": "凡訓蒙，須講究。",
+    "translation": "凡是启蒙教学，都要仔细探究讲授。",
+    "notes": "“训蒙”〔义项1〕：教导初学者，古代常指儿童的基础教育。“蒙”指尚未明白、初入学习的状态。\n“讲究”〔义项1〕：讲说、研究并求其明白。古代劝学语中重在研求义理，与现代重视生活品位、要求精美的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-48bd8502fff6ad4b",
+      "ref-5f81ca769332420d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 54,
+    "original": "詳訓詁，明句讀。",
+    "translation": "详细解释字词的古义，弄明白句子的停顿。",
+    "notes": "“训诂”〔义项1〕：解释古书中字词的意义、用法以及相关语言现象的学问，是读懂古代文献的基础方法之一。\n“句读”〔义项1〕：古文阅读中的断句与停顿。“句”通常指语意较完足的止处，“读”指句内较小的停顿；与读书的动词“读”用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4366e66095c38bb9",
+      "ref-ab89c699bb8599b5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 55,
+    "original": "為學者，必有初。",
+    "translation": "开始求学，一定要有入门的次序。",
+    "notes": "“初”〔义项1〕：开始、最初的步骤，劝学论述中也可指基础和入门阶段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-42604d3b97b2cff6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 56,
+    "original": "小學終，至四書。",
+    "translation": "基础的文字、礼仪等学完，再学习四书。",
+    "notes": "“小学”〔义项1〕：古代初学阶段的教育，也可专指文字、音韵、训诂等研究，具体范围随时代变化；与现代六年制小学机构不相同。\n“四书”〔义项1〕：《大学》《中庸》《论语》《孟子》的合称，宋代以后在儒家教育与科举中具有重要地位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2c1030b4a8cbe4df",
+      "ref-f16712a2b8c9925b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 57,
+    "original": "論語者，二十篇。",
+    "translation": "《论语》分为二十篇。",
+    "notes": "“论语”〔义项1〕：记录孔子及其弟子言行的儒家经典，通行本二十篇，编纂与流传经历多代，不等于孔子本人一次写定的著作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0fa02c1623a8e4c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 58,
+    "original": "群弟子，記善言。",
+    "translation": "孔子的弟子及后学，记下其中的教言与言行。",
+    "notes": "“弟子”〔义项1〕：接受教育、从事学习的后辈，也可指老师所教的学生。古代称谓的范围可宽于某位老师的亲传门人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-78429b830552b3c3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 59,
+    "original": "孟子者，七篇止。",
+    "translation": "《孟子》共有七篇。",
+    "notes": "“孟子”〔义项1〕：记录孟子及相关人物言论、事迹的儒家经典，通行本七篇，各篇又有上、下分篇。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fb0f655666fdd460"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 60,
+    "original": "講道德，說仁義。",
+    "translation": "其中讲论道德，阐说仁与义。",
+    "notes": "“仁”〔义项2〕：关爱他人并处理好人与人关系的德行，儒家核心概念之一。不同篇章还从亲亲、忠恕、克己等角度加以说明。\n“义”〔义项1〕：行为或处事合乎应有的正当原则。儒家常将“义”与只计较个人所得的“利”相对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bfba2a609bd0db9f",
+      "ref-2635095d70fe75e9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 61,
+    "original": "作中庸，乃孔伋。",
+    "translation": "《中庸》的写作，传统归于孔伋。",
+    "notes": "“孔伋”〔义项1〕：孔伋，字子思，孔子之孙。传统把《中庸》的著述与其相联系，文本形成问题仍可另作学术考察。\n【文献校记】将《中庸》归于孔伋，是传统著述归属说；编纂、增补与成书层次仍是文本研究问题。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d56debc9af94bd98"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "将《中庸》归于孔伋，是传统著述归属说；编纂、增补与成书层次仍是文本研究问题。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 62,
+    "original": "中不偏，庸不易。",
+    "translation": "“中”指不偏，“庸”指恒常不变。",
+    "notes": "“庸”〔义项2〕：可常行、恒常适用的准则，古代解释“中庸”时常以“庸”为常、常用，与普通的日常事务义相关而侧重不同。\n“不易”〔义项2〕：不改变、保持常定。与表示事情不容易做到的“不易”应分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9be7a5f90f14bac3",
+      "ref-572af540e2934fdb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 63,
+    "original": "作大學，乃曾子。",
+    "translation": "《大学》的写作，传统归于曾子。",
+    "notes": "“曾子”〔义项1〕：曾参，字子舆，春秋时期鲁国人，孔子弟子。儒家文献常尊称“曾子”，其学说与孝道、自我修养等论述相联系。\n【文献校记】将《大学》归于曾子，是传统著述归属说；这里不把它写成已经确定的单人亲笔成书事实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-36c45c74943d0b9b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "将《大学》归于曾子，是传统著述归属说；这里不把它写成已经确定的单人亲笔成书事实。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 64,
+    "original": "自脩齊，至平治。",
+    "translation": "从修养自身、整顿家庭，讲到治理国家、安定天下。",
+    "notes": "“脩齐”〔义项1〕：修养自身、整治家庭的合称，取自儒家修己治人论述，是紧缩式表达。\n“平治”〔义项1〕：平定、治理，也可概括治国平天下的政治目标，古代伦理教育常与修身、齐家并论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-80b788002a85a47f",
+      "ref-cbfed08bf90549ce"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 65,
+    "original": "孝經通，四書熟。",
+    "translation": "《孝经》通晓了，四书熟悉了，",
+    "notes": "“孝经”〔义项1〕：以孝为中心讨论修养、政治与礼制的儒家经典，传统以孔子与曾子的问答形式组织内容。\n“四书”〔义项1〕：《大学》《中庸》《论语》《孟子》的合称，宋代以后在儒家教育与科举中具有重要地位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-794d5afe7396e193",
+      "ref-74f2938b551fa978"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 66,
+    "original": "如六經，始可讀。",
+    "translation": "像六经这样的典籍，才开始进一步研读。",
+    "notes": "“如”〔义项2〕：至于、若说到，古文可用于引出接下来的话题；与如同、好像的比较用法不同。\n“六经”〔义项1〕：传统指《诗》《书》《礼》《乐》《易》《春秋》六类经典。“乐”作为独立经典的传承状态有经学争论，不能据简略列举误定六经只有五部。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1969d82c706c799f",
+      "ref-bb5bfeae4f451e84"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 67,
+    "original": "詩書易，禮春秋。",
+    "translation": "《诗》《书》《易》，以及《礼》《春秋》，",
+    "notes": "“诗”〔义项1〕：《诗经》的省称，先秦儒家重要诗歌总集，通行本有三百零五篇，古人也概称“诗三百”。\n“书”〔义项1〕：《尚书》的省称，收录古代诰命、誓辞及相关政治文献；今古文、篇章传承存在复杂的版本问题。\n“易”〔义项2〕：《周易》的省称，以卦爻辞与后来的易传等构成经传体系，古代既用于占筮，也用于义理讨论。\n“春秋”〔义项1〕：鲁国编年史性质的儒家经典，记事简约，后有《左传》《公羊传》《谷梁传》等解释、发挥其内容与义例。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-82406941686a89a2",
+      "ref-d7d48b0bafa4c85d",
+      "ref-5076510691caa264",
+      "ref-3f65f826817b8d50"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 68,
+    "original": "號六經，當講求。",
+    "translation": "总称六经，应当认真讲习探求。",
+    "notes": "“六经”〔义项1〕：传统指《诗》《书》《礼》《乐》《易》《春秋》六类经典。“乐”作为独立经典的传承状态有经学争论，不能据简略列举误定六经只有五部。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8fee077e1c0acee2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 69,
+    "original": "有連山，有歸藏。",
+    "translation": "有《连山》，也有《归藏》，",
+    "notes": "“连山”〔义项1〕：古代所称三易之一，传统经学常与夏代易学相联系，传世、佚失及后世同名书情况复杂，不宜把今见任何同名本当作已证实的上古原本。\n“归藏”〔义项1〕：古代所称三易之一，传统经学常与殷代易学相联系，出土易类材料和传世同名书的关系须分别考辨。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8c5151c76daae2ea",
+      "ref-e039833b579cb32d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 70,
+    "original": "有周易，三易詳。",
+    "translation": "还有《周易》，三种易学各有其讲说。",
+    "notes": "“周易”〔义项1〕：古代易类经典，以六十四卦及卦爻辞为核心，后世又将易传合读。传统把它与《连山》《归藏》并称三易。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6f26a13c34687909"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 71,
+    "original": "有典謨，有訓誥。",
+    "translation": "有典、谟，也有训、诰，",
+    "notes": "“典谟”〔义项1〕：《尚书》中的典、谟两类篇名或文体。“典”常涉及典范制度与人物事迹，“谟”重谋议，具体分法为传统经学分类。\n“训诰”〔义项1〕：教训与诰告一类文辞，古代典籍可用作篇名、文体称谓；“诰”多为面向特定对象的政治告谕。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-81d5f997d760301d",
+      "ref-07ad8b66b0e74bb3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 72,
+    "original": "有誓命，書之奧。",
+    "translation": "还有誓、命，都是《尚书》深奥内容所在。",
+    "notes": "“誓命”〔义项1〕：誓告与命令一类文辞，古代经学用来概括《尚书》等的部分文体。“誓”常与军政告戒有关，“命”可与任命、册命有关。\n“书”〔义项1〕：《尚书》的省称，收录古代诰命、誓辞及相关政治文献；今古文、篇章传承存在复杂的版本问题。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-db8e60982163d613",
+      "ref-1b10cb40edecff13"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 73,
+    "original": "我姬公，作周禮。",
+    "translation": "周公姬旦，传统上被认为制作了《周礼》。",
+    "notes": "“姬公”〔义项1〕：周公姬旦的称谓。“姬”是周王族姓，“公”是尊称，古文可用“姬公”称述其礼制事业。\n“周礼”〔义项1〕：记述古代官职、礼制及相关制度的儒家典籍，传统联系周公，其成书、增补与具体制度的时代关系有学术讨论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d8137252df3b5b44",
+      "ref-b19b924551b48e37"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 74,
+    "original": "著六經，存治體。",
+    "translation": "记述各项制度，保存治理国家的基本格局。",
+    "notes": "“治体”〔义项1〕：治理国家的基本原则、体制或要领，古代论政、制度文献中的用语。\n【文献校记】现用底本作“著六经”，相近通行文本有“著六官”。六经与《周礼》六官不是同一概念，保留原字，暂不在通用词库中合并。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-17c52885829a26b4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "现用底本作“著六经”，相近通行文本有“著六官”。六经与《周礼》六官不是同一概念，保留原字，暂不在通用词库中合并。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 75,
+    "original": "大小戴，註禮記。",
+    "translation": "大戴、小戴，整理传述《礼记》。",
+    "notes": "“大小戴”〔义项1〕：西汉礼学家戴德与戴圣的合称，传统分别联系《大戴礼记》《小戴礼记》的传授、整理；今通常称《礼记》的多指小戴本。\n“礼记”〔义项1〕：儒家有关礼制、礼义与政治伦理等篇章的汇集，各篇来源、形成时代不一，不能都视为一位人物同时写成的逐条注解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-21b566b2832f9554",
+      "ref-240d37c78c2fec1d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 76,
+    "original": "述聖言，禮樂備。",
+    "translation": "记述圣贤的言论，礼与乐的制度内容都得到保存。",
+    "notes": "“礼乐”〔义项1〕：礼的规范与乐的教化、仪式作用的合称，是古代政治伦理和教育的重要体系；“乐”不只指娱乐活动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-03a64f9e8dbf0725"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 77,
+    "original": "曰國風，曰雅頌。",
+    "translation": "有国风，也有雅和颂。",
+    "notes": "“国风”〔义项1〕：《诗经》中按诸侯国、地域分组的一类诗歌，通行本为十五国风，内容与歌谣、地方风俗等相联系。\n“雅颂”〔义项1〕：《诗经》的雅与颂两类。雅又分大雅、小雅，传统多联系朝会、宴飨等，颂常联系宗庙祭祀与颂赞，具体作品不宜只按名称单一化理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b1775b83121f9042",
+      "ref-d232b3b6dc01782e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 78,
+    "original": "號四詩，當諷詠。",
+    "translation": "把风、大雅、小雅、颂合称四诗，应当诵读吟咏。",
+    "notes": "“四诗”〔义项1〕：在风、雅、颂的分法中，将雅再分为大雅、小雅，与国风、颂合为四类。与汉代四家诗的另一种“四诗”用法须区分。\n“讽咏”〔义项1〕：诵读、吟咏诗文。“讽”可指不看文字而诵读，与讽刺的常用义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2dabc0e360abf63d",
+      "ref-7ebb86c21e1282e7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 79,
+    "original": "詩既亡，春秋作。",
+    "translation": "诗教衰落之后，《春秋》兴作。",
+    "notes": "“诗”〔义项1〕：《诗经》的省称，先秦儒家重要诗歌总集，通行本有三百零五篇，古人也概称“诗三百”。\n“春秋”〔义项1〕：鲁国编年史性质的儒家经典，记事简约，后有《左传》《公羊传》《谷梁传》等解释、发挥其内容与义例。\n【文献校记】“诗既亡”在传统经学叙述中常联系王者采诗、雅颂创作与政教秩序的衰息，不是说传世《诗经》全书文本消失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d35bd3667c71a717",
+      "ref-43fc3e00e825c780"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“诗既亡”在传统经学叙述中常联系王者采诗、雅颂创作与政教秩序的衰息，不是说传世《诗经》全书文本消失。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 80,
+    "original": "寓褒貶，別善惡。",
+    "translation": "在记事中寄寓褒奖贬斥，分辨善恶。",
+    "notes": "“褒贬”〔义项1〕：称扬与批评，古代史学、经学中也指通过记事与措辞表达人物、行为的评价。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d8f2b26e8363d3db"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 81,
+    "original": "三傳者，有公羊。",
+    "translation": "讲解《春秋》的三传，有《公羊传》，",
+    "notes": "“三传”〔义项1〕：解释《春秋》的《左传》《公羊传》《谷梁传》三部著作的合称，“传”指解释、阐发经典的文献。\n“公羊”〔义项1〕：《公羊传》的省称，解释《春秋》义例的重要经传之一，传统联系公羊氏学派的传授。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-360655bac7993016",
+      "ref-60d106a8830b925e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 82,
+    "original": "有左氏，有穀梁。",
+    "translation": "还有《左传》和《穀梁传》。",
+    "notes": "“左氏”〔义项1〕：《左传》的省称，传统题左丘明传，记事较详，与《春秋》经文对读，是研究春秋史事的重要文献。\n“谷梁”〔义项1〕：《谷梁传》的省称，解释《春秋》义例的经传之一，传统联系谷梁氏的学派传授。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f718dd55415f263a",
+      "ref-fca7923612a23ab2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 83,
+    "original": "經既明，方讀子。",
+    "translation": "经典已有所明白，再读诸子著作。",
+    "notes": "“子”〔义项2〕：先秦以来各家思想著作的类别名称，如儒、道、墨、法等诸子书。与子女、人名尊称的“子”不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-023bb8c9dcc75fe2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 84,
+    "original": "撮其要，記其事。",
+    "translation": "摘取其中要点，记住相关的论述和事例。",
+    "notes": "“撮”〔义项2〕：摘取、聚取，古文可用于把繁杂内容归纳为要点；与以手取少量土的名物义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0f4547bf537aaf81"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 85,
+    "original": "五子者，有荀楊。",
+    "translation": "所举的五家诸子中，有荀子、扬子，",
+    "notes": "“荀”〔义项1〕：荀况，尊称荀子，战国时期儒家思想家，重视礼、学习与后天修养，其学说见于《荀子》。\n“杨”〔义项1〕：古代人物省称中有把扬雄写作“杨”的传本情形。扬雄是西汉末年的思想家、文学家；相关字形差别应保留为文献异写，不把杨、扬两姓一般性合并。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4f171c63dcf4f0fc",
+      "ref-0c38aba648560d9f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 86,
+    "original": "文中子，及老莊。",
+    "translation": "还有文中子，以及老子、庄子。",
+    "notes": "“文中子”〔义项1〕：王通，隋代儒者，后人称文中子，其学说传承与《中说》等文献相联系。这个称号不是泛指所有文章中出现的“子”。\n“老庄”〔义项1〕：老子与庄子的合称，也可借指以两者为代表的道家思想及著作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dba10502d3ea7108",
+      "ref-f5a8c7cceda3a43e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 87,
+    "original": "經子通，讀諸史。",
+    "translation": "经书、诸子有所通晓以后，再读各代史书。",
+    "notes": "“经”〔义项2〕：被视为典范、具有权威性的书籍，也可泛指某一部有价值的经书；与经线、常行准则等义分开。\n“子”〔义项2〕：先秦以来各家思想著作的类别名称，如儒、道、墨、法等诸子书。与子女、人名尊称的“子”不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-60a14b3ecd9e798e",
+      "ref-c68eeb0ea89754f4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 88,
+    "original": "考世系，知始終。",
+    "translation": "考察世代的承续，了解兴起与终结。",
+    "notes": "“世系”〔义项1〕：世代承继的次序与关系，可用于家族、王朝或政治世系，并不只指一份家谱。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c278aa4ec364dc81"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 89,
+    "original": "自羲農，至黃帝。",
+    "translation": "从伏羲、神农，直到黄帝，",
+    "notes": "“羲农”〔义项1〕：伏羲与神农的合称，上古帝王、文化发明传说中的人物；具体事迹与名号体系因古籍而异。\n“黄帝”〔义项1〕：古代帝王传说中的重要人物，传统联系轩辕氏及多种文化发明、政治事迹。其谱系与年代在不同古史体系中有差异。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f3c96c4d63fa0691",
+      "ref-0d504eb38777ffba"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 90,
+    "original": "號三皇，居上世。",
+    "translation": "合称三皇，处于极早的时代。",
+    "notes": "“三皇”〔义项1〕：古代对三位上古帝王的总称，名单有伏羲、神农、黄帝等多种组合，不能把某一版本的名单视为全部古籍的一致说法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-580d5e0e716fabc8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 91,
+    "original": "唐有虞，號二帝。",
+    "translation": "陶唐氏尧、有虞氏舜，称为二帝。",
+    "notes": "“二帝”〔义项1〕：唐尧、虞舜的合称，常与三皇、三王等古史帝王称谓相配；其他特定文献也可能有不同所指。\n“有虞”〔义项1〕：舜的氏号或时代称号，古代常以“有虞氏”称舜。“有”是古代氏族、邦国称号中的词头。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cbab2190e79e70f8",
+      "ref-44a11be3c292c2f6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 92,
+    "original": "相揖遜，稱盛治。",
+    "translation": "彼此以礼推让，被称为政治昌明的时代。",
+    "notes": "“揖逊”〔义项1〕：以礼相让、让出君位。“逊”有让退之义，传统以尧舜禅让为典范，属于古史与政治理想的叙述。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-32ed575ce5c20cd9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 93,
+    "original": "夏有禹，商有湯。",
+    "translation": "夏有大禹，商有成汤，",
+    "notes": "“禹”〔义项1〕：大禹，传统记述中的治水者、夏王朝的建立者。古代文献常以其勤劳、治水功绩为典型。\n“汤”〔义项1〕：商王朝的开创者，传统称成汤、商汤。古代儒家文献常把他与夏禹、周文武并称为贤明君主。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-404105cb0cb19d45",
+      "ref-31d3e44a71d29f2b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 94,
+    "original": "周文武，稱三王。",
+    "translation": "再加周文王、周武王，合说为三代的圣王。",
+    "notes": "“三王”〔义项1〕：夏、商、周三代受称述的王者，通常联系夏禹、商汤、周文王或武王。不同文献的具体名单可能有差异，应保留三代之总称义。\n“文武”〔义项1〕：周文王与周武王的合称，古代常以“文武”称述二人的德业、政事；与文事武功、文臣武将的其他义项须区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e4af04aba50cc3e1",
+      "ref-bcb133b489d38d30"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 95,
+    "original": "夏傳子，家天下。",
+    "translation": "夏朝把君位传给儿子，天下由一家世袭。",
+    "notes": "“家天下”〔义项1〕：把天下政权视为一家世代相传的统治，通常与传贤、禅让的政治理想相对；是对王位继承方式的历史概括。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6f1552b23194a918"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 96,
+    "original": "四百載，遷夏社。",
+    "translation": "经过四百多年，夏的社稷被取代。",
+    "notes": "“载”〔义项3〕：年、岁，古代纪年单位。“百载”“千载”等可表示百年、千年，也常用于概数、夸张。\n“社”〔义项2〕：由祭土地神的“社”引申为邦国、政权，古代王朝更替叙述常用“社稷”等表达国家的存亡。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c1797b9737e12683",
+      "ref-cf8927e9ccd31a4b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 97,
+    "original": "湯伐夏，國號商。",
+    "translation": "成汤讨伐夏朝，建立的国号是商。",
+    "notes": "“汤”〔义项1〕：商王朝的开创者，传统称成汤、商汤。古代儒家文献常把他与夏禹、周文武并称为贤明君主。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d81514fad1cd49a9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 98,
+    "original": "六百載，至紂亡。",
+    "translation": "经历约六百年，到纣王时灭亡。",
+    "notes": "“载”〔义项3〕：年、岁，古代纪年单位。“百载”“千载”等可表示百年、千年，也常用于概数、夸张。\n“纣”〔义项1〕：商朝末代君主，传统称帝辛、纣王。后世史论多以其为失德亡国的典型，具体事迹含有不同时期的叙述层次。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b76ca98e01025ba7",
+      "ref-2c62cab460c27814"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 99,
+    "original": "周武王，始誅紂。",
+    "translation": "周武王起兵，讨伐商纣王。",
+    "notes": "“武王”〔义项1〕：姬发，周文王之子，率军灭商并建立周王朝。古代文献常称述其克商与分封事业。\n“诛”〔义项1〕：惩治、讨伐有罪者，古代政治文辞常以此表明发兵或处刑的正当性；与中立记述战斗的词义侧重不同。\n“纣”〔义项1〕：商朝末代君主，传统称帝辛、纣王。后世史论多以其为失德亡国的典型，具体事迹含有不同时期的叙述层次。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b62c81ba31527229",
+      "ref-a61c38448445af71",
+      "ref-7ba3ad6464e32d52"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 100,
+    "original": "八百載，最長久。",
+    "translation": "周朝延续约八百年，被说成历时最久。",
+    "notes": "“载”〔义项3〕：年、岁，古代纪年单位。“百载”“千载”等可表示百年、千年，也常用于概数、夸张。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-692db6b811053a52"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 101,
+    "original": "周轍東，王綱墜。",
+    "translation": "周王室向东迁都，王权的纲纪衰落。",
+    "notes": "“辙”〔义项1〕：车轮留下的痕迹，也可借车驾行迹指迁行、转移。古代王朝迁都叙述可借此表达车驾东行。\n“王纲”〔义项1〕：王室统治的纲纪、号令与秩序，古代史论常用来描述天子权威的盛衰。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-089ebc78e7b95f3a",
+      "ref-e42e9341b7b25ac8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 102,
+    "original": "逞干戈，尚游說。",
+    "translation": "诸侯凭武力争强，也崇尚游说之术。",
+    "notes": "“干戈”〔义项1〕：盾与戈两种兵器，合用借指战争、军事冲突；由器物名称代称相应活动。\n“游说”〔义项1〕：往来于诸侯、权贵之间陈说意见、谋求采纳，战国纵横活动是其常见历史背景。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e3936e28c83f4ee5",
+      "ref-d1f25f2a62b8196e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 103,
+    "original": "始春秋，終戰國。",
+    "translation": "先是春秋，后来进入战国。",
+    "notes": "“春秋”〔义项2〕：东周前期诸侯并立、周王室影响逐渐变化的历史时期，名称与鲁国编年史《春秋》相联系。其起讫划分有不同说法，通常置于战国之前。\n“战国”〔义项1〕：东周后期诸侯兼并、分立竞逐的时期，具体起止有不同划分；通常在春秋之后、秦统一之前。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-769fff6cd558b54b",
+      "ref-3f78bc9386d6873d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 104,
+    "original": "五霸強，七雄出。",
+    "translation": "春秋五霸强盛，战国七雄并起。",
+    "notes": "“五霸”〔义项1〕：春秋时期受到称述的五位霸主的总称，具体名单历来有不同说法。通常与诸侯盟会、尊王等政治活动相联系。\n“七雄”〔义项1〕：战国时期齐、楚、燕、韩、赵、魏、秦七个主要诸侯国的合称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-839bcde83fdca377",
+      "ref-19c44eed1a6319fb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 105,
+    "original": "嬴秦氏，始兼并。",
+    "translation": "嬴姓的秦国，开始完成对诸国的兼并。",
+    "notes": "“嬴秦”〔义项1〕：嬴姓的秦国王室，后可借指秦王朝。“嬴”是姓氏，与输赢的“赢”应区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a5b2dd4035248d91"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 106,
+    "original": "傳二世，楚漢爭。",
+    "translation": "传到秦二世而亡，继而楚汉相争。",
+    "notes": "“二世”〔义项1〕：秦始皇之子胡亥，秦王朝第二位皇帝，史书通常称秦二世；与泛指第二代的用法区分。\n“楚汉”〔义项1〕：秦亡前后以项羽、刘邦为首的两大政治军事集团，所谓楚汉之争围绕天下统治权展开，不泛指所有楚国、汉朝间的关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bf7c689084877aa3",
+      "ref-3a1d268397175ef5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 107,
+    "original": "高祖興，漢業建。",
+    "translation": "汉高祖兴起，建立汉朝的基业。",
+    "notes": "“高祖”〔义项1〕：刘邦，汉王朝开创者，史书通常称汉高祖。与世系中的高祖父及其他朝代同庙号君主不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f7157147642ac35b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 108,
+    "original": "至孝平，王莽篡。",
+    "translation": "到汉平帝前后，王莽篡夺了帝位。",
+    "notes": "“孝平”〔义项1〕：刘衎，西汉末年皇帝，谥孝平，通常省称汉平帝。\n“王莽”〔义项1〕：西汉末年政治人物，后取代汉室建立新朝。传统史书多以篡位描述其政权转移，词条可记录这种史学用语而不混同于一般任职更换。\n“篡”〔义项1〕：臣下等夺取君主地位，古代史书常据其正统观念以“篡”定性，与一般继位、任职不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-511f1c5943118cbf",
+      "ref-6a6551cb8b1902ff",
+      "ref-719e696454493335"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 109,
+    "original": "光武興，為東漢。",
+    "translation": "光武帝兴起，建立东汉。",
+    "notes": "“光武”〔义项1〕：刘秀，东汉开创者，谥光武，史书常称汉光武帝。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c9111903bd57d74e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 110,
+    "original": "四百年，終於獻。",
+    "translation": "两汉合计约四百年，到汉献帝时结束。",
+    "notes": "“献”〔义项1〕：刘协，东汉末代皇帝，后谥献，史书常称汉献帝；单字省称须按朝代背景辨别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dcc3271085bbf1b2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 111,
+    "original": "魏蜀吳，爭峙鼎。",
+    "translation": "魏、蜀、吴互相争雄，形成鼎足之势。",
+    "notes": "“鼎”〔义项1〕：由鼎有三足的器形，引申为三方相互支持或并立的局面，古代史论常用以形容三个政权分据一方。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bf52ee3f228b64a8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 112,
+    "original": "號三國，迄兩晉。",
+    "translation": "这一时期称三国，随后是西晋、东晋。",
+    "notes": "“两晋”〔义项1〕：西晋与东晋的合称，分别指晋代前后两个政治阶段，并非两个同时并列的王朝。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f15173f7b4749210"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 113,
+    "original": "宋齊繼，梁陳承。",
+    "translation": "刘宋、南齐相继，梁、陈接续。",
+    "notes": "“宋齐梁陈”〔义项1〕：南朝刘宋、南齐、梁、陈四个王朝的合称。这里的宋、齐应与其他时代同名政权区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-419df3bc39a07146"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 114,
+    "original": "為南朝，都金陵。",
+    "translation": "合称南朝，多以金陵为都城。",
+    "notes": "“南朝”〔义项1〕：魏晋南北朝时期南方的宋、齐、梁、陈四朝，通常以建康为政治中心，具体疆域随时期变化。\n“金陵”〔义项1〕：今南京一带的古称，诗文中与建业、建康等历史地名相联系；古今城市与城址范围不完全一致。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8aa6f13815a91f69",
+      "ref-9db361322b5f471b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 115,
+    "original": "北元魏，分東西。",
+    "translation": "北方的元魏，后来分为东魏、西魏。",
+    "notes": "“元魏”〔义项1〕：北魏的别称，因其皇族拓跋氏后改姓元而称“元魏”，用于与其他魏政权区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8c6dcf101f5473c6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 116,
+    "original": "宇文周，與高齊。",
+    "translation": "接着有宇文氏的北周、高氏的北齐。",
+    "notes": "“宇文周”〔义项1〕：宇文氏建立的北周政权，与周朝、后周等同名政权区别。\n“高齐”〔义项1〕：高氏建立的北齐政权，与齐国、南齐等同名政权区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-011ed80ded8f35d3",
+      "ref-13051781c9180ade"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 117,
+    "original": "迨至隋，一土宇。",
+    "translation": "到了隋朝，疆域重新统一。",
+    "notes": "“迨”〔义项1〕：及、等到，用于引出后来达到的时间或阶段。\n“一”〔义项2〕：使归为一体、统一，用作动词，可用于疆土、政令等；与数目字及哲学论述中的根本概念分义。\n“土宇”〔义项1〕：疆土、国土，“宇”可由屋宇范围引申为统治、居处的广阔地域。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-464876c1a6ada472",
+      "ref-6c853b180a91dd8c",
+      "ref-191c946b8d99a2ac"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 118,
+    "original": "不再傳，失統緒。",
+    "translation": "君统没能长久传承，就失去了政权。",
+    "notes": "“传”〔义项1〕：相传、传位，在王朝沿革中可用来计称帝位经历的代数；与传记、传授经典等义不同。\n“统绪”〔义项1〕：王朝、政权或世系的承继线索，也可泛指某种学说的传承。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f8aea3e3ddafedb7",
+      "ref-d0443696e25cf395"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 119,
+    "original": "唐高祖，起義師。",
+    "translation": "唐高祖举兵起事，",
+    "notes": "“唐高祖”〔义项1〕：李渊，唐王朝开创者，庙号高祖。称“唐高祖”以区别汉高祖及其他同庙号君主。\n“义师”〔义项1〕：以合乎道义、讨伐暴乱等理由号召的军队，是古代政治正当性的表述，并非对每次军事行动的独立事实鉴定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2d97f662e7b0d9a9",
+      "ref-797373a2e8193b86"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 120,
+    "original": "除隋亂，創國基。",
+    "translation": "平定隋末纷乱，开创唐朝基业。",
+    "notes": "“国基”〔义项1〕：建立、维持邦国的基础，可指政治制度、势力和开国事业的根本。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-df72607512744472"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 121,
+    "original": "二十傳，三百載。",
+    "translation": "帝位传承约二十代，国运接近三百年。",
+    "notes": "“传”〔义项1〕：相传、传位，在王朝沿革中可用来计称帝位经历的代数；与传记、传授经典等义不同。\n“载”〔义项3〕：年、岁，古代纪年单位。“百载”“千载”等可表示百年、千年，也常用于概数、夸张。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9c721d17cf143110",
+      "ref-a33b7bfc8dd2fa87"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 122,
+    "original": "梁滅之，國乃改。",
+    "translation": "后来被后梁取代，王朝改换。",
+    "notes": "“梁”〔义项1〕：五代中的后梁政权，由朱温建立；与南朝萧梁、战国魏国别称梁等不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-810a1228befe5acd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 123,
+    "original": "梁唐晉，及漢周。",
+    "translation": "有后梁、后唐、后晋、后汉、后周，",
+    "notes": "“梁”〔义项1〕：五代中的后梁政权，由朱温建立；与南朝萧梁、战国魏国别称梁等不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-af052257e1b67812"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 124,
+    "original": "稱五代，皆有由。",
+    "translation": "合称五代，各朝兴亡都有其缘由。",
+    "notes": "“五代”〔义项1〕：唐亡以后中原先后出现的后梁、后唐、后晋、后汉、后周五个王朝的合称，与同时期南北其他政权不相混同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7e129ae5b246d435"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 125,
+    "original": "炎宋興，受周禪。",
+    "translation": "赵宋兴起，接受后周禅位。",
+    "notes": "“炎宋”〔义项1〕：宋王朝的传统称呼，与火德等五德历运说相联系；“炎”并不是额外一个朝代名称。\n“禅”〔义项2〕：让出君位、政权，古代政权交替常以禅让名义举行仪式；与封禅祭地、佛教禅定的用法分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-58e35788859ef8ef",
+      "ref-f9d19648b80437f3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 126,
+    "original": "十八傳，胡元混。",
+    "translation": "传到十八位皇帝以后，蒙古建立的元朝统一南北。",
+    "notes": "“胡元”〔义项1〕：旧文献对元王朝的一种称呼，“胡”是古代对北方、西北族群的概称，具有特定历史语言背景；不承袭其族群高下的评价。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b7c3487004ca922c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 127,
+    "original": "十七史，全在茲。",
+    "translation": "所谓十七史，所述的大体都在这些朝代中。",
+    "notes": "“十七史”〔义项1〕：某一历史时期对十七部正史的合称，收书范围与后来的二十一史、二十四史不同；名单、版本须按具体书目与时代核对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-48d4e9f054ff4d48"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 128,
+    "original": "載治亂，知興衰。",
+    "translation": "史书记载安定与纷乱，使人了解兴盛和衰亡。",
+    "notes": "“治乱”〔义项1〕：政治清明安定与混乱失序的对举，古代史学常以此描述政局变化。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f6d1911ea1f5fc1f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 129,
+    "original": "讀史者，考實錄。",
+    "translation": "读史的人，应考核真实的记载。",
+    "notes": "“实录”〔义项1〕：按事实记载的记录，也可作为专门史书体裁的名称。读史方法中的一般可靠记录义与官修皇帝实录须分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-094e86ed17a92382"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 130,
+    "original": "通古今，若親目。",
+    "translation": "通晓古今的经过，仿佛亲眼见到一样。",
+    "notes": "“目”〔义项1〕：用眼睛看、亲自见到，名词“目”用作动词；与目录、条目的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-13f449f6a5480a01"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 131,
+    "original": "口而誦，心而惟。",
+    "translation": "口里诵读，心里思考。",
+    "notes": "“诵”〔义项1〕：出声读、背诵，古代学习方法常与内心思考相对举。\n“惟”〔义项2〕：思、思考，古书可作动词；与句中提示、强调的语助用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3c371bc8da3ad075",
+      "ref-57fbe74db5583179"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 132,
+    "original": "朝於斯，夕於斯。",
+    "translation": "早晨如此，晚上也如此。",
+    "notes": "“朝”〔义项1〕：早晨，与夕、暮相对；与朝廷、朝见等义分开。\n“斯”〔义项1〕：此、这个、这样，指代前面提到的人、事或道理；有时也兼起承接作用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9999109b76722ed8",
+      "ref-3c1eea422cfec637"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 133,
+    "original": "昔仲尼，師項橐。",
+    "translation": "从前孔子，也曾向项橐求教。",
+    "notes": "“仲尼”〔义项1〕：孔子的字。孔子名丘，春秋末年鲁国人，是儒家学派的重要奠基者；古籍以“仲尼”称其人。\n“项橐”〔义项1〕：古代神童故事中的人物，传统有孔子向其请教的叙述。故事用于表现好学、不以年长自限，具体问答与年龄在传述中有差异。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fc0cca864943fa6e",
+      "ref-4f19cccb60bee17d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 134,
+    "original": "古聖賢，尚勤學。",
+    "translation": "古代圣贤，尚且勤奋求学。",
+    "notes": "“尚”〔义项1〕：尚且，表示让步、递进；与崇尚、在上加衣等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b1016b6f645caeed"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 135,
+    "original": "趙中令，讀魯論。",
+    "translation": "赵中令，读的是鲁地传本《论语》。",
+    "notes": "“赵中令”〔义项1〕：北宋赵普的称呼，因曾任中书令等而称“赵中令”。传统有其勤读《论语》、以所学辅政的故事，应与特定传本问题分别看待。\n“鲁论”〔义项1〕：汉代《论语》传本系统之一，称《鲁论语》，与《齐论语》《古论语》相别；后来诗文亦可借称《论语》，不必断言读者实际持有汉代原本。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-356a44fb057ef3f1",
+      "ref-98b69903f95edd46"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 136,
+    "original": "彼既仕，學且勤。",
+    "translation": "他已经做官，学习仍这样勤奋。",
+    "notes": "“仕”〔义项1〕：做官、出任职事，古代常与求学、退隐等人生阶段相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-49a74154650993f5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 137,
+    "original": "披蒲編，削竹簡。",
+    "translation": "有人把蒲草编成书写材料，有人削竹做成书简。",
+    "notes": "“蒲编”〔义项1〕：用蒲草叶等材料抄录、编连书籍的故事，传统联系西汉路温舒苦学。后可借指条件简陋而勤于读书。\n“竹简”〔义项1〕：加工成细长条的竹片，用以书写并可编连成册，是纸张普及前的重要书写材料。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b7eb8c911645794e",
+      "ref-dff38f1378e19479"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 138,
+    "original": "彼無書，且知勉。",
+    "translation": "他们缺少书籍，尚且知道自己努力。",
+    "notes": "“勉”〔义项1〕：努力、勉励自己，可用于增进学业与品行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3678d736765a41f5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 139,
+    "original": "頭懸梁，錐刺股。",
+    "translation": "有人把头发系在屋梁上，有人用锥子刺自己的大腿来提神。",
+    "notes": "“悬梁”〔义项1〕：传统孙敬读书故事中，把头发系于屋梁，以防困睡，后借指苦读。“梁”是屋梁；诗文常取其勤学不懈的故事寓意。\n“刺股”〔义项1〕：传统苏秦读书故事中，困倦时以锥刺大腿自警，后借指发愤求学。“股”是大腿；诗文常取其苦学、自励的故事寓意。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-72c5a06591db9ea1",
+      "ref-186fb1082f1d8b7b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 140,
+    "original": "彼不教，自勤苦。",
+    "translation": "没有人督促，他们也自觉勤苦。",
+    "notes": "“勤”〔义项1〕：尽力、勤奋，不懈怠，古代劝学语中常用于学习与劳作的态度。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-64d8125d07785d72"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 141,
+    "original": "如囊螢，如映雪。",
+    "translation": "有人借萤火读书，有人借雪地反光读书。",
+    "notes": "“囊萤”〔义项1〕：古代车胤家贫、以纱囊盛萤火虫照书而读的故事，见《晋书·车胤传》等记述。后借指克服贫困、勤学的精神，故事与实际照明条件应分层理解。\n“映雪”〔义项1〕：传统孙康家贫、借雪光读书的故事，后与囊萤并称，用以表现贫困中勤学。不同古籍的转引、记述层次须分别核查。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f1f4920f8528c8b2",
+      "ref-04d593d75badc8f4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 142,
+    "original": "家雖貧，學不輟。",
+    "translation": "家里虽然贫困，学习却没有中断。",
+    "notes": "“辍”〔义项1〕：停止、中断，常用于学习、劳作等持续活动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-856c9753e4a55b04"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 143,
+    "original": "如負薪，如鑿壁。",
+    "translation": "有人背柴时读书，有人凿壁借光。",
+    "notes": "“负薪”〔义项1〕：背柴而行，劝学典故中常联系西汉朱买臣一面负薪一面诵书的故事；一般劳动语境也可仅指背柴，须分义辨别。\n“凿壁”〔义项1〕：传统匡衡贫困读书故事中，凿通墙壁借邻家灯光读书，后用以比喻苦学。典故含义与普通凿墙动作须按搭配区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e057d4d6320dba41",
+      "ref-3fc244eab9b718b7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 144,
+    "original": "身雖賤，愈自力。",
+    "translation": "自身地位虽低，仍更加努力。",
+    "notes": "“贱”〔义项1〕：古代社会等级中地位较低，与“贵”相对。用于身份描述时反映当时的等级制度，不等同于词库对人的价值评定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e15ed54d74b7d0ba"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 145,
+    "original": "昉四㱓，能咏詩。",
+    "translation": "名叫昉的孩子四岁时，已经能够咏诗。",
+    "notes": "“㱓”〔义项1〕：同“龄”，年龄、年岁。古籍异体字形不改变其基本含义。\n【文献校记】现用底本“昉四㱓”的“昉”所指人物尚未核定。解释可确定的“㱓＝龄”，不编造人物生平或替换为另一个神童姓名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-19cf65365591c5c0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "现用底本“昉四㱓”的“昉”所指人物尚未核定。解释可确定的“㱓＝龄”，不编造人物生平或替换为另一个神童姓名。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 146,
+    "original": "泌七歲，能賦棋。",
+    "translation": "李泌七岁时，就能就棋作诗赋。",
+    "notes": "“泌”〔义项1〕：李泌，唐代政治人物，传统有其幼年才思敏捷、以棋为题咏赋的故事；“泌”是其个人名字。\n“赋”〔义项1〕：作赋、铺陈吟咏，也可泛指以某题材作诗文；与赋税、赋予的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4a0edbe64b8a791b",
+      "ref-adae4b343ca3e6c0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 147,
+    "original": "彼穎悟，人稱奇。",
+    "translation": "他们聪颖领悟快，人们称赞其出众。",
+    "notes": "“颖悟”〔义项1〕：聪明、领会迅速，“颖”取颖异、出众之义，古代常用于少年的才智描述。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-62a1559da4f66bc4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 148,
+    "original": "爾幼學，當効之。",
+    "translation": "你在年幼求学时，应效法他们好学的精神。",
+    "notes": "“尔”〔义项1〕：你、你的，古代第二人称代词；与句末语气词等其他用法分开。\n“効”〔义项1〕：同“效”，学习、仿效。古籍“効”“效”存在异写关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e8a450acc918aad0",
+      "ref-c7fbb3296936c37e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 149,
+    "original": "蔡文姬，能辨琴。",
+    "translation": "蔡文姬，能够分辨琴音。",
+    "notes": "“蔡文姬”〔义项1〕：蔡琰，字文姬，东汉末年文学家蔡邕之女，后世诗文以其才学、身世为题材。辨琴等故事属于传统人物叙事的不同层次。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9525fd13e253f8c9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 150,
+    "original": "謝道韞，能咏吟。",
+    "translation": "谢道韫，善于吟咏诗文。",
+    "notes": "“谢道韫”〔义项1〕：东晋谢道韫，谢安的侄女，王凝之之妻，以文学才思著称。《世说新语·言语》记其以柳絮比雪的咏答，后来形成“咏絮才”的典故。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5e99eeca1b8bd8aa"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 151,
+    "original": "彼女子，且聰敏。",
+    "translation": "她们是女子，却也如此聪明敏捷。",
+    "notes": "“且”〔义项1〕：尚且，表示让步或递进，用前一情形引出后一层意思；与将要、暂且的用法分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1017c80ebca67ded"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 152,
+    "original": "爾男子，當自警。",
+    "translation": "你们男子，更应以此提醒自己努力。",
+    "notes": "“警”〔义项1〕：警惕、自我提醒，注意避免可能出现的过失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a8f126a27630474a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 153,
+    "original": "舉神童，作正字。",
+    "translation": "有神童被举荐，担任正字之职。",
+    "notes": "“正字”〔义项1〕：古代负责校勘典籍文字的官职，历代隶属、品秩不尽相同；与把字写端正的一般说法应区分。\n【文献校记】此处“举神童、作正字”的传统解释常联系唐代刘晏幼年授正字的故事。官职的一般释义与这一人物故事分开，不把每个“正字”都匹配为刘晏。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0af44db0cf9d6bf0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "此处“举神童、作正字”的传统解释常联系唐代刘晏幼年授正字的故事。官职的一般释义与这一人物故事分开，不把每个“正字”都匹配为刘晏。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 154,
+    "original": "彼雖幼，身已仕。",
+    "translation": "他年纪虽小，却已经做官。",
+    "notes": "“仕”〔义项1〕：做官、出任职事，古代常与求学、退隐等人生阶段相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-794e16f8979e79c6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 155,
+    "original": "爾幼學，須知愧。",
+    "translation": "你在幼年求学，应知道自勉，不要懈怠。",
+    "notes": "“愧”〔义项1〕：惭愧，因认识到自身有所不及或有失当之处而内心不安，也可用作使人惭愧的使动用法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-35ee57c06e4cfeef"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 156,
+    "original": "蘇老泉，二十七。",
+    "translation": "苏老泉，到二十七岁时，",
+    "notes": "“苏老泉”〔义项1〕：苏洵，北宋文学家，号老泉，与其子苏轼、苏辙合称三苏。传统劝学故事强调其成年后发愤读书，具体年龄须与生平材料分别核对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0ac3bf7f8f31b268"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 157,
+    "original": "始發憤，讀書籍。",
+    "translation": "才开始发愤研读书籍。",
+    "notes": "“发愤”〔义项1〕：因有所感触而决心努力，古代常用于求学、著述等；与单纯发怒的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-94ce7b88243b700c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 158,
+    "original": "彼既老，猶悔遲。",
+    "translation": "原书认为他起步已晚，仍后悔开始得迟。",
+    "notes": "“猶”〔义项1〕：还、仍然，表示某种状态继续存在；另有如同、尚且等用法，需要按关系区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-12eedc30e8bab38c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 159,
+    "original": "爾小生，宜早思。",
+    "translation": "你们年轻人，应该早些考虑用功。",
+    "notes": "“小生”〔义项1〕：年轻、初学的后辈，古代可作为自谦或对后生的称呼；与戏曲行当小生的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-084435bf19160890"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 160,
+    "original": "若梁灝，八十二。",
+    "translation": "像梁灏，原书说他八十二岁时，",
+    "notes": "“梁灏”〔义项1〕：传统劝学故事中的人物称名，通常联系北宋梁颢的登科故事。称名、年龄与史传对应存在问题，应保留核校，不把高龄登科的叙事直接作为已定生平。\n【文献校记】梁灏、梁颢的称名及“八十二”的登科年龄需要与史传进一步核对。保留启蒙文本的叙事，不把该年龄作为已校定史实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a742f74038e1c85a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "梁灏、梁颢的称名及“八十二”的登科年龄需要与史传进一步核对。保留启蒙文本的叙事，不把该年龄作为已校定史实。"
+    ]
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 161,
+    "original": "對大廷，魁多士。",
+    "translation": "在朝廷殿试对答，居众多考生之首。",
+    "notes": "“大廷”〔义项1〕：朝廷、君主临朝考问的场所，古代科举故事中可与殿试、廷对相联系；“廷”通指朝廷空间。\n“魁”〔义项1〕：居第一、在众人之中为首，古代科举、选士叙述中常用于取得首名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b84e35703805b843",
+      "ref-b026d579dd560216"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 162,
+    "original": "彼既成，眾稱異。",
+    "translation": "他终于有所成就，众人称其难得。",
+    "notes": "“成”〔义项1〕：完成、取得成就，古代劝学语中可指学业或事业有所成；与成人年龄等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6a67918a682a0b1e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 163,
+    "original": "爾小生，宜立志。",
+    "translation": "你们年轻人，应当立定志向。",
+    "notes": "“小生”〔义项1〕：年轻、初学的后辈，古代可作为自谦或对后生的称呼；与戏曲行当小生的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-696e3edf927f2e3d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 164,
+    "original": "犬守夜，鷄司晨。",
+    "translation": "狗在夜间守护，鸡在清晨报晓。",
+    "notes": "“司晨”〔义项1〕：负责报晓，常以鸡鸣表示清晨。“司”是主管、负责，合用可拟人化描述动物习性。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-68b71df18ba25ce4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 165,
+    "original": "苟不學，曷為人。",
+    "translation": "如果不学习，又怎样尽到做人的责任呢？",
+    "notes": "“苟”〔义项2〕：如果、假使，提出一种假设条件；与诚然、姑且、苟且等古代用法分义。\n“曷”〔义项1〕：何、为什么、怎么，古代疑问用语；与表示时日的“何时”义须依句法确定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-28904fff13b7f4f7",
+      "ref-b52bb61cfb5d99f0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 166,
+    "original": "蚕吐絲，蜂釀蜜。",
+    "translation": "蚕吐出丝，蜜蜂酿成蜜。",
+    "notes": "“蚕”〔义项1〕：能够吐丝结茧的昆虫，古代养蚕缫丝是重要生产活动，劝学诗文也可借其吐丝比拟有用之才。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e89e0df8642f44d2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 167,
+    "original": "人無用，不如物。",
+    "translation": "人若全不发挥作用，原书认为还不如这些生物。",
+    "notes": "“用”〔义项1〕：用途、能够发挥的作用，古文可用来讨论人的才干、物的功效；与使用的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e98f685be58b0d12"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 168,
+    "original": "幼而學，壯而行。",
+    "translation": "年幼时学习，成年后付诸实践。",
+    "notes": "“壮”〔义项1〕：成年、壮年，古代人生阶段称谓之一；不专指体格强壮。\n“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e75cc364f6b47863",
+      "ref-9e4cb3cdba892480"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 169,
+    "original": "上致君，下澤民。",
+    "translation": "向上帮助君主治理，向下使民众受惠。",
+    "notes": "“致君”〔义项1〕：辅佐君主达到理想的政治境地，古代士人常用来表达为政、辅弼的志愿，不只是把某人送到某处。\n“泽”〔义项1〕：使人受惠、施加恩泽，由水泽滋润的名词意象引申为动词。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-88191e4068093b07",
+      "ref-6e79e070c05c07a1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 170,
+    "original": "揚名聲，顯父母。",
+    "translation": "使好名声传播，也使父母受到尊重。",
+    "notes": "“扬”〔义项3〕：传播、使名声显扬，古文常用在成名、扬名等关系中；与举起、提高声音的用法分开。\n“显”〔义项1〕：使名声显扬、使得到荣显，古代可用于称述家族因子弟事业而增光的观念。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-27d109d41bbddc69",
+      "ref-1ddbe9a6fb656a42"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 171,
+    "original": "光於前，垂於後。",
+    "translation": "给前人增添光彩，把影响传给后人。",
+    "notes": "“垂”〔义项1〕：留给后世、传下去，古代可用于功业、名声、教训等抽象事物。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6c469a9c3b3b9cba"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 172,
+    "original": "人遺子，金滿籯。",
+    "translation": "别人留给孩子的，是装满筐的金钱。",
+    "notes": "“遗”〔义项1〕：留给、赠给，表示把财物、言语或事业交给后人；与丢失、遗漏的用法分开。\n“籯”〔义项1〕：盛物用的竹器，古代也用来盛放财物。“满籯金”借以形容丰厚家产，并非固定的现代重量单位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-606ee0ba51968aa4",
+      "ref-d7b8cf5aa8ec5b21"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 173,
+    "original": "我教子，惟一經。",
+    "translation": "我教给孩子的，则是一部经典。",
+    "notes": "“经”〔义项2〕：被视为典范、具有权威性的书籍，也可泛指某一部有价值的经书；与经线、常行准则等义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9358d8ab4b10c5d0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 174,
+    "original": "勤有功，戲無益。",
+    "translation": "勤奋能积累成果，沉迷嬉戏却无助于学业。",
+    "notes": "“戏”〔义项1〕：游戏、嬉游，可用作名词或动词。古代劝学文献常将它与勤学相对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6904320f4976da78"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-sanzijing",
+    "passageIndex": 175,
+    "original": "戒之哉，宜自勗。",
+    "translation": "要警惕懈怠啊，应当自己勉励自己。",
+    "notes": "“勖”〔义项1〕：勉励、鼓励，使自己或别人努力向前；古文常与自、相等词连用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-69186cf0de83197b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  }
+]

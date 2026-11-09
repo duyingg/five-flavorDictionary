@@ -1,0 +1,2 @@
+PROGRESS	25/42	{'cached': 17, 'fetched': 8, 'error': 0}
+PROGRESS	42/42	{'cached': 21, 'fetched': 21, 'error': 0}

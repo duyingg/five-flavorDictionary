@@ -1,0 +1,5 @@
+CONFLICT	也而越人跣行缟为冠	yě ér yuè rén xiǎn xíng gǎo wéi guān	yě ér yuè rén xiǎn xíng gǎo wéi guàn
+CONFLICT	所长游于不用	suǒ cháng yóu yú bù yòng	suǒ cháng yóu yú bú yòng
+CONFLICT	扁鹊见蔡桓公立有间	biǎn què jiàn cài huán gōng lì yǒu jiān	biǎn què jiàn cài huán gōng lì yǒu jiàn
+CONFLICT	故知之难不在见人在自见	gù zhī zhī nán bù zài jiàn rén zài zì jiàn	gù zhī zhī nán bú zài jiàn rén zài zì jiàn
+candidate_rows=217 existing_rows=77143 added_rows=142 added_chars=1215 conflicts=4

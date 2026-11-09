@@ -1,0 +1,4750 @@
+[
+  {
+    "referenceId": "ref-5d003837435784bc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 0,
+    "entryId": "entry-a8df40502f55bec8",
+    "senseId": "sense-7c2e099966f880d2",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "數",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2831d0ea60c9d36666b15ce378b1e6bbf0303131d31239ccc3fafcc35b8656d3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-91d1fe42729f3582",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 1,
+    "entryId": "entry-09c7804e4ff80d4f",
+    "senseId": "sense-f90654a72e0f2b81",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "路",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f184b3e26063c99aa60b3f2446c9205976fa00108a5cc1dc3cdeb9d959b09e4",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fb0ce838026a121d",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 2,
+    "entryId": "entry-51a75f4634dfa859",
+    "senseId": "sense-36a7d249666cb9e6",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "一",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b90cd42470f52b7398349ca48c8401a6a761dd48646b1f10ffbc1b0faa3398cc",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d01b87ae2a074ed6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 2,
+    "entryId": "entry-ee3a3e5e98d982d4",
+    "senseId": "sense-e47172d619c41de5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 5,
+        "surface": "生數",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b90cd42470f52b7398349ca48c8401a6a761dd48646b1f10ffbc1b0faa3398cc",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4756520fee660cff",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 3,
+    "entryId": "entry-1f20d2e4d21d61a4",
+    "senseId": "sense-6f47f4428b7329ea",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "象",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "182338c4491b3e4e73918aa04f35067726aeef371c02d4b0363b717b9e0304ff",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ae6a0d2bdd4a5eff",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 3,
+    "entryId": "entry-f9955c9dcc47bda7",
+    "senseId": "sense-0ddd4e2686f288fb",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "周天",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "182338c4491b3e4e73918aa04f35067726aeef371c02d4b0363b717b9e0304ff",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ed4f79cb24380f78",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 4,
+    "entryId": "entry-d6c06dc9ee71c321",
+    "senseId": "sense-130397d7901d76c8",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "四時",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e99adcc5accc16efc356265eb1b73ad44e9e19f7819a5d6fa55b110f7ac66d9f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f7c14d48c6836168",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 4,
+    "entryId": "entry-1f20d2e4d21d61a4",
+    "senseId": "sense-6f47f4428b7329ea",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "象",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e99adcc5accc16efc356265eb1b73ad44e9e19f7819a5d6fa55b110f7ac66d9f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-be719c150ab00745",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 5,
+    "entryId": "entry-f172770cb8145cfc",
+    "senseId": "sense-89acfe1c9308b8a6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "隅",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "611662786bfb0562e9d2785c332341f2776f0d5f670348243d83a9f8caa6722b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bed7787303fb1ef5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 5,
+    "entryId": "entry-09c7804e4ff80d4f",
+    "senseId": "sense-f90654a72e0f2b81",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "路",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "611662786bfb0562e9d2785c332341f2776f0d5f670348243d83a9f8caa6722b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d38bb755df400cea",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 6,
+    "entryId": "entry-8a5a45663745537c",
+    "senseId": "sense-328ed46e1f4195a3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "候",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2d35f0f6616592ae38c2a8783f3e5e9c2b879f26e77588c12790ee22a4df204b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c218e557ee90bc71",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 7,
+    "entryId": "entry-802b570adb682bfb",
+    "senseId": "sense-c1af190d53963022",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "枯棋",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "149ddaa3838f91082541eed26af36aba2fe8ad29e66aa182e8b57f3102dab10d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-759ae2ac7aa3884c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 7,
+    "entryId": "entry-c82e0431b4e531f5",
+    "senseId": "sense-111dc19c8c1862fe",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "法",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "149ddaa3838f91082541eed26af36aba2fe8ad29e66aa182e8b57f3102dab10d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-90bdb547b1dbcb61",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 7,
+    "entryId": "entry-c213e45adbf0fb60",
+    "senseId": "sense-ec3988cb7efe055a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "陰",
+        "relation": "locatingExpression"
+      },
+      {
+        "start": 15,
+        "end": 16,
+        "surface": "陽",
+        "relation": "locatingExpression"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "149ddaa3838f91082541eed26af36aba2fe8ad29e66aa182e8b57f3102dab10d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ce0e0f280383ffb8",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 8,
+    "entryId": "entry-363f99665763c8b5",
+    "senseId": "sense-e5e7e1b1fab20eaa",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "枰",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7f32b0f33ff51972772a38b1d5b99684aff1533c996e112885aba2f1faba400d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-61a74c16ee11a19f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 8,
+    "entryId": "entry-ed7669bc51bd223e",
+    "senseId": "sense-8476f9cc92bf0329",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 16,
+        "end": 17,
+        "surface": "罫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7f32b0f33ff51972772a38b1d5b99684aff1533c996e112885aba2f1faba400d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6064a819ae07acd9",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 9,
+    "entryId": "entry-8f6b4037f89bae73",
+    "senseId": "sense-5134be44320a4272",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "局",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "979f36282b513ea6919d5229b2539c45e361aff977f58982facd0c46d706feb4",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-de2901a635105987",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 10,
+    "entryId": "entry-613422d0e9cee71b",
+    "senseId": "sense-3dc859e89bd4666c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "弈",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5b96e6b862ce91be1be18a6fff6f582030c6fef78c4bac3b463750c6d62cbd5c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4a2e12f84d5458e9",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 11,
+    "entryId": "entry-6708d628c50082c8",
+    "senseId": "sense-3b46fa290d03dd48",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 8,
+        "surface": "日新",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "51382abf8d51ccc22f935628d60099e03bc842744b6d18b2ada12bd85757ce30",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a0c7e4ee80115279",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 12,
+    "entryId": "entry-929bf7e72d9aa22b",
+    "senseId": "sense-eca140acc711a1c5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 8,
+        "surface": "存慮",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "8014e072cd697f5dea55146bc7b1e42ed182372bd98db049dd55f3dd22e967a3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7b79b3590cf9f632",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 12,
+    "entryId": "entry-708712e581234a94",
+    "senseId": "sense-7e6be4e9c5bf8f65",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 16,
+        "end": 17,
+        "surface": "由",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "8014e072cd697f5dea55146bc7b1e42ed182372bd98db049dd55f3dd22e967a3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1424cc4c67582efc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 13,
+    "entryId": "entry-d657ee1d4abbab42",
+    "senseId": "sense-8a7534dba93ebd0d",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "正",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "75aeb890e0a3754afa1247b6354ac7c1a6cb9e2a74a26951a218d19a2412a8b1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d3339f0d5d4f3b92",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 13,
+    "entryId": "entry-d68cc3bdb7e9924a",
+    "senseId": "sense-cee47abf70ac912e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "權",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "75aeb890e0a3754afa1247b6354ac7c1a6cb9e2a74a26951a218d19a2412a8b1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1a0f5fbda090cd67",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 14,
+    "entryId": "entry-a536deee83f705c0",
+    "senseId": "sense-9c0406c12bc1c835",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "合",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "dd7d171a9067cd9c24af5b89395b5b3016eecc43404d42a3b593317b3b4ba462",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-132758582c28bf05",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 14,
+    "entryId": "entry-3fe191edf675978c",
+    "senseId": "sense-33a451a5e47c1f1f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "算",
+        "relation": "literal"
+      },
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "算",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "dd7d171a9067cd9c24af5b89395b5b3016eecc43404d42a3b593317b3b4ba462",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cf89dc2a254af0d2",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 15,
+    "entryId": "entry-3fe191edf675978c",
+    "senseId": "sense-33a451a5e47c1f1f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "算",
+        "relation": "literal"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "算",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fa7b783387d9bb99937d161c077ca4a31bc362d176b1f58d2ea444264cd4dac7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-17655591703e0a38",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 16,
+    "entryId": "entry-a536deee83f705c0",
+    "senseId": "sense-9c0406c12bc1c835",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "合",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e500791283917381d5a2b8ecb1454a4563c4231ff2677295a8d074fdcb5b9cad",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3548fb7dba3e20c4",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 16,
+    "entryId": "entry-3fe191edf675978c",
+    "senseId": "sense-33a451a5e47c1f1f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 12,
+        "surface": "算",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e500791283917381d5a2b8ecb1454a4563c4231ff2677295a8d074fdcb5b9cad",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a3cd158fc32c8059",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 17,
+    "entryId": "entry-3fe191edf675978c",
+    "senseId": "sense-33a451a5e47c1f1f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "算",
+        "relation": "literal"
+      },
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "算",
+        "relation": "literal"
+      },
+      {
+        "start": 18,
+        "end": 19,
+        "surface": "算",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2d51e58e4c76b49035020d8032a9f9df5676397512941a4751dfcb934889b553",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-881bffd7ed87281c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 18,
+    "entryId": "entry-b1c57d1cf6573f2e",
+    "senseId": "sense-6b7797e252199dbf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "見",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "68def46a9a67118fbe6826d9557df7d156e37ec4ce9c68b183a2c4ab7433483f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-813160c5b6a26ed4",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "entryId": "entry-89eb1bde8490ce87",
+    "senseId": "sense-e729f4df5fa58996",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "權輿",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f409093fa9347f312f20dc59907986e5a58c1151b77577dcb50395ff314fa98",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2675d927fdf35052",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "entryId": "entry-221dd082b35a9e65",
+    "senseId": "sense-3d1e8e1d2efd5aa9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 20,
+        "end": 22,
+        "surface": "勢子",
+        "relation": "literal"
+      },
+      {
+        "start": 31,
+        "end": 33,
+        "surface": "勢子",
+        "relation": "literal"
+      },
+      {
+        "start": 51,
+        "end": 53,
+        "surface": "勢子",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f409093fa9347f312f20dc59907986e5a58c1151b77577dcb50395ff314fa98",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7ab0bc6f377fa594",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "entryId": "entry-5069bcd7ba7fc36b",
+    "senseId": "sense-bc92bcfea95c3c1c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 25,
+        "end": 26,
+        "surface": "拆",
+        "relation": "literal"
+      },
+      {
+        "start": 40,
+        "end": 41,
+        "surface": "拆",
+        "relation": "literal"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "surface": "拆",
+        "relation": "literal"
+      },
+      {
+        "start": 57,
+        "end": 58,
+        "surface": "拆",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f409093fa9347f312f20dc59907986e5a58c1151b77577dcb50395ff314fa98",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4b80d3276ec644e9",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "entryId": "entry-270102d52eac1cae",
+    "senseId": "sense-c3d6148be16f785a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 28,
+        "end": 29,
+        "surface": "飛",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f409093fa9347f312f20dc59907986e5a58c1151b77577dcb50395ff314fa98",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d3f526ae4306b445",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "entryId": "entry-ab158a8483c3b86e",
+    "senseId": "sense-10de77d5ba640569",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 63,
+        "end": 64,
+        "surface": "比",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f409093fa9347f312f20dc59907986e5a58c1151b77577dcb50395ff314fa98",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-dbed245a10042b5a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 19,
+    "entryId": "entry-98779a7ffd6e15b2",
+    "senseId": "sense-628f1a7c1bbee8cd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 68,
+        "end": 69,
+        "surface": "乖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1f409093fa9347f312f20dc59907986e5a58c1151b77577dcb50395ff314fa98",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a43ba85844641549",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 20,
+    "entryId": "entry-596c04f600d1fe7c",
+    "senseId": "sense-86d60fef19f4e3b0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "博弈",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "8ff6775b88ca9154af9310116e45baaa9dbf508ae35d1f4f85f962ecec176fb5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3dd860653f19cb0a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 21,
+    "entryId": "entry-c7fe91bd488d0791",
+    "senseId": "sense-20b7951b13e7b626",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "腹",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7602a8c72a78e81090c9babe310dec0984d83028cfe148fbfaead511f90ba60e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-5dc07126253e7124",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 22,
+    "entryId": "entry-27250da81c0a763a",
+    "senseId": "sense-d7dd2e04e220c55c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 12,
+        "surface": "先",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c9ff49f2608ef9243659d404b2530ef8ca1af6d5d94657dba4458d5422a5ca9a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bce515865307c35e",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 23,
+    "entryId": "entry-27250da81c0a763a",
+    "senseId": "sense-d7dd2e04e220c55c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "先",
+        "relation": "literal"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "先",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "8df788898a3b153daefe8ee1b613fda9f5958cf0804aa0c9d23d76bf69a24b69",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bd1e625af62a0865",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 23,
+    "entryId": "entry-60be66d61586b95c",
+    "senseId": "sense-a812f0eaf129c7b1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "後",
+        "relation": "literal"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "後",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "8df788898a3b153daefe8ee1b613fda9f5958cf0804aa0c9d23d76bf69a24b69",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ccc90fd25b442934",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 24,
+    "entryId": "entry-94f25e27bfd88bbf",
+    "senseId": "sense-aece9a418c7f56c0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "瞻",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "13fd667689c32c04bf2b707970bb627076ac2b648bd521377611c613bb247933",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-054fe1af1fd6bb87",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 25,
+    "entryId": "entry-c5921e8441bcf405",
+    "senseId": "sense-9568eb0db266f3e5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "生",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b507e5c85ff43086b6dd1153619d9a4d82dedd9b42a96672cd1c9f95992a3c2a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cd5bd7676844430c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 25,
+    "entryId": "entry-df9ac46e7b5a28a6",
+    "senseId": "sense-5b8b72f30d5678bd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "斷",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b507e5c85ff43086b6dd1153619d9a4d82dedd9b42a96672cd1c9f95992a3c2a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-403c0051b86f32ce",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 26,
+    "entryId": "entry-387548bca5b52039",
+    "senseId": "sense-dd8a3aa6c3810d2f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "促",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ad0f24d8b12f6edbf49ac9d91f28affc66ce591bd51f447768add780123d5f0c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d532ffef51028f83",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 27,
+    "entryId": "entry-55d3a19d9e5d5e2a",
+    "senseId": "sense-8f4a89eadc15b399",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "勢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b56be439757eed6df2b72ab9d3ebfc25e335e75bd63ee4f5245186579834da67",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b54aa9918ee0891b",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 27,
+    "entryId": "entry-339dd3cabd55f68d",
+    "senseId": "sense-f88d0f7043d61e35",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 30,
+        "end": 31,
+        "surface": "補",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b56be439757eed6df2b72ab9d3ebfc25e335e75bd63ee4f5245186579834da67",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-738132f8477eda75",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 28,
+    "entryId": "entry-9de0ea6a68737a11",
+    "senseId": "sense-ff10ec1e3f5100d2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "眾",
+        "relation": "locatingExpression"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "寡",
+        "relation": "locatingExpression"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7e2707c2fcdfe512e473def3f3a98d4b87b28ab5220764c97e97aa878966d52f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b872306902252825",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 28,
+    "entryId": "entry-c5921e8441bcf405",
+    "senseId": "sense-9568eb0db266f3e5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "生",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7e2707c2fcdfe512e473def3f3a98d4b87b28ab5220764c97e97aa878966d52f",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-dd0867e8698992b4",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 29,
+    "entryId": "entry-55d3a19d9e5d5e2a",
+    "senseId": "sense-8f4a89eadc15b399",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "勢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1b3f349789384c2d2c63dedc17fd0f17bc58a841338df996fe0eb52e7e56e64b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-581df412b57d22ae",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 30,
+    "entryId": "entry-60f1963be453c2ef",
+    "senseId": "sense-c8c04e6e9227831e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "陣",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ca417ba5c62957763f1773d95faf201ae48046497897d084e9a3d402d76746fd",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e4cb1556d9a202cb",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 31,
+    "entryId": "entry-d657ee1d4abbab42",
+    "senseId": "sense-8a7534dba93ebd0d",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "正",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7dd2f5b8575e13852c5ca468c7a23f914ba6c99b386d08de54f467602501af2b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-aa9af522c06f09fd",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 31,
+    "entryId": "entry-5dc2c8c66ec3c92d",
+    "senseId": "sense-556eed1170d4fee6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "奇",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7dd2f5b8575e13852c5ca468c7a23f914ba6c99b386d08de54f467602501af2b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cd598ba70bdf26f6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 32,
+    "entryId": "entry-339dd3cabd55f68d",
+    "senseId": "sense-f88d0f7043d61e35",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "補",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1ea59b466d0f48f43bccce43656a0750f5186bd3684c75ba9f968b68c834cdc6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-09b7a39582e0f4e8",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 32,
+    "entryId": "entry-2f9d9872e5f920d0",
+    "senseId": "sense-9fe8982ea86177fd",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 20,
+        "end": 21,
+        "surface": "就",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1ea59b466d0f48f43bccce43656a0750f5186bd3684c75ba9f968b68c834cdc6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1580f5dfdd2adc0f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 33,
+    "entryId": "entry-034e00af8709e5a2",
+    "senseId": "sense-dc4e647a21bab084",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "隨手",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "bf74cdd2e997c1b4c68b6d04a89e1d502fa76d02c8ddd84db88d0e086bd994b8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-408a090d70397e27",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 34,
+    "entryId": "entry-6244c4c963a8b55a",
+    "senseId": "sense-c000b6432b181d9f",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "應",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "11ed21434f8d0aaaa204d816ec42ba8aea6fbf1878a1a2d0e3f04213b603febc",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-82a2c65b49933fd8",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 35,
+    "entryId": "entry-fc3cc344adbd26fd",
+    "senseId": "sense-ae75e8beba7c57c3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 6,
+        "surface": "惴惴",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "81880d00883eb5b0debb387dddc30e1e19f7e25a59f2317e2c6a534cb76e5fed",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cb6b546008e7d714",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 36,
+    "entryId": "entry-a7071f0a5afa1f06",
+    "senseId": "sense-144d079feb331f18",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "緒",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b9cfffc0b50214974f55b7d5d5225e1b172d9f1137965c3b46d4708e71c3e4b9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1cdddef6610ca3e6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 37,
+    "entryId": "entry-aff99e8cf63d7d02",
+    "senseId": "sense-a370174c9208a1de",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "逼",
+        "relation": "literal"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "逼",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "def1e8c4c6457dc38ebbfacb4bbeb24805dc0943afd35736faf947ec92822e74",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f1c1970efd81c377",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 37,
+    "entryId": "entry-5dc039f2f84bf386",
+    "senseId": "sense-1bd880a3dfe7a5fa",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 10,
+        "surface": "實",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "def1e8c4c6457dc38ebbfacb4bbeb24805dc0943afd35736faf947ec92822e74",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9a0e9e08b65d54fd",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 37,
+    "entryId": "entry-4f011eaa1b9e20ca",
+    "senseId": "sense-b66f5b152426cf70",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 13,
+        "surface": "虛",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "def1e8c4c6457dc38ebbfacb4bbeb24805dc0943afd35736faf947ec92822e74",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9ce24b34a4b38181",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 38,
+    "entryId": "entry-4f011eaa1b9e20ca",
+    "senseId": "sense-b66f5b152426cf70",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "虛",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fc9919327edaad13a9e34ca412ad2482b794468f7e256190a01e01d79d65dc8d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b1b234865629d624",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 38,
+    "entryId": "entry-5dc039f2f84bf386",
+    "senseId": "sense-1bd880a3dfe7a5fa",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "實",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fc9919327edaad13a9e34ca412ad2482b794468f7e256190a01e01d79d65dc8d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9886ecd532b2642d",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 39,
+    "entryId": "entry-2cd3ab7372fbedf7",
+    "senseId": "sense-83f74d20f957a51d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "執一",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5980e5dd82a973be5504966a81da32bccd859e2e305523bf30181de986b1be1a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d6dc995f6f60b95a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 40,
+    "entryId": "entry-83a8fd743b82c1ea",
+    "senseId": "sense-98623fb6c96c5d6b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "進",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "6755e3fc6386a446395c1786bcc57e85e83f59016a321b2f3ba08cdee0d0c797",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c81c6112cf68c6ea",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 40,
+    "entryId": "entry-abc3da5e6b37217b",
+    "senseId": "sense-31b9576bf3e751d6",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "退",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "6755e3fc6386a446395c1786bcc57e85e83f59016a321b2f3ba08cdee0d0c797",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9b23a4c7463b8332",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 41,
+    "entryId": "entry-d68cc3bdb7e9924a",
+    "senseId": "sense-cee47abf70ac912e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "權",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "91abbec9d9d4cbef90f2b15b0a699e0679728c18654ca446a434272d02f566ef",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-edb9427245cb2b7f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 41,
+    "entryId": "entry-2cd3ab7372fbedf7",
+    "senseId": "sense-83f74d20f957a51d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 12,
+        "surface": "執一",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "91abbec9d9d4cbef90f2b15b0a699e0679728c18654ca446a434272d02f566ef",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1032b25711c9fa5a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 42,
+    "entryId": "entry-1602799eebacad22",
+    "senseId": "sense-4c4726e39f9b4421",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "萌",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b137bc1387211ef47a32d859ceb9e5fb4557bc275a9e5b9312e806194af88b11",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d0b490707ed4e9a7",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 43,
+    "entryId": "entry-8013578e5e8731a6",
+    "senseId": "sense-1c11f86fb2a87aaa",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "圖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "bd23bfe370f1be0f8179442e754c7e524a8794fc5e4a9ca8fff4f78412c6d482",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fb598b5538db9a83",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 44,
+    "entryId": "entry-b168bb302db02dec",
+    "senseId": "sense-091bff56feedfd1b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "戰",
+        "relation": "literal"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "戰",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "61e504e7f7e64a6f484c29f47d415f8ed2f8cf3e8bf940954c2a60d14b3fbff5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b493ee801f00d9d0",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 45,
+    "entryId": "entry-9de0ea6a68737a11",
+    "senseId": "sense-ff10ec1e3f5100d2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "眾",
+        "relation": "locatingExpression"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "寡",
+        "relation": "locatingExpression"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2901aece93ba27cfcb50cf25602236efe47c34ea13f1e04e38ad2f1a3b962fab",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a866722d5d9f5593",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 46,
+    "entryId": "entry-c9742c6cef3a2b76",
+    "senseId": "sense-6ef66d2134f2bc52",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "虞",
+        "relation": "literal"
+      },
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "虞",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e3264dbc1f0cb96ffe3c5d1cb84834bc1b65098ba608b820a3e2b3c3fefb8be9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-68a03723ce302241",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 47,
+    "entryId": "entry-1bb7e6e505fcd04a",
+    "senseId": "sense-d16b963dbe8f5c0e",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "逸",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "aa072125ebe8131ee4fbbb5ee99dbfcf4775fd122262b866fb3c98259dbc8756",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d55c90e99dc44f08",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 47,
+    "entryId": "entry-d4b772a499f233c8",
+    "senseId": "sense-1e7029ad6b93b9fc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 12,
+        "surface": "屈",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "aa072125ebe8131ee4fbbb5ee99dbfcf4775fd122262b866fb3c98259dbc8756",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2f948df789302d5e",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 48,
+    "entryId": "entry-c337da5b5267acc1",
+    "senseId": "sense-ca3e45475a232930",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 8,
+        "surface": "自知",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2d0a2590521f4bc582e7d9e7a0cec8e327656aae9287595a7cba3d7d4f564a0b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-26a82632448d2c8a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 49,
+    "entryId": "entry-55d3a19d9e5d5e2a",
+    "senseId": "sense-8f4a89eadc15b399",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "勢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "208e05f222764634f839281d93a5fbb33140b4694d87a1afcd4df95798b96c1b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-42fa320d86ced7e8",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 50,
+    "entryId": "entry-aa1a2d4c9d9bbe32",
+    "senseId": "sense-453d3ed04c695d4d",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "著",
+        "relation": "literal"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "著",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7d95154a85e0fdd62fb4d477b066eabee86a15b87756f88377de37130ced2ba8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bf34f7063328ea56",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 50,
+    "entryId": "entry-27250da81c0a763a",
+    "senseId": "sense-d7dd2e04e220c55c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "先",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7d95154a85e0fdd62fb4d477b066eabee86a15b87756f88377de37130ced2ba8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c851237a6229e6a6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 51,
+    "entryId": "entry-cbedfc07ba43df86",
+    "senseId": "sense-1e68aef175df301c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "雌雄",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d12658f1cd2db754d9e9aeff11bf66062a0eff3877bb8e785bf891388a0b22fd",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6ecb3a9ba36618ef",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 51,
+    "entryId": "entry-ef4a75349a96a097",
+    "senseId": "sense-f41d9583952404d3",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 12,
+        "surface": "毫厘",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d12658f1cd2db754d9e9aeff11bf66062a0eff3877bb8e785bf891388a0b22fd",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d511c86902a93802",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 52,
+    "entryId": "entry-00479349bd67a82f",
+    "senseId": "sense-97bb648a6e8b88ca",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 18,
+        "end": 19,
+        "surface": "綽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e98a7521c0f93ab9efb88b39770af77b02eee26700d42f6ebf89539357a4f4dd",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2b85b8be0a8f6433",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 53,
+    "entryId": "entry-f66de6c4cd41cdff",
+    "senseId": "sense-872629b52d5f0842",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "走",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "91f5718c11e2d10f43e3c4c4fbcecf080022b50799ce028eb0b52a19c1c36f4b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8c950836d95f53b8",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 53,
+    "entryId": "entry-c5921e8441bcf405",
+    "senseId": "sense-9568eb0db266f3e5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "生",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "91f5718c11e2d10f43e3c4c4fbcecf080022b50799ce028eb0b52a19c1c36f4b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fe893ed71057fef5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 54,
+    "entryId": "entry-2002ec8f4e70fdd3",
+    "senseId": "sense-8531754d26c8871e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "伏",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ffd65e5802988d934de279558b84aa186243e22393668335d18e19ba3d568896",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b8ee01d33797b7dc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 55,
+    "entryId": "entry-8d32459ffc393298",
+    "senseId": "sense-0f6848472b68115f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "躁",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fedc3ac38e610a279adcdd2aad3a0a8e2194e69240fd264a1a324de0060af734",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4ce8b90d05306349",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 56,
+    "entryId": "entry-9422d2507d32be72",
+    "senseId": "sense-42fe19debaf923f0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "蹙",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "154194e68bbe82d4669e7392ee0dac9f02db3610921d198ea52a4e2c7bc6404c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a2d9381ea7895624",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 57,
+    "entryId": "entry-7bb1340403a87c8f",
+    "senseId": "sense-d337bb63ae1eeb0e",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "援",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5d409d06e0020113fc6d6dbf295c228d3e09c0f176f2d512b07a21e127757cb5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f6b0ac7fc6977bd1",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 57,
+    "entryId": "entry-f66de6c4cd41cdff",
+    "senseId": "sense-872629b52d5f0842",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "走",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "5d409d06e0020113fc6d6dbf295c228d3e09c0f176f2d512b07a21e127757cb5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9e7bc7c5213ef62d",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 58,
+    "entryId": "entry-f66de6c4cd41cdff",
+    "senseId": "sense-872629b52d5f0842",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "走",
+        "relation": "literal"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "走",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "3873b3e9eba27ef147d04b57852c40c472c63c3e5a975415d1f6635481e282d8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6b988256de5d17a5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 59,
+    "entryId": "entry-217ee16c00282f5a",
+    "senseId": "sense-92dd5adc79dfecd8",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 15,
+        "end": 17,
+        "surface": "審局",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "381589a6ecd9566400720861280eaad609afebb29ffa64694886dedffda675d1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c6b9653768f05f01",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 60,
+    "entryId": "entry-79245da187a5a9ca",
+    "senseId": "sense-a288e30643214814",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "窮",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "8648f2dadc5f195a08d85a67bb66c28e9bc93a2bfa6ba8cac077771b515cbd6e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c71ff88331b54d51",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 61,
+    "entryId": "entry-9d92d39ff8910ae5",
+    "senseId": "sense-f67d16ca76a1905c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 12,
+        "surface": "感物",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "81e2d9bd55af08307a18ebb91f43c408afb2a1c2322ff894b74f186fc090b72c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b59be49a25a7bd88",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 62,
+    "entryId": "entry-9b61ebd4552df32d",
+    "senseId": "sense-9368750be9e6a325",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 12,
+        "surface": "先驗",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e9b8f9b8917ce846c8e99c67575cb50790b8c315e59e220b37e89625d4a840ea",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1e8727e2ebbd00f1",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 63,
+    "entryId": "entry-7cd602ab2bf90714",
+    "senseId": "sense-ae8c693d9c3c48bc",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "持重",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "556d70e6e3556d3a6a0580d010ee36f1badb77e20c8b2a63b9bdbd37996c2711",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-36a2fbc8a8c5e1d6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 63,
+    "entryId": "entry-cdfd281b59be282a",
+    "senseId": "sense-c60bfa8b9f21fdce",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "廉",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "556d70e6e3556d3a6a0580d010ee36f1badb77e20c8b2a63b9bdbd37996c2711",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-eb6ffd5f3380f105",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 64,
+    "entryId": "entry-bbcd809f30d37d47",
+    "senseId": "sense-607435f3dd3287aa",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "殺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4fcc98225e3ebf9e824e033ac7eceef02511b9d6063622c25e9d62e83a7086b4",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7104e477da955b4a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 65,
+    "entryId": "entry-55d3a19d9e5d5e2a",
+    "senseId": "sense-8f4a89eadc15b399",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "勢",
+        "relation": "literal"
+      },
+      {
+        "start": 17,
+        "end": 18,
+        "surface": "勢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "3dc42f9db80c92b4817acad135de7e1636d1208fab6afc0a24699283b8363efe",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f3a3e116e9d1b0b6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 66,
+    "entryId": "entry-6360892d0ac72f09",
+    "senseId": "sense-69b67044779e6666",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "弊",
+        "relation": "literal"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "弊",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e172273914e44631379b9960d4c5a059c27befdc3ba798ebdaf0ab393a033a90",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-969225d01f69cb39",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 67,
+    "entryId": "entry-b9feb8ef02dae71b",
+    "senseId": "sense-f8797627a6e16d5b",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "凝",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4221be7caca4a082bdc7ee51cbf47040a00c5effa48097ec6c6bb0f5e2cfad46",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-09a6cd94d0a780ae",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 67,
+    "entryId": "entry-7154fb20c68901b1",
+    "senseId": "sense-6bcef6f1752d5a4a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 12,
+        "surface": "役",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "4221be7caca4a082bdc7ee51cbf47040a00c5effa48097ec6c6bb0f5e2cfad46",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-699c1ac647d5bcf7",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 68,
+    "entryId": "entry-145676361e978970",
+    "senseId": "sense-46222819aa2659fe",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "機",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "dab2a0ee0b7c84d5da92c0e9d9eafe653126a77fb94bc6a39a2c1dad1a02b3a1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2a30e0add7ce7a39",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 69,
+    "entryId": "entry-72af835f0e563ea8",
+    "senseId": "sense-777af13d5d7251e1",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "畏",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c5f7bcccb05afadcb2946c41e90d2c8e5cc62550db4678da1f191ae5a9ac424b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-dba961d505402486",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 70,
+    "entryId": "entry-5b5379a4c7b09e2c",
+    "senseId": "sense-e4cc9daf69dbf331",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 3,
+        "surface": "旁通",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "628d10eafba79114230c6b77b12a38a1f41562f174f079062dc563d9852cfa89",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-de879a7ea99f050d",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 70,
+    "entryId": "entry-2cd3ab7372fbedf7",
+    "senseId": "sense-83f74d20f957a51d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "執一",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "628d10eafba79114230c6b77b12a38a1f41562f174f079062dc563d9852cfa89",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1cda5914950f6fd9",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 71,
+    "entryId": "entry-85d846244d01b89e",
+    "senseId": "sense-812d8dbc5f7368a9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "惡",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "36f63f4bdf878e017379f60c90fda8ff705f87a580796a844e01d32e55d4abb9",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ea0e9f7bdebdece3",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 72,
+    "entryId": "entry-18b47baf4ea6117b",
+    "senseId": "sense-0fbe89c77b1ea55e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "予",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1cc8e5787fd352d9a27269d217fc335e746a9f4ea9ea911f3bee401642e154a5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ff0b1c7420cea8ca",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 72,
+    "entryId": "entry-7d58b6422cacedbc",
+    "senseId": "sense-5d029cbba15d16c6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 12,
+        "surface": "時",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1cc8e5787fd352d9a27269d217fc335e746a9f4ea9ea911f3bee401642e154a5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3ecb5d494c4369a5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 72,
+    "entryId": "entry-e24a9725df827422",
+    "senseId": "sense-283baf82fdf12cc2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 13,
+        "surface": "度",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1cc8e5787fd352d9a27269d217fc335e746a9f4ea9ea911f3bee401642e154a5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c0b454350be89645",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 73,
+    "entryId": "entry-6240423cbf9b6370",
+    "senseId": "sense-2c58f8b6fc509288",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 12,
+        "surface": "劫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ea25de161db3b843a1ba8fa92d9cf351b76799bc14cb021aba829a86c9625cc1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8b60af798b233217",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 73,
+    "entryId": "entry-555858735a329ead",
+    "senseId": "sense-ae38a526f5e8521d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 18,
+        "end": 20,
+        "surface": "詭道",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ea25de161db3b843a1ba8fa92d9cf351b76799bc14cb021aba829a86c9625cc1",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-225bf77c52df4094",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 74,
+    "entryId": "entry-d68cc3bdb7e9924a",
+    "senseId": "sense-cee47abf70ac912e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 122,
+        "end": 123,
+        "surface": "權",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a996ef21af79b3195b23f63af79744d65ce6e4732831b5d5391ad6310dee68b3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2b13e1383bd8f37c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 74,
+    "entryId": "entry-bda5c1676ebe42ad",
+    "senseId": "sense-d0e795b49d11d83a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 138,
+        "end": 139,
+        "surface": "朕",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a996ef21af79b3195b23f63af79744d65ce6e4732831b5d5391ad6310dee68b3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0d46da86380b5ed5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 74,
+    "entryId": "entry-cbf145434594bd82",
+    "senseId": "sense-94ae709fa4115ede",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 150,
+        "end": 152,
+        "surface": "喋喋",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a996ef21af79b3195b23f63af79744d65ce6e4732831b5d5391ad6310dee68b3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4ee99b325479f0d6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 74,
+    "entryId": "entry-cf3f0add17a6b259",
+    "senseId": "sense-651cc08bb4ba52a2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 155,
+        "end": 157,
+        "surface": "翩翩",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a996ef21af79b3195b23f63af79744d65ce6e4732831b5d5391ad6310dee68b3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-13b07a38cf036eb1",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 74,
+    "entryId": "entry-52571b137eb8653f",
+    "senseId": "sense-53257ba14ba3546e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 169,
+        "end": 170,
+        "surface": "譎",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a996ef21af79b3195b23f63af79744d65ce6e4732831b5d5391ad6310dee68b3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b247cea00086ab70",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 75,
+    "entryId": "entry-0dd23baed85b703b",
+    "senseId": "sense-34f3aa79612ce3db",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 4,
+        "surface": "是之謂",
+        "relation": "locatingExpression"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a6eff229fca29357261443d1b6688c231b4ebdb6281bd5f2006ae22f1a94be94",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c6d5ffd324b77091",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 76,
+    "entryId": "entry-aa1a2d4c9d9bbe32",
+    "senseId": "sense-453d3ed04c695d4d",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 42,
+        "end": 43,
+        "surface": "著",
+        "relation": "literal"
+      },
+      {
+        "start": 47,
+        "end": 48,
+        "surface": "著",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9f893c653f990c0d4a54e552a6c583f173bdd1444fe4e9ca5f00ae519e03a7c5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-57c70ec8b8017a24",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 77,
+    "entryId": "entry-55b7fdd92cbe1038",
+    "senseId": "sense-011185f37ab08a5e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "粘",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "53a8424a8f4b0679f2425a65f2bdd10959ae3b35e20018f21256df4d783f4d2d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-db975b45f4e94e12",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 78,
+    "entryId": "entry-c5ba4844c77a5f3f",
+    "senseId": "sense-5b39631c41c333ce",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "終",
+        "relation": "literal"
+      },
+      {
+        "start": 12,
+        "end": 13,
+        "surface": "終",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "dbeaacab01e47a1721702c79e9738cde15091644c0492d19fc7be2c0f11a0202",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9b67c8507f6d5af0",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 79,
+    "entryId": "entry-5dc039f2f84bf386",
+    "senseId": "sense-1bd880a3dfe7a5fa",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "實",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d89e1d4e6db296b2da5e68be4cbc9841f1782f4683eda11fee160e6e2a4a7e5b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e005e97cc625c0a9",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 80,
+    "entryId": "entry-393ee0b5797efaa4",
+    "senseId": "sense-68e9e146fed42ad6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "眼",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "792f28e19bd94fc8323dc50a28bb595294cb7a44c5b1bc805534036094bb026b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0c9f5be20bdacd59",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 80,
+    "entryId": "entry-32523fc9236c0285",
+    "senseId": "sense-b587133812c1a5c4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "覷",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "792f28e19bd94fc8323dc50a28bb595294cb7a44c5b1bc805534036094bb026b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9be9474b4513d85f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 80,
+    "entryId": "entry-6240423cbf9b6370",
+    "senseId": "sense-2c58f8b6fc509288",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 18,
+        "end": 19,
+        "surface": "劫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "792f28e19bd94fc8323dc50a28bb595294cb7a44c5b1bc805534036094bb026b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bcf810adad74047f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 81,
+    "entryId": "entry-dd9852d5ce34bfa1",
+    "senseId": "sense-dc51e423e358c5b1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "饒路",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c22e96cfcbde65e527e4de72b51cbd6c4221c8ef10a4bd212ad47043f03a33e5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9351987d6fe5be11",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 81,
+    "entryId": "entry-4d92475031d0d6cd",
+    "senseId": "sense-8a3aa5ae5987eb7c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 8,
+        "surface": "受路",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "c22e96cfcbde65e527e4de72b51cbd6c4221c8ef10a4bd212ad47043f03a33e5",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6c8fccb916b02f55",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 82,
+    "entryId": "entry-50f22841ada94795",
+    "senseId": "sense-025c3a931fbdeca6",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "侵",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f05963534ce66b0993913bffc9835457acb9adc9d7c06b44e4d6756936a6431b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6c611e07a633155a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 83,
+    "entryId": "entry-281ba6f6993320cc",
+    "senseId": "sense-9062ed8c9732ad02",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "幽微",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d0a62107b2be9026b0365d4e7e5aa327c62007bf0e535c436d30beaf67f078fa",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-78093ad530fb1c3b",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 84,
+    "entryId": "entry-de1d5dd076fb7a70",
+    "senseId": "sense-e7dc5070827e48e5",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 15,
+        "end": 16,
+        "surface": "與",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "de1f5d83290749c9b81733b39084e998d95df1f4788e47693efb96c382ae8a31",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-04b1f0f132e0f64a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 85,
+    "entryId": "entry-613422d0e9cee71b",
+    "senseId": "sense-3dc859e89bd4666c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "弈",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "9f77100c138a8e10f0087e58900c31003ca6589ec0df4ae8abc33b05a75cc89d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-46fa006e2fd4520c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 86,
+    "entryId": "entry-b1c57d1cf6573f2e",
+    "senseId": "sense-6b7797e252199dbf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 15,
+        "end": 16,
+        "surface": "見",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "18b698ad305b3e361239a9756bbb5851f6bfdd2e15514c122a1e59c33cc35585",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-260658168d83be72",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-c7d1e85e396e4fbe",
+    "senseId": "sense-96a85cf4ef58d66e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "沖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-dbc716306380ff0f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-8fe5e598cee6b848",
+    "senseId": "sense-bc8d36e83bcf7dfc",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "斡",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a1319d6ee14a4bca",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-00479349bd67a82f",
+    "senseId": "sense-97bb648a6e8b88ca",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 8,
+        "surface": "綽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3d902f977fb69f25",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-5890c084b9317bb1",
+    "senseId": "sense-b82ee147db6ad316",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "約",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a0f24b0de5aea56c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-270102d52eac1cae",
+    "senseId": "sense-c3d6148be16f785a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "飛",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ba43425eeb4b930c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-5d0ae622f61f8ebf",
+    "senseId": "sense-2a594f4f52594ac5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 16,
+        "end": 17,
+        "surface": "關",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bff644ed159300b0",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-55b7fdd92cbe1038",
+    "senseId": "sense-011185f37ab08a5e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 22,
+        "end": 23,
+        "surface": "粘",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-32dee6c91d5b519a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-c95303d4f5ad3d51",
+    "senseId": "sense-1037d8f3973d84c2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 25,
+        "end": 26,
+        "surface": "頂",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-52a72e3b8d77b7f1",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-87e5b2dc0aeab04a",
+    "senseId": "sense-6f26dbc6aea4ba28",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 28,
+        "end": 29,
+        "surface": "尖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-6ddc51c909f5f38a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-32523fc9236c0285",
+    "senseId": "sense-b587133812c1a5c4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 31,
+        "end": 32,
+        "surface": "覷",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8be8a7c4e0dafaeb",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-a407325e0081cb7d",
+    "senseId": "sense-5c87c3a96282af7f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 34,
+        "end": 35,
+        "surface": "門",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-4af0e22e50bb3288",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-c6d764df544b1719",
+    "senseId": "sense-1e764249bee70887",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 37,
+        "end": 38,
+        "surface": "打",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ddfd202175c3d0fc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-df9ac46e7b5a28a6",
+    "senseId": "sense-5b8b72f30d5678bd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 40,
+        "end": 41,
+        "surface": "斷",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2079b9d39af1d6bd",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-4cc7b00050cb1c21",
+    "senseId": "sense-199cfa3a66cb5283",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 43,
+        "end": 44,
+        "surface": "行",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1e76fcff5e9350f3",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-e44c1d0bddc1e3d6",
+    "senseId": "sense-f4315ae78d21fe78",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 46,
+        "end": 47,
+        "surface": "捺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-399ceba5882c4c89",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-fc651d3c3ad56c96",
+    "senseId": "sense-95d3aa9895d75a12",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 49,
+        "end": 50,
+        "surface": "立",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-eda9403e44eb0fe1",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-08dddeac1319d6e8",
+    "senseId": "sense-2122d47b4057d19c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 52,
+        "end": 53,
+        "surface": "點",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-99266b406d033753",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-1d9102cec26b3bc1",
+    "senseId": "sense-eba2ffef18d63c08",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 55,
+        "end": 56,
+        "surface": "聚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9ed104ed1727a476",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-a224305f8b7486fa",
+    "senseId": "sense-b4626493b94f42c1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 58,
+        "end": 59,
+        "surface": "蹺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0b036ea23220f02b",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-b6356f8699cdbb38",
+    "senseId": "sense-1e3869ad560cb9bd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 61,
+        "end": 62,
+        "surface": "夾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d46625cb5947be36",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-af4cce9b1b8f0bed",
+    "senseId": "sense-b69d2fedc2f3a469",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 64,
+        "end": 65,
+        "surface": "拶",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7c807f5a27a1fcee",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-b2ddecd32a4c14b1",
+    "senseId": "sense-8b210731e4035e76",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 70,
+        "end": 71,
+        "surface": "刺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-19da1d73ae3e572b",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-5a44dc645974a4be",
+    "senseId": "sense-c7b0e4c7f5ad4b44",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 73,
+        "end": 74,
+        "surface": "勒",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c4a16f82c5fbee27",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-141021d40207e3e9",
+    "senseId": "sense-3401ffb9b90311f1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 76,
+        "end": 77,
+        "surface": "撲",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d5f57a280f2daf54",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-e37f1a3537068ad3",
+    "senseId": "sense-6f6df7a3a1298bb7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 79,
+        "end": 80,
+        "surface": "徵",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7c4ae5e0a3037975",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-6240423cbf9b6370",
+    "senseId": "sense-2c58f8b6fc509288",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 82,
+        "end": 83,
+        "surface": "劫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bd8652cffc52e4ed",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-2df23c9b4094d780",
+    "senseId": "sense-5c85e966b6232905",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 85,
+        "end": 86,
+        "surface": "持",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d4682640271aeffd",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-bbcd809f30d37d47",
+    "senseId": "sense-607435f3dd3287aa",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 88,
+        "end": 89,
+        "surface": "殺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f005ab00e876de57",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-fb82c376e9fbaa5b",
+    "senseId": "sense-07b861ab312a3352",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 91,
+        "end": 92,
+        "surface": "松",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2bc0a7423a1eab2d",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 87,
+    "entryId": "entry-f15ab01bc3828b0b",
+    "senseId": "sense-aec1e0e4dd286c93",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 94,
+        "end": 95,
+        "surface": "槃",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "d98e85e4b704ec41d08b1c0e070d42c22d39dcaec978d8b4bb49b70544985f96",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-78638e0f7e0da4a0",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 88,
+    "entryId": "entry-5c553ec3f6db54f0",
+    "senseId": "sense-b88d45a99aee38cb",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 18,
+        "end": 19,
+        "surface": "周",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "450ff32cd00e48ae5ed9e5f964843de9b99a798db3a7be2825078a2c1ad07010",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-03f492aed02b25dc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 89,
+    "entryId": "entry-7f5f68e3a4602d3f",
+    "senseId": "sense-f59c75df9479de37",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "倖",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "bb9b3539b39ea68919e9578929c8a277b598b9d5df3babdb7596ce3ca028f19d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d54ccc9709e4928a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 90,
+    "entryId": "entry-3e01a763dc2ab425",
+    "senseId": "sense-7bca980cc2291743",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 10,
+        "surface": "正名",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "320761a32766e0e863388813cd4bba0e9a79f0d18770570b726ce4bfe1e85255",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c31c0fdf94a6c919",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-53ed7e0ffb866ee0",
+    "senseId": "sense-21e9a9700edcf56e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "品",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f2e74ca81797404c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-7e6ad06c0603a93e",
+    "senseId": "sense-a2d5621387e33842",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 12,
+        "surface": "入神",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2791a90de57f00b0",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-1d00f0e02808a365",
+    "senseId": "sense-7aa80b8bed7e5994",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 15,
+        "end": 17,
+        "surface": "坐照",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-360fde8f39a4026f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-751c2309a7d854ad",
+    "senseId": "sense-6c77cf368a4ddf10",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 20,
+        "end": 22,
+        "surface": "具體",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-38b1ef55f029608c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-f4daf6770b3f87f9",
+    "senseId": "sense-988c21a282739f0d",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 25,
+        "end": 27,
+        "surface": "通幽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e4fd0259c78f8160",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-823036ab69e8b0bd",
+    "senseId": "sense-7854a9704fe2cb13",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 30,
+        "end": 32,
+        "surface": "用智",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-28d4661d918f7c14",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-878f582361fd591e",
+    "senseId": "sense-24225eba8d9f3257",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 35,
+        "end": 37,
+        "surface": "小巧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-39b31f973abfc1ce",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-c90c0722ad83eeda",
+    "senseId": "sense-4acd6589251232a2",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 40,
+        "end": 42,
+        "surface": "斗力",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-500ce18d426c440f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-9e9f15205a8be35f",
+    "senseId": "sense-5a133f69e9ac84f7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 45,
+        "end": 47,
+        "surface": "若愚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8aae3fba98b4ac30",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 91,
+    "entryId": "entry-e7dc6a18127e9e29",
+    "senseId": "sense-a2745439c1478901",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 50,
+        "end": 52,
+        "surface": "守拙",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "468ed18e321704e74b04d2d2c8a0e21583432702961a8fb2ee64ab92f7cff1db",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-5a0c521f4a04418c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 92,
+    "entryId": "entry-06f2f8e0a8f4cb1d",
+    "senseId": "sense-743dc12b7c13a8db",
+    "senseNumber": 2,
+    "occurrences": [
+      {
+        "start": 12,
+        "end": 13,
+        "surface": "格",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "78edd261b217a5ebe2f77a677220ec4489f857fa1f930045085d3876194d324a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b9048f750483b573",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 93,
+    "entryId": "entry-6a007737421eae83",
+    "senseId": "sense-a15f236a7519d70b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 23,
+        "end": 24,
+        "surface": "困",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "bbee60ceed61afea0394b68ec210c90bcb33f8b6988e083f635b3f3f8273d99e",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-d2d2bef427d0b519",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 94,
+    "entryId": "entry-c7fe91bd488d0791",
+    "senseId": "sense-20b7951b13e7b626",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 11,
+        "surface": "腹",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "738faa877686fd8ddae18c5eeb45aca51c96574e336d47886c5f7493f968580c",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-285c247cb0bdc87b",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 95,
+    "entryId": "entry-5890c084b9317bb1",
+    "senseId": "sense-b82ee147db6ad316",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "約",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b258dc5e67c3f586dd34902a2f49ab14238d3319917ca228b41b303f40a24cea",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-59946948d6febaba",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 95,
+    "entryId": "entry-e44c1d0bddc1e3d6",
+    "senseId": "sense-f4315ae78d21fe78",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "捺",
+        "relation": "literal"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "捺",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b258dc5e67c3f586dd34902a2f49ab14238d3319917ca228b41b303f40a24cea",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ac47b13a65180d34",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 96,
+    "entryId": "entry-b6356f8699cdbb38",
+    "senseId": "sense-1e3869ad560cb9bd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "夾",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0c1076024b0ee758e2892b7b37616653e30de876053e9686bf800a78089abfbe",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0d38720541a6c8c5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 96,
+    "entryId": "entry-c6d764df544b1719",
+    "senseId": "sense-1e764249bee70887",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "打",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0c1076024b0ee758e2892b7b37616653e30de876053e9686bf800a78089abfbe",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-85f1288d967c9142",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 97,
+    "entryId": "entry-00479349bd67a82f",
+    "senseId": "sense-97bb648a6e8b88ca",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "綽",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0955f6c7dd75a3b399e602c6c1921affcab5b1e59e87826f776f41243666fbde",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-afeeb94e9db300c6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 97,
+    "entryId": "entry-5890c084b9317bb1",
+    "senseId": "sense-b82ee147db6ad316",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "約",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0955f6c7dd75a3b399e602c6c1921affcab5b1e59e87826f776f41243666fbde",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-a901fe9923a9dca0",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 97,
+    "entryId": "entry-af4cce9b1b8f0bed",
+    "senseId": "sense-b69d2fedc2f3a469",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "拶",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0955f6c7dd75a3b399e602c6c1921affcab5b1e59e87826f776f41243666fbde",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7a214af9d94689bf",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 97,
+    "entryId": "entry-55b7fdd92cbe1038",
+    "senseId": "sense-011185f37ab08a5e",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 9,
+        "surface": "粘",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "0955f6c7dd75a3b399e602c6c1921affcab5b1e59e87826f776f41243666fbde",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-f0ab807eedcf34bf",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 98,
+    "entryId": "entry-875908a32cd56f6f",
+    "senseId": "sense-abf00652e8696b24",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "大眼",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "33aaddc2bdfebfc82dd05720c97d5df16b6c389f53e089fc7e1d81ae4d0465c3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0bc34648b53d4654",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 98,
+    "entryId": "entry-8ab36e30ce432958",
+    "senseId": "sense-193fbfa9a38102bd",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 6,
+        "surface": "小眼",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "33aaddc2bdfebfc82dd05720c97d5df16b6c389f53e089fc7e1d81ae4d0465c3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-93b39f87192d5cdc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 99,
+    "entryId": "entry-5d0ae622f61f8ebf",
+    "senseId": "sense-2a594f4f52594ac5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "關",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ed124e249b54c2401786d4cb7657f34302a898bc55f3af3e1d1c56fa1c6d3fe6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-1785f2e96acc377e",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 99,
+    "entryId": "entry-32523fc9236c0285",
+    "senseId": "sense-b587133812c1a5c4",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 6,
+        "end": 7,
+        "surface": "覷",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ed124e249b54c2401786d4cb7657f34302a898bc55f3af3e1d1c56fa1c6d3fe6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-04adf69b0d8ffe2f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 99,
+    "entryId": "entry-e37f1a3537068ad3",
+    "senseId": "sense-6f6df7a3a1298bb7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 14,
+        "end": 15,
+        "surface": "徵",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "ed124e249b54c2401786d4cb7657f34302a898bc55f3af3e1d1c56fa1c6d3fe6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-3699eff302386174",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 100,
+    "entryId": "entry-4cc7b00050cb1c21",
+    "senseId": "sense-4d00380718fd51cf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 1,
+        "end": 2,
+        "surface": "行",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "b6e496e74731d7b304c706f354bfcb9ddfb476065d42b15403163a57c4c68cfc",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fc3fdbca0f6081a5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 101,
+    "entryId": "entry-1edb43cdba5fd02d",
+    "senseId": "sense-a779f17e512ae0a5",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 4,
+        "surface": "角盤曲四",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "262ebd35d076c54557178d63dd47d189f69ba55c1832aa26454f297ecb438e8d",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fdc2a1107af4b44f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 102,
+    "entryId": "entry-ad3e4bc6439a0331",
+    "senseId": "sense-d68e14e935123f9b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "直四",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fe0511d45c867e6740f814356c725c5cb8d5dd7406b7d56aaa3b662d32aa51d3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c7bd9b696088b40e",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 102,
+    "entryId": "entry-5d3a17866dce210d",
+    "senseId": "sense-681463057f6829f1",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 4,
+        "surface": "扳六",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fe0511d45c867e6740f814356c725c5cb8d5dd7406b7d56aaa3b662d32aa51d3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-90f51b9169421010",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 102,
+    "entryId": "entry-722b9510701f4e6b",
+    "senseId": "sense-3de23dfb6ee6e532",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 10,
+        "end": 12,
+        "surface": "花聚",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fe0511d45c867e6740f814356c725c5cb8d5dd7406b7d56aaa3b662d32aa51d3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bef74207ae5f0dd8",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 102,
+    "entryId": "entry-08dddeac1319d6e8",
+    "senseId": "sense-2122d47b4057d19c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "點",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "fe0511d45c867e6740f814356c725c5cb8d5dd7406b7d56aaa3b662d32aa51d3",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ee967f3039084106",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 103,
+    "entryId": "entry-221dd082b35a9e65",
+    "senseId": "sense-3d1e8e1d2efd5aa9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "勢子",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "a3b7f861bbe6bf95f0bf98202aacf28bdaacc07e4ed28fd3120f4afe1cdb2317",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-df19971b4272ed2f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 104,
+    "entryId": "entry-a8df40502f55bec8",
+    "senseId": "sense-17d997d2e586e885",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "數",
+        "relation": "literal"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "數",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "26dbcd06d2d6520099513084a5009f190bc76f7994541d08dbf36f6562e523b7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cdd83318db24a363",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 104,
+    "entryId": "entry-7812011c2f831011",
+    "senseId": "sense-86cb85cec53a656a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 17,
+        "end": 18,
+        "surface": "疏",
+        "relation": "literal"
+      },
+      {
+        "start": 19,
+        "end": 20,
+        "surface": "疏",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "26dbcd06d2d6520099513084a5009f190bc76f7994541d08dbf36f6562e523b7",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-5db1d4ccd1ba63cc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 105,
+    "entryId": "entry-87d919234f79f976",
+    "senseId": "sense-b1f171dd65d1c07f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 9,
+        "end": 11,
+        "surface": "廉讓",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "83e7b20063aa6a3778f41eed7f4105bf7f94668d0648531d258c9f1c09e72ad6",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-df62784a5f49a483",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 106,
+    "entryId": "entry-fd862d7fbfa72a8a",
+    "senseId": "sense-23a95dfb065a5008",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "亢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "1589cd21fa07626cbf4e0542e313e22d0c70320cbbe946bfe76390e9531c0f08",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-5625466a065bf13a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 107,
+    "entryId": "entry-2b3611f71ddd36fd",
+    "senseId": "sense-96535b8ed16828ce",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 16,
+        "end": 17,
+        "surface": "色",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb22b53e009ad4db009746340a76f4a8e603d9de82352ce84913f7fa6b7c362a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-54bee42394274b5e",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 107,
+    "entryId": "entry-db7cc697ac180126",
+    "senseId": "sense-74b42bcea2141a6f",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "舒",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "cb22b53e009ad4db009746340a76f4a8e603d9de82352ce84913f7fa6b7c362a",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-78dd17c4fc609e25",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 108,
+    "entryId": "entry-708b563c759f3df6",
+    "senseId": "sense-cde5ebdef6a3dd55",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "赧",
+        "relation": "literal"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "赧",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f98209dea3bb2e540f79727d1171992dd29cc0b9f7e564bbf8cb7f0cf6519863",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-fda6d1523860a39b",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 108,
+    "entryId": "entry-fb1b844eed8a242e",
+    "senseId": "sense-826eb4abaddfc953",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 4,
+        "end": 5,
+        "surface": "易",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f98209dea3bb2e540f79727d1171992dd29cc0b9f7e564bbf8cb7f0cf6519863",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-27cc99f9f8794acd",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 108,
+    "entryId": "entry-fb82c376e9fbaa5b",
+    "senseId": "sense-07b861ab312a3352",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 17,
+        "end": 18,
+        "surface": "松",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f98209dea3bb2e540f79727d1171992dd29cc0b9f7e564bbf8cb7f0cf6519863",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b551ea97c247c325",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 108,
+    "entryId": "entry-6240423cbf9b6370",
+    "senseId": "sense-2c58f8b6fc509288",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 24,
+        "end": 25,
+        "surface": "劫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "f98209dea3bb2e540f79727d1171992dd29cc0b9f7e564bbf8cb7f0cf6519863",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-90567b850f99d963",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 109,
+    "entryId": "entry-4cc7b00050cb1c21",
+    "senseId": "sense-199cfa3a66cb5283",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "行",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "7246e807435e8589926463deecc39070d561cc4193c4fb5cf0f327988e5d4994",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bb321f121db936ed",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 110,
+    "entryId": "entry-09c7804e4ff80d4f",
+    "senseId": "sense-f90654a72e0f2b81",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "路",
+        "relation": "literal"
+      },
+      {
+        "start": 13,
+        "end": 14,
+        "surface": "路",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e5fe27736834fe6d846de52694c44b0b66ed1e0bc82e6520714f5e8bd79291bf",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-bdd007149aaacacd",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 110,
+    "entryId": "entry-773f22cadb46dc25",
+    "senseId": "sense-5bd7e677e6b0735b",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 18,
+        "end": 19,
+        "surface": "籌",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e5fe27736834fe6d846de52694c44b0b66ed1e0bc82e6520714f5e8bd79291bf",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-c6f3391624a5ac8f",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 111,
+    "entryId": "entry-02834b8484687881",
+    "senseId": "sense-5e67efa8abfb9e90",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 4,
+        "surface": "溢",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "92ab71f7064c9e6d2622f9085b78f35eed427e9009f14f8b9d1da557dd3742ed",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-283c4a4e10daf594",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 111,
+    "entryId": "entry-16833aa2becf6e94",
+    "senseId": "sense-5f5eace58fefebcf",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "停",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "92ab71f7064c9e6d2622f9085b78f35eed427e9009f14f8b9d1da557dd3742ed",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-97047d8d2736469a",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 111,
+    "entryId": "entry-a08963b4b244a43d",
+    "senseId": "sense-44d51c126c429d0a",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 8,
+        "end": 14,
+        "surface": "菳（金改巾）",
+        "relation": "textualVariant"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "92ab71f7064c9e6d2622f9085b78f35eed427e9009f14f8b9d1da557dd3742ed",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-b80d69ad8449adfe",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 112,
+    "entryId": "entry-06ac8675e812c253",
+    "senseId": "sense-56d8c4df8c02d4b9",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 2,
+        "surface": "打籌",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e2c8e320c091bcccdcdd06d20708c38b3f6cf2f7c0e9857333b23dec00dc86d8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7f396139c2874a7c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 112,
+    "entryId": "entry-732321a9b8e889e2",
+    "senseId": "sense-9e760f83ee20ef27",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "淘子",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e2c8e320c091bcccdcdd06d20708c38b3f6cf2f7c0e9857333b23dec00dc86d8",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-e4547c310615320c",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 113,
+    "entryId": "entry-6240423cbf9b6370",
+    "senseId": "sense-2c58f8b6fc509288",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 0,
+        "end": 1,
+        "surface": "劫",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "eacbad10209796fb625cf2ea54ff7a2220b63166d4f4856aefa6167059bbedbf",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-89085d4e55543724",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 113,
+    "entryId": "entry-b93e366a78060cc6",
+    "senseId": "sense-60c3cdd82a393d51",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 4,
+        "surface": "金井",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "eacbad10209796fb625cf2ea54ff7a2220b63166d4f4856aefa6167059bbedbf",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-9f3a6cfdf6bd3ec5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 113,
+    "entryId": "entry-5543f32312e248ba",
+    "senseId": "sense-8992a3382fc26105",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 7,
+        "surface": "轆轤",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "eacbad10209796fb625cf2ea54ff7a2220b63166d4f4856aefa6167059bbedbf",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-8f3cc0f05439e57d",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 113,
+    "entryId": "entry-3c9ba7f06b5c1549",
+    "senseId": "sense-1228d7c344402390",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 15,
+        "end": 17,
+        "surface": "交遞",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "eacbad10209796fb625cf2ea54ff7a2220b63166d4f4856aefa6167059bbedbf",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-2823eee34ef356d5",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 114,
+    "entryId": "entry-4f978231911e5f4e",
+    "senseId": "sense-e23ad409871547ac",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 3,
+        "end": 5,
+        "surface": "敵手",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e94b01b09ea2593491a2cadf89c754467523ebff88162f6f2155a95ef525d4be",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0d32b7e10597c981",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 114,
+    "entryId": "entry-931857cd256445be",
+    "senseId": "sense-8a41a23ecc009e7c",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 7,
+        "end": 9,
+        "surface": "半先",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e94b01b09ea2593491a2cadf89c754467523ebff88162f6f2155a95ef525d4be",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-02b134768ad907f6",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 114,
+    "entryId": "entry-0a635722133d23f3",
+    "senseId": "sense-dc2d84fefeb989a7",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 11,
+        "end": 13,
+        "surface": "先兩",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e94b01b09ea2593491a2cadf89c754467523ebff88162f6f2155a95ef525d4be",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ff37c3860b874f32",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 114,
+    "entryId": "entry-d7ccde2ff6470f9d",
+    "senseId": "sense-9d3b9bbcd4b14c69",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 15,
+        "end": 18,
+        "surface": "桃花五",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e94b01b09ea2593491a2cadf89c754467523ebff88162f6f2155a95ef525d4be",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-34826c13d23f9007",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 114,
+    "entryId": "entry-660cc99e874a11d0",
+    "senseId": "sense-2a1509b46bb07c92",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 20,
+        "end": 23,
+        "surface": "北斗七",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e94b01b09ea2593491a2cadf89c754467523ebff88162f6f2155a95ef525d4be",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-cb8795ce07290338",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 115,
+    "entryId": "entry-b832ac155b743533",
+    "senseId": "sense-d21392762d1f2d74",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 18,
+        "end": 20,
+        "surface": "相形",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "e0d5711633f90d8515470b1f09a199522d807c5819756127b1500dd2b7e5673b",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-0d1ca16c96373896",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 116,
+    "entryId": "entry-75f5bad29fc47093",
+    "senseId": "sense-b520ed25690974a0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 5,
+        "end": 6,
+        "surface": "泰",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "3073f10e858d25e440246291a2d912955c49f69af108a4b225b1aa77f9e79329",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-ad3e6990746686cc",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 117,
+    "entryId": "entry-75f5bad29fc47093",
+    "senseId": "sense-b520ed25690974a0",
+    "senseNumber": 1,
+    "occurrences": [
+      {
+        "start": 2,
+        "end": 3,
+        "surface": "泰",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "2e7709703c7f4a709fd42e3e8c64ccc173e5622c84417dada5599360d3072da0",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  },
+  {
+    "referenceId": "ref-7b3d35edc101fc62",
+    "bookId": "classic-qijing-shisanpian",
+    "passageIndex": 118,
+    "entryId": "entry-0a7c7e1ae4baae9e",
+    "senseId": "sense-ae7c637d14438ead",
+    "senseNumber": 3,
+    "occurrences": [
+      {
+        "start": 17,
+        "end": 18,
+        "surface": "亡",
+        "relation": "literal"
+      }
+    ],
+    "offsetUnit": "Unicode code points; half-open interval",
+    "originalSha256": "24bd9011e4987ccfcd694375d9d29bbcd85009bfd1b6f4149b6b7d9496ce2bfe",
+    "selection": "逐段明确选义，非词形命中后自动选取",
+    "status": "AI选义，待人工审校"
+  }
+]

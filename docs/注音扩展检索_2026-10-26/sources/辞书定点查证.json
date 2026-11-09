@@ -1,0 +1,13 @@
+[
+  {"term":"博弈","pinyin":["bó","yì"],"url":"https://dict.concised.moe.edu.tw/dictView.jsp?ID=45207&la=0&powerMode=0","basis":"辞书词条，棋局游戏义，与正文一致"},
+  {"term":"權輿","pinyin":["quán","yú"],"url":"https://dict.revised.moe.edu.tw/dictView.jsp?ID=103712&la=0&powerMode=0","basis":"辞书词条，起始义；正文讨论棋局起始布置"},
+  {"term":"惴惴","pinyin":["zhuì","zhuì"],"url":"https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=-1170&la=0&webMd=1","basis":"成语典所引诗经原句即惴惴小心如临于谷"},
+  {"term":"翩翩","pinyin":["piān","piān"],"url":"https://dict.revised.moe.edu.tw/dictView.jsp?ID=25351&la=0&powerMode=0","basis":"辞书词条，手势动作义"},
+  {"term":"喋喋","pinyin":["dié","dié"],"url":"https://dict.variants.moe.edu.tw/dictView.jsp?ID=6497","basis":"喋字第一音项明列喋喋为语多貌，与言辞喋喋一致"},
+  {"term":"赧","pinyin":["nǎn"],"url":"https://dict.variants.moe.edu.tw/dictView.jsp?ID=43484","basis":"辞书单音，羞愧义"},
+  {"term":"蹙","pinyin":["cù"],"url":"https://dict.concised.moe.edu.tw/dictView.jsp?ID=38290&la=0&powerMode=0","basis":"辞书单音"},
+  {"term":"捺","pinyin":["nà"],"url":"https://dict.revised.moe.edu.tw/dictView.jsp?ID=2942&la=0&powerMode=0","basis":"辞书单音，并由Zanon棋经译本第18至19页术语拼音确认"},
+  {"term":"斡","pinyin":["wò"],"url":"https://www.themathesontrust.org/papers/fareasternreligions/Go-Classic-13.pdf","basis":"Zanon棋经译本第18至19页逐项标音；教育部异体字字典ID19193亦列该音，非从另一义guǎn任意择音"},
+  {"term":"枰","pinyin":["píng"],"url":"https://www.themathesontrust.org/papers/fareasternreligions/Go-Classic-13.pdf","basis":"Zanon棋经译本第3页同句专门标音"},
+  {"term":"罫","pinyin":["guà"],"url":"https://www.themathesontrust.org/papers/fareasternreligions/Go-Classic-13.pdf","basis":"Zanon棋经译本第3页同句标音；汉典亦列guà，若与应用字典库存不符则保留待审"}
+]

@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-sanzijing",
+  "title": "三字经",
+  "passages": 176,
+  "annotatedPassages": 176,
+  "headwords": 240,
+  "selectedSenses": 241,
+  "references": 267,
+  "originalTranslationAndPinyinAssetSha256": "36a6b30dd5ed1e7501cd8b2dd606f25dfa5ec0d533f5ac757204b16a951941b1",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

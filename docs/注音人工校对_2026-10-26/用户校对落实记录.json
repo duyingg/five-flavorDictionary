@@ -1,0 +1,245 @@
+{
+  "decisions": [
+    {
+      "number": 1,
+      "id": "classic-lunyu",
+      "passage": 265,
+      "characterOffset": 1,
+      "reviewedReading": "yì",
+      "mode": "keep_current"
+    },
+    {
+      "number": 2,
+      "id": "classic-daxue",
+      "passage": 75,
+      "characterOffset": 58,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 3,
+      "id": "classic-sanzijing",
+      "passage": 2,
+      "characterOffset": 2,
+      "reviewedReading": "xiāng",
+      "mode": "keep_current"
+    },
+    {
+      "number": 4,
+      "id": "classic-sanzijing",
+      "passage": 23,
+      "characterOffset": 1,
+      "reviewedReading": "yī",
+      "mode": "keep_current"
+    },
+    {
+      "number": 5,
+      "id": "classic-sanzijing",
+      "passage": 63,
+      "characterOffset": 5,
+      "reviewedReading": "bú",
+      "mode": "explicit"
+    },
+    {
+      "number": 6,
+      "id": "classic-sanzijing",
+      "passage": 118,
+      "characterOffset": 4,
+      "reviewedReading": "yì",
+      "mode": "explicit"
+    },
+    {
+      "number": 7,
+      "id": "classic-sanzijing",
+      "passage": 119,
+      "characterOffset": 1,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 8,
+      "id": "classic-sanzijing",
+      "passage": 138,
+      "characterOffset": 4,
+      "reviewedReading": "xiāo",
+      "mode": "keep_current"
+    },
+    {
+      "number": 9,
+      "id": "classic-sanzijing",
+      "passage": 174,
+      "characterOffset": 5,
+      "reviewedReading": "yī",
+      "mode": "explicit"
+    },
+    {
+      "number": 10,
+      "id": "classic-yizhuan",
+      "passage": 328,
+      "characterOffset": 6,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 11,
+      "id": "classic-yizhuan",
+      "passage": 328,
+      "characterOffset": 7,
+      "reviewedReading": "dāng",
+      "mode": "keep_current"
+    },
+    {
+      "number": 12,
+      "id": "classic-yizhuan",
+      "passage": 331,
+      "characterOffset": 6,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 13,
+      "id": "classic-yizhuan",
+      "passage": 331,
+      "characterOffset": 7,
+      "reviewedReading": "dāng",
+      "mode": "keep_current"
+    },
+    {
+      "number": 14,
+      "id": "classic-yizhuan",
+      "passage": 340,
+      "characterOffset": 20,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 15,
+      "id": "classic-yizhuan",
+      "passage": 340,
+      "characterOffset": 21,
+      "reviewedReading": "dāng",
+      "mode": "keep_current"
+    },
+    {
+      "number": 16,
+      "id": "classic-yizhuan",
+      "passage": 390,
+      "characterOffset": 6,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 17,
+      "id": "classic-yizhuan",
+      "passage": 398,
+      "characterOffset": 14,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 18,
+      "id": "classic-laozi",
+      "passage": 5,
+      "characterOffset": 8,
+      "reviewedReading": "bú",
+      "mode": "explicit"
+    },
+    {
+      "number": 19,
+      "id": "classic-laozi",
+      "passage": 7,
+      "characterOffset": 5,
+      "reviewedReading": "chù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 20,
+      "id": "classic-laozi",
+      "passage": 7,
+      "characterOffset": 28,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 21,
+      "id": "classic-laozi",
+      "passage": 9,
+      "characterOffset": 1,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 22,
+      "id": "classic-laozi",
+      "passage": 9,
+      "characterOffset": 8,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 23,
+      "id": "classic-laozi",
+      "passage": 9,
+      "characterOffset": 26,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 24,
+      "id": "classic-laozi",
+      "passage": 12,
+      "characterOffset": 6,
+      "reviewedReading": "bù",
+      "mode": "keep_current"
+    },
+    {
+      "number": 25,
+      "id": "classic-laozi",
+      "passage": 31,
+      "characterOffset": 1,
+      "reviewedReading": "fú",
+      "mode": "explicit"
+    }
+  ],
+  "changes": [
+    {
+      "number": 5,
+      "file": "verified_classic_pinyin_20260929.tsv",
+      "line": 75723,
+      "rowCharacterOffset": 5,
+      "before": "bù",
+      "after": "bú"
+    },
+    {
+      "number": 6,
+      "file": "verified_classic_pinyin_20260929.tsv",
+      "line": 75724,
+      "rowCharacterOffset": 4,
+      "before": "yī",
+      "after": "yì"
+    },
+    {
+      "number": 9,
+      "file": "tongjia_context_pinyin.tsv",
+      "context": "我教子惟一經",
+      "offset": 4,
+      "after": "yī"
+    },
+    {
+      "number": 18,
+      "file": "verified_classic_pinyin_20260929.tsv",
+      "line": 252,
+      "rowCharacterOffset": 8,
+      "before": "bù",
+      "after": "bú"
+    },
+    {
+      "number": 25,
+      "file": "verified_classic_pinyin_20260929.tsv",
+      "line": 271,
+      "rowCharacterOffset": 1,
+      "before": "fū",
+      "after": "fú"
+    }
+  ]
+}

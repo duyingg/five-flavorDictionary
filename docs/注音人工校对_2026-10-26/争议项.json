@@ -1,0 +1,576 @@
+[
+  {
+    "book": "论语",
+    "id": "classic-lunyu",
+    "passage": 265,
+    "characterOffset": 1,
+    "character": "一",
+    "context": "【一】簞食一瓢飮在陋巷人不堪其",
+    "current": "yì",
+    "candidates": [
+      "yì",
+      "yī"
+    ],
+    "sources": {
+      "yī": [
+        "https://www.cngwzj.com/pygushi/XianQin/86864/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:25513",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "大学",
+    "id": "classic-daxue",
+    "passage": 75,
+    "characterOffset": 58,
+    "character": "不",
+    "context": "疾以惡之人之彦聖而違之俾【不】通寔不能容以不能保我子孫",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/86656/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:55935",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 2,
+    "characterOffset": 2,
+    "character": "相",
+    "context": "性【相】近習相遠",
+    "current": "xiāng",
+    "candidates": [
+      "xiàng",
+      "xiāng"
+    ],
+    "sources": {
+      "xiāng": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ],
+      "xiàng": [
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:75716",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 23,
+    "characterOffset": 1,
+    "character": "一",
+    "context": "【一】而十十而百",
+    "current": "yī",
+    "candidates": [
+      "yì",
+      "yī"
+    ],
+    "sources": {
+      "yī": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/"
+      ],
+      "yì": [
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/",
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:75719",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 63,
+    "characterOffset": 5,
+    "character": "不",
+    "context": "中不偏庸【不】易",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ],
+      "bù": [
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:75723",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 118,
+    "characterOffset": 4,
+    "character": "一",
+    "context": "迨至隋【一】土宇",
+    "current": "yī",
+    "candidates": [
+      "yì",
+      "yī"
+    ],
+    "sources": {
+      "yì": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ],
+      "yī": [
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:75724",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 119,
+    "characterOffset": 1,
+    "character": "不",
+    "context": "【不】再傳失統緒",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ],
+      "bù": [
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:75725",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 138,
+    "characterOffset": 4,
+    "character": "削",
+    "context": "披蒲編【削】竹簡",
+    "current": "xiāo",
+    "candidates": [
+      "xiāo",
+      "xuē"
+    ],
+    "sources": {
+      "xuē": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ],
+      "xiāo": [
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:75727",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "三字经",
+    "id": "classic-sanzijing",
+    "passage": 174,
+    "characterOffset": 5,
+    "character": "一",
+    "context": "我教子惟【一】經",
+    "current": "",
+    "candidates": [
+      "yì",
+      "yī"
+    ],
+    "sources": {
+      "yì": [
+        "https://www.cngwzj.com/pygushi/SongDai/69813/",
+        "https://www.cngwzj.com/pygushi/SongDai/90945/",
+        "https://www.cngwzj.com/pygushi/SongDai/90962/",
+        "https://www.cngwzj.com/pygushi/SongDai/90963/",
+        "https://www.cngwzj.com/pygushi/SongDai/90964/"
+      ],
+      "yī": [
+        "https://www.cngwzj.com/pygushi/SongDai/95967/"
+      ]
+    },
+    "previousSource": "",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 328,
+    "characterOffset": 6,
+    "character": "不",
+    "context": "喪羊于易位【不】當也不能退不能遂不詳也艱",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89714/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 328,
+    "characterOffset": 7,
+    "character": "當",
+    "context": "喪羊于易位不【當】也不能退不能遂不詳也艱則",
+    "current": "dāng",
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89714/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 331,
+    "characterOffset": 6,
+    "character": "不",
+    "context": "鼫鼠貞厲位【不】當也",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89715/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 331,
+    "characterOffset": 7,
+    "character": "當",
+    "context": "鼫鼠貞厲位不【當】也",
+    "current": "dāng",
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89715/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 340,
+    "characterOffset": 20,
+    "character": "不",
+    "context": "遇主于巷未失道也見輿曳位【不】當也无初有終遇剛也交孚无",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89718/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 340,
+    "characterOffset": 21,
+    "character": "當",
+    "context": "主于巷未失道也見輿曳位不【當】也无初有終遇剛也交孚无咎",
+    "current": "dāng",
+    "candidates": [
+      "dàng",
+      "dāng"
+    ],
+    "sources": {
+      "dàng": [
+        "https://www.cngwzj.com/pygushi/XianQin/89718/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 390,
+    "characterOffset": 6,
+    "character": "不",
+    "context": "來兌之凶位【不】當也",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89738/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:32305",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "易传",
+    "id": "classic-yizhuan",
+    "passage": 398,
+    "characterOffset": 14,
+    "character": "不",
+    "context": "或戕之凶如何也弗過遇之位【不】當也往厲必戒終不可長也密",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/89742/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:65217",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 5,
+    "characterOffset": 8,
+    "character": "不",
+    "context": "皆知善之為善斯【不】善已",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:252",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 7,
+    "characterOffset": 5,
+    "character": "處",
+    "context": "是以聖人【處】無為之事行不言之教萬物作",
+    "current": "chù",
+    "candidates": [
+      "chù",
+      "chǔ"
+    ],
+    "sources": {
+      "chǔ": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:253",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 7,
+    "characterOffset": 28,
+    "character": "不",
+    "context": "物作焉而不辭生而不有為而【不】恃功成而弗居",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:253",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 9,
+    "characterOffset": 1,
+    "character": "不",
+    "context": "【不】尚賢使民不爭不貴難得之貨",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:254",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 9,
+    "characterOffset": 8,
+    "character": "不",
+    "context": "不尚賢使民不爭【不】貴難得之貨使民不為盜不見",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:254",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 9,
+    "characterOffset": 26,
+    "character": "不",
+    "context": "使民不為盜不見可欲使民心【不】亂",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:254",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 12,
+    "characterOffset": 6,
+    "character": "不",
+    "context": "為無為則無【不】治",
+    "current": "bù",
+    "candidates": [
+      "bù",
+      "bú"
+    ],
+    "sources": {
+      "bú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:257",
+    "decision": "",
+    "note": ""
+  },
+  {
+    "book": "老子",
+    "id": "classic-laozi",
+    "passage": 31,
+    "characterOffset": 1,
+    "character": "夫",
+    "context": "【夫】唯不爭故無尤",
+    "current": "fū",
+    "candidates": [
+      "fú",
+      "fū"
+    ],
+    "sources": {
+      "fú": [
+        "https://www.cngwzj.com/pygushi/XianQin/87729/"
+      ]
+    },
+    "previousSource": "verified_classic_pinyin_20260929.tsv:271",
+    "decision": "",
+    "note": ""
+  }
+]

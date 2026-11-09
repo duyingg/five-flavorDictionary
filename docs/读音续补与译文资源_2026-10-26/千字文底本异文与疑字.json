@@ -1,0 +1,275 @@
+[
+  {
+    "position": 30,
+    "current": "召",
+    "reference": "吕",
+    "referenceReading": "lǚ",
+    "context": "餘成歲律【召】調陽雲騰"
+  },
+  {
+    "position": 47,
+    "current": "崐",
+    "reference": "昆",
+    "referenceReading": "kūn",
+    "context": "麗水玉出【崐】崗劍號巨"
+  },
+  {
+    "position": 48,
+    "current": "崗",
+    "reference": "冈",
+    "referenceReading": "gāng",
+    "context": "水玉出崐【崗】劍號巨闕"
+  },
+  {
+    "position": 57,
+    "current": "菓",
+    "reference": "果",
+    "referenceReading": "guǒ",
+    "context": "珠稱夜光【菓】珎李柰菜"
+  },
+  {
+    "position": 58,
+    "current": "珎",
+    "reference": "珍",
+    "referenceReading": "zhēn",
+    "context": "稱夜光菓【珎】李柰菜重"
+  },
+  {
+    "position": 123,
+    "current": "壹",
+    "reference": "一",
+    "referenceReading": "yì",
+    "context": "戎羌遐迩【壹】體率賓歸"
+  },
+  {
+    "position": 132,
+    "current": "樹",
+    "reference": "竹",
+    "referenceReading": "zhú",
+    "context": "王鳴鳳在【樹】白駒食場"
+  },
+  {
+    "position": 164,
+    "current": "絜",
+    "reference": "洁",
+    "referenceReading": "jié",
+    "context": "傷女慕貞【絜】男效才良"
+  },
+  {
+    "position": 196,
+    "current": "淬",
+    "reference": "染",
+    "referenceReading": "rǎn",
+    "context": "量墨悲絲【淬】詩讚羔羊"
+  },
+  {
+    "position": 240,
+    "current": "竸",
+    "reference": "竞",
+    "referenceReading": "jìng",
+    "context": "寶寸陰是【竸】資父事君"
+  },
+  {
+    "position": 264,
+    "current": "清",
+    "reference": "凊",
+    "referenceReading": "qìng",
+    "context": "薄夙興溫【清】似蘭斯馨"
+  },
+  {
+    "position": 280,
+    "current": "暎",
+    "reference": "映",
+    "referenceReading": "yìng",
+    "context": "息淵澄取【暎】容止若思"
+  },
+  {
+    "position": 404,
+    "current": "撡",
+    "reference": "操",
+    "referenceReading": "cāo",
+    "context": "移堅持雅【撡】好爵自縻"
+  },
+  {
+    "position": 418,
+    "current": "芒",
+    "reference": "邙",
+    "referenceReading": "máng",
+    "context": "西二京背【芒】面洛浮渭"
+  },
+  {
+    "position": 482,
+    "current": "稾",
+    "reference": "稿",
+    "referenceReading": "gǎo",
+    "context": "聚羣英杜【稾】鍾隸漆書"
+  },
+  {
+    "position": 554,
+    "current": "廻",
+    "reference": "回",
+    "referenceReading": "huí",
+    "context": "弱扶傾綺【廻】漢惠說感"
+  },
+  {
+    "position": 619,
+    "current": "恆",
+    "reference": "泰",
+    "referenceReading": "tài",
+    "context": "秦并嶽宗【恆】岱禪主云"
+  },
+  {
+    "position": 643,
+    "current": "緜",
+    "reference": "绵",
+    "referenceReading": "mián",
+    "context": "洞庭曠遠【緜】邈巖岫杳"
+  },
+  {
+    "position": 688,
+    "current": "勑",
+    "reference": "敕",
+    "referenceReading": "chì",
+    "context": "庸勞謙謹【勑】聆音察理"
+  },
+  {
+    "position": 695,
+    "current": "辯",
+    "reference": "辨",
+    "referenceReading": "biàn",
+    "context": "察理鑑貌【辯】色貽厥嘉"
+  },
+  {
+    "position": 718,
+    "current": "睾",
+    "reference": "皋",
+    "referenceReading": "gāo",
+    "context": "辱近恥林【睾】幸即兩䟽"
+  },
+  {
+    "position": 722,
+    "current": "䟽",
+    "reference": "疏",
+    "referenceReading": "shū",
+    "context": "睾幸即兩【䟽】見機解組"
+  },
+  {
+    "position": 733,
+    "current": "沈",
+    "reference": "沉",
+    "referenceReading": "chén",
+    "context": "索居閑處【沈】默寂寥求"
+  },
+  {
+    "position": 767,
+    "current": "早",
+    "reference": "蚤",
+    "referenceReading": "zǎo",
+    "context": "晚翠梧桐【早】雕陳根委"
+  },
+  {
+    "position": 768,
+    "current": "雕",
+    "reference": "凋",
+    "referenceReading": "diāo",
+    "context": "翠梧桐早【雕】陳根委翳"
+  },
+  {
+    "position": 776,
+    "current": "颻",
+    "reference": "摇",
+    "referenceReading": "yáo",
+    "context": "翳落葉飄【颻】游鵾獨運"
+  },
+  {
+    "position": 800,
+    "current": "𡓜",
+    "reference": "墙",
+    "referenceReading": "qiáng",
+    "context": "畏屬耳垣【𡓜】具膳飡飯"
+  },
+  {
+    "position": 803,
+    "current": "飡",
+    "reference": "餐",
+    "referenceReading": "cān",
+    "context": "垣𡓜具膳【飡】飯適口充"
+  },
+  {
+    "position": 811,
+    "current": "享",
+    "reference": "烹",
+    "referenceReading": "pēng",
+    "context": "充腸飽飫【享】宰飢厭糟"
+  },
+  {
+    "position": 835,
+    "current": "員",
+    "reference": "圆",
+    "referenceReading": "yuán",
+    "context": "帷房紈扇【員】潔銀燭瑋"
+  },
+  {
+    "position": 836,
+    "current": "潔",
+    "reference": "絜",
+    "referenceReading": "jié",
+    "context": "房紈扇員【潔】銀燭瑋煌"
+  },
+  {
+    "position": 839,
+    "current": "瑋",
+    "reference": "炜",
+    "referenceReading": "wěi",
+    "context": "員潔銀燭【瑋】煌晝眠夕"
+  },
+  {
+    "position": 845,
+    "current": "籃",
+    "reference": "蓝",
+    "referenceReading": "lán",
+    "context": "晝眠夕寐【籃】笋象床絃"
+  },
+  {
+    "position": 852,
+    "current": "讌",
+    "reference": "宴",
+    "referenceReading": "yàn",
+    "context": "床絃歌酒【讌】接杯舉觴"
+  },
+  {
+    "position": 881,
+    "current": "牋",
+    "reference": "笺",
+    "referenceReading": "jiān",
+    "context": "悚懼恐惶【牋】牒簡要顧"
+  },
+  {
+    "position": 915,
+    "current": "遼",
+    "reference": "僚",
+    "referenceReading": "liáo",
+    "context": "叛亡布射【遼】丸嵇琴阮"
+  },
+  {
+    "position": 942,
+    "current": "嚬",
+    "reference": "颦",
+    "referenceReading": "pín",
+    "context": "施淑姿工【嚬】研笑年矢"
+  },
+  {
+    "position": 943,
+    "current": "研",
+    "reference": "妍",
+    "referenceReading": "yán",
+    "context": "淑姿工嚬【研】笑年矢每"
+  },
+  {
+    "position": 949,
+    "current": "羲",
+    "reference": "曦",
+    "referenceReading": "xī",
+    "context": "年矢每催【羲】暉朗曜璇"
+  }
+]

@@ -1,82 +1,46 @@
-import 'dart:async';
-
+import '../domain/script.dart';
+import '../domain/dictionary_entry.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/query_providers.dart';
+import '../../app/repository_providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/language/zhuyin_utils.dart';
 import '../../core/widgets/global_han_lookup.dart';
-import '../dictionary/han_query.dart';
+import '../dictionary/lookup_history_notice.dart';
 import '../dictionary/stroke_order_view.dart';
-import '../domain/models.dart';
 import '../learning/favorite_feedback.dart';
 import '../learning/favorite_item.dart';
-import 'floating_preferences.dart';
-
-typedef _Result = ({WordEntry? word, List<ChineseEntry?> entries});
+import '../domain/floating_preferences.dart';
 
 /// A compact overlay-specific detail page. It has no dependency on the main
 /// application's character/word pages or their layout and navigation.
-class FloatingDetailPage extends ConsumerStatefulWidget {
+class FloatingDetailPage extends ConsumerWidget {
   const FloatingDetailPage({required this.value, super.key});
   final String value;
   @override
-  ConsumerState<FloatingDetailPage> createState() => _FloatingDetailPageState();
-}
-
-class _FloatingDetailPageState extends ConsumerState<FloatingDetailPage> {
-  late Future<_Result?> _future = _load();
-
-  Future<_Result?> _load() async {
-    final query = HanQuery.parse(widget.value);
-    if (query == null) return null;
-    if (!mounted) return null;
-    final characters = query.value.characters.toSet();
-    final word = query.isCharacter
-        ? Future<WordEntry?>.value(null)
-        : ref.read(wordRepositoryProvider).findExact(query.value);
-    final entries = Future.wait(characters
-        .map(ref.read(dictionaryRepositoryProvider).findExactCharacter));
-    final (foundWord, foundEntries) = await (word, entries).wait;
-    final result = (word: foundWord, entries: foundEntries);
-    if (mounted &&
-        ref.read(settingsControllerProvider).valueOrNull?.keepSearchHistory ==
-            true) {
-      // Recheck the global preference in the storage transaction as well: it
-      // may have changed while this query or its snapshot was in flight.
-      unawaited(ref
-          .read(preferencesStoreProvider)
-          .addSearchHistory(query.value)
-          .catchError((Object _) => <String>[]));
-    }
-    return result;
-  }
-
-  @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final settings = ref.watch(settingsControllerProvider).valueOrNull ??
-        FloatingPreferences.defaultDisplay;
-    final converter = ref.watch(hanScriptConverterProvider).valueOrNull;
+        FloatingPreferences.fallbackDisplay;
+    final conversion = ref.watch(hanScriptConverterProvider);
+    final converter = conversion.valueOrNull;
     String display(String text) =>
         converter?.convert(text, settings.scriptDisplay) ?? text;
-    final single = widget.value.characters.length == 1;
+    final single = value.characters.length == 1;
+    final lookup = ref.watch(textLookupProvider(value));
     return Material(
         color: Colors.transparent,
-        child: FutureBuilder<_Result?>(
-          future: _future,
-          builder: (context, snapshot) {
-            if (snapshot.connectionState != ConnectionState.done) {
-              return const Center(child: CircularProgressIndicator());
-            }
-            if (snapshot.hasError) {
-              return Center(
-                  child: TextButton(
-                      onPressed: () => setState(() => _future = _load()),
-                      child: const Text('读取失败，点击重试')));
-            }
-            final result = snapshot.data;
+        child: lookup.when(
+          skipLoadingOnRefresh: false,
+          loading: () => const Center(child: CircularProgressIndicator()),
+          error: (error, stack) => Center(
+              child: TextButton(
+                  onPressed: () => ref.invalidate(textLookupProvider(value)),
+                  child: const Text('读取失败，点击重试'))),
+          data: (result) {
             if (result == null) return const Center(child: Text('请输入连续汉字'));
             return SelectionArea(
                 child: ListView(
@@ -85,6 +49,12 @@ class _FloatingDetailPageState extends ConsumerState<FloatingDetailPage> {
                         ScrollViewKeyboardDismissBehavior.onDrag,
                     padding: const EdgeInsets.all(12),
                     children: [
+                  LookupHistoryNotice(value: result.value),
+                  if (conversion.hasError)
+                    TextButton(
+                        onPressed: () =>
+                            ref.invalidate(hanScriptConverterProvider),
+                        child: const Text('简繁转换加载失败，点击重试')),
                   if (!single)
                     Card(
                         child: Padding(
@@ -94,14 +64,14 @@ class _FloatingDetailPageState extends ConsumerState<FloatingDetailPage> {
                                 children: [
                                   Row(children: [
                                     Expanded(
-                                        child: Text(widget.value,
+                                        child: Text(result.value,
                                             style: Theme.of(context)
                                                 .textTheme
                                                 .headlineSmall)),
                                     if (settings.showFavorites)
                                       _FavoriteButton(
                                           value: FavoriteItem(FavoriteKind.word,
-                                                  widget.value)
+                                                  result.value)
                                               .storageKey)
                                   ]),
                                   if (settings.showPinyin &&
@@ -124,8 +94,7 @@ class _FloatingDetailPageState extends ConsumerState<FloatingDetailPage> {
                     else
                       Padding(
                           padding: const EdgeInsets.all(12),
-                          child: Text(
-                              '${widget.value.characters.toSet().elementAt(i)}：暂未收录')),
+                          child: Text('${result.characters[i]}：暂未收录')),
                 ]));
           },
         ));
@@ -142,7 +111,7 @@ class _FloatingCharacterCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final s = ref.watch(settingsControllerProvider).valueOrNull ??
-        FloatingPreferences.defaultDisplay;
+        FloatingPreferences.fallbackDisplay;
     return Card(
         child: Padding(
             padding: const EdgeInsets.all(12),

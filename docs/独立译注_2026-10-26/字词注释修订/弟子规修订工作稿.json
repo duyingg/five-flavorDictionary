@@ -1,0 +1,1664 @@
+[
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 0,
+    "original": "弟子規、聖人訓、",
+    "translation": "《弟子规》所讲的，是从圣贤教诲中归纳的行为规范。",
+    "notes": "“弟子”指接受教育的后学，不只指某位老师的亲传学生；“规”是规范。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "弟子",
+        "definition": "指接受教育的后学。",
+        "kind": "字词"
+      },
+      {
+        "term": "規",
+        "definition": "是规范。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 1,
+    "original": "首孝弟、次謹信",
+    "translation": "首先讲孝敬父母、敬爱兄长，其次讲行事谨慎、说话守信。",
+    "notes": "“弟”在这里作敬爱兄长解；这些是本书安排内容的次序。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "弟",
+        "definition": "作敬爱兄长解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 2,
+    "original": "汎愛眾、而親仁、",
+    "translation": "广泛关爱众人，并亲近有仁德的人。",
+    "notes": "“汎”即广泛；“亲仁”的“仁”在这里指有仁德者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "汎",
+        "definition": "即广泛。",
+        "kind": "字词"
+      },
+      {
+        "term": "親仁",
+        "definition": "的“仁”在这里指有仁德者。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 3,
+    "original": "有餘力、則學文",
+    "translation": "这些做到了，还有余下的精力，就用来学习文献与学问。",
+    "notes": "“文”不限于作文，也包括文化知识；原文重实践与学习的先后，不等于否定知识教育。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "文",
+        "definition": "不限于作文，也包括文化知识。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 4,
+    "original": "父母呼、應勿緩、",
+    "translation": "父母呼唤，应当及时回应，不要拖延。",
+    "notes": "“应”指作答；及时回应不等于无论环境都必须高声回应。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "應",
+        "definition": "指作答。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 5,
+    "original": "父母命、行勿懶",
+    "translation": "父母交代的事情，应认真去做，不要懒散推拖。",
+    "notes": "“命”在这里是吩咐。现代适用应以事情正当、能力与安全允许为前提。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "命",
+        "definition": "是吩咐。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 6,
+    "original": "父母教、須敬聽、",
+    "translation": "父母教导时，要认真恭敬地听。",
+    "notes": "“敬听”强调尊重，不等于必须放弃自己的判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "敬聽",
+        "definition": "强调尊重。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 7,
+    "original": "父母責、須順承",
+    "translation": "父母责备时，应当平心接受，不一味顶撞。",
+    "notes": "这是原文强调的古代子女角色要求；不应据此要求儿童容忍羞辱、暴力或不实指责。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 8,
+    "original": "冬則温、夏則凊、晨則省、昏則定",
+    "translation": "冬天关照父母是否温暖，夏天关照是否清凉；早晨问安，傍晚照看他们是否安顿。",
+    "notes": "“温”“凊”原涉及侍奉、调适寝处冷暖；“省”指问候察看，“定”指安定、安顿。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "温",
+        "definition": "“凊”原涉及侍奉、调适寝处冷暖。",
+        "kind": "字词"
+      },
+      {
+        "term": "省",
+        "definition": "指问候察看。",
+        "kind": "字词"
+      },
+      {
+        "term": "定",
+        "definition": "指安定、安顿。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 9,
+    "original": "出必告、反必面、",
+    "translation": "出门一定先告知，回来一定当面报个平安。",
+    "notes": "“反”同返。原文属于家内日常礼节，不意味着成年人没有合理的个人空间。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "反",
+        "definition": "同返。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 10,
+    "original": "居有常、業無變\n事雖小、勿擅為、",
+    "translation": "起居应有常规，所从事的事务不要轻率改变；事情即使小，也不要擅自作主。",
+    "notes": "本段混有下一组句子，译文按现有段序逐句处理。“业无变”强调稳定，不是永远禁止转业。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "業無變",
+        "definition": "强调稳定。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 11,
+    "original": "苟擅為、子道虧\n物雖小、勿私藏、",
+    "translation": "如果任意擅为，就亏欠了子女应尽的本分；东西即使小，也不要私自藏取。",
+    "notes": "“子道”是本书的子女角色伦理；“私藏”结合上下文指不当占有，不等于个人不应拥有私人物品。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "子道",
+        "definition": "是本书的子女角色伦理。",
+        "kind": "字词"
+      },
+      {
+        "term": "私藏",
+        "definition": "结合上下文指不当占有。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 12,
+    "original": "苟私藏、親心傷\n親所好、力為具、",
+    "translation": "如果私自占藏，会使父母伤心；父母喜爱的正当所需，应尽力备办。",
+    "notes": "“具”是备办；译文补出正当所需，以免把古代孝养要求扩张成满足一切欲求。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "具",
+        "definition": "是备办。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 13,
+    "original": "親所惡、謹為去",
+    "translation": "父母厌恶的事情，应当留心避免或去除。",
+    "notes": "此句须与后文“亲有过，谏使更”同看，不是要求无条件遵从父母的所有偏见。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 14,
+    "original": "身有傷、貽親憂、",
+    "translation": "身体受到损伤，会让父母忧虑。",
+    "notes": "这是一种爱惜身体的劝诫，不能据此责怪生病、受伤的人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 15,
+    "original": "德有傷、貽親羞\n親愛我、孝何難、",
+    "translation": "品德行为有了损害，会令父母蒙羞；父母疼爱自己时，尽孝有什么难处呢？",
+    "notes": "原文把子女行为与家族荣辱相连，译文保留其历史立场，不以此否认个人独立责任。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 16,
+    "original": "親憎我、孝方賢\n親有過、諫使更、",
+    "translation": "即使父母不喜欢自己，仍能尽心关怀，才显得难得；父母有过错，应劝他们改正。",
+    "notes": "“憎”与“爱”相对；关怀不意味着必须留在受虐环境，劝谏也不以承受危险为条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "憎",
+        "definition": "与“爱”相对。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 17,
+    "original": "怡吾色、柔吾聲\n諫不入、悅復諫、",
+    "translation": "劝说时，使自己的神色和悦，语气柔和；如果没有听进去，就等他们心情舒缓时再劝。",
+    "notes": "“悦复谏”依等待合适情绪、时机再劝理解，不是反复纠缠。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "悅復諫",
+        "definition": "依等待合适情绪、时机再劝理解。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 18,
+    "original": "號泣隨、撻無怨\n親有疾、藥先嘗、晝夜侍、不離床",
+    "translation": "原文说：即便哭着恳求、挨打，也不要怨恨；父母患病，先试其药，日夜照料，不离病床。",
+    "notes": "“挞”指鞭打，此为古代规范，不能作为接受家暴的要求。“药先尝”是旧时侍疾习俗，现代不得随意试服他人的药，应依医嘱照护；“不离床”也不等于照护者不得休息求助。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "撻",
+        "definition": "指鞭打，此为古代规范。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 19,
+    "original": "喪三年、常悲咽、",
+    "translation": "父母去世后，依古礼守丧三年，常怀悲伤思念。",
+    "notes": "“三年丧”是传统礼制名目；不把长期持续悲恸当作衡量亲情的现代标准。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 20,
+    "original": "居處變、酒肉絕",
+    "translation": "守丧期间，改变平常起居，不饮酒、不吃肉。",
+    "notes": "这是旧时居丧礼俗的要求，不是普遍营养或医疗建议。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 21,
+    "original": "喪盡禮、祭盡誠、",
+    "translation": "丧事尽到礼数，祭祀保持诚意。",
+    "notes": "“尽礼”重合宜，不可直接理解为花钱越多越孝顺。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "盡禮",
+        "definition": "重合宜。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 22,
+    "original": "事死者、如事生",
+    "translation": "对已去世的亲人，应像他们在世时那样保持敬爱。",
+    "notes": "强调哀思、敬意的延续，不要求否认死亡或停止自己的生活。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 23,
+    "original": "兄道友、弟道恭、",
+    "translation": "做兄长的应友爱，做弟弟的应恭敬。",
+    "notes": "本句依古代兄弟关系立言；今可理解为手足间互相尊重照顾，而非一方拥有绝对支配权。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 24,
+    "original": "兄弟睦、孝在中",
+    "translation": "兄弟之间和睦，孝敬父母的心意也就在其中了。",
+    "notes": "“孝在中”指家庭成员相处会影响父母的安宁。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "孝在中",
+        "definition": "指家庭成员相处会影响父母的安宁。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 25,
+    "original": "財物輕、怨何生、",
+    "translation": "把财物看得轻些，因钱财而起的怨恨就会少些。",
+    "notes": "是劝人不因财伤情，不是否认合法财产权和合理分配。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 26,
+    "original": "言語忍、忿自泯",
+    "translation": "言语上能够忍让，愤怒便容易消解。",
+    "notes": "忍让是控制争执的方法之一，不等于不得指出侵害。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 27,
+    "original": "或飲食、或坐走、長者先、幼者後",
+    "translation": "吃饭、坐下或行走，都让年长者在先，年幼者在后。",
+    "notes": "这是长幼有序的传统礼节；现实中也应考虑伤病、紧急程度和具体需要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 28,
+    "original": "長呼人、即代叫、人不在、己即到",
+    "translation": "长辈要找人，便帮着去叫；那人不在，自己就到长辈面前，看看能否帮忙。",
+    "notes": "“己即到”是主动回应需要，不是冒名代替被召者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "己即到",
+        "definition": "是主动回应需要。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 29,
+    "original": "稱尊長、勿呼名、對尊長、勿見能",
+    "translation": "称呼尊长，不直呼其名；在尊长面前，不炫耀自己的本领。",
+    "notes": "反映旧时称谓礼俗。“见能”是显露、夸示才能，不等于应该压抑正常表达或隐瞒能力。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "見能",
+        "definition": "是显露、夸示才能。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 30,
+    "original": "路遇長、疾趨揖、長無言、退恭立",
+    "translation": "路上遇见长辈，快步上前行礼；长辈没有交谈之意，就恭敬地退立一旁。",
+    "notes": "“揖”是传统拱手礼。今可按场合采用合宜问候，不必照搬古代动作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "揖",
+        "definition": "是传统拱手礼。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 31,
+    "original": "騎下馬、乘下車、過猶待、百步餘",
+    "translation": "骑马的下马，乘车的下车；长辈经过以后，还等待他走远一些再离开。",
+    "notes": "“百步余”属旧时仪节描述，不应用于要求在现代行车道路上冒险停车或下车。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "百步餘",
+        "definition": "属旧时仪节描述。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 32,
+    "original": "長者立、幼勿坐、",
+    "translation": "长辈站着，年幼者不要先坐下。",
+    "notes": "此为传统席位礼节，不能压过伤病者、残障者等的实际需要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 33,
+    "original": "長者坐、命乃坐",
+    "translation": "长辈坐下以后，得到招呼再坐。",
+    "notes": "“命”在这里是招呼、许可，不应泛化成一切平等交往都需长者批准。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "命",
+        "definition": "是招呼、许可。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 34,
+    "original": "尊長前、聲要低、低不聞、卻非宜",
+    "translation": "在尊长面前，说话要适度放低声音；低到听不清，也是不合适的。",
+    "notes": "“低”重在温和有分寸，而非越小声越好。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "低",
+        "definition": "重在温和有分寸。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 35,
+    "original": "進必趨、退必遲、",
+    "translation": "上前时动作敏捷，退下时从容一些。",
+    "notes": "“趋”是快步行走，“迟”是稍缓，不指拖延应办事项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "趨",
+        "definition": "是快步行走。",
+        "kind": "字词"
+      },
+      {
+        "term": "遲",
+        "definition": "是稍缓。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 36,
+    "original": "問起對、視勿移",
+    "translation": "受问时起身作答，目光专注，不东张西望。",
+    "notes": "这是传统应对礼节，不能据目光接触方式简单判断一个人是否尊重他人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 37,
+    "original": "事諸父、如事父、事諸兄、如事兄",
+    "translation": "对待父辈的长者，像对待自己的父亲；对待兄辈的年长者，像对待自己的兄长。",
+    "notes": "“诸父”“诸兄”是同辈亲属、长者的类称，重点是敬意，并非把亲属义务无限扩张。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "諸父",
+        "definition": "“诸兄”是同辈亲属、长者的类称，重点是敬意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 38,
+    "original": "朝起早、夜眠遲、老易至、惜此時",
+    "translation": "早些起床，晚些就寝；年华容易过去，要珍惜当下。",
+    "notes": "“夜眠迟”是旧时勤勉劝语，不能按字面鼓励儿童或成人长期缺觉；现代应保证足够睡眠。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "夜眠遲",
+        "definition": "是旧时勤勉劝语。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 39,
+    "original": "晨必盥、兼漱口、",
+    "translation": "早晨起床，洗脸洗手，并漱口。",
+    "notes": "“盥”指洗手、洗面等清洁行为。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "盥",
+        "definition": "指洗手、洗面等清洁行为。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 40,
+    "original": "便溺回、輒淨手",
+    "translation": "如厕回来，随即把手洗净。",
+    "notes": "“便溺”指大小便；“辄”意为随即、总是。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "便溺",
+        "definition": "指大小便。",
+        "kind": "字词"
+      },
+      {
+        "term": "輒",
+        "definition": "意为随即、总是。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 41,
+    "original": "冠必正、紐必結、襪與履、俱緊切",
+    "translation": "帽子要戴正，衣扣要扣好，袜子和鞋要穿妥。",
+    "notes": "“纽”是衣服的系结、扣结；“紧切”在这里取整齐贴合，不是越勒紧越好。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "紐",
+        "definition": "是衣服的系结、扣结。",
+        "kind": "字词"
+      },
+      {
+        "term": "緊切",
+        "definition": "取整齐贴合。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 42,
+    "original": "置冠服、有定位、勿亂頓、致污穢",
+    "translation": "帽子衣服要放在固定地方，不要乱扔，以免弄脏。",
+    "notes": "“顿”在这里是放置，不是停顿；固定位置便于整理和取用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "頓",
+        "definition": "是放置。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 43,
+    "original": "衣貴潔、不貴華、",
+    "translation": "穿衣以干净为重，不以华丽为重。",
+    "notes": "“贵”是看重，强调整洁，不要求排斥审美与合宜装饰。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "貴",
+        "definition": "是看重，强调整洁。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 44,
+    "original": "上循分、下稱家",
+    "translation": "衣着既要符合自身处境，也要适合家庭的经济条件。",
+    "notes": "“分”含身份、本分；译文将其落实为量力合宜，不把古代服饰等级当作现代强制规范。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "分",
+        "definition": "含身份、本分。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 45,
+    "original": "對飲食、勿揀擇、食適可、勿過則",
+    "translation": "对食物不要一味挑拣；吃到适当就好，不要过量。",
+    "notes": "普通饮食节制不等于忽略过敏、疾病、宗教或其他合理饮食需要。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 46,
+    "original": "年方少、勿飲酒、飲酒醉、最為醜",
+    "translation": "年纪还小，不要饮酒；饮酒至醉，失态最为难看。",
+    "notes": "“方少”指年幼。此句劝戒少年饮酒，并批评醉后失态。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "方少",
+        "definition": "指年幼。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 47,
+    "original": "步從容、立端正、",
+    "translation": "走路要从容，站立要端正。",
+    "notes": "是传统仪态要求，不以姿势差异否认身体状况、残障等客观原因。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 48,
+    "original": "揖深圓、拜恭敬",
+    "translation": "作揖时动作完整、舒展，行拜礼时保持敬意。",
+    "notes": "“深圆”形容揖礼动作，不能只按深浅、圆形的字面硬解；今按场合采用合宜礼节即可。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "深圓",
+        "definition": "形容揖礼动作。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 49,
+    "original": "勿踐閾、勿跛倚、勿箕踞、勿搖髀",
+    "translation": "不要踩门槛，不要歪斜倚靠，不要两腿伸开像簸箕一样坐着，不要抖动大腿。",
+    "notes": "“阈”是门槛，“箕踞”是两腿前伸、形似簸箕的坐姿，“髀”是大腿；属于古代仪态礼俗，不应据此羞辱身体差异。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "閾",
+        "definition": "是门槛。",
+        "kind": "字词"
+      },
+      {
+        "term": "箕踞",
+        "definition": "是两腿前伸、形似簸箕的坐姿。",
+        "kind": "字词"
+      },
+      {
+        "term": "髀",
+        "definition": "是大腿。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 50,
+    "original": "緩揭簾、勿有聲、",
+    "translation": "掀帘子要轻缓，尽量不发出扰人的声响。",
+    "notes": "关注避免惊扰他人，不是要求日常行动绝对无声。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 51,
+    "original": "寬轉彎、勿觸棱",
+    "translation": "转弯留足空间，不要撞到棱角。",
+    "notes": "“棱”指边角、突出部分，重在动作留意安全。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "棱",
+        "definition": "指边角、突出部分，重在动作留意安全。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 52,
+    "original": "執虛器、如執盈、",
+    "translation": "拿空的器皿，也要像拿盛满的器皿一样谨慎。",
+    "notes": "以拿满器易洒、易损为比喻，强调不因器空而粗率。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 53,
+    "original": "入虛室、如有人",
+    "translation": "进入暂时无人的房间，也要像有人在里面那样守分寸。",
+    "notes": "与独处自律有关；不等于可以未经允许进入他人房间。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 54,
+    "original": "事勿忙、忙多錯、勿畏難、勿輕略",
+    "translation": "办事不要慌忙，慌忙容易出错；也不要怕困难，更不要轻率敷衍。",
+    "notes": "“轻略”指草率忽略，既反对急躁也反对畏缩。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "輕略",
+        "definition": "指草率忽略，既反对急躁也反对畏缩。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 55,
+    "original": "鬥鬧場、絕勿近、",
+    "translation": "争斗吵闹的场所，不要靠近。",
+    "notes": "主要是避免卷入危险；遇见他人受伤或遇险，可在确保自身安全的前提下求助。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 56,
+    "original": "邪僻事、絕勿問",
+    "translation": "邪僻不正的事情，不要好奇打听、参与。",
+    "notes": "“问”在此含探询介入之意，不应据此阻止正当求知、揭露侵害或求助。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "問",
+        "definition": "含探询介入之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 57,
+    "original": "將入門、問孰存、",
+    "translation": "将要进门，先问清里面是谁、是否有人。",
+    "notes": "“孰存”意为谁在；要紧的是不冒失闯入。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "孰存",
+        "definition": "意为谁在。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 58,
+    "original": "將上堂、聲必揚",
+    "translation": "将要进入厅堂，先出声让里面的人知道。",
+    "notes": "“扬”是使声音传达，不是无端大喊。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "揚",
+        "definition": "是使声音传达。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 59,
+    "original": "人問誰、對以名、吾與我、不分明",
+    "translation": "有人问是谁，应说出自己的名字；只说“是我”，对方不一定听得明白。",
+    "notes": "强调自报身份以消除歧义，不是说“我”这个代词不能使用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 60,
+    "original": "用人物、須明求、",
+    "translation": "使用别人的东西，要明确提出请求。",
+    "notes": "“人物”应断作他人的物品，不是现代词语“人物”。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "人物",
+        "definition": "应断作他人的物品。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 61,
+    "original": "倘不問、即為偷",
+    "translation": "如果不经询问便拿来用，就成了擅取。",
+    "notes": "原文称“偷”，译文强调未经同意擅取的伦理问题；法律上的盗窃认定还需具体条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 62,
+    "original": "借人物、及時還、後有急、借不難",
+    "translation": "借来的东西应按时归还；守信用，下次急需时才容易再借到。",
+    "notes": "“急”指临时急需，不是借后催逼他人必须再借。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "急",
+        "definition": "指临时急需。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 63,
+    "original": "凡出言、信為先、",
+    "translation": "凡开口说话，首先要守信用。",
+    "notes": "“信”包括真实可靠以及承诺可兑现。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "信",
+        "definition": "包括真实可靠以及承诺可兑现。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 64,
+    "original": "詐與妄、奚可焉\n話說多、不如少、惟其是、勿佞巧",
+    "translation": "欺骗和妄说，怎么可以呢？话说得多不如说得切实；只说合乎事实的话，不靠巧言讨好。",
+    "notes": "本段跨两组格言，按原有段落全译。“佞巧”侧重讨好人的机巧言辞，不反对清楚、有技巧的表达。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "佞巧",
+        "definition": "侧重讨好人的机巧言辞。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 65,
+    "original": "奸巧語、穢污詞、市井氣、切戒之",
+    "translation": "奸猾取巧的话、污秽辱人的话，以及轻浮粗俗的习气，都要戒除。",
+    "notes": "“市井气”反映旧时文人的社会评价，今不应把职业、出身本身当作粗俗标记。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 66,
+    "original": "見未真、勿輕言、知未的、勿輕傳",
+    "translation": "还没有亲自看清，不要轻易断言；还不知道是否确实，不要随便传开。",
+    "notes": "“的”指确实，重点是信息核实，并非要求所有知识都必须亲眼所见。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "的",
+        "definition": "指确实，重点是信息核实。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 67,
+    "original": "事非宜、勿輕諾、苟輕諾、進退錯",
+    "translation": "不合宜的事情，不要轻率答应；随便许诺，就容易陷入进退两难。",
+    "notes": "承诺前应判断正当性、能力与条件，不为讨好而允诺无法完成之事。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 68,
+    "original": "凡道字、重且舒、勿急疾、勿模糊",
+    "translation": "说字吐词，应稳重舒缓，不要急促，也不要含混。",
+    "notes": "“道字”指说话发音；这里只释文，不改现有读音数据。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "道字",
+        "definition": "指说话发音。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 69,
+    "original": "彼說長、此說短、不關己、莫閒管",
+    "translation": "别人议论这家的长、那家的短，与自己无关的闲话，不要随意掺和。",
+    "notes": "反对传播闲言，不等于遇到欺凌、侵害或公共问题也应置身事外。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 70,
+    "original": "見人善、即思齊、縱去遠、以漸躋",
+    "translation": "看见别人的长处，就想向他看齐；即使相差很远，也可逐步进步。",
+    "notes": "“躋”取上进、登进之意，强调循序而进。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "躋",
+        "definition": "取上进、登进之意，强调循序而进。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 71,
+    "original": "見人惡、即內省、",
+    "translation": "看到别人的过失，就反过来检查自己。",
+    "notes": "“内省”是自我检视，不是代别人承担其全部责任。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "內省",
+        "definition": "是自我检视。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 72,
+    "original": "有則改、無加警",
+    "translation": "自己也有这样的过失，就改掉；没有，也用来提醒自己。",
+    "notes": "与上一段连读，分别说改错和预防。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 73,
+    "original": "唯德學、唯才藝、不如人、當自礪",
+    "translation": "在品德、学问或才能技艺上不如别人，应努力锻炼自己。",
+    "notes": "“自砺”以磨砺器物比喻自我精进，不是自责羞辱。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "自礪",
+        "definition": "以磨砺器物比喻自我精进。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 74,
+    "original": "若衣服、若飲食、不如人、勿生戚",
+    "translation": "穿衣、饮食比不上别人，不要因此忧伤。",
+    "notes": "反对攀比，不否认维持基本生活与健康需要的正当性。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 75,
+    "original": "聞過怒、聞譽樂、損友來、益友卻\n聞譽恐、聞過欣、",
+    "translation": "听到批评就生气，听到赞美就高兴，损害自己的朋友便会靠近，有益的朋友反而退远；听到赞美知道警惕，听到指出过失愿意接受，",
+    "notes": "这里批评的是只愿听好话的态度。“恐”取警惕、自省，不要求对正常肯定感到恐惧；后半句接下一段。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "恐",
+        "definition": "取警惕、自省。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 76,
+    "original": "直諒士、漸相親",
+    "translation": "正直而诚实的朋友，就会渐渐亲近自己。",
+    "notes": "“谅”在此取诚信之意，不只指现代的谅解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "諒",
+        "definition": "取诚信之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 77,
+    "original": "無心非、名為錯、有心非、名為惡",
+    "translation": "无意中做得不对，叫作过错；明知不对仍故意去做，叫作恶行。",
+    "notes": "区别故意与无意的伦理责任，无意造成伤害仍可能需要补救，不能因此免除一切责任。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 78,
+    "original": "過能改、歸於無、",
+    "translation": "过失能够改正，就可以逐渐消除它的影响。",
+    "notes": "“归于无”是劝改过的表达，不是说改正后客观后果自动不存在。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "歸於無",
+        "definition": "是劝改过的表达。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 79,
+    "original": "倘揜飾、增一辜",
+    "translation": "如果掩盖、粉饰，反而又增加了一重过失。",
+    "notes": "“揜”同掩；“辜”指罪过、过失。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "揜",
+        "definition": "同掩。",
+        "kind": "字词"
+      },
+      {
+        "term": "辜",
+        "definition": "指罪过、过失。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 80,
+    "original": "凡是人、皆須愛、天同覆、地同載",
+    "translation": "凡是人，都应当关爱；同在天空覆盖之下，同在大地承载之上。",
+    "notes": "用天地共覆共载说明关爱应及于所有人，不分贫富出身。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 81,
+    "original": "行高者、名自高、",
+    "translation": "品行高尚，声誉自然会提高。",
+    "notes": "这里强调声誉应以行为为根据，不保证现实中有德者必定成名。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 82,
+    "original": "人所重、非貌高",
+    "translation": "人们所敬重的，不是外貌显得高大。",
+    "notes": "承接上句，“行高”与“貌高”对比，重行为而非外形。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 83,
+    "original": "才大者、望自大、人所服、非言大",
+    "translation": "才干出众，声望会随之增长；人们佩服的，不是夸口说大话。",
+    "notes": "“望”指声望，“言大”指夸大自我；声望与实际才能仍需分别核实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "望",
+        "definition": "指声望。",
+        "kind": "字词"
+      },
+      {
+        "term": "言大",
+        "definition": "指夸大自我。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 84,
+    "original": "己有能、勿自私、",
+    "translation": "自己有能力，不要只顾自己、舍不得分享。",
+    "notes": "“自私”依上下文指独占所能，不等于个人没有拒绝不合理请求的权利。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "自私",
+        "definition": "依上下文指独占所能。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 85,
+    "original": "人所能、勿輕訾",
+    "translation": "别人有本领，不要轻率贬低。",
+    "notes": "“訾”指非议、诋毁；正当评价仍可指出真实不足。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 86,
+    "original": "勿諂富、勿驕貧、",
+    "translation": "不要谄媚富人，也不要轻慢穷人。",
+    "notes": "反对以财富决定待人的尊卑。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 87,
+    "original": "勿厭故、勿喜新",
+    "translation": "不要厌弃旧交，只是一味追逐新交。",
+    "notes": "“故”“新”主要指交往对象的旧新；不要求维持有害关系，也不禁止结交新朋友。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "故",
+        "definition": "“新”主要指交往对象的旧新。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 88,
+    "original": "人不閒、勿事攪、人不安、勿話擾",
+    "translation": "别人正忙，不要拿事情打搅；别人心神不安，不要用闲谈添乱。",
+    "notes": "“不闲”指没有空暇，“不安”指身心不宁；是否打扰应结合紧急性判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "不閒",
+        "definition": "指没有空暇。",
+        "kind": "字词"
+      },
+      {
+        "term": "不安",
+        "definition": "指身心不宁。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 89,
+    "original": "人有短、切莫揭、人有私、切莫說",
+    "translation": "别人有短处，不要任意揭露；别人有隐私，不要随便说出去。",
+    "notes": "维护尊严和隐私，不等于替违法侵害、危险行为保密；必要求助和如实报告另当别论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 90,
+    "original": "道人善、即是善、",
+    "translation": "称说别人的善行，本身也是一种善行。",
+    "notes": "“道人善”的“道”作述说解，赞扬须以事实为基础。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "道人善",
+        "definition": "的“道”作述说解，赞扬须以事实为基础。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 91,
+    "original": "人知之、愈思勉",
+    "translation": "对方知道善行受到肯定，会更愿意自勉。",
+    "notes": "承接上段，说明正向鼓励的作用，不保证任何赞美都一定有效。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 92,
+    "original": "揚人惡、即是惡、",
+    "translation": "任意张扬别人的过恶，也可能成为自己的不善。",
+    "notes": "须与正当批评、监督区分；本句主要戒除好揭人恶、以此伤人的做法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 93,
+    "original": "疾之甚、禍且作",
+    "translation": "如果攻击得太过，祸患也可能随之发生。",
+    "notes": "“疾之甚”指厌恶、攻讦过甚，不是生病很严重；不能用此句恐吓正当举报者。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "疾之甚",
+        "definition": "指厌恶、攻讦过甚。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 94,
+    "original": "善相勸、德皆建、過不規、道兩虧",
+    "translation": "互相劝勉向善，双方德行都能增长；有过失却不提醒，双方在道义上都会受损。",
+    "notes": "“规”指规劝，提醒应有事实根据、尊重边界，不是互相控制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "規",
+        "definition": "指规劝，提醒应有事实根据、尊重边界。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 95,
+    "original": "凡取與、貴分曉、與宜多、取宜少",
+    "translation": "取和给，都应分清楚；给予时可以厚道些，取得时可以节制些。",
+    "notes": "“取与”含收受、给予和分配；自愿与公平是现代应用的重要前提。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "取與",
+        "definition": "含收受、给予和分配。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 96,
+    "original": "將加人、先問己、己不欲、即速已",
+    "translation": "想把某种做法加到别人身上，先问问自己；如果自己不愿接受，就赶快停止。",
+    "notes": "“已”取停止之意；这是推己及人的尺度，还应兼顾他人实际意愿。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "已",
+        "definition": "取停止之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 97,
+    "original": "恩欲報、怨欲忘、報怨短、報恩長\n待婢僕、身貴端、",
+    "translation": "受过恩惠，要想着报答；积下怨恨，应努力放下；记怨宜短，记恩宜长。对待婢女、仆役，自己的举止要端正，",
+    "notes": "“婢仆”反映旧时身份制度，现代不认可人身依附；今可联系尊重服务劳动者来理解，但不抹去原文历史语境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 98,
+    "original": "雖貴端、慈而寬\n勢服人、心不然、",
+    "translation": "即使举止庄重，也要仁慈宽厚；倚靠权势逼人服从，别人心里未必认同，",
+    "notes": "“心不然”指心中不以为然。此句把外在姿态和内在态度、表面服从和真实认同分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "心不然",
+        "definition": "指心中不以为然。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 99,
+    "original": "理服人、方無言",
+    "translation": "以道理使人信服，才会使人无可争辩。",
+    "notes": "“无言”在此指无理可驳，而不是以权威要求对方闭嘴；道理是否成立仍可讨论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 100,
+    "original": "同是人、類不齊、流俗眾、仁者希",
+    "translation": "虽然同是人，品行并不完全一样；随波逐流的人多，真正有仁德的人少。",
+    "notes": "这是本书对道德实践难易的评价，不应据此预先给现实人群贴固定高低标签。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 101,
+    "original": "果仁者、人多畏、言不諱、色不媚",
+    "translation": "真正有仁德的人，往往令人敬重；他说话不曲意隐讳，神色也不讨好逢迎。",
+    "notes": "“畏”在此偏重敬畏，“不讳”不等于可以无礼伤人，“不媚”是拒绝谄媚。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "畏",
+        "definition": "偏重敬畏。",
+        "kind": "字词"
+      },
+      {
+        "term": "不媚",
+        "definition": "是拒绝谄媚。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 102,
+    "original": "能親仁、無限好、德日進、過日少",
+    "translation": "能够亲近有仁德的人，会得到许多益处：德行天天进步，过失渐渐减少。",
+    "notes": "“无限好”是强调益处的修辞，并非接近某人就能自动获得德行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "無限好",
+        "definition": "是强调益处的修辞。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 103,
+    "original": "不親仁、無限害、小人進、百事壞",
+    "translation": "不肯亲近有仁德的人，会带来许多损害；品行不正的人趁机靠近，许多事情就会被败坏。",
+    "notes": "“小人”在这里是道德评价，不指身材或经济地位。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "小人",
+        "definition": "是道德评价。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 104,
+    "original": "不力行、但學文、長浮華、成何人\n但力行、不學文、",
+    "translation": "不肯实际去做，只读文字，会增长空泛浮华，能成为什么样的人呢？反过来，只凭行动而不学习，",
+    "notes": "本段把实践与学习两端相对，后半句续于下一段；“文”不限于文学创作。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "文",
+        "definition": "不限于文学创作。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 105,
+    "original": "任己見、昧理真\n讀書法、有三到、",
+    "translation": "就容易任凭自己的意见行事，看不清真正的道理。读书有三种专注需要做到，",
+    "notes": "“任己见”指只凭主观；“三到”续接下一段，不在此另加第四项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "任己見",
+        "definition": "指只凭主观。",
+        "kind": "字词"
+      },
+      {
+        "term": "三到",
+        "definition": "续接下一段。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 106,
+    "original": "心眼口、信皆要",
+    "translation": "心思、目光和口中的诵读，都应切实用到。",
+    "notes": "“信”在此取确实、确乎之意。三到是传统诵读方法，不是说所有学习都必须出声朗读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "信",
+        "definition": "取确实、确乎之意。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 107,
+    "original": "方讀此、勿慕彼、此未終、彼勿起",
+    "translation": "正在读这一本，不要又羡慕另一本；眼前的还没读完，不要轻易另起头绪。",
+    "notes": "强调专注，不等于禁止为解决问题而交叉查阅多书。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 108,
+    "original": "寬為限、緊用功、工夫到、滯塞通",
+    "translation": "安排期限可以留得宽些，实际用功要抓紧；投入到一定程度，原先阻塞不通的地方就会逐渐明白。",
+    "notes": "“宽限”“紧功”分别指计划与执行；不能保证任何困难都仅凭延长时间解决。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 109,
+    "original": "心有疑、隨札記、就人問、求確義",
+    "translation": "心里有疑问，随手记下来；再向人请教，寻求确切的含义。",
+    "notes": "“札记”作记录解，鼓励把疑问保存并核实，而不是猜测后当作定论。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 110,
+    "original": "房室清、牆壁淨、几案潔、筆硯正",
+    "translation": "房间要清爽，墙面要洁净，书桌要整洁，笔砚要摆放妥当。",
+    "notes": "传统书写工具为笔、砚；现代可对应学习工具的清洁和整理。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 111,
+    "original": "墨磨偏、心不端、字不敬、心先病\n列典籍、有定處、",
+    "translation": "磨墨偏斜，原文认为是心思未端；字写得敷衍，原文认为是内心先有疏忽。典籍要分类放好，并有固定位置，",
+    "notes": "以书写习惯提醒专注，但不能凭笔迹或手部动作判定道德、疾病。“心先病”的“病”是失当之喻，不是医疗诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "心先病",
+        "definition": "的“病”是失当之喻。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 112,
+    "original": "讀看畢、還原處\n雖有急、卷束齊、有缺壞、就補之",
+    "translation": "读完看完，放回原处；即使匆忙，也把书卷整理齐整；有破损，就及时修补。",
+    "notes": "本段包含归置、整理和修补三层意思，按现有原文全部译出。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": []
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 113,
+    "original": "非聖書、屏勿視、蔽聰明、壞心志",
+    "translation": "不是圣贤认可的书，原文要求排开不看，认为它会遮蔽见识、损害心志。",
+    "notes": "“非圣书”反映传统教育的书目边界，不宜照搬为排斥现代科学、文学、多元思想；今应依内容质量与适龄性判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "非聖書",
+        "definition": "反映传统教育的书目边界。",
+        "kind": "字词"
+      }
+    ]
+  },
+  {
+    "bookId": "classic-dizigui",
+    "passageIndex": 114,
+    "original": "勿自暴、勿自棄、聖與賢、可馴致",
+    "translation": "不要自甘堕落，也不要放弃自己；圣贤的境地，可以通过循序积累逐渐接近。",
+    "notes": "“驯致”是渐进达到；“自暴”“自弃”是古代修养用语，不能用来责备精神困扰或需要帮助的人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalNotes": [
+      {
+        "term": "馴致",
+        "definition": "是渐进达到。",
+        "kind": "字词"
+      },
+      {
+        "term": "自暴",
+        "definition": "“自弃”是古代修养用语。",
+        "kind": "字词"
+      }
+    ]
+  }
+]

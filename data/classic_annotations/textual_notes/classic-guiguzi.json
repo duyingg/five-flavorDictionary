@@ -1,0 +1,359 @@
+[
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 1,
+    "notes": [
+      "隂、逹、㣲等古字形及异体照原文保存，位置引用按原字记录，不改读音。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 10,
+    "notes": [
+      "权𢖍的末字为当前底本特殊字形；引用通过词形定位，通用条目采用权衡。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 30,
+    "notes": [
+      "大化者的化与化、化物等相关解释须依章旨核校，未把大化等同某一种现代职业身份。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 54,
+    "notes": [
+      "比目之鱼、舌之取燔骨等为古代比拟、物类经验，不当作已经完成现代物种、实验验证。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 61,
+    "notes": [
+      "“货结以采色”的货字有或字等异文可能，保留底本，不把整段关系强改为唯一读法。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 63,
+    "notes": [
+      "蛈母与蚨母、青蚨的释读需结合古注核对；古人关于子母相随的叙事不作为现代昆虫学事实。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 66,
+    "notes": [
+      "管取揵是古代器具关系的比喻，字形与器制尚待核校，本轮不虚构精确门锁结构。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 76,
+    "notes": [
+      "治名入产业、内自得而外不留等文字有不同传本、句读，注释只立可核的词义，不改动已有译文。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 82,
+    "notes": [
+      "𡼏为当前底本用字，属巇、罅的连训文字；未把疑难字强制归并到通用词形。眹与朕按迹象义参照。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 83,
+    "notes": [
+      "经起、挥之等措辞的传本与释读尚待核，不因整段能读便宣称无疑字。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 98,
+    "notes": [
+      "重累的读音、取义及其与毁的对举有异说，现释保留推重、累积的范围，不强定另一说为讹。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 103,
+    "notes": [
+      "伊尹五就汤、五就桀是该文献所载叙事，人物条目不据此认定往返次数已有独立历史证据。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 104,
+    "notes": [
+      "吕尚三就文王、三入殷的次数属该文献叙事，通用人物释义不把它当作已证年谱事实。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 105,
+    "notes": [
+      "𥈠为现底本特殊字形，其与知、智等字的关系待核，未新增一个凭字形猜测的通用义项。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 113,
+    "notes": [
+      "“人莫能先先事而生”等句读、文字待核；蜎飞蠕动的词义说明不等于全句已校定。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 123,
+    "notes": [
+      "“𠔳者洁也”及前文对应字有传写差异，不据疑字虚建一个确定的言术类别。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 128,
+    "notes": [
+      "“幾者不晚成”等文字与句读有异说，几只按机微概念说明，未据现译消除底本问题。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 133,
+    "notes": [
+      "㔻言、戚言、静言等类别及其训释有版本差别；㔻字和“他分不足而窒非”等文字保留待核，未用现代术语填补疑字。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 140,
+    "notes": [
+      "原作衆口爍金，通用典语采用众口铄金，引用为相关传本写法；不改原字。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 146,
+    "notes": [
+      "此段列病、怨、忧、怒、喜，下一段改用恐而无怨，类别与文字不一致，列为传本待核，不能声称五项已对应无误。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 157,
+    "notes": [
+      "郑人取玉、载司南车是古书叙事，司南车的形制与磁性器具不能据同名混为一物。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 159,
+    "notes": [
+      "“同恶而相亲”“同恶而相疏”并列等文字、主客关系有不同释读，三才限指仁、勇、智三类人。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 175,
+    "notes": [
+      "末句“穀远近之诱”等字词、句读待核，未给穀字增设无依据的谋略专义。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 177,
+    "notes": [
+      "该段与前后片段连读；“终无惑偏”等文字的句读仍待核。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 186,
+    "notes": [
+      "“其被节先肉”等字句不易确训，保留原文与既有译文，本轮不以形似字编造通用义项。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 196,
+    "notes": [
+      "荧惑可指迷惑，也可专指火星；现段置于问事、四方上下的论述，具体所指保留两类候选，待校而非自动选为天体。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 201,
+    "notes": [
+      "“家于其无常也”等文字待核，右主因、右主周是小节标识，不是正文主谓句。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 203,
+    "notes": [
+      "转丸、胠乱二篇皆亡是篇目佚失说明，不能以现有词注推称已恢复佚篇内容。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 204,
+    "notes": [
+      "德为之大的大、人与舍、含等传本有异，五气释义及修养观念与现有字句分开，不改原文。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 209,
+    "notes": [
+      "十二舍依题陶弘景古注的六种感知功能及相应对象释，不当作十二个可直接解剖的器官。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 215,
+    "notes": [
+      "文字称五气而所列志、思、神、德仅四项，与古注神魂魄精志的列法不同；保留差异，不擅补第五字。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 221,
+    "notes": [
+      "徨、偟并见是底本文字，是否一字异写及其校改待核，未把偟自动加入徨的全局异体表。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 229,
+    "notes": [
+      "识气寄、言无由心等字句有疑，保留现底本，不以现代心理学概念补成确定生理机制。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 232,
+    "notes": [
+      "此段反听为身心内观用法，与前文察听对方的游说用法有区别，须选内省义项。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 235,
+    "notes": [
+      "宿与舍相关的居止含义相通，但不是所有宿字都可替换为舍。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 239,
+    "notes": [
+      "“如其天”等字句的传本与解释待核。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 243,
+    "notes": [
+      "间、见等字重复而句法复杂，引用只标可乘间隙义；有关以间、见间的分读保留待核。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 246,
+    "notes": [
+      "“神存兵亡”存在精神收摄与用兵等不同解释路径，未把兵一概释为兵器消灭。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 249,
+    "notes": [
+      "本段所列心虚、志溢等状态可能描述对方散弱条件，散势条目不强定全部主语为己方。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 262,
+    "notes": [
+      "“损兊”采用损兑作词库规范词形；兑的悦、知、言说等古注训释不同，术名不等于兑卦。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 264,
+    "notes": [
+      "“兊者知之也”保留原训，不将所有兑字统一建立为现代认识之知的无条件同义字。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 270,
+    "notes": [
+      "兊威、机危等字句与兑、悦、说的释读关系待核，千仞万仞按极言高深理解，不换算虚构精确米数。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 275,
+    "notes": [
+      "养使小人、败败自立等字句有传本问题，不把整段通顺译法当作疑字已定。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 277,
+    "notes": [
+      "末尾书名号与下段夲经连读，原有切段不等于章句已经校定。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 279,
+    "notes": [
+      "“爻为之生。也”等标点和文字待核，未因形似改爻为他字。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 281,
+    "notes": [
+      "商角不二合、徵羽不相配是该文献论声气相合的表达，不据此宣称现代音乐中相关音程不能协和。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 284,
+    "notes": [
+      "执、解、羸、鬭、郄等字关系及断句尚待核，不建立单一的现代冲突处理流程作为词义。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 286,
+    "notes": [
+      "“死者是也”“㕁无强大”等文字有疑，未把疑字强行纳入通用检索异体。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 288,
+    "notes": [
+      "欵欵采用款款条目定位；“以他人庶”等字句待核，不改原文与独立译文。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 290,
+    "notes": [
+      "“吾归诚于己”等主语、字词待核，摄心条目分自身收摄与维系他人心意的范围，不据现译强定全部动作主体。"
+    ]
+  },
+  {
+    "bookId": "classic-guiguzi",
+    "passageIndex": 292,
+    "notes": [
+      "漫澜与其他传本的文字、意义有异，现义只保留漫衍不定的范围，未强定专门占命学说。"
+    ]
+  }
+]

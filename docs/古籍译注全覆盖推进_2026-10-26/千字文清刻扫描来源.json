@@ -1,0 +1,88 @@
+{
+  "file": "D:\\ChatGPT\\dependence\\corpora\\classical-commentaries\\qianziwen_20261026\\NLC_千字文释义_清刻本.pdf",
+  "bytes": 31857112,
+  "sha256": "4bb78baecffcdc57ce551475f155e68ef4eeb567ada080e2fcf4b6937ce6c5fc",
+  "commons": {
+    "pageid": 198648638,
+    "ns": 6,
+    "title": "File:NLC892-312002092940-327935 千字文釋義 歙西徐士業清刻本 第1冊.pdf",
+    "imagerepository": "local",
+    "imageinfo": [
+      {
+        "timestamp": "2026-08-31T18:40:03Z",
+        "size": 31857112,
+        "width": 1200,
+        "height": 1550,
+        "pagecount": 52,
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/NLC892-312002092940-327935_%E5%8D%83%E5%AD%97%E6%96%87%E9%87%8B%E7%BE%A9_%E6%AD%99%E8%A5%BF%E5%BE%90%E5%A3%AB%E6%A5%AD%E6%B8%85%E5%88%BB%E6%9C%AC.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "descriptionurl": "https://commons.wikimedia.org/wiki/File:NLC892-312002092940-327935_%E5%8D%83%E5%AD%97%E6%96%87%E9%87%8B%E7%BE%A9_%E6%AD%99%E8%A5%BF%E5%BE%90%E5%A3%AB%E6%A5%AD%E6%B8%85%E5%88%BB%E6%9C%AC.pdf",
+        "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=198572529",
+        "sha1": "6af37920b4bec31a3f04ec4fe5e3f0ebdfbe3413",
+        "extmetadata": {
+          "DateTime": {
+            "value": "2026-08-31 18:40:03",
+            "source": "mediawiki-metadata",
+            "hidden": ""
+          },
+          "ObjectName": {
+            "value": "<div class=\"fn\">\n千字文釋義</div>",
+            "source": "commons-desc-page"
+          },
+          "CommonsMetadataExtension": {
+            "value": 1.2,
+            "source": "extension",
+            "hidden": ""
+          },
+          "Categories": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Assessments": {
+            "value": "",
+            "source": "commons-categories",
+            "hidden": ""
+          },
+          "Artist": {
+            "value": "<div class=\"fn value\">\n〔清〕汪嘯尹輯</div>",
+            "source": "commons-desc-page"
+          },
+          "Credit": {
+            "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:National_Library_of_China\" class=\"extiw\" title=\"w:en:National Library of China\"><span title=\"library in Beijing, China\">National Library of China</span></a>\n</bdi>",
+            "source": "commons-desc-page"
+          },
+          "LicenseShortName": {
+            "value": "Public domain",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "UsageTerms": {
+            "value": "Public domain",
+            "source": "commons-desc-page"
+          },
+          "AttributionRequired": {
+            "value": "false",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Copyrighted": {
+            "value": "False",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "Restrictions": {
+            "value": "",
+            "source": "commons-desc-page",
+            "hidden": ""
+          },
+          "License": {
+            "value": "pd",
+            "source": "commons-templates",
+            "hidden": ""
+          }
+        },
+        "mime": "application/pdf"
+      }
+    ]
+  }
+}

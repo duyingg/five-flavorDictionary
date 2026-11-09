@@ -3,7 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:wuwei_dictionary/app/app_routes.dart';
-import 'package:wuwei_dictionary/features/culture/culture_pages.dart';
+import 'package:wuwei_dictionary/features/culture/culture_detail_page.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -12,6 +12,8 @@ void main() {
     for (var attempt = 0;
         attempt < 30 && finder.evaluate().isEmpty;
         attempt++) {
+      await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 100)));
       await tester.pump(const Duration(milliseconds: 300));
     }
     expect(finder, findsOneWidget,

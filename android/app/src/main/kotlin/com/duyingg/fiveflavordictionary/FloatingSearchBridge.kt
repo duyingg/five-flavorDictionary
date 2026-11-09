@@ -94,6 +94,10 @@ class FloatingSearchBridge(private val activity: Activity, messenger: BinaryMess
 
     private fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {
+            "accessibilityTextState" -> result.success(mapOf(
+                "enabled" to CrossAppTextService.isEnabled(activity),
+                "connected" to CrossAppTextService.isConnected()))
+            "openAccessibilityTextSettings" -> result.success(CrossAppTextService.openSettings(activity))
             "prepareEnable" -> {
                 if (permissionResult != null) {
                     result.error("PENDING", "请先完成悬浮窗授权", null)

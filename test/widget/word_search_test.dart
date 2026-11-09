@@ -1,11 +1,14 @@
+import 'package:wuwei_dictionary/features/domain/word_entry.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_repository.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
+import 'package:wuwei_dictionary/features/domain/word_repository.dart';
 import 'package:wuwei_dictionary/features/dictionary/word_detail_page.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
 
 ChineseEntry _entry(
   String character,

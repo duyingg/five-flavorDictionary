@@ -1,0 +1,737 @@
+[
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 0,
+    "notes": [
+      "元、亨、利、贞在古经占辞与易传德义解释间存在层次差异，本轮按传文立义，不宣称已统一全部早期占辞训诂。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 5,
+    "notes": [
+      "先迷、后得、朋类等具体所指与句读有异说；卦名、利贞条目不代替全句校释。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 10,
+    "notes": [
+      "再三渎与初筮对举，涉及古代占问的礼敬规则，不据古经表述断言现实占卜能够预知结果。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 19,
+    "notes": [
+      "毒字古注常有劳苦、役众等解释，未将其选为毒害人民的普通词义。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 21,
+    "notes": [
+      "原筮的原有推原、再等不同古训，保留异说，不把词形自动改作再筮。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 30,
+    "notes": [
+      "内、外可兼有卦体内外及以为内外的解释层次；本轮保留内重外疏的词法说明，未改动原有分段、译文。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 50,
+    "notes": [
+      "先甲三日、后甲三日的干支与义理解释不一，甲条目只释天干，不把一套推日法当唯一结论。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 51,
+    "notes": [
+      "八月的起算月份有异说，未在词条中把它固定为某个现代公历月份。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 53,
+    "notes": [
+      "盥与灌、荐等祭礼环节有不同传本与训释，按现字解释盥洗，其他解释保留待校。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 64,
+    "notes": [
+      "七日来复有爻位进退、消息卦与历法等不同解释，不把某一数字推演作为现代历算事实。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 65,
+    "notes": [
+      "原文“复其见”有其字语气、断句等问题，词条见按显现义说明，不擅补问号或改字。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 84,
+    "notes": [
+      "取女按娶妻释，具体男女、少男少女还涉及艮兑取象，词注不把古代婚姻观念直接作为当代要求。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 99,
+    "notes": [
+      "康侯的具体人物认定有异说，三接的接待次数与礼制背景也须另核，未凭姓名断为唯一历史事件。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 101,
+    "notes": [
+      "文王、箕子的史事用作传文例证，人物通用词条不据此补造囚禁细节、具体年份。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 119,
+    "notes": [
+      "二簋的数量与祭享礼意属于传文论损适时的背景，不将二簋解释成所有时代唯一合礼规格。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 121,
+    "notes": [
+      "木道有舟行、巽木等不同解释，未把它另立为无条件可自动匹配的现代航运术语。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 139,
+    "notes": [
+      "羸瓶的羸有钩累、毁败等解释，古注结合绳出井口而瓶倾覆等说明；不是器物瘦弱的字面义。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 140,
+    "notes": [
+      "已日、巳日等字形与读法有异，保留现底本，不默换成某一确定干支日期。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 145,
+    "notes": [
+      "亨饪的亨取烹煮，与全文多处亨通义分开。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 146,
+    "notes": [
+      "大亨以养圣贤的亨，传统有大烹、宴享等联系解释；现义与祭享条目分别记录，不把亨通义套入烹食动作。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 150,
+    "notes": [
+      "艮其止与艮其背在古注、传本中的关系有不同解释；保留现字止，不据熟见卦辞改写。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 163,
+    "notes": [
+      "月盈则食的食有亏蚀、盈后转亏等解释，涉及古人天象理解，不据此宣称每次满月必发生现代天文学意义的月食。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 178,
+    "notes": [
+      "豚鱼有猪与鱼两类、连读鱼名等异说，通用名物条目保留分歧，未认定唯一动物。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 198,
+    "notes": [
+      "财成的财传统通裁，左右为扶助，不按现代财务与左右方位组合硬译。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 203,
+    "notes": [
+      "殷荐取盛大荐祭义，殷不是此处商朝朝代名；祭祀对象与礼节需按古礼层次核校。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 211,
+    "notes": [
+      "至日常联系冬至解释，也有冬夏二至的范围说；闭关、商旅停行是古代礼制叙述，不是当前程序功能要求。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 212,
+    "notes": [
+      "“物与”及“茂对时”等文字、断句有异说，释可辨词义，不把疑句硬编成另一个通用词头。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 230,
+    "notes": [
+      "居德的居有据有、积居等不同解释，未将整句“居德则忌”改写成统一的道德评价。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 235,
+    "notes": [
+      "劳民、劝相的使动与互助关系有不同古释，劳取慰劳、勉励范围，未把全部用法定为强迫劳役。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 252,
+    "notes": [
+      "用九不同于上九，属于乾卦总用语；传统对占筮用法与义理训释有分层，不宣称一说排除其他传统。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 253,
+    "notes": [
+      "驯致的驯与顺等传本有关，按渐进义立词，不将驯在所有语境都归为顺。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 259,
+    "notes": [
+      "字取婚嫁义，无虞的虞涉及古代田猎向导、山泽官；不是没有忧虑的一个现代意思。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 270,
+    "notes": [
+      "舆尸有载尸败绩、众主失统等不同古释，引用与通用条目保留解释范围，不伪称已经定论。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 280,
+    "notes": [
+      "包荒的包、荒与匏、河等传本、训释有异，未把一种校改换入原文。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 284,
+    "notes": [
+      "“匪其彭”有彭、尪等传本问题；彭只按盛多解释范围标待核，不据当前译文倒证字形。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 286,
+    "notes": [
+      "撝谦的撝按施行、发挥等义解释；与单纯谦逊的德目分层，不编造某一种固定手势。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 296,
+    "notes": [
+      "屦校、灭趾等涉及古代刑具及其施用，灭有遮没、损伤等解释，不能凭两字确定已被截足的刑罚。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 298,
+    "notes": [
+      "何校的何通荷，校为木刑具；同一段聰不明的聰涉及听察能力，不能按现代听力检查确诊。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 306,
+    "notes": [
+      "辨为床干、床身等的古训及相关异文待核，不把辨字普遍增作家具名称。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 311,
+    "notes": [
+      "“何天之衢”的何字有荷、何等不同释读；车具輹与辐的字形不可混同，保留底本。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 320,
+    "notes": [
+      "“滕口说”的滕与腾有相关释读，取张扬言辞义，未将滕的地名、姓氏义纳入检索别名。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 327,
+    "notes": [
+      "易有平易之地、易忽等解释，详亦有祥、详审等释读；引用选择与其他可能另存，不默改字。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 330,
+    "notes": [
+      "鼫鼠的物类与硕鼠等异文不一，未声称古代描述已精确对应某一现代鼠种。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 338,
+    "notes": [
+      "王假有家的假按到达义，与虚假义区分。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 352,
+    "notes": [
+      "莫夜的莫作暮夜相关古字形，不是无人之否定词。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 355,
+    "notes": [
+      "金柅的器制有止车具、织具等解释，不据名物释义虚构完整机械图。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 364,
+    "notes": [
+      "“乃徐有说”的说可与解脱、悦等古释相关，现段刑名另注劓刖，未以一个熟义覆盖全部说字。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 369,
+    "notes": [
+      "已日的已与巳等传本不同，暂不由词注决定唯一日数、干支。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 372,
+    "notes": [
+      "鼎耳、铉、餗的器物关系分别说明，不据鼎卦取象推出某件出土实物的唯一构造。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 374,
+    "notes": [
+      "限、夤、薰心等传本与身体部位训释复杂，限仅保留腰身界处范围，未指定唯一现代解剖点。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 376,
+    "notes": [
+      "桷是椽类木件；鸿渐于木的具体鸟类习性、取象与实物观察不可混同。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 379,
+    "notes": [
+      "帝乙归妹的女子身份、婚配对象有异说，未把已存译文作为唯一史实依据。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 380,
+    "notes": [
+      "旬有十日、通均而相等两类解释，通用义项暂保留两类训释，待用户后续校订再拆定。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 381,
+    "notes": [
+      "沛、旆、芾等字形及与蔀的区别有传本问题，未把它们都列作全库可互换的异体。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 384,
+    "notes": [
+      "资斧有财用、器具及齐斧等异说，易的平地、易忽义也有分歧，现稿不抹去版本问题。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 392,
+    "notes": [
+      "机与几的凭依器具义相涉，不将此处机强作机械发动机解释。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 394,
+    "notes": [
+      "翰音联系古礼鸡名，亦有高飞之音等古释；条目保留鸡鸣用法的适用条件。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 402,
+    "notes": [
+      "传文以德义解释元亨利贞，不能据此否定古经占问语境中的其他训释。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 405,
+    "notes": [
+      "不见是的见有被动意义，是涉及认可；潜龙条目不代替该处句法说明。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 441,
+    "notes": [
+      "或字有疑而未定的解释，与或有人、或者的列举用法分义。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 444,
+    "notes": [
+      "先天、后天按先于或后于天时解释，与后世先天图、后天图的图式名不同。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 451,
+    "notes": [
+      "“由辨之不早辨也”有由、犹等文字关系及不同断句，未据今译默改。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 458,
+    "notes": [
+      "无成而代有终涉及古代地道、臣道譬喻，成取不自居成就，不是宣称全无作用。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 461,
+    "notes": [
+      "四支的支通肢；黄中、通理是德义取象，不作为人体某种结构的现代生理事实。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 462,
+    "notes": [
+      "疑有拟敌、相匹等训释，另有积疑等解释路径；不强迫全库所有疑字匹配同一通假。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 470,
+    "notes": [
+      "易、简的概念义与容易、更换分开，字形相同不代表同义。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 477,
+    "notes": [
+      "介有细微界限、几微等解释，震无咎的震与振、惧等释读亦有差异，未改原字。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 480,
+    "notes": [
+      "精气、游魂、鬼神情状属于古代生成与生命观，不凭词注认定其为现代可验证实体。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 499,
+    "notes": [
+      "好爵、靡有酒爵、共分、系连等不同古释，当前选义保留适用搭配，不将全部靡字一律解释为没有。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 512,
+    "notes": [
+      "有功而不德的德作自以为德、不居其德解释，与普通德行名词分义。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 523,
+    "notes": [
+      "慢藏、冶容为古代警戒论中的说法，词条仅说明词义，不把财物失窃、性别暴力归咎于现实受害者。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 527,
+    "notes": [
+      "天数地数与大衍蓍法是不同层次的象数说明；策数、闰日等古代配数不等于现代精密天文数值。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 528,
+    "notes": [
+      "二篇通常联系上下经、六十四卦整体策数解释，未把配数等同现实万物可数尽。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 529,
+    "notes": [
+      "四营一变、三变一爻、十八变一卦属于传统蓍法的程序说明，未添加程序内占卜功能。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 543,
+    "notes": [
+      "貢有告示等古训，与变通、易知的解释相涉，未将全库贡字改作告字。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 549,
+    "notes": [
+      "太极、两仪、四象与河图洛书的解释有历史层累，现存后世图式不等于已经发现上古原图实物。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 551,
+    "notes": [
+      "縕与蕴相关，立象尽意是象、言、意关系的论述，不将段中文字一一机械转为现代逻辑术语。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 557,
+    "notes": [
+      "贞胜、贞观等贞字有正、常、定等古释，未把传文所有贞字都替换为占卜。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 567,
+    "notes": [
+      "伏羲作网、神农作耒耜等属古代技术起源叙事，不伪称各项发明已由同一年代考古材料证实。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 578,
+    "notes": [
+      "不封不树说墓上聚土与植树等葬制，不是封爵、树立学说的义项。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 580,
+    "notes": [
+      "原文周易/夬带斜线，疑为来源标记或链接残留，保留原字，不把周易斜线夬当作可复用词形。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 584,
+    "notes": [
+      "阳卦阴卦指震坎艮与巽离兑的主爻、三男三女分类，不按阳画较多即阳卦的直觉误配。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 611,
+    "notes": [
+      "“其形渥”与“其刑剭”等异文相关，渥按沾湿范围说明，不根据某一传本更改原文。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 619,
+    "notes": [
+      "殆取推测语气，庶几取接近标准，不能误合为危险的固定词。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 621,
+    "notes": [
+      "无祇悔的祇有大、抵、适等不同释读，絪縕与氤氲相关字形另辨，不将两处都统一为同一现代常用义。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 632,
+    "notes": [
+      "肆可取陈列、展开，贰涉及疑贰等解释，与放肆、数字二的普通用法区别。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 638,
+    "notes": [
+      "六虚指六个可待阴阳变动的爻位，不是书中少了六段原文。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 648,
+    "notes": [
+      "末尾书名号与下一段易字连读，现有切段保留，未宣称切段已全部符合文意。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 650,
+    "notes": [
+      "三材与三才同指天地人，与鬼谷子中仁勇智三类人才另义编号。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 651,
+    "notes": [
+      "物、文、爻的关系属于易学术语层次，物不必每处都指有形日用品。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 658,
+    "notes": [
+      "诸侯之虑与诸虑等传本、断句有异，保留当前字形，不由词库强定诸侯身份。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 666,
+    "notes": [
+      "枝、游、屈分别描述言辞支离、浮动、难申的情态，不把这些用语作为现实人格诊断。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 667,
+    "notes": [
+      "参天两地的数理解释有不同体系，阴阳、三二对应属于古代象数观，不补造唯一现代数学证明。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 672,
+    "notes": [
+      "水火不相射的射有相侵、相厌等古训，易逆数涉及逆推未来的传统方法，不是单纯倒数卦号。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 674,
+    "notes": [
+      "八卦与方位、物候的配合属于说卦传统，帝有主宰、天帝等解释，不强定一位现实在位帝王。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 679,
+    "notes": [
+      "熯、烜与燥的作用相连，桡有挠动义；不同字不可因释义接近而全局互换。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 684,
+    "notes": [
+      "三男三女、交索为八卦取象的分类，不用来断定真实家庭生育次序、儿童性别。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 685,
+    "notes": [
+      "敷、驳马、反生等象类有不同古训；馵足、的颡只作古代毛色称谓，不扩成动物疾病或现实预测规则。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 691,
+    "notes": [
+      "乾卦的乾在离为火相关取象中涉及干燥之义，不能误指六爻皆阳的乾卦卦体。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 693,
+    "notes": [
+      "科上槁的科及断句有异说，条目保留中空、上枯的传统解释范围，不作现代树木诊断。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 699,
+    "notes": [
+      "序卦以训释、关联安排卦序，相关先后不等于可独立证实的人类制度起源年代序列。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 737,
+    "notes": [
+      "原文“蒙杂而著”与后文“蒙稚而著”不同，保留两个版本表述，不默改杂作稚。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 739,
+    "notes": [
+      "随无故与后文随无事有异，故、事的取义与传本须另核，不将全部随卦释义统一改写。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 743,
+    "notes": [
+      "该段与前面多段杂卦内容重见，按用户要求保留原文和段数；重复原文不代表新增了一篇独立佚传。"
+    ]
+  },
+  {
+    "bookId": "classic-yizhuan",
+    "passageIndex": 744,
+    "notes": [
+      "此段末“小人道忧”与前文“小人道消”不同，属于底本待校文字，未把忧字设为消字的通用义或异体。"
+    ]
+  }
+]

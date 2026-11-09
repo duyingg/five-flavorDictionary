@@ -1,0 +1,41 @@
+[
+  {
+    "id": 3330,
+    "name": "Legge_Analects",
+    "url": "https://www.gutenberg.org/cache/epub/3330/pg3330.txt",
+    "catalog": "https://www.gutenberg.org/ebooks/3330",
+    "path": "D:\\ChatGPT\\dependence\\corpora\\classical-translations\\gutenberg_20261026\\3330_Legge_Analects.txt",
+    "bytes": 191689,
+    "sha256": "a42433a069290280b52f13cd5832a74aa6ecd6cd4e881fa572ccb34e92e5807a",
+    "status": "downloaded_utf8_verified",
+    "language": "English",
+    "rightsStatement": "Official catalog: Public domain in the USA; original header and terms retained",
+    "structureCheck": "20 BOOK headings found"
+  },
+  {
+    "id": 132,
+    "url": "https://www.gutenberg.org/ebooks/132.txt.utf-8",
+    "status": "downloaded_utf8_verified",
+    "name": "Giles_Art_of_War",
+    "catalog": "https://www.gutenberg.org/ebooks/132",
+    "path": "D:\\ChatGPT\\dependence\\corpora\\classical-translations\\gutenberg_20261026\\132_Giles_Art_of_War.txt",
+    "bytes": 342105,
+    "sha256": "2301ae1ce20875381a316b2fd0ac5ada00f71bacdc732458a11b3674b358e360",
+    "language": "English",
+    "rightsStatement": "Official catalog: Public domain in the USA; original header and terms retained",
+    "structureCheck": "first and final military chapter titles found"
+  },
+  {
+    "id": 216,
+    "name": "Legge_Tao_Teh_King",
+    "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "catalog": "https://www.gutenberg.org/ebooks/216",
+    "path": "D:\\ChatGPT\\dependence\\corpora\\classical-translations\\gutenberg_20261026\\216_Legge_Tao_Teh_King.txt",
+    "bytes": 80552,
+    "sha256": "041568f8dfef3ac6c2deb7699756f9d26d6aa8669647f4ce611b0ed4a95b0db6",
+    "status": "downloaded_utf8_verified",
+    "language": "English",
+    "rightsStatement": "Official catalog: Public domain in the USA; original header and terms retained",
+    "structureCheck": "numbered chapter 81 found"
+  }
+]

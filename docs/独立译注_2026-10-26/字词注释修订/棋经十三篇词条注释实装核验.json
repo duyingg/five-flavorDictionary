@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-qijing-shisanpian",
+  "title": "棋经十三篇",
+  "passages": 119,
+  "annotatedPassages": 119,
+  "headwords": 171,
+  "selectedSenses": 173,
+  "references": 229,
+  "originalTranslationAndPinyinAssetSha256": "e7f655e9ab72731f280295c190d7e20b0f0c6daa27f55645228fd067a0d932eb",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

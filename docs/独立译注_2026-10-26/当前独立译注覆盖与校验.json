@@ -1,0 +1,154 @@
+{
+  "scope": "当前11部古籍；用户已允许AI独立译注、禁止参考商业译注；不以非空数冒充独立改写完成数。",
+  "independentDraft": 3658,
+  "totalPassages": 3658,
+  "humanReviewed": 0,
+  "notes": "所有独立稿仍待人工审校。程序测试仅验证结构兼容，不证明译注语义全部正确。",
+  "books": [
+    {
+      "id": "classic-lunyu",
+      "title": "论语",
+      "passages": 1170,
+      "independentDraft": 1170,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-daxue",
+      "title": "大学",
+      "passages": 88,
+      "independentDraft": 88,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-zhongyong",
+      "title": "中庸",
+      "passages": 215,
+      "independentDraft": 215,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-sanzijing",
+      "title": "三字经",
+      "passages": 176,
+      "independentDraft": 176,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-qianziwen",
+      "title": "千字文",
+      "passages": 125,
+      "independentDraft": 125,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-sunzi-bingfa",
+      "title": "孙子兵法",
+      "passages": 257,
+      "independentDraft": 257,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-dizigui",
+      "title": "弟子规",
+      "passages": 115,
+      "independentDraft": 115,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-qijing-shisanpian",
+      "title": "棋经十三篇",
+      "passages": 119,
+      "independentDraft": 119,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-yizhuan",
+      "title": "易传",
+      "passages": 745,
+      "independentDraft": 745,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-laozi",
+      "title": "老子",
+      "passages": 354,
+      "independentDraft": 354,
+      "otherTranslation": 0,
+      "empty": 0
+    },
+    {
+      "id": "classic-guiguzi",
+      "title": "鬼谷子",
+      "passages": 294,
+      "independentDraft": 294,
+      "otherTranslation": 0,
+      "empty": 0
+    }
+  ],
+  "localChecks": [
+    {
+      "book": "classic-daxue",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 9
+    },
+    {
+      "book": "classic-dizigui",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 9
+    },
+    {
+      "book": "classic-qianziwen",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 8
+    },
+    {
+      "book": "classic-sanzijing",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 8
+    },
+    {
+      "book": "classic-zhongyong",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 15
+    },
+    {
+      "book": "classic-sunzi-bingfa",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 11
+    },
+    {
+      "book": "classic-laozi",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 10
+    },
+    {
+      "book": "classic-guiguzi",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 18
+    },
+    {
+      "book": "classic-lunyu",
+      "exactDuplicates": 2,
+      "maximumContiguousMatch": 16
+    },
+    {
+      "book": "classic-yizhuan",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 8
+    },
+    {
+      "book": "classic-qijing-shisanpian",
+      "exactDuplicates": 0,
+      "maximumContiguousMatch": 12
+    }
+  ]
+}

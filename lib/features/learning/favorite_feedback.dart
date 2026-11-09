@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 
 Future<void> toggleFavoriteWithFeedback(
     BuildContext context, WidgetRef ref, String key) async {

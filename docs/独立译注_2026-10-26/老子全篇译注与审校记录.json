@@ -1,0 +1,5186 @@
+[
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 0,
+    "original": "道可道，非常道，名可名，非常名；\n無名，天地之始，有名，萬物之母。",
+    "translation": "能够用言辞说出的道，并不是恒常的道；能够用名称规定的名，并不是恒常的名。无名，是天地的开始；有名，是万物的母体。",
+    "notes": "“道”〔义项5〕：古代道家对万物生成、运行之根本的称述，常说其难以用固定形名穷尽。这个概念义与道路、具体行事准则及言说的动词义分开。\n“道”〔义项2〕：说、讲述、说明。用作动词，可引出所说的道理或内容；与道路、道义的名词义不同。\n“常”〔义项1〕：恒久、常存、持续不变，古代也有与恒通用的情形；与一般习惯、经常发生的用法有所区别。\n“名”〔义项1〕：事物的名称、用以辨认区分的称呼；与名声、命名的动词义分开。\n“名”〔义项2〕：给事物命名、称说为某名，名词名用作动词；与已有名称的名词义不同。\n“无名”〔义项1〕：未有名称、尚未用名言加以区分的状态，古代道家可用以论说万物本始及未分化的整体。\n“有名”〔义项1〕：已有名称、可以在名言中区分的状态，古代道家可用以说明万物已生成、已可辨认的一面。\n【文献校记】无名、有名的句读有不同传统，本轮按现有标点选义，未把另一种断句视为不存在。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a4ce0a78f7681d65",
+      "ref-18b80cd71e4a2fa7",
+      "ref-7477e6a66cdd5ec0",
+      "ref-e9d13ab79b7ab58c",
+      "ref-dfb410daffc4a995",
+      "ref-4cfce6ae040d93a9",
+      "ref-ccc2c82a3429e0c0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "无名、有名的句读有不同传统，本轮按现有标点选义，未把另一种断句视为不存在。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 1,
+    "original": "故常無欲，以觀其妙，\n常有欲，以觀其徼；",
+    "translation": "所以，常保持无欲，以观照其中精微；常从有欲的状态，观察其外在边际。",
+    "notes": "“妙”〔义项1〕：幽微、精细而难以穷尽的作用或道理，古代论道可名词化指其精微之处。\n“徼”〔义项1〕：边际、终端或显露出来的端绪，古代哲学论述可与微妙内在相对；与侥幸的用法分开。\n【文献校记】常无欲、常有欲与常无、常有的断句有异说，徼的边际、终端等解释一并保留在词义范围内。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5c6471cf9525feae",
+      "ref-ad3fcee0933d8f25"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "常无欲、常有欲与常无、常有的断句有异说，徼的边际、终端等解释一并保留在词义范围内。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 2,
+    "original": "此兩者，同出而異名，同謂之玄。玄之又玄，眾妙之門。",
+    "translation": "两者出于同一根源，却有不同名称，都可称为幽玄。玄之又玄，是众多精妙的入口。",
+    "notes": "“玄”〔义项1〕：深远幽微、难以用通常形色说明，古代道家以此描述道的深隐性质；与单纯黑色的本义有区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8af6fd9074d97269"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 3,
+    "original": "天下皆知美之為美，斯惡已。",
+    "translation": "天下都把某种美认定为美，与之相对的丑也就显出来了。",
+    "notes": "“恶”〔义项2〕：丑、丑陋或不美，古文美恶对举时可取此义；与厌恶的动词义及道德上的恶不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f56e55244b517e86"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 4,
+    "original": "皆知善之為善，斯不善已。",
+    "translation": "都把某种善认定为善，与之相对的不善也就显出来了。",
+    "notes": "“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9c8d005694194285"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 5,
+    "original": "故有無相生，難易相成，長短相較，高下相傾，音聲相和，前後相隨。",
+    "translation": "因此，有与无互相生成，难与易互相成就，长与短互相比较，高与低互相依待，音与声互相应和，前与后互相跟随。",
+    "notes": "“相倾”〔义项1〕：相互倚依、相互形成条件，倾有倾倚之义；古代对举关系中可这样解释，与互相倾覆的政治用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2f8f4bf091458df3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 6,
+    "original": "是以聖人處無為之事，\n行不言之教；萬物作焉而不辭，生而不有，為而不恃，\n功成而弗居。",
+    "translation": "所以，圣人以不强作妄为的方式处事，以不靠空言的方式教导；让万物兴作而不拒阻，生养而不占有，有所作为而不倚恃，成就功业而不据为己有。",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。\n“不言之教”〔义项1〕：不靠繁多言辞、命令而以行为和所形成的环境产生教化，古代道家常将其与无为并论。\n“有”〔义项1〕：据为己有、当作自己的所有，古文可作及物动词；与单纯存在的有不同。\n“居”〔义项2〕：把功劳、地位据为己有，古代“不居”常用于不以成就自我标榜的表述，与居住的本义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-48ab4336accc96d7",
+      "ref-70d214e9d3c36129",
+      "ref-eb9ffb21e6efd7e2",
+      "ref-4f17b51dd7d7b77d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 7,
+    "original": "夫唯弗居，是以不去。",
+    "translation": "正因为不占据功劳，功业反而不离去。",
+    "notes": "“居”〔义项2〕：把功劳、地位据为己有，古代“不居”常用于不以成就自我标榜的表述，与居住的本义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6d4a0606c248e448"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 8,
+    "original": "不尚賢，使民不爭；不貴難得之貨，使民不為盜；不見可欲，使民心不亂。",
+    "translation": "不把贤能的名位抬得过高，使人不争竞；不把难得的财货看得过贵，使人不偷盗；不炫示足以引动欲望的东西，使人心不乱。",
+    "notes": "“尚”〔义项2〕：尊重、推崇，以某种人或事为重要；与尚且的虚词义、加衣于上的动作义不同。\n“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4e243631aaa9fd4b",
+      "ref-8d0e383e11c0652b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 9,
+    "original": "是以聖人之治，虛其心，實其腹，\n弱其志，強其骨。\n常使民無知無欲。",
+    "translation": "因此，圣人的治理，减轻人心的纷扰，充实人的生计；减弱争逐的意志，增强身体基础，常使民众少机巧、少贪欲。",
+    "notes": "“虚”〔义项4〕：排除过度欲念与纷扰、保持开放不满的状态，古代修养论可与静并举；与空无实物、军事薄弱的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-06bc7eb52555b617"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 10,
+    "original": "使夫智者不敢為也。",
+    "translation": "使那些好用机智取巧的人，不敢妄作。",
+    "notes": "“为”〔义项2〕：刻意造作、以人为力量干预事物，古代道家论述可用此义；须与一般从事某事、判断为是等用法分辨。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4e22a73c07b78b6a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 11,
+    "original": "為無為，則無不治。",
+    "translation": "以无为的方式行事，便没有治理不好的。",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9e54c9ef22950dc9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 12,
+    "original": "道沖而用之或不盈，",
+    "translation": "道空虚，却用之似乎永远不会满溢。",
+    "notes": "“冲”〔义项2〕：虚、空而不满，古代论道常以此形容容纳、作用不竭的状态；与冲击的动作义分开。\n“盈”〔义项1〕：满、充满，可形容器物所盛东西的状态；与获利、盈余的用法有关而不相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-75f43e3c8f1245bd",
+      "ref-60882b4f0337985f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 13,
+    "original": "淵兮似萬物之宗；",
+    "translation": "深远啊，仿佛万物的宗源。",
+    "notes": "“宗”〔义项1〕：根本、本源，也可指所从出、所归依的主干；与宗庙、宗族的制度义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5ab82a56463462dc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 14,
+    "original": "挫其銳，解其紛，和其光，同其塵，",
+    "translation": "收敛锐利，解开纷乱，调和光芒，与尘世相处。",
+    "notes": "“和光同尘”〔义项1〕：收敛锋芒、不炫其光，与尘世相处而不自显异。语源于《老子》的和其光、同其尘等表述，后成为处世、修养的常用典语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-85b3ada7d5016a53"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 15,
+    "original": "湛兮似或存。",
+    "translation": "澄静幽深啊，仿佛若有若存。",
+    "notes": "“湛”〔义项1〕：深沉、清深而不易见底的样子，古代可形容水或不可尽察的存在状态。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ef948bc6381a58ff"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 16,
+    "original": "吾不知誰之子，象帝之先。",
+    "translation": "我不知道它从谁而生，仿佛在天帝之前就已存在。",
+    "notes": "“象”〔义项2〕：像、似乎，古代可用来描述不能直接确定的情状；与象征、形象的其他用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ed4052976cf20a12"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 17,
+    "original": "天地不仁，以萬物為芻狗；\n聖人不仁，以百姓為芻狗。",
+    "translation": "天地不偏私地施仁，把万物看作刍狗；圣人也不凭私情施仁，把百姓看作刍狗。",
+    "notes": "“仁”〔义项2〕：关爱他人并处理好人与人关系的德行，儒家核心概念之一。不同篇章还从亲亲、忠恕、克己等角度加以说明。\n“刍狗”〔义项1〕：用草扎成的狗形祭品，供祭祀时使用。古代道家借其说明礼仪使用与物的处置，具体哲学解释另有不同传统。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e517392e0e08aaa2",
+      "ref-6dace10c8bfc6615"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 18,
+    "original": "天地之間，其猶橐籥乎？",
+    "translation": "天地之间，不就像风箱吗？",
+    "notes": "“橐籥”〔义项1〕：古代鼓风器具的称谓，传统以外部中空、内部能鼓动出气的结构解释；后可比喻虚而能用的作用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1ccf159699c988ee"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 19,
+    "original": "虛而不屈，動而愈出。",
+    "translation": "中间空虚而不枯竭，越发动越能有所生出。",
+    "notes": "“屈”〔义项2〕：穷尽、力量用竭，古书有与诎等字相通的用法；与身体弯曲、使人屈服的义项不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-997ae6595a6bcac9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 20,
+    "original": "多言數窮，不如守中。",
+    "translation": "话说得太多，反而屡陷困穷，不如守住内在的中和。",
+    "notes": "“数”〔义项3〕：频繁、次数过密，古文可与稀疏相对；与计算数字的动词义及数目名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-565af7f8f80844e2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 21,
+    "original": "谷神不死，是謂玄牝。玄牝之門，是謂天地根。",
+    "translation": "谷中虚灵的生机不息，称为幽玄的母性。它的入口，称为天地的根源。",
+    "notes": "“谷神”〔义项1〕：古代道家用语，一种解释取虚谷能生化、应物的神妙作用；养生注家又有把谷读为养、从养神解释的传统。两类解释分属不同诠释框架。\n“玄牝”〔义项1〕：幽深而能生化的根源，以牝的生育形象作比拟；古代养生注释也有从身体窍穴解释的传统，不能把不同解释混为具体同一器官。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f3c2d91d9d9833f3",
+      "ref-b85ea12a18f4209c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 22,
+    "original": "緜緜若存，用之不勤。",
+    "translation": "绵延不绝，仿佛存在；运用它而不见疲竭。",
+    "notes": "“绵绵”〔义项1〕：连续、若有若无而不间断的样子，古文可用于气息、思念、作用等的延续。\n“勤”〔义项2〕：劳苦、疲劳、用力劳竭，古代有“不勤”等表示不疲竭的搭配；与勤奋尽力的褒义侧重不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ce125bd30db83448",
+      "ref-79eb09f18ddd511a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 23,
+    "original": "天長地久。",
+    "translation": "天长久，地也长久。",
+    "notes": "“久”〔义项1〕：长久、持续；用在德行实践的叙述中，可表示长期保持而不间断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-82cb4649cd3e593e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 24,
+    "original": "天地所以能長且久者，以其不自生，\n故能長生。",
+    "translation": "天地之所以长久，在于不专为自己求生，因而能长存。",
+    "notes": "“生”〔义项3〕：为自己的生存而用力谋求，古代可用作涉及自身生命利益的动作表达；与单说活着的状态义有别。\n“生”〔义项4〕：活着、生命的延续，也可作名词指生命、生的状态；与使万物产生的使动、生成义须区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d2b365c8226b6e82",
+      "ref-8ffc4c34f26da488"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 25,
+    "original": "是以聖人後其身而身先；外其身而身存。",
+    "translation": "所以，圣人把自己放在后面，反而得到推重；不把自身得失放在中心，反而能保全自身。",
+    "notes": "“后”〔义项2〕：使自身居于别人之后，表示次序上的退让；与棋局后手的专门义分开。\n“外”〔义项1〕：放在外、疏远或轻视。用作动词或意动词，与方位词“外部”的静态用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2ff87a1e8d2c2626",
+      "ref-f2d281e8d5595238"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 26,
+    "original": "非以其無私邪，故能成其私。",
+    "translation": "不正因为无私，才成全了自身吗？",
+    "notes": "“邪”〔义项1〕：通“耶”，句末表示疑问、反问或感叹；与邪正的形容词用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ea6a05a54017d17f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 27,
+    "original": "上善若水。水善利萬物而不爭，",
+    "translation": "最高的善像水。水有益万物，却不与万物争夺。",
+    "notes": "“上善”〔义项1〕：最高、最理想的善，古代道家常联系利物、不争等德性说明；上表示最高层次。\n“善”〔义项2〕：擅长、善于做某事，常放在动作前表示能力或方式得当；与好坏评价的善及以善待人的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-68698e3ea44c69ad",
+      "ref-1788707a6bacab4b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 28,
+    "original": "處眾人之所惡，\n故幾於道。",
+    "translation": "它停在众人厌弃的低处，所以接近道。",
+    "notes": "“恶”〔义项1〕：憎恶、厌弃，作动词；与表示坏、恶劣的形容词义分开。\n“几”〔义项1〕：近、接近某种境地或标准，古代可用于形容德性与道理相近；与数量疑问、几案名词不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3fb4bbb69dc1d0e7",
+      "ref-dcea3a9374f8d95e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 29,
+    "original": "居善地，心善淵，與善仁，言善信，正善治，事善能，動善時。",
+    "translation": "居处选择合宜之地，内心保持深静，交往有仁厚，言语守信用，治理求条理，办事有能力，行动合时机。",
+    "notes": "“善”〔义项3〕：以某种条件、品质为善或为合宜，古文可用善后接名词来说明居处、交往、行动等方面所取的适当标准。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-461a87f2fb4c31e1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 30,
+    "original": "夫唯不爭，故無尤。",
+    "translation": "正因为不争，所以少有怨咎。",
+    "notes": "“尤”〔义项2〕：过失、责咎，也可表示由过失招来的指责；与责怪别人的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-24aa3b4dbee7ba54"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 31,
+    "original": "持而盈之，不如其已；\n揣而梲之，不可長保。",
+    "translation": "把器物持得太满，不如及时停下；把锋刃锤得过锐，也难长久保存。",
+    "notes": "“已”〔义项1〕：停止、止住，古代常用作动词；与表示动作完成的副词“已经”不同。\n“盈”〔义项1〕：满、充满，可形容器物所盛东西的状态；与获利、盈余的用法有关而不相同。\n【文献校记】现用底本“揣而梲之”与常见“揣而锐之”等传本不同，梲字不据此泛建为锋利的通用义项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9ad7f12cde173699",
+      "ref-8ca2dfac49d7ea4f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "现用底本“揣而梲之”与常见“揣而锐之”等传本不同，梲字不据此泛建为锋利的通用义项。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 32,
+    "original": "金玉滿堂，莫之能守；",
+    "translation": "金玉堆满屋，也未必守得住。",
+    "notes": "“守”〔义项2〕：保持、保有某物或某种状态，不使丧失，与防守阵地的军事义相关而使用范围较广。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-29eb96eeacd1b86b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 33,
+    "original": "富貴而驕，自遺其咎。\n功遂身退，天之道。",
+    "translation": "富贵而骄傲，是给自己招来过失。功业完成便知退，是天道的取向。",
+    "notes": "“咎”〔义项1〕：过失、由失当招致的灾患或责罚，古代常见于警戒、占辞等文体。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d4163cba53af969b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 34,
+    "original": "載營魄抱一，能無離乎？",
+    "translation": "安顿形体精神、守持统一，能够不相分离吗？",
+    "notes": "“营魄”〔义项1〕：古代生命、精神观念中的魂魄称述，注家有以营读如魂等说。有关魂、魄与形体的划分属于传统思想体系，具体训释存在分歧。\n“抱一”〔义项1〕：持守统一的根本、不使心神或原则离散，古代道家修养常用；一的具体所指随本体论、养生论等解释而有差别。\n【文献校记】营魄、载字以及抱一的训释分属不同古注传统，不把某一养生解释当作唯一、已证的生理事实。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b4dc14443d46ab7a",
+      "ref-c322a0f2683dbd69"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "营魄、载字以及抱一的训释分属不同古注传统，不把某一养生解释当作唯一、已证的生理事实。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 35,
+    "original": "專氣致柔，能嬰兒乎？",
+    "translation": "专一气息、达到柔和，能够像婴儿那样吗？",
+    "notes": "“气”〔义项2〕：古代用来称呼呼吸、元气及身心生命活动的动力性因素，养生论中常与精、神相联系；不与现代某一种生理物质直接等同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-108b63ef1e0f153e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 36,
+    "original": "滌除玄覽，能無疵乎？",
+    "translation": "涤除内在观照的遮蔽，能够没有瑕疵吗？",
+    "notes": "“玄览”〔义项1〕：对内外事理的深隐观照，古注常联系如镜之照的认识、修养境界；览、鉴等字形在传本中有异。\n“疵”〔义项1〕：瑕疵、缺点、妨碍完整清明的弊病，既可用于器物也可用于认识、品行。\n【文献校记】玄览与玄鉴等字形、释读有异说，按现字保留，不以形近字替换原文。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-28cc9d159a4fefb8",
+      "ref-aa256a0f64410710"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "玄览与玄鉴等字形、释读有异说，按现字保留，不以形近字替换原文。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 37,
+    "original": "愛國治民，能無知乎？",
+    "translation": "爱护国家、治理民众，能够不用机巧干预吗？",
+    "notes": "“知”〔义项1〕：通“智”，智慧、明智；可作形容词或名词。古书“知者”有时指明智的人，不能一律解释为知道某事的人。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9171ad6e05d40e0c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 38,
+    "original": "天門開闔，能為雌乎？",
+    "translation": "天门开合变化时，能够保持柔静吗？",
+    "notes": "“天门”〔义项1〕：古代道家论述自然变化、出入开合的门户意象；养生注家亦有从身体窍门解释的传统，不宜把全部用法固定为一处实物。\n“雌”〔义项1〕：本指雌性，古代道家可借指柔静、居下、能承受的姿态，与雄强、主动显露相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ac1bb5a1a3955908",
+      "ref-6fe321ae07c8dc60"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 39,
+    "original": "明白四達，能無為乎？",
+    "translation": "明白通达四方，能够仍不强作吗？",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cadde0a57dd29a59"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 40,
+    "original": "生之，\n畜之。\n生而不有，為而不恃，長而不宰，是謂玄德。",
+    "translation": "使之生长，使之得到养育；生而不占有，作为而不倚恃，长养而不主宰，这叫深远的德。",
+    "notes": "“畜”〔义项1〕：养育、培育，使人或物能够生长；与牲畜名词及积蓄的其他用法分开。\n“宰”〔义项1〕：支配、主持决定，古代可用于政治管理，也可泛指对万物的强行支配；与宰杀、厨宰等义分开。\n“玄德”〔义项1〕：深远而不外显、自然而不自居的德，古代道家常以生养而不占有、成就而不主宰等说明其性质。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-66beb939bc6ab0bf",
+      "ref-173c633ea9d1497f",
+      "ref-1600c34753276682"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 41,
+    "original": "三十輻共一轂，當其無，有車之用。",
+    "translation": "三十根辐条汇于一个车毂，正因中央的空处，才有车轮的作用。",
+    "notes": "“毂”〔义项1〕：车轮中央承接车轴的部分，辐条汇聚于此，古代可借代车辆。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b61ab7e327f0a7e2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 42,
+    "original": "埏埴以為器，當其無，有器之用。鑿戶牖以為室，當其無，有室之用。故有之以為利，無之以為用。",
+    "translation": "揉土制器，因器内空处才可用；开门窗建屋，因屋内空处才可住。因此，有形部分提供条件，空处成就实际用途。",
+    "notes": "“埏埴”〔义项1〕：揉和、调治黏土以制作陶器。“埏”取和泥义，“埴”是黏土，与延伸地界的埏不同。\n“牖”〔义项1〕：窗户，古代建筑采光、通气的开口，常与门、户并列。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a433dd8255fb9842",
+      "ref-32a85e5de1c584b1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 43,
+    "original": "五色令人目盲，五音令人耳聾，五味令人口爽，馳騁畋獵令人心發狂，\n難得之貨令人行妨。",
+    "translation": "纷繁色彩可使眼睛失明，过度声乐可使耳朵失聪，厚味可使口味失常，驰骋狩猎可使心狂乱，稀有财货可使行为受阻失当。",
+    "notes": "“五色”〔义项1〕：传统常指青、赤、黄、白、黑五种正色，也可泛指众多颜色及其变化，具体搭配依古代色彩体系。\n“五味”〔义项1〕：酸、苦、甘、辛、咸五类基本滋味的传统分类，古代也用于说明不同滋味的调和变化。\n“爽”〔义项1〕：差失、失去正常功能，古代可用于口味、感官或约言有违；与清爽、爽快等义分开。\n“畋猎”〔义项1〕：狩猎，古代也作为军事训练、贵族活动或礼仪的一部分，畋与田猎的田有通用关系。\n“驰骋”〔义项1〕：骑马、驾车快速奔走，古代可泛指纵横驰行、追逐活动，与畋猎相连时涉及狩猎中的奔逐。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0839372f3b0ce07e",
+      "ref-f72c618d764dbe64",
+      "ref-cd91c6161ef0961c",
+      "ref-12ad17ee428ef4f7",
+      "ref-b7e66c18c678e051"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 44,
+    "original": "是以聖人為腹不為目，故去彼取此。",
+    "translation": "所以，圣人重实际养护，不追逐眼前炫目，因此舍弃浮华而取充实。",
+    "notes": "“为”〔义项3〕：介词，表示行为所着眼的对象、利益或目的，相当于为了、为着；与作为、造成的动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-51357816ea630b3d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 45,
+    "original": "寵辱若驚，貴大患若身。",
+    "translation": "得宠受辱都令人惊惧；把大患看得同自身一样重要。",
+    "notes": "“宠”〔义项1〕：上位者给予的特别优待、信任或荣宠，古代常与失宠、受辱相对；与一般爱护之义有区别。\n“患”〔义项1〕：祸患、忧虑的事情，也可作动词表示担忧，与疾病的具体用法有交集而不完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-abedc3a33c3c1111",
+      "ref-59dfc4acda8ae64f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 46,
+    "original": "何謂寵辱若驚？",
+    "translation": "什么叫得宠受辱都令人惊惧？",
+    "notes": "“宠”〔义项1〕：上位者给予的特别优待、信任或荣宠，古代常与失宠、受辱相对；与一般爱护之义有区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-438700fb3c72fa37"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 47,
+    "original": "寵為下，得之若驚，失之若驚，是謂寵辱若驚。",
+    "translation": "受宠本是处于被动下位，得到时惊惧，失去时也惊惧，这叫宠辱若惊。",
+    "notes": "“宠”〔义项1〕：上位者给予的特别优待、信任或荣宠，古代常与失宠、受辱相对；与一般爱护之义有区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7eb5fb810730671b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 48,
+    "original": "何謂貴大患若身？",
+    "translation": "什么叫把大患看得同自身一样重要？",
+    "notes": "“患”〔义项1〕：祸患、忧虑的事情，也可作动词表示担忧，与疾病的具体用法有交集而不完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c38fc5f73920fd8e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 49,
+    "original": "吾所以有大患者，為吾有身，\n及吾無身，\n吾有何患？",
+    "translation": "我之所以有大患，在于执著这个自身；如果不再以自我为中心，又有什么这样的忧患呢？",
+    "notes": "“患”〔义项1〕：祸患、忧虑的事情，也可作动词表示担忧，与疾病的具体用法有交集而不完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7419181dc7579191"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 50,
+    "original": "故貴以身為天下，若可寄天下；\n愛以身為天下，若可託天下。",
+    "translation": "所以，能像珍重自身那样珍重天下的人，才可以寄托天下；能像爱护自身那样爱护天下的人，才可以托付天下。",
+    "notes": "“寄”〔义项1〕：寄托、交付他人保管或承担，古代可用于职事、责任与具体物品。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-460f0c780c81c38a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 51,
+    "original": "視之不見名曰夷，聽之不聞名曰希，搏之不得名曰微。",
+    "translation": "看它却看不见，称为夷；听它却听不见，称为希；触摸却得不到，称为微。",
+    "notes": "“夷”〔义项1〕：平而无明显形色、难以通过视觉把握的状态，是古代论道的专门称述之一；与平坦、族群旧称的义项分开。\n“希”〔义项2〕：声音极少或难以听闻的状态，古代论道可用来说明不属于通常听觉对象；与单纯数量稀少的义项有不同侧重。\n“微”〔义项4〕：细微隐约而难以触取、把握的状态，古代哲学可用来称无明显形体之物，与单指很小的数量义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f010e94d2eca616d",
+      "ref-e4733a1d2d6501b4",
+      "ref-5a168fc4e87f32f7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 52,
+    "original": "此三者，不可致詰，故混而為一。",
+    "translation": "这三方面不能分开穷究，因此混融为一。",
+    "notes": "“致诘”〔义项1〕：推究、追问到底，致表示推至极处，诘是诘问、辨究。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ff734358135bb765"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 53,
+    "original": "其上不皦，其下不昧。繩繩不可名，復歸於無物。",
+    "translation": "它上面不明亮，下面不昏暗；绵延难以命名，又归于无具体物形。",
+    "notes": "“皦”〔义项1〕：明亮、洁白分明，古代可形容颜色、光明；与皎有相关异写关系。\n“昧”〔义项1〕：不明白、不了解，与明白、通晓相对；由昏暗的本义引申。\n“绳绳”〔义项1〕：连续不绝而不易分别的样子，古代也有把它解释为无边际、不能分明的传统，与实体绳索不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-57eb267058348e28",
+      "ref-bceea33ae05ea95c",
+      "ref-12a36938a190bd72"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 54,
+    "original": "是謂無狀之狀，無物之象，\n是謂惚恍。",
+    "translation": "这叫没有形状的形状、没有实体的形象，称作恍惚。",
+    "notes": "“惚恍”〔义项1〕：隐约、难以明确定形的状态，也常写作恍惚；古代哲学义不等于现代精神医学诊断名称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-057cb4ef5549930c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 55,
+    "original": "迎之不見其首，隨之不見其後。",
+    "translation": "迎向它看不见开头，跟随它看不见末尾。",
+    "notes": "“首”〔义项1〕：最先、起头的部分，由头部引申，可指事物发端、前端或初始状态，与首领称谓不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b4c21b9bb82a703f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 56,
+    "original": "執古之道，以御今之有。",
+    "translation": "把握古来的道，来驾驭今日具体的事物。",
+    "notes": "“御”〔义项3〕：驾驭、掌握并应对，古代可用于处理当下事物；与干预统帅、抵御敌人的用法有不同侧重。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1451784a7f80712f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 57,
+    "original": "能知古始，是謂道紀。",
+    "translation": "能够认识最初的根源，这叫道的纲纪。",
+    "notes": "“道纪”〔义项1〕：道的纲要、统贯事物的根本线索，纪取统绪、纲领之义，是古代道家论道用语。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-70186341929034f6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 58,
+    "original": "古之善為士者，微妙玄通，深不可識。",
+    "translation": "古代善于行道的人，细微精妙，通达幽深，深得难以认识。",
+    "notes": "“士”〔义项1〕：从事学问、具有一定修养或才德的人，古代修身论常这样使用；与军中士卒、官爵等级的专称分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-55cd449cee80fa81"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 59,
+    "original": "夫唯不可識，故強為之容。豫焉若冬涉川，\n猶兮若畏四鄰，\n儼兮其若容，渙兮若冰之將釋，敦兮其若樸，曠兮其若谷，混兮其若濁。\n孰能濁以靜之徐清？",
+    "translation": "正因为难以认识，只好勉强描摹：谨慎像冬天渡河，迟疑像防备四邻，庄重像作客，舒展像冰将化，敦厚像未经雕琢的木头，空广像山谷，浑朴像浊水。谁能让浊水静下，渐渐变清？",
+    "notes": "“容”〔义项2〕：描述、形容，使难以直说的状态以比喻显现；与仪容名词、容纳的动词义分开。\n“豫”〔义项2〕：迟疑、谨慎不轻动的样子，古代可用于形容涉险时的举止；与预先准备的通假义分开。\n“俨”〔义项1〕：严肃整齐、恭敬庄重的样子，古代常用于人的仪容举止。\n“涣”〔义项1〕：散开、消融，古文可用冰释等形象表达拘束解除，与混乱不一概相同。\n“朴”〔义项1〕：未加工成器的木材，古代道家借喻未加人为雕饰、保持本真整体的状态；它既有实物义，也成为修养概念。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a4681c78688f5069",
+      "ref-86974950f4f31605",
+      "ref-fa8d970e70f74663",
+      "ref-ab5ab6cd3cd23811",
+      "ref-e168c1a5a160fa96"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 60,
+    "original": "孰能安以久動之徐生？",
+    "translation": "谁能在安静中持久涵养，再逐渐生发行动？",
+    "notes": "“徐”〔义项1〕：缓慢、从容，形容行动节奏不急迫；与姓氏徐的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fb92a6999843c28c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 61,
+    "original": "保此道者不欲盈，",
+    "translation": "保持这条道的人，不求盈满。",
+    "notes": "“盈”〔义项1〕：满、充满，可形容器物所盛东西的状态；与获利、盈余的用法有关而不相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b480743e9a3463f8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 62,
+    "original": "夫唯不盈，故能蔽不新成。",
+    "translation": "正因不求盈满，才能处于旧敝而不急着造作成新。",
+    "notes": "“敝”〔义项1〕：衰败、旧损，古代也写作蔽等相关字形；与遮蔽、不见的义项须分辨。\n【文献校记】“蔽不新成”的字形、句读有争议，词注只解释可辨的敝旧义，整句暂不强定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ad1043d0c21f9fa5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“蔽不新成”的字形、句读有争议，词注只解释可辨的敝旧义，整句暂不强定。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 63,
+    "original": "致虛極，守靜篤。",
+    "translation": "使虚静达到深处，坚实地守住安静。",
+    "notes": "“虚”〔义项4〕：排除过度欲念与纷扰、保持开放不满的状态，古代修养论可与静并举；与空无实物、军事薄弱的用法分开。\n“笃”〔义项2〕：笃实、切实而坚定，可形容行为、学问或心志；与增厚、加重的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-467c4ec4dcff7a51",
+      "ref-c028c445da9cf4c8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 64,
+    "original": "萬物並作，吾以觀復。",
+    "translation": "万物一同兴起，我借此观察它们的返回。",
+    "notes": "“复”〔义项3〕：返回、归复本始，古代道家以万物复归根本说明循环和修养；与单纯重复动作的用法相关而侧重不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d971f3760833cc94"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 65,
+    "original": "夫物芸芸，各復歸其根。",
+    "translation": "事物纷繁，各自回到自己的根。",
+    "notes": "“芸芸”〔义项1〕：繁多、纷纷生长的样子，古代可用来形容万物竞生。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-25b0bd33f390d195"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 66,
+    "original": "歸根曰靜，是謂復命。",
+    "translation": "回到根源，叫静，也叫恢复其本有生命。",
+    "notes": "“复命”〔义项1〕：返回本来的生命根源或常态，古代道家有此用法；与使者返回报告任务的复命不是同一义项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-65a074f5873c2611"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 67,
+    "original": "復命曰常，\n知常曰明。不知常，妄作凶。",
+    "translation": "恢复本有生命，叫常；认识常，叫明。不识常而妄作，就有凶险。",
+    "notes": "“常”〔义项1〕：恒久、常存、持续不变，古代也有与恒通用的情形；与一般习惯、经常发生的用法有所区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bebf7292604d1a6f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 68,
+    "original": "知常容，\n容乃公，\n公乃全，\n全乃天，\n天乃道，\n道乃久，\n沒身不殆。",
+    "translation": "认识常便能包容，包容便公允，公允便周全，周全便合天，合天便合道，合道便长久，终身不陷危殆。",
+    "notes": "“殆”〔义项1〕：危险、接近危殆。与表示大概的推测副词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b012da741f4e87e5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 69,
+    "original": "太上，下知有之，\n其次，親而譽之，\n其次，畏之，\n其次，侮之。\n信不足焉，有不信焉。",
+    "translation": "最好的治理者，民众只知道有他；次一些，人们亲近并称誉；再次，人们畏惧；更次，人们轻侮。自身信用不足，就会发生不信。",
+    "notes": "“太上”〔义项1〕：最上等、最高层次，古代政治论述可用以称最理想的治理者或治理方式；与后世神名、帝号的专称分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-cb9cb159f0ef1649"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 70,
+    "original": "悠兮其貴言，功成事遂，百姓皆謂：我自然。",
+    "translation": "他悠缓而谨慎用言，事情成功以后，百姓都说：我们本来就是这样。",
+    "notes": "“自然”〔义项1〕：自己如此、不待外在强作而成，古代道家重要概念；不专指现代与人类社会相对的大自然环境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-614aca8decad9411"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 71,
+    "original": "大道廢，有仁義；\n智慧出，有大偽；\n六親不和，有孝慈；國家昏亂，有忠臣。",
+    "translation": "大道废弛，才格外提倡仁义；智巧兴起，大伪便随之出现；亲属不和，才突出孝慈；国家昏乱，才显出忠臣。",
+    "notes": "“六亲”〔义项1〕：亲属中关系密切者的总称，具体六种关系古来有不同列法，不宜把一套名单无条件适用于所有古籍。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d0cbaef7539d8fb2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 72,
+    "original": "絕聖棄智，民利百倍；絕仁棄義，民復孝慈；絕巧棄利，盜賊無有。此三者以為文不足，故令有所屬﹕見素抱樸，少私寡欲。",
+    "translation": "舍弃炫示的圣智，民众会受益；舍弃刻意标榜的仁义，民众可复归孝慈；舍弃机巧逐利，盗贼便少。这三句作为表面说法仍不足，还要使人有所依归：呈现本色，守住朴实，减少私欲。",
+    "notes": "“素”〔义项4〕：未染色的丝及质朴本色，古代修养论借指不加华饰的本真，与平素、预先等用法分开。\n“朴”〔义项1〕：未加工成器的木材，古代道家借喻未加人为雕饰、保持本真整体的状态；它既有实物义，也成为修养概念。\n【文献校记】见素的见通常取显现、保持素朴的解释，见与现的通用关系不等于把全部见字改为现。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1346151f4a58f0bd",
+      "ref-d2cff6ebd9e9802e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "见素的见通常取显现、保持素朴的解释，见与现的通用关系不等于把全部见字改为现。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 73,
+    "original": "絕學無憂，",
+    "translation": "断绝使人争逐的学，便可以少忧虑。",
+    "notes": "“绝”〔义项1〕：断绝、停止，使某种行为或供给不再继续。与极点、特别等用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7442e5300de3e2f7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 74,
+    "original": "唯之與阿，相去幾何？",
+    "translation": "恭敬应答的“唯”和随口应答的“阿”，相差究竟多少？",
+    "notes": "“唯阿”〔义项1〕：唯是较恭敬、迅即的应答，阿常联系较舒缓的应声或呵声解释；两者对举讨论言声与礼俗差异，具体古音与传本也有异说。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4d879a99cc75a8a9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 75,
+    "original": "善之與惡，相去若何？",
+    "translation": "善与恶，相隔又有多大？",
+    "notes": "“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。\n“恶”〔义项3〕：不好、邪恶或不合认可的准则，古代可与善相对；不同于美丑对举中的丑陋，也不同于厌恶的动词义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-36ef70197e4252b4",
+      "ref-bd363e0f4acf1b9c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 76,
+    "original": "人之所畏，不可不畏。",
+    "translation": "别人所畏惧的，也不能全然不顾。",
+    "notes": "“畏”〔义项2〕：敬惧、戒备，表示认真对待可能的威胁而不轻忽，与使别人畏惧的使动用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f8e767f56e6cfb93"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 77,
+    "original": "荒兮其未央哉﹗\n眾人熙熙，如享太牢，如春登臺。",
+    "translation": "辽阔啊，仿佛没有尽头！众人兴致勃勃，如赴丰盛祭宴，如春日登台游览。",
+    "notes": "“太牢”〔义项1〕：古代以牛、羊、豕三牲齐备的祭祀、宴享礼制，规格与身份、场合相联系；与牢狱的牢不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d20001cc25970f30"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 78,
+    "original": "我獨泊兮其未兆，如嬰兒之未孩；\n儽儽兮若無所歸。\n眾人皆有餘，而我獨若遺。\n我愚人之心也哉﹗\n沌沌兮，",
+    "translation": "只有我安静淡泊，未露欲望征兆，像尚不会笑的婴儿；疲倦飘零，像无处可归。众人都有余裕，我却像有所遗失，仿佛一颗愚人的心，浑浑沌沌。",
+    "notes": "“泊”〔义项1〕：恬淡、宁静而未显出强烈趋求，古代可用于心境、神态；与停泊舟船的动词义分开。\n“孩”〔义项1〕：婴儿发笑，古代可作动词；与泛称儿童的名词义不同。\n“儽儽”〔义项1〕：疲惫、无所归依的样子，是古代叠词，与累积财物的动作义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-76a479ebf973c8cf",
+      "ref-495404e479d457c3",
+      "ref-d568a3b98a1ad034"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 79,
+    "original": "俗人昭昭，\n我獨昏昏。俗人察察，\n我獨悶悶。",
+    "translation": "世人显得明白，我独显得昏暗；世人细察分辨，我独显得闷钝。",
+    "notes": "“察察”〔义项1〕：明察、分辨细密，古代也可含过分苛细、好作分别之意；具体褒贬由论述关系决定。\n“闷闷”〔义项1〕：不显明、浑厚而不苛细的样子，古代政治、修养语中可取此义，与心情烦闷的日常义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7484b7824b45cf39",
+      "ref-8222f4f87c00d80f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 80,
+    "original": "澹兮其若海，\n飂兮若無止。",
+    "translation": "淡远像海，飘动像没有止处。",
+    "notes": "“飂”〔义项1〕：风高、风行的样子，古代借风的无拘、远行形容舒展不定之状。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8dfbb822d68bddd6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 81,
+    "original": "眾人皆有以，\n而我獨頑似鄙。",
+    "translation": "众人都有所凭用，我却显得顽钝鄙陋。",
+    "notes": "“有以”〔义项1〕：有所凭借、有所作为或有所用心，古代固定结构，具体宾语和语意可随上下文省略。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-54d1e63ace9dae1b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 82,
+    "original": "我獨異於人，而貴食母。",
+    "translation": "只有我与众人不同，而看重从母体获得滋养。",
+    "notes": "“食母”〔义项1〕：从母、根源取得养育的比拟，古代道家用母象征万物本原，食取养、资养之义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c31e8f4170ec01e1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 83,
+    "original": "孔德之容，惟道是從。\n道之為物，惟恍惟惚。",
+    "translation": "大德的形态，只跟随道。道作为根源，恍惚难以确指。",
+    "notes": "“孔”〔义项2〕：大、甚，古代可用来修饰德、威等抽象名词；与孔穴的实体义分开。\n“道”〔义项5〕：古代道家对万物生成、运行之根本的称述，常说其难以用固定形名穷尽。这个概念义与道路、具体行事准则及言说的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4a85b33b2de6c95c",
+      "ref-087754ef18b7da8f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 84,
+    "original": "惚兮恍兮，其中有象；恍兮惚兮，其中有物。\n窈兮冥兮，其中有精；\n其精甚真，其中有信。",
+    "translation": "恍惚之中却有形象，幽微之中却有实在；深暗之中却有精粹，这精粹真实，能够信验。",
+    "notes": "“窈冥”〔义项1〕：幽深昏暗、不易穷察，古代论道和景物描写皆可使用。\n“精”〔义项1〕：精微而真实的成分或作用，古代哲学、养生论常用；不宜直接等同于现代某一种粒子、能量或生理物质。\n“信”〔义项5〕：真实、可以信验的根据，古代可用于说明事物虽隐约而并非全无实质；与诚实守约的德目义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-22d4b4523cafa2f4",
+      "ref-e914c990db33b113",
+      "ref-9df819abfed75d90"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 85,
+    "original": "自今及古，其名不去，\n以閱眾甫。",
+    "translation": "从今天追溯古来，它的称谓不曾离去，凭它可以观察众多事物的起始。",
+    "notes": "“众甫”〔义项1〕：众物的初始、万物的本原，甫有始、本之义，古代论道常以此称述生成关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-766779cf24e2507f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 86,
+    "original": "吾何以知眾甫之狀哉？",
+    "translation": "我凭什么知道万物起始的情状呢？",
+    "notes": "“众甫”〔义项1〕：众物的初始、万物的本原，甫有始、本之义，古代论道常以此称述生成关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5dd8cbf6cf15b033"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 87,
+    "original": "以此。",
+    "translation": "就凭这个道。",
+    "notes": "“此”〔义项2〕：指示代词，这、这个、这些，也可概指前文所说的情形，具体指代由语境确定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-93030d6f0aef37cc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 88,
+    "original": "曲則全，\n枉則直，\n窪則盈，\n敝則新，\n少則得，多則惑。",
+    "translation": "能屈曲，反可保全；能弯下，反可伸直；低洼处能充满，旧敝者能更新；少取易得，多求易惑。",
+    "notes": "“曲”〔义项2〕：弯曲、委曲，古文可由形状引申为不逞强、自处退让的方式；与局部一端的名词义分开。\n“敝”〔义项1〕：衰败、旧损，古代也写作蔽等相关字形；与遮蔽、不见的义项须分辨。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1d0d50d50cf4c5ab",
+      "ref-f992e3f31b3c4f4b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 89,
+    "original": "是以聖人抱一為天下式。",
+    "translation": "所以，圣人守持统一，作为天下的范式。",
+    "notes": "“抱一”〔义项1〕：持守统一的根本、不使心神或原则离散，古代道家修养常用；一的具体所指随本体论、养生论等解释而有差别。\n“式”〔义项1〕：法式、可供取法的标准或榜样，与现代仪式、样式的固定用法有联系而不全同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-07bebeb0c2bcdb4c",
+      "ref-16ed9c8048ad3a4b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 90,
+    "original": "不自見故明，不自是故彰，不自伐故有功，不自矜故長。",
+    "translation": "不自我炫示，反而明；不自以为是，反而显；不自夸，反而有功；不自大，反而长久。",
+    "notes": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。\n“是”〔义项1〕：认为正确、以自己或某事为是，古文可作意动；与判断词是不同。\n“伐”〔义项2〕：夸耀、炫示自己的功劳，古代常见自伐、不伐等结构；与征伐、砍伐的用法分开。\n“矜”〔义项2〕：自以为有功、有能而夸耀，与怜悯、庄重自持的其他义项不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f63c751d85802d9d",
+      "ref-edfe1e4dc258caf6",
+      "ref-2818fcd7770f9c2c",
+      "ref-e88df53140a221e5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 91,
+    "original": "夫唯不爭，故天下莫能與之爭。",
+    "translation": "正因为不争，天下反而没有谁能与他相争。",
+    "notes": "“争”〔义项1〕：争取、争夺，或与他人竞争高下，古代可用于名位、财物和行动先后；不专指口头争吵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9b649a8fd3b62434"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 92,
+    "original": "古之所謂曲則全者，豈虛言哉！",
+    "translation": "古人说“曲则全”，难道是空话吗？",
+    "notes": "“曲”〔义项2〕：弯曲、委曲，古文可由形状引申为不逞强、自处退让的方式；与局部一端的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-566f389717843bb1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 93,
+    "original": "誠全而歸之。",
+    "translation": "真正保全，才能使人归向。",
+    "notes": "“诚”〔义项3〕：确实、果真，古代可作副词肯定一种判断；与诚意、诚敬等名词性用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-23f001216d930fa6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 94,
+    "original": "希言自然。",
+    "translation": "少发号令，让事物自己如此。",
+    "notes": "“希”〔义项1〕：通“稀”，少、不多；与希望、希求的动词义不同。\n“自然”〔义项1〕：自己如此、不待外在强作而成，古代道家重要概念；不专指现代与人类社会相对的大自然环境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a2ded470990bdbae",
+      "ref-6b90e0bfc622774b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 95,
+    "original": "故飄風不終朝，驟雨不終日。",
+    "translation": "所以，狂风不会刮满一早，骤雨不会下满整天。",
+    "notes": "“飘风”〔义项1〕：迅疾、急骤的风，古文常与骤雨对举；与轻柔漂浮的现代联想不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6c1109ea4851f771"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 96,
+    "original": "孰為此者？天地。",
+    "translation": "是谁使它们这样？是天地。",
+    "notes": "“为”〔义项1〕：做成、使某种结果发生，古代可用于讨论人的能力能否改变事情，与判断词是的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a38d55334a8c39cd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 97,
+    "original": "天地尚不能久，而況於人乎？",
+    "translation": "天地尚且不能使这种猛烈状态长久，何况人呢？",
+    "notes": "“况”〔义项1〕：何况，承前一层而进一步加强语气，通常引出更明显或更重要的情形。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8579c9116b67c668"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 98,
+    "original": "故從事於道者，道者同於道，\n德者同於德，\n失者同於失。",
+    "translation": "所以，从事于道的人，与道相应；从事于德的人，与德相应；背失的人，也同其所失相应。",
+    "notes": "“德”〔义项2〕：事物所具有的作用、功效或特性，古代哲学论述可用于鬼神、天地等，不仅指人的伦理品行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a69b41323530a7cb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 99,
+    "original": "同於道者，道亦樂得之；同於德者，德亦樂得之；同於失者，失亦樂得之。",
+    "translation": "与道相应，道也乐于接纳；与德相应，德也乐于接纳；与失相应，失也随之而来。",
+    "notes": "“乐”〔义项1〕：喜爱、以某事为快乐，可带人、事或动作作对象；与音乐的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6c4adf7afc1dd69e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 100,
+    "original": "信不足焉，有不信焉。",
+    "translation": "信用不足，就会有不信。",
+    "notes": "“信”〔义项1〕：诚实、可靠，能够遵守所说的话与承担的约定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-03b499c804dec4ea"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 101,
+    "original": "企者不立，\n跨者不行，自見者不明，自是者不彰，自伐者無功，自矜者不長。",
+    "translation": "踮足难久立，跨大步难久行；炫示自己反不明，自以为是反不显，自夸反无功，自大反难长。",
+    "notes": "“企”〔义项1〕：抬起脚跟、踮脚，古代可借以形容急于求高、不能久立的姿态；与企业名词不同。\n“跨”〔义项1〕：张开双腿跨大步行走，古代可借其姿态说明求快、失稳等问题；与跨越范围的引申义分开。\n“伐”〔义项2〕：夸耀、炫示自己的功劳，古代常见自伐、不伐等结构；与征伐、砍伐的用法分开。\n“矜”〔义项2〕：自以为有功、有能而夸耀，与怜悯、庄重自持的其他义项不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d6f9a46e6c7cdcb1",
+      "ref-0f0d6ce0ad7b2e2f",
+      "ref-20563dcfa4737944",
+      "ref-50bf866d8fc01952"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 102,
+    "original": "其在道也，曰餘食贅行。\n物或惡之，故有道者不處。",
+    "translation": "在道看来，这些像剩饭、赘余的行为，常被厌弃，所以有道者不这样安处。",
+    "notes": "“赘行”〔义项1〕：多余、累赘的行为或形迹，古书有行、形等异文，相关解释可联系身上赘物的比喻；不能因字相近就默改传本。\n【文献校记】赘行与赘形等传本不同，未以现代熟见写法替换原字。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4d859295e014fe15"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "赘行与赘形等传本不同，未以现代熟见写法替换原字。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 103,
+    "original": "有物混成，先天地生。\n寂兮寥兮，獨立而不改，\n周行而不殆，可以為天下母。\n吾不知其名，\n字之曰道，\n強為之名曰大。",
+    "translation": "有一种混融而成的根源，先于天地；寂静空寥，独立不改，循环运行不竭，可以作为天下母体。我不知它的名称，姑且称它为道，再勉强叫它大。",
+    "notes": "“字”〔义项1〕：为人或事物取字、取称号，名词字用作动词，与文字书写的实体义不同。\n“道”〔义项5〕：古代道家对万物生成、运行之根本的称述，常说其难以用固定形名穷尽。这个概念义与道路、具体行事准则及言说的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-818e4b73d7b8fab4",
+      "ref-282608c003e61172"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 104,
+    "original": "大曰逝，\n逝曰遠，遠曰反。",
+    "translation": "大，便运行远逝；远逝，便达于远方；远方，又返回。",
+    "notes": "“逝”〔义项1〕：往、远去，古代可用于描述运行、离开本处；与死亡的常见引申义分开。\n“反”〔义项2〕：同“返”，返回原处；与反对、相反以及反求自身等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3a77f6bf4031aeaa",
+      "ref-9ccffb162ef1189a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 105,
+    "original": "故道大，天大，地大，王亦大。\n域中有四大，\n而王居其一焉。",
+    "translation": "所以道大、天大、地大，王也大。域中有四大，王居其一。",
+    "notes": "“四大”〔义项2〕：古代道家所说的道、天、地、王四者之大，讨论宇宙与人的位置；与地水火风的四大分类属于不同义项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f4d77ca8edbd8378"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 106,
+    "original": "人法地，地法天，天法道，道法自然。",
+    "translation": "人取法地，地取法天，天取法道，道则顺其自己如此。",
+    "notes": "“法”〔义项1〕：以……为榜样，仿效、取法。用作动词，与法律、法度的名词义不同。\n“自然”〔义项1〕：自己如此、不待外在强作而成，古代道家重要概念；不专指现代与人类社会相对的大自然环境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c2bd8fb30e060d72",
+      "ref-4cf5c6840d877f45"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 107,
+    "original": "重為輕根，靜為躁君。",
+    "translation": "稳重是轻动的根，安静是躁动的主。",
+    "notes": "“重”〔义项2〕：沉稳、庄重而不轻躁，古代可由重量大、不易摇动引申为心性、行动与仪态的持重；与重视某物的动作义不同。\n“君”〔义项1〕：居支配地位者、起主导作用的因素，由君主称谓引申而来，可用来表示诸种力量之间的主从关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8c09ecd191e39bc1",
+      "ref-828197ff348eef39"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 108,
+    "original": "是以聖人終日行不離輜重。\n雖有榮觀，燕處超然。\n奈何萬乘之主，而以身輕天下？輕則失本，躁則失君。",
+    "translation": "所以圣人整日行路不离载重的车。虽有华美景观，仍安然超处。为什么大国之主反轻率地以自身对待天下？轻率便失根本，躁动便失主宰。",
+    "notes": "“辎重”〔义项1〕：随军携带、运送的器械、衣物、粮秣等物资及其车辆，古代军队行进与供给的重要组成。\n“荣观”〔义项1〕：华美、显荣的观赏对象，也可涉及宫观景象，古代用于与安静自处相对的外在诱惑或排场。\n“燕处”〔义项1〕：安居、闲处，燕与宴安的意义相联系，不按鸟名解释。\n“乘”〔义项2〕：古代计数车的单位，常连同驾车之马、随车士卒等说明军赋规模；与乘坐的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2b5ad29941ccb040",
+      "ref-274e42af8cf025b1",
+      "ref-0c7816fd32963b3a",
+      "ref-5f562117529876df"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 109,
+    "original": "善行無轍迹，\n善言無瑕讁；\n善數不用籌策；\n善閉無關楗而不可開，善結無繩約而不可解。",
+    "translation": "善行者不留明显车辙，善言者少有瑕疵，善算者不靠筹策；善闭者不用门闩却不可开启，善结者不用绳索却不可解开。",
+    "notes": "“瑕谪”〔义项1〕：缺点、可责的过失，瑕本指玉的缺损，谪有责过之义。\n“筹策”〔义项1〕：古代计数、运算的筹码、简策等工具，也可由工具借指计算方法；与谋略的单纯策略义分开。\n“关楗”〔义项1〕：门闩、门栓等关闭门户的构件，古注常从横木、立木等形制说明，与棋术关的义项不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-287c57fe70cf9d6b",
+      "ref-463408bdd17bac5e",
+      "ref-03bda9f35cc3f151"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 110,
+    "original": "是以聖人常善救人，故無棄人；\n常善救物，故無棄物，",
+    "translation": "所以，圣人常善于成全人，不遗弃人；常善于成全物，不遗弃物。",
+    "notes": "“善”〔义项2〕：擅长、善于做某事，常放在动作前表示能力或方式得当；与好坏评价的善及以善待人的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7126987e7fcb2b66"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 111,
+    "original": "是謂襲明。",
+    "translation": "这叫承袭、内含着明察。",
+    "notes": "“袭明”〔义项1〕：承袭、沿用内在的明察，古代道家修养用语；袭有因循、承受义，具体注家对明的工夫解释不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1f93ebcba4bf7e77"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 112,
+    "original": "故善人者，不善人之師；\n不善人者，善人之資。",
+    "translation": "善人是不善人的老师；不善人也是善人借以反省的材料。",
+    "notes": "“资”〔义项2〕：可供取法、借鉴或利用的材料、条件，古代论人可把别人的长处或过失作为自己的借鉴，与资财名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5d3fbea6b05d1480"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 113,
+    "original": "不貴其師，不愛其資，雖智大迷，",
+    "translation": "不尊重老师，不珍惜借鉴，即使自以为聪明，也会陷入大迷。",
+    "notes": "“资”〔义项2〕：可供取法、借鉴或利用的材料、条件，古代论人可把别人的长处或过失作为自己的借鉴，与资财名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-346c1b89f4316382"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 114,
+    "original": "是謂要妙。",
+    "translation": "这就是精要而微妙的道理。",
+    "notes": "“要妙”〔义项1〕：精要、关键而微妙的道理，要取枢要义，妙取幽微义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3d4c25c54b2ee91b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 115,
+    "original": "知其雄，守其雌，為天下谿。",
+    "translation": "知道刚强，却守柔弱，就像天下汇水的溪谷。",
+    "notes": "“雌”〔义项1〕：本指雌性，古代道家可借指柔静、居下、能承受的姿态，与雄强、主动显露相对。\n“谿”〔义项1〕：同“溪”，山间水道、溪谷，古代可借其低下而能受水的形象作比喻。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b85713352772151b",
+      "ref-b02ca513f1fa10fe"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 116,
+    "original": "為天下谿，常德不離，復歸於嬰兒。",
+    "translation": "成为这样的溪谷，恒常的德就不离，复归婴儿般的纯朴。",
+    "notes": "“谿”〔义项1〕：同“溪”，山间水道、溪谷，古代可借其低下而能受水的形象作比喻。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9ed2f59bc05e23c0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 117,
+    "original": "知其白，守其黑，為天下式。",
+    "translation": "知道光明，却守晦暗，成为天下的范式。",
+    "notes": "“式”〔义项1〕：法式、可供取法的标准或榜样，与现代仪式、样式的固定用法有联系而不全同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6261aaf0273c7b5c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 118,
+    "original": "為天下式，常德不忒，\n復歸於無極。",
+    "translation": "成为天下范式，常德不差失，复归未被限分的状态。",
+    "notes": "“忒”〔义项1〕：差错、偏失。古文中常与否定词连用，表示行为或准则没有偏差。\n“无极”〔义项1〕：没有穷尽、没有固定界限的状态，古代道家可用于未分化、本初等论述；后世理学另有概念发展，不能全部倒套。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b39b41ca95197ff5",
+      "ref-915426534070fb04"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 119,
+    "original": "知其榮，守其辱，為天下谷，",
+    "translation": "知道荣耀，却安守不显的位置，像天下的深谷，",
+    "notes": "“谷”〔义项1〕：低洼的谷地，古代道家借其处下、能受众流的形象说明容纳与谦下；与谷物的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2b431ae32352aabf"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 120,
+    "original": "常德乃足，復歸於樸。",
+    "translation": "常德因而充足，复归未经雕饰的朴实。",
+    "notes": "“朴”〔义项1〕：未加工成器的木材，古代道家借喻未加人为雕饰、保持本真整体的状态；它既有实物义，也成为修养概念。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-02bdf83dedb7f091"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 121,
+    "original": "樸散則為器，聖人用之，則為官長，\n故大制不割。",
+    "translation": "朴实整体分散，便形成各有用途的器物；圣人运用，便成为众职的统领。因此，宏大的治理不割裂整体。",
+    "notes": "“朴”〔义项1〕：未加工成器的木材，古代道家借喻未加人为雕饰、保持本真整体的状态；它既有实物义，也成为修养概念。\n“官长”〔义项1〕：官吏中的长者、主持治理的人，古代亦可概称统辖事务、具有一定职分的长官。\n“大制”〔义项1〕：整体的安排、制作或治理，古代以不割裂其完整性为理想；与具体一条制度的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9fe147a857b80d83",
+      "ref-96722aa20f94c437",
+      "ref-8d40f78ffea9c4c7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 122,
+    "original": "將欲取天下而為之，吾見其不得已。",
+    "translation": "想取得天下而强行摆弄，我看难以成功。",
+    "notes": "“为”〔义项2〕：刻意造作、以人为力量干预事物，古代道家论述可用此义；须与一般从事某事、判断为是等用法分辨。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-20f92de08b8e94cd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 123,
+    "original": "天下神器，\n不可為也，為者敗之，執者失之。\n故物或行或隨，或歔或吹。或強或羸，或挫或隳。",
+    "translation": "天下是神妙的整体，不可任意造作；强作会败坏，强执会失去。所以，事物有的前行、有的跟随，有的呵气、有的吹气，有的强壮、有的瘦弱，有的受挫、有的倾败。",
+    "notes": "“神器”〔义项1〕：神圣、重大而不可任意操弄的对象，古代可借指天下、国家政权；与泛称神奇器物的用法分开。\n“歔”〔义项1〕：张口缓缓出气、呵气，古代可与吹气对举，用来表示气息缓急、冷暖等差别。\n“羸”〔义项1〕：瘦弱、力量不足，与强壮相对，古代可用于人、牲畜或力量状态。\n“隳”〔义项1〕：毁坏、使崩毁，古代可用于城邑、制度或功业，与普通后退不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7eaffe6fbc4b301d",
+      "ref-39bc2ef4da00c28d",
+      "ref-c226b82065606448",
+      "ref-4bc94565ee3b31eb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 124,
+    "original": "是以聖人去甚，去奢，去泰。",
+    "translation": "所以，圣人去掉过分、奢侈和骄泰。",
+    "notes": "“甚”〔义项1〕：太过、超出适当程度，古文去甚等表达可名词化指过分之事。\n“泰”〔义项1〕：过于安逸、骄纵自满，古代警戒文字常与安定、存续相连而作区别；与通达、安泰的中性用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a35df14259da1b03",
+      "ref-5711880d3a4db9bc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 125,
+    "original": "以道佐人主者，不以兵強天下。",
+    "translation": "依道辅佐君主的人，不用武力强压天下。",
+    "notes": "“佐”〔义项1〕：帮助、辅助，也可名词化指辅佐者，古代政治军事与一般论事皆可用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-012097450d68f61a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 126,
+    "original": "其事好還。",
+    "translation": "这种强作之事，容易招来反转报复。",
+    "notes": "“还”〔义项1〕：返回、回转，古代论强力、事势时可指反作用或回报随之而来；与归还物品的用法侧重不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5299f6e124b7dcc3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 127,
+    "original": "師之所處，荊棘生焉。大軍之後，必有凶年。",
+    "translation": "军队驻过的地方荆棘丛生，大战以后常有荒年。",
+    "notes": "“凶年”〔义项1〕：收成不好、饥荒困乏的年份，古代常与兵灾、赋役等生活条件相联系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-012e4b432580a815"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 128,
+    "original": "善有果而已，不敢以取強。",
+    "translation": "善于行动，只求实现必要目的，不敢借此逞强。",
+    "notes": "“果”〔义项1〕：达到预期结果、有所成就，古代可作动词或指行动取得的效果；与果实的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2b1dd8378a61d3ef"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 129,
+    "original": "果而勿矜，果而勿伐，果而勿驕。\n果而不得已，果而勿強。",
+    "translation": "达到目的而不自大、不夸功、不骄傲；不得已才求其果，不以此强横。",
+    "notes": "“果”〔义项1〕：达到预期结果、有所成就，古代可作动词或指行动取得的效果；与果实的名词义分开。\n“伐”〔义项2〕：夸耀、炫示自己的功劳，古代常见自伐、不伐等结构；与征伐、砍伐的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-169c3333985447a9",
+      "ref-406e771c5595405f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 130,
+    "original": "物壯則老，是謂不道，不道早已。",
+    "translation": "事物过度壮盛便趋衰老，这叫不合道，不合道便早衰。",
+    "notes": "“不道”〔义项1〕：不符合所论的道、背离自然或正当原则，古代可用作对行为、状态的规范性判断，不是不会说话。\n“已”〔义项1〕：停止、止住，古代常用作动词；与表示动作完成的副词“已经”不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-09ee269aeb2ca447",
+      "ref-624afdb480106e46"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 131,
+    "original": "夫佳兵者，不祥之器，物或惡之，故有道者不處。",
+    "translation": "精良兵器是不祥之物，常遭厌恶，有道者不以它为安处。",
+    "notes": "“佳兵”〔义项1〕：精良、美饰的兵器，古注亦有按好兵、尚武等解释的传统；与一般军队数量、兵力高低的义项应区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9ede6ed516ec5081"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 132,
+    "original": "君子居則貴左，用兵則貴右。",
+    "translation": "君子平居以左为尊，用兵却以右为尊。",
+    "notes": "“贵”〔义项1〕：看重、以为重要，形容词贵用作动词，古代论事常用来表示取舍先后。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-590bf937083cf111"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 133,
+    "original": "兵者不祥之器，非君子之器，不得已而用之，恬淡為上。勝而不美，而美之者，是樂殺人。",
+    "translation": "兵器是不祥的，不是君子乐用之器；不得已用之，也以平静克制为上。胜而不自美，若以之为美，就是以杀人为乐。",
+    "notes": "“恬淡”〔义项1〕：心境宁静、欲求不过分，古代修养与政治文献常用来描述不躁、不好争的态度。\n“不得已”〔义项1〕：没有其他适当办法，不得不如此，古代常用于说明行动是在条件限制下采取。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-339c1342160c02a0",
+      "ref-6e103d39819e3319"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 134,
+    "original": "夫樂殺人者，則不可以得志於天下矣。",
+    "translation": "以杀人为乐的人，不能真正得志于天下。",
+    "notes": "“乐”〔义项1〕：喜爱、以某事为快乐，可带人、事或动作作对象；与音乐的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f94f9a9ee4a75c5a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 135,
+    "original": "吉事尚左，凶事尚右。偏將軍居左，上將軍居右，言以喪禮處之。",
+    "translation": "吉事尚左，凶事尚右；偏将居左，主将居右，是用丧礼的态度对待战争。",
+    "notes": "“偏将军”〔义项1〕：古代协助主将统兵的将领，具体品秩与职掌随时代而异；与独立全军统帅的上将军常相对称述。\n“上将军”〔义项1〕：古代居较高层次、主持军队的将领名称，具体等级、职掌因朝代而不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-74ff14d6a418fd1c",
+      "ref-344a27422cce76a4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 136,
+    "original": "殺人之眾，以哀悲泣之，戰勝，以喪禮處之。",
+    "translation": "杀人众多，应怀悲哀而哭泣；即使战胜，也以丧礼的态度处之。",
+    "notes": "“哀”〔义项1〕：悲伤、哀痛，是古代情感分类中常见的情绪名称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-383c687d798bfa0e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 137,
+    "original": "道常無名，樸",
+    "translation": "道恒常而无名，像未经雕琢的朴木，",
+    "notes": "“无名”〔义项1〕：未有名称、尚未用名言加以区分的状态，古代道家可用以论说万物本始及未分化的整体。\n“朴”〔义项1〕：未加工成器的木材，古代道家借喻未加人为雕饰、保持本真整体的状态；它既有实物义，也成为修养概念。\n【文献校记】此段末朴字与后两段连读，现有分段不是另立三个完整命题。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-35b47388c5e59db3",
+      "ref-dfb3767ecaf29106"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "此段末朴字与后两段连读，现有分段不是另立三个完整命题。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 138,
+    "original": "雖小，天下莫能臣",
+    "translation": "虽然微小，天下却没有谁能使它屈为臣属。",
+    "notes": "“臣”〔义项1〕：使成为臣属、使屈服，名词臣用作动词；与为人臣属的身份名词不同。\n【文献校记】承上段未完句。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-724bf878b00d8265"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "承上段未完句。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 139,
+    "original": "也。",
+    "translation": "啊。",
+    "notes": "“也”〔义项1〕：句末语气词，常用于陈述、判断、解释或感叹，具体语气依句法而定；不能一律翻成判断词“是”。\n【文献校记】仅句末也字，承前文结句。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6e59d38aeec93308"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "仅句末也字，承前文结句。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 140,
+    "original": "侯王若能守之，萬物將自賓。",
+    "translation": "侯王若能守住它，万物便会自行归服。",
+    "notes": "“侯王”〔义项1〕：诸侯与君王，也可泛称具有统治权的政治人物，古代道家论治常用。\n“宾”〔义项1〕：归附、服从，古代政治文献有把远方来者以宾客相待的表述，与宾客的名词义相联系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-db7b67c901727a8e",
+      "ref-42e8879bf01af92b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 141,
+    "original": "天地相合，以降甘露，民莫之令而自均。",
+    "translation": "天地气息相合，甘露下降，没有人命令，也自然均布。",
+    "notes": "“甘露”〔义项1〕：古人认为甘美、象征和合或德政的露水，属于祥瑞、天人相应观念，也可用作润泽的文学意象。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-af15c5a40984539f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 142,
+    "original": "始制有名，名亦既有，夫亦將知止，知止所以不殆。",
+    "translation": "开始建立制度，便有名分；既有名分，也应知道适可而止。知止，所以不陷危险。",
+    "notes": "“名”〔义项1〕：事物的名称、用以辨认区分的称呼；与名声、命名的动词义分开。\n“殆”〔义项1〕：危险、接近危殆。与表示大概的推测副词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4545719131453e8f",
+      "ref-1155724b937d1da7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 143,
+    "original": "譬道之在天下，猶川谷之於江海。",
+    "translation": "道在天下，好比溪谷之水与江海相通。",
+    "notes": "“道”〔义项5〕：古代道家对万物生成、运行之根本的称述，常说其难以用固定形名穷尽。这个概念义与道路、具体行事准则及言说的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-362b3c806566ad6c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 144,
+    "original": "知人者智，自知者明。\n勝人者有力，自勝者強。",
+    "translation": "知人是智，知己是明；胜人有力，克服自身偏执才强。",
+    "notes": "“自知”〔义项1〕：了解自身的能力、处境与局限，古代修养、兵棋论述常用，与只凭外在评价认识自己相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4ebec3315b49c28f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 145,
+    "original": "知足者富。",
+    "translation": "知道满足，就是富足。",
+    "notes": "“知足”〔义项1〕：知道满足的界限，表示对已有所得有所止境，古代修养论常与贪求、不知止相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dd6d55cfd0b84f32"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 146,
+    "original": "強行者有志。",
+    "translation": "坚持实行，才见志向。",
+    "notes": "“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-02a7baf28f6522cb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 147,
+    "original": "不失其所者久。\n死而不亡者壽。",
+    "translation": "不失根本，才能长久；身死而所守之道不亡，可称长寿。",
+    "notes": "“死”〔义项1〕：生命终止、死亡，古文亦可名词化指死亡状态；与固定不变的引申义不同。\n【文献校记】死而不亡的亡，有形体死亡而精神、德行不泯，以及不失其道等不同解释；保留原文与既有译文，未将某一解释扩作亡字的唯一通用义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f8d7ef03c77fec07"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "死而不亡的亡，有形体死亡而精神、德行不泯，以及不失其道等不同解释；保留原文与既有译文，未将某一解释扩作亡字的唯一通用义。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 148,
+    "original": "大道氾兮，其可左右。",
+    "translation": "大道广泛流行，可以向左，也可以向右。",
+    "notes": "“氾”〔义项1〕：与泛相通，广泛流动、遍布，古代可用于水势及抽象作用的流行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d2be5d8aa6735449"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 149,
+    "original": "萬物恃之而生而不辭，功成不名有。",
+    "translation": "万物依靠它而生，它不推辞；功业成就，也不据为己有。",
+    "notes": "“恃”〔义项1〕：依靠、依仗，把某种条件作为自认为可凭借的依据。\n“有”〔义项1〕：据为己有、当作自己的所有，古文可作及物动词；与单纯存在的有不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0607397a88937a8a",
+      "ref-ff009aa96ee75561"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 150,
+    "original": "衣養萬物而不為主，常無欲，可名於小；\n萬物歸焉而不為主，可名為大。",
+    "translation": "养护万物而不自居主宰，常无私欲，可以称为小；万物归向而不自居主宰，又可以称为大。",
+    "notes": "“衣”〔义项1〕：使有衣蔽、加以覆盖养护，名词衣用作动词，古代可扩展至万物受养的关系。\n“名”〔义项2〕：给事物命名、称说为某名，名词名用作动词；与已有名称的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a6f929ac73b1c2f3",
+      "ref-4113b0f8622a35dc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 151,
+    "original": "以其終不自為大，故能成其大。",
+    "translation": "因为始终不自以为大，所以能成就其大。",
+    "notes": "“大”〔义项2〕：自认为广大、高贵或了不起，形容词大作意动或谓语，古文常用于是否矜夸自身的论述。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8ff193562b8fd7fd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 152,
+    "original": "執大象，天下往。\n往而不害，安平太。",
+    "translation": "把握宏大的道象，天下便归向；归向而不受伤害，便安定平和。",
+    "notes": "“大象”〔义项1〕：广大、整体的象，古代道家常以不局限于具体形状来说明道的象；与动物大象不是同一义项。\n“太”〔义项1〕：平安、安泰，古书有与泰通用的写法；与过甚、太大的程度义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d770fa13e5a37c0b",
+      "ref-b1a1c8eb28005ba7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 153,
+    "original": "樂與餌，過客止。",
+    "translation": "音乐与美食，能让过客停步。",
+    "notes": "“乐”〔义项2〕：通过歌唱、器乐、节律等形成的音乐及相关活动，古代礼乐语境还可包括乐舞和制度安排，读音与快乐之乐不同。\n“饵”〔义项1〕：食物、可口食品，古代行旅、养生和譬喻中均可使用，与诱饵的引申义相关而不相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9cc88284390494ef",
+      "ref-91ce98f927d6edca"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 154,
+    "original": "道之出口，淡乎其無味，視之不足見，聽之不足聞，用之不足既。",
+    "translation": "道说出来，平淡得像无味；看它不足以显出形，听它不足以闻见声，使用它却无穷尽。",
+    "notes": "“既”〔义项1〕：尽、完了，古代可用于使用、言说等是否有穷尽的表达；与已经的副词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-df8c8f74d014a7a1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 155,
+    "original": "將欲歙之，必固張之；將欲弱之，必固強之；將欲廢之，必固興之；將欲奪之，必固與之。",
+    "translation": "将要收敛它，往往先使它张开；将要削弱，往往先使它强盛；将要废去，往往先使它兴起；将要取走，往往先有所给予。",
+    "notes": "“歙”〔义项1〕：收敛、缩合，古文可与张开相对；与和合、吸气等用法相关而须依搭配辨别。\n“固”〔义项3〕：姑且、先，古文也有与故等字相涉的释读传统，用于描述动作的前后安排，与坚固的形容词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d4130caeefdcf48d",
+      "ref-448f29e95b82ab58"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 156,
+    "original": "是謂微明。\n柔弱勝剛強。",
+    "translation": "这叫察见隐微。柔弱能够胜过刚强。",
+    "notes": "“微明”〔义项1〕：认识微细变化而明察事理，古代道家可用来称柔弱、强弱转化中不易察见的关键。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f17e058581aee705"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 157,
+    "original": "魚不可脫於淵，國之利器不可以示人。",
+    "translation": "鱼不可离开深渊，国家重要的凭借不可轻易向人炫示。",
+    "notes": "“利器”〔义项1〕：锋利、有力或足以发挥重大作用的器具，古代政治论述还可借指掌握治国要务的手段，不一定专指兵器。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-18c69de38d82f35d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 158,
+    "original": "道常無為\n而無不為。",
+    "translation": "道恒常不强作，却没有什么不能由之成就。",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a883653f8dbd40ee"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 159,
+    "original": "侯王若能守之，萬物將自化。",
+    "translation": "侯王若能守道，万物便会自行化育。",
+    "notes": "“化”〔义项1〕：使人或事物发生转变，伦理论述中常指德行产生的感化作用，也可广指变化。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a66eac7e1260303c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 160,
+    "original": "化而欲作，吾將鎮之以無名之樸。",
+    "translation": "化育中若又有贪欲兴起，我会用无名朴实加以安定。",
+    "notes": "“镇”〔义项1〕：安定、抑止，使躁动、欲望等不再扩张，古代可用于社会与身心秩序。\n“无名”〔义项1〕：未有名称、尚未用名言加以区分的状态，古代道家可用以论说万物本始及未分化的整体。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7f303e67b245d18d",
+      "ref-1a687fc5361c8774"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 161,
+    "original": "無名之樸，夫亦將無欲。",
+    "translation": "无名朴实，也将使贪欲止息。",
+    "notes": "“朴”〔义项1〕：未加工成器的木材，古代道家借喻未加人为雕饰、保持本真整体的状态；它既有实物义，也成为修养概念。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dce9cc503e6bd43d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 162,
+    "original": "不欲以靜，天下將自定。",
+    "translation": "不贪欲而安静，天下便可自定。",
+    "notes": "“定”〔义项3〕：安稳、平定，不再纷乱，古代可用于民众、政局或事势；与判断、目标确定的认识义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f07b0892e387ab4a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 163,
+    "original": "上德不德，是以有德；下德不失德，是以無德。",
+    "translation": "上等的德不刻意自认有德，因此有德；下等的德紧抓有德的形象不放，因此反缺真德。",
+    "notes": "“上德”〔义项1〕：被认为较高层次、自然不刻意自居的德，古代道家把它与有意求德、执守外在形式的表现相对称述。\n“下德”〔义项1〕：古代道家相对于上德而说的德行层次，常从有意执守、带有目的的行事方式说明，不是某一固定社会阶层的称谓。\n【文献校记】上德不德中的后德常解释为不自以为有德、不过意标榜，属于谓词化解释；与通用德行名词义分开说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7d51fa0d4f294f37",
+      "ref-82a580bc316b6259"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "上德不德中的后德常解释为不自以为有德、不过意标榜，属于谓词化解释；与通用德行名词义分开说明。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 164,
+    "original": "上德無為而無以為，下德為之而有以為。",
+    "translation": "上德不强作，也不为私目的而作；下德刻意作为，并怀着目的。",
+    "notes": "“上德”〔义项1〕：被认为较高层次、自然不刻意自居的德，古代道家把它与有意求德、执守外在形式的表现相对称述。\n“下德”〔义项1〕：古代道家相对于上德而说的德行层次，常从有意执守、带有目的的行事方式说明，不是某一固定社会阶层的称谓。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1c5b4f13d76b4a2c",
+      "ref-5d3b0db8dd109bb8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 165,
+    "original": "上仁為之而無以為，上義為之而有以為。",
+    "translation": "上等仁爱有所作为，却不以私利为目的；上等义行有所作为，也有所据以行动的准则。",
+    "notes": "“仁”〔义项2〕：关爱他人并处理好人与人关系的德行，儒家核心概念之一。不同篇章还从亲亲、忠恕、克己等角度加以说明。\n“义”〔义项1〕：行为或处事合乎应有的正当原则。儒家常将“义”与只计较个人所得的“利”相对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5d25a97a28c862f1",
+      "ref-30942aa51786e8c9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 166,
+    "original": "上禮為之而莫之應， 則攘臂而扔之。",
+    "translation": "上等礼仪施行，却得不到回应，就捋袖强拉别人遵行。",
+    "notes": "“攘臂”〔义项1〕：捋起袖子、伸举手臂，古代可用于准备行动、急迫干预等姿态。\n“扔”〔义项1〕：牵拉、强使对方跟从，古代有此用法；与现代抛扔物品的常用义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5afeb8aaf0a7aef7",
+      "ref-daab47ae2c289cdd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 167,
+    "original": "故失道而後德，失德而後仁，失仁而後義，失義而後禮。",
+    "translation": "所以，失去道才突出德，失去德才突出仁，失去仁才突出义，失去义才突出礼。",
+    "notes": "“礼”〔义项1〕：古代社会有关交往、祭祀、政治与日常行为的规范及仪式，也涉及如何合宜地待人处事；具体制度与伦理层面应区分。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-17ea5898559b428e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 168,
+    "original": "夫禮者，忠信之薄，而亂之首。",
+    "translation": "礼若只剩外在形式，就是忠信淡薄的表现，也成为纷乱的开端。",
+    "notes": "“忠信”〔义项1〕：尽心履行职责并诚实守约。“忠”重尽己之心，“信”重言行真实可靠。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f6f67277d1288e3a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 169,
+    "original": "前識者，道之華，而愚之始。",
+    "translation": "预先卖弄识见，是道的浮华，也是愚昧的开端。",
+    "notes": "“前识”〔义项1〕：预先的识见、对事物未来的推知，古代道家可批评恃此炫耀聪明的行为；与人物先知称谓不同。\n“华”〔义项2〕：花朵、光彩，引申为外在文饰、浮在表面的显美，古代可与厚实、根本相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-011329fb05dee82f",
+      "ref-f4fdc43bd6a67ca1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 170,
+    "original": "是以大丈夫處其厚，不居其薄；處其實，不居其華。",
+    "translation": "所以，有担当的人安处厚实，不停于浅薄；取其实质，不取浮华。",
+    "notes": "“华”〔义项2〕：花朵、光彩，引申为外在文饰、浮在表面的显美，古代可与厚实、根本相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9f12296a67ce3741"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 171,
+    "original": "故去彼取此。",
+    "translation": "因此，去掉浮薄，取其厚实。",
+    "notes": "“去”〔义项1〕：除去、使不再存在。与离开某地的“去”义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-afe9dfb1abeaaf83"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 172,
+    "original": "昔之得一者，\n天得一以清，地得一以寧，神得一以靈，谷得一以盈，萬物得一以生，侯王得一以為天下貞。其致之，\n天無以清將恐裂，\n地無以寧將恐發，神無以靈將恐歇，谷無以盈將恐竭，萬物無以生將恐滅，侯王無以貴高將恐蹶。",
+    "translation": "过去得一的：天因此清，地因此宁，神因此灵，谷因此充盈，万物因此生，侯王因此成为天下准则。推而论之，天失清会裂，地失宁会动，神失灵会歇，谷失盈会竭，万物失生会灭，侯王失其尊高会倾败。",
+    "notes": "“一”〔义项5〕：统一、未分化而能贯通众多事物的根本，古代道家可用以称道之所生或道的统一性；不同解释传统对它与道、气的关系有差别。\n“贞”〔义项1〕：正、固守应有准则，古代可用于天下秩序、操守等；与占问的专门用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d96a4536551f3f9a",
+      "ref-ef44c136e38f1095"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 173,
+    "original": "故貴以賤為本，高以下為基。",
+    "translation": "所以，贵以贱为根本，高以下为基础。",
+    "notes": "“本”〔义项1〕：树木的根，引申为事物的根本、基础，与“末”相对。\n“基”〔义项1〕：基础、根本支撑，由建筑基址引申，古代可用于德行、政治与事物成立的条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7657947abc9984f8",
+      "ref-dae23530cd1990d3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 174,
+    "original": "是以侯王自稱孤﹑寡﹑不穀。此非以賤為本邪？非乎？故致數輿無輿，不欲琭琭如玉，珞珞如石。",
+    "translation": "侯王自称孤、寡、不谷，不正是以卑下为本吗？难道不是？所以，把车的各部分一一数尽，找不到一个另存的整车。不愿只显玉的光洁，也不愿只显石的坚落。",
+    "notes": "“孤寡不谷”〔义项1〕：孤、寡、不谷都是古代君主的自谦称谓，不谷取不善、无德之意；与实际无亲、少数或谷物的普通词义分开。\n“舆”〔义项1〕：车、车厢，古文可用来总称构成车辆的各部件或一辆车；与众多、舆论等引申义须区别。\n“琭琭”〔义项1〕：形容玉美好、光显的样子，古代可与石的质朴形态相对写。\n“珞珞”〔义项1〕：形容石头坚实、质朴或众多相连的样子，古注有不同侧重，古书亦见相关异写。\n【文献校记】“致数舆无舆”有舆、誉等异文及不同句读。琭琭、珞珞的具体形象亦有差异，未把一说改写成统一底本。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fa3c03a08711f9e7",
+      "ref-a6f7283d8ea9cb46",
+      "ref-abe51092a8b0bf34",
+      "ref-c6a7423b1e5a3328"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "“致数舆无舆”有舆、誉等异文及不同句读。琭琭、珞珞的具体形象亦有差异，未把一说改写成统一底本。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 175,
+    "original": "反者道之動，\n弱者道之用。",
+    "translation": "回返，是道的运动；柔弱，是道的作用。",
+    "notes": "“反”〔义项2〕：同“返”，返回原处；与反对、相反以及反求自身等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-015e790b8afcac1e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 176,
+    "original": "天下萬物生於有，有生於無。",
+    "translation": "天下万物生于有，有又生于无。",
+    "notes": "“有”〔义项2〕：有形名、已分化而存在的事物或状态，古代道家常与无对举论说生成和功用；与占有某物的动词义不同。\n“无”〔义项1〕：古代道家论说未具明确形名、未分化的状态所用的概念，可与有相对；与某物不存在的普通否定义有联系而不完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0669a324afc5fccc",
+      "ref-1ca36c88f7213f02"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 177,
+    "original": "上士聞道，勤而行之；\n中士聞道，若存若亡；下士聞道，大笑之。不笑不足以為道。",
+    "translation": "上等之士听到道，勤勉实行；中等之士听到道，时存时忘；下等之士听到道，大笑起来。如果不受这种讥笑，反不足以显出道与俗见的距离。",
+    "notes": "“士”〔义项1〕：从事学问、具有一定修养或才德的人，古代修身论常这样使用；与军中士卒、官爵等级的专称分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ecca94598a9d5770"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 178,
+    "original": "故建言有之﹕\n明道若昧，\n進道若退，\n夷道若纇，",
+    "translation": "所以，古来的说法是：明道像昏暗，进道像退后，平坦之道像崎岖。",
+    "notes": "“夷”〔义项2〕：平坦、平易，古代可用于道路、处事途径，取其不险阻之义；与无形、族群旧称等用法分开。\n“纇”〔义项1〕：结节、不平、缺点，原可指丝上的疙瘩，古代用以比喻道路不平或事物有疵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b1ee40181fdf5fb3",
+      "ref-3d47ae322ae8c2d7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 179,
+    "original": "上德若谷，\n大白若辱，\n廣德若不足，\n建德若偷，\n質真若渝，\n大方無隅，\n大器晚成，\n大音希聲，\n大象無形，\n道隱無名。夫唯道，善貸且成。",
+    "translation": "上德像空谷，大白像蒙垢，广德像不足，立德像迟缓，质真像变渝；大方无角，大器晚成，大音少声，大象无形。道隐而无名，只有道善于给予并成全。",
+    "notes": "“偷”〔义项2〕：怠惰、苟且或轻薄，古代可用来形容德行表现不振；与盗取物品的用法分开。\n“渝”〔义项1〕：改变、变易，古代常用于守信、坚持本质是否有变的讨论。\n“希”〔义项1〕：通“稀”，少、不多；与希望、希求的动词义不同。\n“贷”〔义项1〕：给予、资助，古代可泛称施予而不必有借贷偿还的安排；与现代金融贷款的专门义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8bf8266ed9ebcb21",
+      "ref-73d4b6a2b3931d5d",
+      "ref-827f04f251f16dc2",
+      "ref-ac1d8be4e8398c9d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 180,
+    "original": "道生一，一生二，二生三，三生萬物。",
+    "translation": "道生出一，一生出二，二生出三，三生出万物。",
+    "notes": "“一”〔义项5〕：统一、未分化而能贯通众多事物的根本，古代道家可用以称道之所生或道的统一性；不同解释传统对它与道、气的关系有差别。\n【文献校记】一、二、三的具体所指有本体、阴阳、和合等解释，词库只立可复用的一与冲气等概念，不强定一套宇宙生成步骤。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dd537152c27cb30a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "一、二、三的具体所指有本体、阴阳、和合等解释，词库只立可复用的一与冲气等概念，不强定一套宇宙生成步骤。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 181,
+    "original": "萬物負陰而抱陽，沖氣以為和。",
+    "translation": "万物背负阴、怀抱阳，由相冲相合的气达到和谐。",
+    "notes": "“冲气”〔义项1〕：古代道家关于阴阳相交、冲和而成的气的称述，亦有从虚、中等解释冲字的传统，属于生成论概念。\n“阴阳”〔义项1〕：古代解释事物相对属性及其变化关系的概念，如明暗、动静、开合等。各家具体对应有别，不能把所有用法限定为两种固定实物。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5c1d463f4209eda1",
+      "ref-8b4449e081d4377d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 182,
+    "original": "人之所惡，唯孤﹑寡﹑不穀，而王公以為稱。",
+    "translation": "人们厌恶孤、寡、不谷这些称呼，王公却用来自称。",
+    "notes": "“孤寡不谷”〔义项1〕：孤、寡、不谷都是古代君主的自谦称谓，不谷取不善、无德之意；与实际无亲、少数或谷物的普通词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-770a545445bd6d01"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 183,
+    "original": "故物或損之而益，或益之而損。",
+    "translation": "所以，有时减损反得增益，有时增加反受损害。",
+    "notes": "“损”〔义项1〕：减少、减去，使数量、欲求或人为活动降低，与增益相对；也可表示受到损害，具体对象决定侧重。\n“益”〔义项1〕：增加、使获益，古文可用于数量、学问、力量等，也可名词化指所得好处，与损相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6c258ad79818f122",
+      "ref-a34d571722a7c664"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 184,
+    "original": "人之所教，我亦教之。",
+    "translation": "别人所教导的，我也用来教导。",
+    "notes": "“教”〔义项1〕：教导、使人获得知识或行为规范，也可名词化指教导的内容与方式，古代学术、政治文献皆常用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b9c47e013bb84b01"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 185,
+    "original": "強梁者不得其死，吾將以為教父。",
+    "translation": "强横的人难得善终，我要把这当作教导的根本。",
+    "notes": "“强梁”〔义项1〕：强横、暴悍，以强力凌人或自恃不让，古代常含贬义；与单纯力量强大不同。\n“教父”〔义项1〕：教导的本始、根本准则，父取本原、起始的比喻义；与后世宗教教父的称谓不是同一义项。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-27bbd25bbf7a2f68",
+      "ref-711bd33808d03776"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 186,
+    "original": "天下之至柔，馳騁天下之至堅。",
+    "translation": "天下最柔的东西，能够通行于最坚的东西之间。",
+    "notes": "“驰骋”〔义项1〕：骑马、驾车快速奔走，古代可泛指纵横驰行、追逐活动，与畋猎相连时涉及狩猎中的奔逐。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2e70334c1face760"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 187,
+    "original": "無有入無間，吾是以知無為之有益。",
+    "translation": "无形的能够进入无间隙处，因此我知道无为有益。",
+    "notes": "“无间”〔义项1〕：没有空隙、间隔，古代可用于形容物体致密或作用无所阻隔；与间谍、无间地狱等其他义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-179fac6e6cfb1db2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 188,
+    "original": "不言之教，無為之益，天下希及之。",
+    "translation": "不靠言辞的教化、不强作的益处，天下很少能做到。",
+    "notes": "“希”〔义项1〕：通“稀”，少、不多；与希望、希求的动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9e447db7fdffb3a7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 189,
+    "original": "名與身孰親？",
+    "translation": "名声与身体生命，哪一个更亲切重要？",
+    "notes": "“名”〔义项3〕：声名、社会给予的称誉或评价，古代常与身、实、利等相对论说；与辨识事物的名称及命名的动作义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-658d0ea1f2d962a9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 190,
+    "original": "身與貨孰多？",
+    "translation": "生命与财货，哪一个更有分量？",
+    "notes": "“货”〔义项1〕：财货、可供交换或赏赐的物资，不只指现代商店里的商品，也可与金钱并称。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8999d305f2835f12"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 191,
+    "original": "得與亡孰病？",
+    "translation": "得到与失去，哪一种更可能构成祸害？",
+    "notes": "“亡”〔义项4〕：失去、丧失，古代可用于财货、机会等；与死亡、逃亡、灭国的用法须按对象辨别。\n“病”〔义项1〕：毛病、缺点，指事理、言行中不完善或失当的地方，由疾病义引申而来，不等同于医学诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a0cad2a017162104",
+      "ref-4db190b75e7ecfc2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 192,
+    "original": "是故",
+    "translation": "所以，",
+    "notes": "“是故”〔义项1〕：因此、所以，用来承接前文的原因、条件或论据而引出结果，古代议论文字常用。\n【文献校记】仅是故二字，与后文连读。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-788d08342ff4be30"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "仅是故二字，与后文连读。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 193,
+    "original": "甚愛必大費，多藏必厚亡，",
+    "translation": "过度爱惜外物，必耗费更多；积藏太多，可能遭到更重损失。",
+    "notes": "“亡”〔义项4〕：失去、丧失，古代可用于财货、机会等；与死亡、逃亡、灭国的用法须按对象辨别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4c405d2b88184137"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 194,
+    "original": "知足不辱，知止不殆，可以長久。",
+    "translation": "知足便少受辱，知止便少陷险，这样可以长久。",
+    "notes": "“知足”〔义项1〕：知道满足的界限，表示对已有所得有所止境，古代修养论常与贪求、不知止相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4b70378f8cc7fb98"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 195,
+    "original": "大成若缺，其用不弊。",
+    "translation": "最大的成就像仍有缺处，作用却不衰败。",
+    "notes": "“弊”〔义项2〕：败坏、损耗、用后失去效能，古文可用于器物、功用；与名词弊病的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8b1a00d29a9b4de4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 196,
+    "original": "大盈若沖，其用不窮。",
+    "translation": "最充盈的像空虚，作用却不穷尽。",
+    "notes": "“冲”〔义项2〕：虚、空而不满，古代论道常以此形容容纳、作用不竭的状态；与冲击的动作义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d76e2925cabcd8af"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 197,
+    "original": "大直若屈，其用不居。\n大巧若拙，其用不輟。\n大辯若訥，其用不差。",
+    "translation": "最正直的像屈曲，作用不固滞；最大的巧像笨拙，作用不停息；最好的辩说像口讷，却不偏差。",
+    "notes": "“讷”〔义项1〕：说话迟钝、不善于流利表达，古代可与敏、辩相对；不必带有品德低下的判断。\n“辍”〔义项1〕：停止、中断，常用于学习、劳作等持续活动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-28d4e50155f61344",
+      "ref-e38f7cea47d863ac"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 198,
+    "original": "躁勝寒，靜勝熱。清靜為天下正。",
+    "translation": "活动可以克服寒冷，安静可以缓解燥热；清静是天下的准则。",
+    "notes": "“正”〔义项3〕：正当的准则、应取为本的标准，古文可名词化，与使端正的动词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-480e6b7e30a76dac"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 199,
+    "original": "天下有道，卻走馬以糞。",
+    "translation": "天下有道，退下战马，用来耕作施肥。",
+    "notes": "“粪”〔义项1〕：施肥、从事农作，粪由肥料名词用作动词，古代可用于农业生产的叙述。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7a20f4e77d35cdea"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 200,
+    "original": "天下無道，戎馬生於郊。",
+    "translation": "天下无道，怀胎的战马也在郊野生驹。",
+    "notes": "“戎马”〔义项1〕：军用的马，亦可借指军事活动、战乱，与普通役用马不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-561f9f8625d070c3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 201,
+    "original": "禍莫大於不知足；咎莫大於欲得。",
+    "translation": "祸患莫大于不知满足，过失莫大于一味想占得。",
+    "notes": "“咎”〔义项1〕：过失、由失当招致的灾患或责罚，古代常见于警戒、占辞等文体。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bbd548267b3eb164"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 202,
+    "original": "故知足之足，常足矣。",
+    "translation": "因此，知足带来的满足，才是可以长存的满足。",
+    "notes": "“知足”〔义项1〕：知道满足的界限，表示对已有所得有所止境，古代修养论常与贪求、不知止相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-78f34cd4d2463d21"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 203,
+    "original": "不出戶，知天下；不闚牖，見天道。",
+    "translation": "不出门户，也可认识天下之理；不望窗外，也可明白天道。",
+    "notes": "“牖”〔义项1〕：窗户，古代建筑采光、通气的开口，常与门、户并列。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8015fe7dc5effefb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 204,
+    "original": "其出彌遠，其知彌少。",
+    "translation": "一味向外走得越远，可能反而知道得越少。",
+    "notes": "“弥”〔义项1〕：更加、越发，常见于比较程度随时间、距离变化的结构，与弥补的动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-46ddc389bbd15d7c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 205,
+    "original": "是以聖人不行而知，不見而名，\n不為而成。",
+    "translation": "所以，圣人不必奔走而明白，不必亲眼逐物而能辨名，不强作而能成就。",
+    "notes": "“名”〔义项2〕：给事物命名、称说为某名，名词名用作动词；与已有名称的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-205856ba2a39053d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 206,
+    "original": "為學日益，\n為道日損。\n損之又損，以至於無為。",
+    "translation": "求学，一天天增加；行道，一天天减去造作；减了又减，以至于无为。",
+    "notes": "“损”〔义项1〕：减少、减去，使数量、欲求或人为活动降低，与增益相对；也可表示受到损害，具体对象决定侧重。\n“益”〔义项1〕：增加、使获益，古文可用于数量、学问、力量等，也可名词化指所得好处，与损相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-41dcc52dc005137a",
+      "ref-54715463005bc7a5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 207,
+    "original": "無為而無不為。",
+    "translation": "不强作，却无所不成。",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-505c2e7d5310eb98"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 208,
+    "original": "取天下常以無事，\n及其有事，\n不足以取天下。",
+    "translation": "治理天下，常靠不多事扰民；一旦处处生事，就不足以治理天下。",
+    "notes": "“无事”〔义项1〕：不以繁苛措施、刻意私意制造事务，古代道家政治论述常用；与客观上完全没有工作、事情的意思不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-819da4c5fc6e2a08"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 209,
+    "original": "聖人無常心，以百姓心為心。",
+    "translation": "圣人不固执一己的成心，以百姓的心为心。",
+    "notes": "“常心”〔义项1〕：预先固定、执定不变的心意或偏向，古代修养论可用于讨论是否因应不同对象而不自执。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9e412f5edc8ccabd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 210,
+    "original": "善者，吾善之；不善者，吾亦善之，\n德善。",
+    "translation": "善的人，我善待；不善的人，我也善待，以此成就善。",
+    "notes": "“善”〔义项4〕：以善意对待、认为可善待，形容词善用作动词；与擅长某事、事物良好的用法分开。\n“善”〔义项1〕：好的、合乎所认可的准则；也可名词化，指好的事情或行为，常与“不善”相对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-629fd440d115adc8",
+      "ref-4a2856255c122b18"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 211,
+    "original": "信者，吾信之；不信者，吾亦信之，德信。",
+    "translation": "守信的人，我信待；不守信的人，我也以诚信相待，以此成就信。",
+    "notes": "“信”〔义项6〕：信任、把对方视为可信，古文可用作动词，与自己的言行诚实守约的德目义分开。\n“信”〔义项1〕：诚实、可靠，能够遵守所说的话与承担的约定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-94632d3d568f9fe5",
+      "ref-d074eb5e132df2d1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 212,
+    "original": "聖人在天下歙歙，為天下渾其心，\n百姓皆注其耳目,\n聖人皆孩之。",
+    "translation": "圣人处天下收敛协调，为天下保持浑厚之心；百姓集中耳目关注，他则把众人当孩子般爱护。",
+    "notes": "“歙歙”〔义项1〕：收敛、包容而不自专的样子，古注也有忧惧、和合等解释，叠词的具体侧重存在不同释说。\n“孩”〔义项2〕：把人当作婴孩般养护、使保持朴真，孩用作动词，与婴儿发笑的古义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0c559a2229d5db3b",
+      "ref-0c1bf3fe10b00b1c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 213,
+    "original": "出生入死。",
+    "translation": "走向生存，也可能走入死亡。",
+    "notes": "“生”〔义项4〕：活着、生命的延续，也可作名词指生命、生的状态；与使万物产生的使动、生成义须区别。\n“死”〔义项1〕：生命终止、死亡，古文亦可名词化指死亡状态；与固定不变的引申义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8df50259a7a2f1eb",
+      "ref-9659e016dcdbd2f4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 214,
+    "original": "生之徒，十有三；死之徒，十有三；人之生，動之死地，亦十有三。夫何故？",
+    "translation": "趋于生存的，占十分之三；趋于死亡的，占十分之三；本想求生却动而陷入死地的，也占十分之三。为什么？",
+    "notes": "“徒”〔义项2〕：同类、属于某一类的人或物，古代生之徒、死之徒等结构可用；与步兵、徒步等用法分开。\n【文献校记】十有三有十分之三、十三等不同解释，计数及章句仍待核校，未默改数字。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-55fb2c3772e2dd9d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "十有三有十分之三、十三等不同解释，计数及章句仍待核校，未默改数字。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 215,
+    "original": "以其生生之厚。",
+    "translation": "因为过分厚养自己的生命、执著求生。",
+    "notes": "“厚”〔义项2〕：程度过多、分量过重，古代可用于财用、自奉、求生等程度，与厚待他人的行为义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-43146d9c1ad2b6d5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 216,
+    "original": "蓋聞善攝生者，陸行不遇兕虎，入軍不被甲兵；兕無所投其角，虎無所措其爪，兵無所容其刃。",
+    "translation": "听说善养生者，陆行不遭犀虎之害，入军不受兵器伤；犀角无处投，虎爪无处施，兵刃无处容。",
+    "notes": "“摄生”〔义项1〕：保养、护持生命，古代养生观念用语；具体方法与生理解释须按其历史体系理解。\n“兕”〔义项1〕：古代兽名，传统多联系犀牛类，具体对应也有其他解释；在文学中常与虎并举写强猛之兽。\n“被”〔义项2〕：遭受、受到某种作用，古代可用于甲兵、伤害等对象；与施及覆盖的动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-89cd96bc6ab5c7f1",
+      "ref-c025c17dad402c84",
+      "ref-b575e43748c7c97a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 217,
+    "original": "夫何故？以其無死地。",
+    "translation": "为什么？因为不把自己置于死地。",
+    "notes": "“死地”〔义项2〕：足以造成死亡的地方或处境，古代既可用于战争地势，也可泛说生命遭到致命伤害的条件。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-33870293754a43a6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 218,
+    "original": "道生之，德畜之，物形之，勢成之。",
+    "translation": "道使万物生，德使万物长养，物质使之成形，条件使之完成。",
+    "notes": "“畜”〔义项1〕：养育、培育，使人或物能够生长；与牲畜名词及积蓄的其他用法分开。\n“形”〔义项4〕：使具形体、使形态得以形成，形由形体名词用作动词，古代生成论常用。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ead6eaec0653618c",
+      "ref-1e12914a56798e0e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 219,
+    "original": "是以萬物莫不尊道而貴德。",
+    "translation": "因此，万物没有不尊道、贵德的。",
+    "notes": "“德”〔义项2〕：事物所具有的作用、功效或特性，古代哲学论述可用于鬼神、天地等，不仅指人的伦理品行。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d66855024a1021f8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 220,
+    "original": "道之尊，德之貴，夫莫之命而常自然。",
+    "translation": "道所以尊、德所以贵，不靠谁发令，总是自己如此。",
+    "notes": "“自然”〔义项1〕：自己如此、不待外在强作而成，古代道家重要概念；不专指现代与人类社会相对的大自然环境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c292aa65b37424f9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 221,
+    "original": "故道生之，德畜之。長之育之，亭之毒之，蓋之覆之。\n生而不有，為而不恃，\n長而不宰。是謂玄德。",
+    "translation": "所以，道生之，德养之，使其长大、发育、成熟、充实，庇护、覆盖。生而不占有，作为而不倚恃，长养而不主宰，这叫玄德。",
+    "notes": "“亭毒”〔义项1〕：养育、使成就，古注以亭为定、毒为成育等解释，是古代称述万物生长完成的用语；毒不取毒害义。\n“玄德”〔义项1〕：深远而不外显、自然而不自居的德，古代道家常以生养而不占有、成就而不主宰等说明其性质。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d20a09f709a3367f",
+      "ref-532aeb734e7f8cfc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 222,
+    "original": "天下有始，以為天下母。",
+    "translation": "天下有根源，可称为天下的母体。",
+    "notes": "“母”〔义项1〕：产生、养育事物的根本，由母亲的生育、养护作用引申，古代哲学可用来称生成根源；与特指亲属关系的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8b1611dffd127d84"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 223,
+    "original": "既得其母，以知其子，既知其子，復守其母，沒身不殆。\n塞其兌，閉其門，\n終身不勤。",
+    "translation": "认识母体，便可认识子体；认识子体后，还守住母体，终身便少险。闭塞贪欲的出口，关闭纷扰的门户，终身可少劳困。",
+    "notes": "“兑”〔义项1〕：门户、孔窍，古代道家养生、修养注释可用来指感官接触外物的出入口；与八卦兑卦等用法分开。\n“勤”〔义项2〕：劳苦、疲劳、用力劳竭，古代有“不勤”等表示不疲竭的搭配；与勤奋尽力的褒义侧重不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a0c4f25fe40df86a",
+      "ref-abd0910ee9fe4ff3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 224,
+    "original": "開其兌，濟其事，終身不救。",
+    "translation": "开放欲望出口、不断增益纷扰，终身就难救济。",
+    "notes": "“兑”〔义项1〕：门户、孔窍，古代道家养生、修养注释可用来指感官接触外物的出入口；与八卦兑卦等用法分开。\n“济”〔义项2〕：增加、助成，古代可用于不断办理、扩充事务的关系；与渡水的用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-878765a2d88a329b",
+      "ref-ce9fb1101815b409"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 225,
+    "original": "見小曰明，守柔曰強。",
+    "translation": "能察细小，叫明；能守柔和，叫强。",
+    "notes": "“明”〔义项2〕：明白、通晓、能辨明事理；可形容认识清晰，也可作动词表示理解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f514a8aac95998e7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 226,
+    "original": "用其光，\n復歸其明，\n無遺身殃，是為習常。",
+    "translation": "发挥光明，又回到内在明察，不使自身招祸，这叫循习恒常。",
+    "notes": "“习常”〔义项1〕：熟习、践行恒常之道，古代道家修养用语，也有与袭常等字形相关的解释。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8da7ff9ffdd51de7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 227,
+    "original": "使我介然有知，行於大道，唯施是畏。",
+    "translation": "如果我稍有一点明白，就在大道上走，唯独害怕偏入邪径。",
+    "notes": "“介然”〔义项1〕：微小、一点点，或形容独立、坚定的样子，古书有不同释义传统；具体用法须结合搭配辨别。\n“施”〔义项2〕：古书个别搭配有将施读为迤、解释为斜行、偏离正道的传统，与施行、给予的常用义不同；须据传本、古注确定，不普遍替换所有施字。\n【文献校记】施读为迤、取斜行偏离义是相关古注解释，引用保留待核，不据此让所有施字自动匹配该义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-262757d2f60c74ba",
+      "ref-1e4cd41fc2e538b6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "施读为迤、取斜行偏离义是相关古注解释，引用保留待核，不据此让所有施字自动匹配该义。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 228,
+    "original": "大道甚夷，而民好徑。\n朝甚除，\n田甚蕪，倉甚虛；\n服文綵，帶利劍，厭飲食，財貨有餘；是為盜夸。非道也哉！",
+    "translation": "大道很平坦，人却喜欢小径。朝廷整饰华美，田地荒芜，仓库空虚；穿华服、佩利剑，饮食过饱、财货有余，这叫盗夸，哪里是道！",
+    "notes": "“夷”〔义项2〕：平坦、平易，古代可用于道路、处事途径，取其不险阻之义；与无形、族群旧称等用法分开。\n“径”〔义项1〕：狭小的路径、捷径，古代常与大路相对，也可比喻取便而不循正途的做法。\n“除”〔义项1〕：清除、整治，古代可用于宫廷、庭院被修整得很洁美的状态，与官职任命义分开。\n“盗夸”〔义项1〕：劫取、搜夺而自夸其富，古代有盗夸、盗竽等异文，具体训释需与版本区别；不按普通夸奖义拆解。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-695f0cccb84a16ba",
+      "ref-ea2fc1059f343f33",
+      "ref-2a3058e8f272fae5",
+      "ref-766fae125a175188"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 229,
+    "original": "善建者不拔，\n善抱者不脫，\n子孫以祭祀不輟。",
+    "translation": "善于建立根基的，不易拔除；善于持守的，不易脱离，子孙祭祀也得以延续。",
+    "notes": "“辍”〔义项1〕：停止、中断，常用于学习、劳作等持续活动。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0508a5540a871814"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 230,
+    "original": "修之於身，其德乃真；修之於家，其德乃餘；\n修之於鄉，其德乃長；修之於國，其德乃豐；修之於天下，其德乃普。故以身觀身，以家觀家，以鄉觀鄉，以國觀國，\n以天下觀天下。\n吾何以知天下然哉？以此。",
+    "translation": "在自身修持，德就真实；在家修持，德就充裕；在乡里，德就增长；在国家，德就丰厚；在天下，德就普遍。因此，用自身观察人身，用家观察家，用乡观察乡，用国观察国，用天下观察天下。我凭什么知道天下这样？就凭这种推察。",
+    "notes": "“修”〔义项1〕：修治、整顿，使事物达到适当的状态；可用于道德、礼制、政事等。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2bb42b613f90d2a3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 231,
+    "original": "含德之厚，比於赤子。",
+    "translation": "德性厚实的人，像初生婴儿。",
+    "notes": "“赤子”〔义项1〕：初生的婴儿，因婴儿肤色红润而得名；古代政治文献亦常借以称受护养的民众。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-23528716e2de1ebb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 232,
+    "original": "蜂蠆虺蛇不螫，猛獸不據，攫鳥不搏。\n骨弱筋柔而握固。\n未知牝牡之合而全作，\n精之至也。",
+    "translation": "蜂蝎毒蛇不螫，猛兽不扑，猛禽不击；骨弱筋柔，却握得牢；还不懂男女交合，生殖之气却自然发动，是生命精气充足的象征。",
+    "notes": "“蜂虿”〔义项1〕：蜂与蠆等有毒螫的虫类合称，蠆通常联系蝎一类毒虫，古代物类名称范围可能宽于现代分类。\n“虺”〔义项1〕：古代蛇类名称，常指小型毒蛇，与泛指所有蛇的名称范围不同。\n“螫”〔义项1〕：毒虫用毒刺刺人，使受到毒伤的动作，与一般无毒叮咬不同。\n“攫鸟”〔义项1〕：善于攫取猎物的鸟类，泛指鹰隼等猛禽；攫是抓取、攫夺。\n“牝牡”〔义项1〕：雌性与雄性的合称，古代常用于鸟兽，也可引申描述阴阳、柔刚等成对关系。\n【文献校记】全作与朘作等传本有关，具体指代仍待核；本轮不改原文，也不把疑字增设成全字的普通生理名词义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-aefdbf0a3184faf9",
+      "ref-536e560b4461721c",
+      "ref-7f58a22c0a53166a",
+      "ref-593e389899c7b2be",
+      "ref-c6f5a51e2700f19d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "全作与朘作等传本有关，具体指代仍待核；本轮不改原文，也不把疑字增设成全字的普通生理名词义。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 233,
+    "original": "終日號而不嗄，\n和之至也。",
+    "translation": "整天啼哭而不嘶哑，被说成和气充足。",
+    "notes": "“嗄”〔义项1〕：声音嘶哑，古代可用于长时间啼哭、呼喊之后的声态。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1561a0adecaf509f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 234,
+    "original": "知和曰常，\n知常曰明。\n益生曰祥。\n心使氣曰強。",
+    "translation": "懂得和，叫常；懂得常，叫明。过度增益生命，反成灾兆；以强意驱使气息，叫逞强。",
+    "notes": "“祥”〔义项1〕：吉凶征兆的总称之一，古代并不总只指吉祥；具体褒贬应按搭配与注释传统区分。\n“气”〔义项2〕：古代用来称呼呼吸、元气及身心生命活动的动力性因素，养生论中常与精、神相联系；不与现代某一种生理物质直接等同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4e16f030bb0e496a",
+      "ref-058cb7514650e989"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 235,
+    "original": "物壯則老，謂之不道，不道早已。",
+    "translation": "过盛便趋衰老，叫作不合道；不合道，便会早衰。",
+    "notes": "“不道”〔义项1〕：不符合所论的道、背离自然或正当原则，古代可用作对行为、状态的规范性判断，不是不会说话。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-424d3021f43e49c2"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 236,
+    "original": "知者不言，\n言者不知。",
+    "translation": "真正明白的人，不滥言；只会滥言的人，未必真明白。",
+    "notes": "“知”〔义项2〕：知道、理解、认识。既可指获得知识，也可指辨明人物、事理，与通“智”的智慧义应分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7a28142548b4dc52"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 237,
+    "original": "塞其兌，閉其門，挫其銳，\n解其分，\n和其光，\n同其塵，\n是謂玄同。",
+    "translation": "闭住贪欲出口，关上纷扰之门，收敛锐气，解开纷乱，调和光芒，与尘相处，这叫幽深的同一。",
+    "notes": "“兑”〔义项1〕：门户、孔窍，古代道家养生、修养注释可用来指感官接触外物的出入口；与八卦兑卦等用法分开。\n“和光同尘”〔义项1〕：收敛锋芒、不炫其光，与尘世相处而不自显异。语源于《老子》的和其光、同其尘等表述，后成为处世、修养的常用典语。\n“玄同”〔义项1〕：不自炫分别、与万物深隐相同的修养状态，古代道家常用和光、同尘等表述加以说明。\n【文献校记】解其分与解其纷等异文并存，和光同尘的概念条目不构成对分字的强制改写。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f6e20529d6b20d98",
+      "ref-f698bed7c510c004",
+      "ref-ef5713cc0a163be0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "解其分与解其纷等异文并存，和光同尘的概念条目不构成对分字的强制改写。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 238,
+    "original": "故不可得而親，不可得而疏；\n不可得而利，不可得而害；\n不可得而貴，不可得而賤。\n故為天下貴。",
+    "translation": "因而不能只靠亲近或疏远、利益或损害、尊贵或卑贱来改变他，所以为天下所重。",
+    "notes": "“贵”〔义项1〕：看重、以为重要，形容词贵用作动词，古代论事常用来表示取舍先后。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-73fa36acaaf27110"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 239,
+    "original": "以正治國，以奇用兵，以無事取天下。",
+    "translation": "以平正治理国家，以变通用兵，以不扰民来治天下。",
+    "notes": "“无事”〔义项1〕：不以繁苛措施、刻意私意制造事务，古代道家政治论述常用；与客观上完全没有工作、事情的意思不同。\n“奇”〔义项1〕：出于常规之外、使对方难以预料的部署或手段，古代常与“正”相配说明用兵、行棋。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7fe7f8d5f986d07d",
+      "ref-8253a2a99361fbc0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 240,
+    "original": "吾何以知其然哉？",
+    "translation": "我凭什么知道如此呢？",
+    "notes": "“何”〔义项2〕：什么、为什么、怎么，古代疑问代词或疑问副词。与“为”等词相连时，常构成对行为或原因的询问。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-85b5997cea806299"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 241,
+    "original": "以此。天下多忌諱，而民彌貧；民多利器，國家滋昬；\n人多伎巧，奇物滋起；\n法令滋彰，盜賊多有。",
+    "translation": "就凭这些：禁忌越多，民众越穷；民间利器越多，国家越乱；机巧越多，奇异物品越盛；法令越繁显，盗贼反越多。",
+    "notes": "“忌讳”〔义项1〕：禁忌、忌惮的规定或行为，古代政治论述可用来概称繁多禁制，与专门避君亲名字的制度不完全相同。\n“利器”〔义项1〕：锋利、有力或足以发挥重大作用的器具，古代政治论述还可借指掌握治国要务的手段，不一定专指兵器。\n“滋”〔义项1〕：更加、日益增多，可作副词或动词；与水分滋润的用法相关而不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-afa5c11999bd5c70",
+      "ref-0bb18c3e02f61b74",
+      "ref-a4c9dc15fb592f72"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 242,
+    "original": "故聖人云﹕「我無為而民自化，我好靜而民自正，我無事而民自富，我無欲而民自樸。」",
+    "translation": "所以圣人说：我不妄为，民众便自行变化；我好静，民众便自行端正；我不多事，民众便自行富足；我不贪欲，民众便自行朴实。",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。\n“无事”〔义项1〕：不以繁苛措施、刻意私意制造事务，古代道家政治论述常用；与客观上完全没有工作、事情的意思不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-79135fef28bb2b63",
+      "ref-c0304901357051ba"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 243,
+    "original": "其政悶悶，其民淳淳；\n其政察察，其民缺缺。",
+    "translation": "政治宽缓不苛，民众淳厚；政治细密苛察，民众反显残缺巧诈。",
+    "notes": "“闷闷”〔义项1〕：不显明、浑厚而不苛细的样子，古代政治、修养语中可取此义，与心情烦闷的日常义分开。\n“淳淳”〔义项1〕：淳厚、质朴的样子，古代可用于民风、心性，与精明苛察相对。\n“察察”〔义项1〕：明察、分辨细密，古代也可含过分苛细、好作分别之意；具体褒贬由论述关系决定。\n“缺缺”〔义项1〕：缺损、不完备或狡黠不安的样子，古注有不同解释，常与淳淳等叠词对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9e8b23fc074eacd1",
+      "ref-c61bf0bfc6cacacb",
+      "ref-0a78b4b73d988151",
+      "ref-5fcfddc13cb97d07"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 244,
+    "original": "禍兮福之所倚，福兮禍之所伏。",
+    "translation": "祸，可能是福所倚之处；福，也可能潜伏着祸。",
+    "notes": "“倚”〔义项3〕：依靠、依存，古文可用来说明事物之间互相为条件的关系，与身体斜倚的动作义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-54ac752bcf38e03e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 245,
+    "original": "孰知其極？",
+    "translation": "谁知道它们最后的界限呢？",
+    "notes": "“极”〔义项3〕：尽头、界限或所能达到的最高处，古代可用于数量、空间与抽象能力的边界。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d350c522dadd8dc4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 246,
+    "original": "其無正。",
+    "translation": "它没有永远固定的一面。",
+    "notes": "“正”〔义项3〕：正当的准则、应取为本的标准，古文可名词化，与使端正的动词义分开。\n【文献校记】其无正的正有恒常准则等解释，属于问答脉络中的选义，不把它扩成对一切准则的统一否定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8bd6d13d1522c983"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "其无正的正有恒常准则等解释，属于问答脉络中的选义，不把它扩成对一切准则的统一否定。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 247,
+    "original": "正復為奇，\n善復為妖。",
+    "translation": "正常又可能转为奇异，善美又可能转为反常。",
+    "notes": "“奇”〔义项2〕：偏离通常准则、不正的事态，古代正奇对举可有此义；与军事出奇、奇数等用法不可混同。\n“妖”〔义项1〕：怪异、邪异或不祥的表现，古人可用来评价偏离其规范的事态，属于历史语义而非对现实对象的判断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0789838abf1ffef6",
+      "ref-8096219526d4e66d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 248,
+    "original": "人之迷，其日固久。",
+    "translation": "人陷于迷惑，已经很久了。",
+    "notes": "“固”〔义项1〕：确实、本来如此，作副词加强肯定语气；与坚固、固执、顽固等用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-134c1981313b2cb4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 249,
+    "original": "是以聖人方而不割，\n廉而不劌，\n直而不肆，\n光而不燿。",
+    "translation": "所以，圣人方正却不割伤人，有棱角却不刺伤，正直却不放肆，光明却不耀人。",
+    "notes": "“廉”〔义项2〕：本指器物的棱边、锋利边角，古代可借以形容方正、有棱角的品格；与廉洁不贪的用法分开。\n“刿”〔义项1〕：刺伤、割伤，古代可用于锐器作用，也可在比喻中表示伤人；与人名曹刿应区分。\n“肆”〔义项1〕：任意放纵、无所拘束，古代可形容言行超出恰当界限；与陈设、市肆的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8d88a1d6eb9ced52",
+      "ref-3da014f160b42328",
+      "ref-64dbe27a4744779c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 250,
+    "original": "治人事天，莫若嗇。",
+    "translation": "治理人、顺应天，没有比节制积养更合适的。",
+    "notes": "“嗇”〔义项1〕：爱惜、节省使用，古代可用于财力、精力与生命资源；与吝于帮助他人的贬义不必相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-80163f7ff6d2428d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 251,
+    "original": "夫唯嗇，是謂早服；\n早服謂之重積德；\n重積德則無不克，無不克則莫知其極；\n莫知其極，可以有國；\n有國之母，可以長久；\n是謂深根固柢，長生久視之道。",
+    "translation": "能节制，便早作涵养；早作涵养，就不断积德；积德深厚，便能克服困难；其作用难测，就能保国；掌握保国根本，便能长久。这叫深根固本、长养久视的道路。",
+    "notes": "“早服”〔义项1〕：及早服行、从顺所论的道，古注对服的对象与工夫有不同解释，是古代修养、政治论述的紧缩表达。\n“柢”〔义项1〕：树木的根部，古代常借深根固柢比喻根本稳固、能够长久。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-94a284b9202a1afc",
+      "ref-7d44fd9b3956387a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 252,
+    "original": "治大國，若烹小鮮。",
+    "translation": "治理大国，像烹调小鱼。",
+    "notes": "“小鲜”〔义项1〕：小鱼，鲜在这一古语中取鱼类之义，古代以烹小鱼为譬喻讨论治理时少扰动的原则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f866ac4d2d54c124"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 253,
+    "original": "以道莅天下，其鬼不神；",
+    "translation": "以道临治天下，鬼神就不显其扰害之力。",
+    "notes": "“莅”〔义项1〕：临、到而治理，古代常用于主持职务、治理一定地域，与仅到达某处的意思有侧重区别。\n“神”〔义项2〕：古人认为神灵所显示的灵异作用或不可测的力量，可名词化指其灵验；不等同于现代科学对某种力量的确认。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-47afd3ed1ff10b17",
+      "ref-4a65da786e689e19"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 254,
+    "original": "非其鬼不神，其神不傷人；",
+    "translation": "不是鬼神完全没有作用，而是其作用不伤人。",
+    "notes": "“神”〔义项2〕：古人认为神灵所显示的灵异作用或不可测的力量，可名词化指其灵验；不等同于现代科学对某种力量的确认。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0ff9a3ec0d23d11e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 255,
+    "original": "非其神不傷人，聖人亦不傷人。",
+    "translation": "不只是神不伤人，圣人也不伤人。",
+    "notes": "“神”〔义项2〕：古人认为神灵所显示的灵异作用或不可测的力量，可名词化指其灵验；不等同于现代科学对某种力量的确认。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-35e440a5e8562986"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 256,
+    "original": "夫兩不相傷，故德交歸焉。",
+    "translation": "双方不相伤，所以德的作用共同归于众人。",
+    "notes": "“归”〔义项2〕：归向、会聚到某一所在或根本，古代可用于水流、民众、万物等；与使者回报的职事义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f8b84123e3decc80"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 257,
+    "original": "大國者下流，\n天下之交。\n天下之牝，",
+    "translation": "大国像江海低处，是天下交汇之地，也像天下的母性。",
+    "notes": "“下”〔义项1〕：居于下位、以谦下态度相待，古代道家可用为主动取势、能受众流的德性表述，与强使别人居下不同。\n“牝”〔义项1〕：鸟兽的雌性，古代还可借指柔静、居下、能受的性质；与牡相对，不能把比喻都当作具体生理说明。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6f8db0aa7f44c4b2",
+      "ref-4ce05053da209aaf"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 258,
+    "original": "牝常以靜勝牡，以靜為下。",
+    "translation": "雌常以安静胜雄，因为安静而处下。",
+    "notes": "“牝”〔义项1〕：鸟兽的雌性，古代还可借指柔静、居下、能受的性质；与牡相对，不能把比喻都当作具体生理说明。\n“牡”〔义项1〕：鸟兽的雄性，古代可与牝对举，并借喻刚强、主动等性质；具体褒贬由所论关系决定。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-460801b1a6912695",
+      "ref-670cdb24664b96d0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 259,
+    "original": "故大國以下小國，\n則取小國；\n小國以下大國，則取大國。",
+    "translation": "所以，大国能向小国谦下，便可赢得小国；小国向大国谦下，便可获得大国的接纳。",
+    "notes": "“下”〔义项1〕：居于下位、以谦下态度相待，古代道家可用为主动取势、能受众流的德性表述，与强使别人居下不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bf04a2692e09b7e1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 260,
+    "original": "故或下以取，或下而取。",
+    "translation": "有的以谦下赢得人，有的以谦下得到接纳。",
+    "notes": "“下”〔义项1〕：居于下位、以谦下态度相待，古代道家可用为主动取势、能受众流的德性表述，与强使别人居下不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8274ebdf2c22899f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 261,
+    "original": "大國不過欲兼畜人，小國不過欲入事人。夫兩者各得其所欲，大者宜為下。",
+    "translation": "大国希望兼容养护众人，小国希望有所依托；要双方各得所愿，大的一方尤其应谦下。",
+    "notes": "“兼畜”〔义项1〕：兼并、容纳并加以养护，古代大国小国关系论述可用，具体政治方式须与时代制度相区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a379167e7bfca033"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 262,
+    "original": "道者萬物之奧。\n善人之寶，\n不善人之所保。",
+    "translation": "道，是万物深处的依归；是善人的珍宝，也是不善人的庇护。",
+    "notes": "“奥”〔义项1〕：室内深处、隐蔽而可依凭之所，古代可引申为万物有所归藏、庇护的根本；与奥妙形容词的用法相关而不完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-06439ca966d5e564"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 263,
+    "original": "美言可以市，尊行可以加人。",
+    "translation": "美好的言辞能取得认可，庄重的行为能使人受重。",
+    "notes": "“市”〔义项1〕：买、求取或使人接受，古代可作动词，与市场的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7fe504473ebcfdd6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 264,
+    "original": "人之不善，何棄之有？",
+    "translation": "人虽不善，又有什么理由就把他丢弃呢？",
+    "notes": "“何”〔义项2〕：什么、为什么、怎么，古代疑问代词或疑问副词。与“为”等词相连时，常构成对行为或原因的询问。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3b70039c3b4c028f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 265,
+    "original": "故立天子，置三公，\n雖有拱璧以先駟馬，不如坐進此道。",
+    "translation": "所以，立天子、设三公，即使献上拱抱的大璧和四马车礼，也不如把这条道献上。",
+    "notes": "“拱璧”〔义项1〕：两手拱持的大璧，古代用来形容贵重玉礼，不能仅从名称推定固定尺寸。\n“三公”〔义项1〕：古代高级辅政官的合称，不同朝代可指太师、太傅、太保，或太尉、司徒、司空等不同组合。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d7d9bdf08de6e36a",
+      "ref-e720f202ce2ee420"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 266,
+    "original": "古之所以貴此道者何？",
+    "translation": "古人为什么重视这条道呢？",
+    "notes": "“贵”〔义项1〕：看重、以为重要，形容词贵用作动词，古代论事常用来表示取舍先后。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6225114b403ce60f"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 267,
+    "original": "不曰以求得，有罪以免邪？故為天下貴。",
+    "translation": "不正因为循道有求可得、有罪可求免吗？所以它为天下所重。",
+    "notes": "“邪”〔义项1〕：通“耶”，句末表示疑问、反问或感叹；与邪正的形容词用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b74ed7e69efebc39"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 268,
+    "original": "為無為，事無事，味無味。",
+    "translation": "以无为而为，以少扰处事，以淡味为味。",
+    "notes": "“无为”〔义项1〕：不以外在的强制、造作来推动，而使事情自然成就。不同学派对其工夫和政治含义有不同安排，不等于完全没有行动。\n“无事”〔义项1〕：不以繁苛措施、刻意私意制造事务，古代道家政治论述常用；与客观上完全没有工作、事情的意思不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ee0192b7d20ca96e",
+      "ref-0e2f85efbfad19c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 269,
+    "original": "大小多少，報怨以德。",
+    "translation": "把小事看得重要，把少量看得值得留心；以德回应怨恨。",
+    "notes": "“德”〔义项1〕：人的品行、操守及由此表现出的伦理品质。古代政治论述中也可涉及施政给人的恩惠及影响。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-6a49110c91bfdf65"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 270,
+    "original": "圖難於其易，為大於其細；天下難事必作於易，天下大事必作於細。",
+    "translation": "谋划困难，要从容易处着手；成就大事，要从细小处做起。天下难事起于易处，大事起于细处。",
+    "notes": "“易”〔义项4〕：容易、难度较小，常与难相对；与平坦地形、交换、改变等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a23b637797405131"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 271,
+    "original": "是以聖人終不為大，故能成其大。",
+    "translation": "所以，圣人始终不自逞为大，反能成就其大。",
+    "notes": "“大”〔义项2〕：自认为广大、高贵或了不起，形容词大作意动或谓语，古文常用于是否矜夸自身的论述。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e19bb7b946416750"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 272,
+    "original": "夫輕諾必寡信，多易必多難。",
+    "translation": "轻率承诺，必难守信；把事情都看得太容易，反会遇到许多困难。",
+    "notes": "“寡信”〔义项1〕：很少守信、难得兑现承诺，寡表示少，古代可用于对言语承诺的评价。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-aaa3cdfb4e0965fd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 273,
+    "original": "是以聖人猶難之，\n故終無難矣",
+    "translation": "所以，圣人仍把难处认真对待，因而最后较少陷于困难。",
+    "notes": "“难”〔义项1〕：认为困难、把某事看作难事，形容词作意动；与客观说明艰难程度的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-50edac6b122413c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 274,
+    "original": "其安易持，其未兆易謀。\n其脆易泮，其微易散。\n為之於未有，\n治之於未亂。",
+    "translation": "安定时易保持，征兆未现时易谋划；脆弱时易分解，细微时易消散。应在问题未形成前处理，在混乱未出现前治理。",
+    "notes": "“泮”〔义项1〕：散开、解体，古书常与判、散等意义相联系；与学校泮宫的专名义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ae71071ea52fbae7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 275,
+    "original": "合抱之木，生於毫末；九層之臺，起於累土；千里之行，始於足下。",
+    "translation": "合抱的大树，从细芽生起；九层高台，从一筐筐土筑起；千里远行，从脚下起步。",
+    "notes": "“毫末”〔义项1〕：毫毛的末端，借指十分微小的事物或初始状态，与事物生长、事业积累的论述相联系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1dcf77bf0f9987ce"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 276,
+    "original": "為者敗之，執者失之。",
+    "translation": "强行造作会败坏，执持不放会失去。",
+    "notes": "“执”〔义项2〕：拘执、强行把持，古代修养论可用于固守某种方式而不知变化，与拿持实物的本义有引申关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9e84d180893d470c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 277,
+    "original": "是以聖人無為故無敗，無執故無失。",
+    "translation": "所以，圣人不妄为，便少有败坏；不强执，便少有失落。",
+    "notes": "“执”〔义项2〕：拘执、强行把持，古代修养论可用于固守某种方式而不知变化，与拿持实物的本义有引申关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7333c660a5214b6b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 278,
+    "original": "民之從事，常於幾成而敗之。\n慎終如始，則無敗事。",
+    "translation": "人们办事，常在将成时失败；临到末尾像开头一样谨慎，就能避免这类失败。",
+    "notes": "“几”〔义项2〕：接近、差一点，古代可用于事情即将完成等状态；与问数量多少的几不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7405f1bc7a722fa8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 279,
+    "original": "是以聖人欲不欲，不貴難得之貨；\n學不學，復眾人之所過。\n以輔萬物之自然，而不敢為。",
+    "translation": "因此，圣人所追求的是不贪求，不看重稀有财货；所学的是去掉执著之学，纠正众人的偏过；辅助万物自己生长，不敢强作主宰。",
+    "notes": "“自然”〔义项1〕：自己如此、不待外在强作而成，古代道家重要概念；不专指现代与人类社会相对的大自然环境。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-9bc9ca6c0554cd52"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 280,
+    "original": "古之善為道者，非以明民，將以愚之。",
+    "translation": "古代善于行道的人，不是用智巧启发民众，而是使他们保持朴实少机心。",
+    "notes": "“明”〔义项4〕：使人明白、使掌握知识，古代可用作使动，与自己明察的能力义分开。\n“愚”〔义项1〕：使不知道、使不明白，用作使动，古代论兵可涉及不使士卒事先知晓全部部署；与直接称人愚笨的形容词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-848d19f30e349400",
+      "ref-48432f4459310fed"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 281,
+    "original": "民之難治，以其智多。",
+    "translation": "民众难治理，是因为智巧太多。",
+    "notes": "“智”〔义项2〕：巧智、计算利害的机心和智虑，古代道家批评人为智巧时可取此义；与一般明辨事理的智慧不必同义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-186cbe09bb283243"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 282,
+    "original": "故以智治國，國之賊，\n不以智治國，國之福。",
+    "translation": "所以，以机智权巧治国，是国家的祸害；不用机智权巧治国，是国家的福分。",
+    "notes": "“智”〔义项2〕：巧智、计算利害的机心和智虑，古代道家批评人为智巧时可取此义；与一般明辨事理的智慧不必同义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a84f68230b425588"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 283,
+    "original": "知此兩者亦稽式。常知稽式，是謂玄德。玄德深矣，遠矣，\n與物反矣，\n然後乃至大順。",
+    "translation": "懂得这两方面，也就是懂得可参验的准则；常把握准则，叫玄德。玄德深远，与俗常趋向相反，然后才达于大顺。",
+    "notes": "“稽式”〔义项1〕：可以考察、遵循的法式，或把某种关系作为考核的准则，古代修养、治国论述的用语，稽有考核义。\n“玄德”〔义项1〕：深远而不外显、自然而不自居的德，古代道家常以生养而不占有、成就而不主宰等说明其性质。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-351e9e8b825123d4",
+      "ref-1b5198064ff5518a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 284,
+    "original": "江海所以能為百谷王者，以其善下之，故能為百谷王。是以欲上民，必以言下之。欲先民，必以身後之。",
+    "translation": "江海能成为百谷之王，因它善处低下。想居民众之上，言辞须谦下；想走在民众之前，自身须退后。",
+    "notes": "“下”〔义项1〕：居于下位、以谦下态度相待，古代道家可用为主动取势、能受众流的德性表述，与强使别人居下不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d8958de61c52f3ef"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 285,
+    "original": "是以聖人處上而民不重，處前而民不害。",
+    "translation": "所以，圣人居上而不使人感到压迫，居前而不使人受到伤害。",
+    "notes": "“重”〔义项3〕：使人觉得沉重、形成负担，古文可用来形容居上位者对民众的影响；与重视、重量的名词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-675246a682155f5e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 286,
+    "original": "是以天下樂推而不厭，",
+    "translation": "因此，天下愿意推戴，并不厌弃。",
+    "notes": "“厌”〔义项2〕：厌倦、感到满足而不再愿意接近某事物；可用于论学习、交往等。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-92525009c888c69b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 287,
+    "original": "以其不爭，故天下莫能與之爭。",
+    "translation": "因为不争，所以天下没有谁能与他相争。",
+    "notes": "“争”〔义项1〕：争取、争夺，或与他人竞争高下，古代可用于名位、财物和行动先后；不专指口头争吵。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f331cba20e6de4b8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 288,
+    "original": "天下皆謂我道大，似不肖。",
+    "translation": "天下都说我的道很大，好像不像通常的样子。",
+    "notes": "“肖”〔义项1〕：像、相似，古代不肖有时仅指不像某种具体形象，不必一律取德行不好的义。\n【文献校记】不肖的肖取相像义，与常见才德不足的不肖须区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3d038c496437205d"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "不肖的肖取相像义，与常见才德不足的不肖须区别。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 289,
+    "original": "夫唯大，故似不肖。",
+    "translation": "正因为大，所以显得不像惯常的东西。",
+    "notes": "“肖”〔义项1〕：像、相似，古代不肖有时仅指不像某种具体形象，不必一律取德行不好的义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-09a2a880c117bdc6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 290,
+    "original": "若肖，久矣其細也夫！",
+    "translation": "如果只像某种寻常东西，早就会变得狭小了。",
+    "notes": "“肖”〔义项1〕：像、相似，古代不肖有时仅指不像某种具体形象，不必一律取德行不好的义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-af37e47c4b84c596"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 291,
+    "original": "我有三寶，持而保之。一曰慈，二曰儉，三曰不敢為天下先。",
+    "translation": "我有三件珍宝，持守保全：慈爱，节俭，不敢争作天下最先。",
+    "notes": "“慈”〔义项1〕：怜爱、爱护生命，古代可用于父母待子女，也可扩展为待人、用兵中的不忍与关怀。\n“俭”〔义项1〕：节约、不奢侈，古代既可用于财用，也可涉及欲求、施政的节制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a870abb4145edeb0",
+      "ref-9b3ac9fb701743d3"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 292,
+    "original": "慈故能勇，\n儉故能廣，\n不敢為天下先，故能成器長。",
+    "translation": "有慈爱才有真正的勇，有节俭才有广裕，不争先才可能成为众事之长。",
+    "notes": "“慈”〔义项1〕：怜爱、爱护生命，古代可用于父母待子女，也可扩展为待人、用兵中的不忍与关怀。\n“俭”〔义项1〕：节约、不奢侈，古代既可用于财用，也可涉及欲求、施政的节制。\n“器长”〔义项1〕：主持一类事务、统领群体的长者或长官，古注对器、长的分读与连读有不同说法。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e6e84c8998fcbb7c",
+      "ref-175fe6a7fe739a16",
+      "ref-5bed3d87bac1a32c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 293,
+    "original": "今舍慈且勇，\n舍儉且廣，舍後且先，死矣！",
+    "translation": "若舍慈而逞勇，舍俭而求广，舍退后而争先，就走向危险。",
+    "notes": "“慈”〔义项1〕：怜爱、爱护生命，古代可用于父母待子女，也可扩展为待人、用兵中的不忍与关怀。\n“俭”〔义项1〕：节约、不奢侈，古代既可用于财用，也可涉及欲求、施政的节制。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-67e074f06fd507d9",
+      "ref-393ee9dca7eea473"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 294,
+    "original": "夫慈以戰則勝，\n以守則固。",
+    "translation": "慈爱用于战则可胜，用于守则能固。",
+    "notes": "“慈”〔义项1〕：怜爱、爱护生命，古代可用于父母待子女，也可扩展为待人、用兵中的不忍与关怀。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-09e89d4deed621df"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 295,
+    "original": "天將救之，以慈衛之。",
+    "translation": "天若要救助，也以慈爱来护卫。",
+    "notes": "“慈”〔义项1〕：怜爱、爱护生命，古代可用于父母待子女，也可扩展为待人、用兵中的不忍与关怀。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-5d6b34b8805d672c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 296,
+    "original": "善為士者不武，\n善戰者不怒，\n善勝敵者不與，\n善用人者為之下，",
+    "translation": "善于为士者不逞武，善战者不愤怒，善胜敌者不争斗，善用人者甘居人下。",
+    "notes": "“与”〔义项4〕：与人相争、抗衡，古代可用作动词；与给予、参与以及句末语气词的用法分开。\n“下”〔义项1〕：居于下位、以谦下态度相待，古代道家可用为主动取势、能受众流的德性表述，与强使别人居下不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-83d006cf696ede93",
+      "ref-b259a83e14930d6c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 297,
+    "original": "是謂不爭之德，是謂用人之力，\n是謂配天古之極。",
+    "translation": "这叫不争之德，叫借重众人的力量，叫与天相配，是古来极高的境界。",
+    "notes": "“配”〔义项1〕：相配、相参，与某种对象在德行、功用或地位上相应。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1f4f0fce04c35f56"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 298,
+    "original": "用兵有言﹕「吾不敢為主而為客，不敢進寸而退尺。」",
+    "translation": "用兵者说：“我不敢主动挑起而宁愿被动应对，不敢抢进一寸而宁愿退让一尺。”",
+    "notes": "“主”〔义项2〕：主动挑起争战、先行进攻的一方，古代主客对举的部分论述如此用；与据守本境的地理性主方须分辨。\n“客”〔义项2〕：不先挑起争战、等待对方行动而后应战的一方，古代主客对举可有此义；与进入敌国作战的地理性客方不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d3e72010d279d7a1",
+      "ref-214a65f8c0ea88bf"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 299,
+    "original": "是謂行無行，\n攘無臂，扔無敵，\n執無兵。\n禍莫大於輕敵，輕敵幾喪吾寶。\n故抗兵相加，哀者勝矣。",
+    "translation": "这叫行动而不显阵势，奋臂而不逞臂，面对敌而不先树敌，持兵而不炫兵。祸患莫大于轻敌，轻敌几乎会失去我的慈爱之宝。因此，两军相当而交战，怀悲悯、不得已的一方更有胜机。",
+    "notes": "“行”〔义项4〕：行列、军阵的组织，古代可用作名词，与走路、施行的动词义不同。\n“扔”〔义项1〕：牵拉、强使对方跟从，古代有此用法；与现代抛扔物品的常用义不同。\n“抗”〔义项1〕：举、相当或对抗，古代抗兵可指举兵相加、双方用兵相当的情势，具体取义须结合句法。\n“哀”〔义项2〕：哀伤、哀悯或因伤害而悲惧的心情，古代论战语有不忍残杀、悲愤应敌等解释传统，须区别于恃强好杀的心态。\n【文献校记】哀者有哀悯、不忍、受侵而悲愤等不同解释，行无行等文字也有异说；通用词条不代替该处章句核校。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-2c3a69872ebc58c4",
+      "ref-cf2f52ae73b56c20",
+      "ref-4e37a8ef99701358",
+      "ref-288a18aca5d6bc44"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "哀者有哀悯、不忍、受侵而悲愤等不同解释，行无行等文字也有异说；通用词条不代替该处章句核校。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 300,
+    "original": "吾言甚易知，甚易行。",
+    "translation": "我的话很容易理解，也很容易实行。",
+    "notes": "“易”〔义项4〕：容易、难度较小，常与难相对；与平坦地形、交换、改变等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-0814a974a0cd907e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 301,
+    "original": "天下莫能知，莫能行。",
+    "translation": "天下却没有谁真正懂得、真正实行。",
+    "notes": "“行”〔义项1〕：实行、施行，使某种道理、制度或计划见诸行动；与行走、行列等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b6dcc5b2306a9850"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 302,
+    "original": "言有宗，事有君。",
+    "translation": "言语有根本，事情有主旨。",
+    "notes": "“宗”〔义项2〕：根本主旨、统摄言论的中心，与宗族、事物生成本源的用法有所区别。\n“君”〔义项1〕：居支配地位者、起主导作用的因素，由君主称谓引申而来，可用来表示诸种力量之间的主从关系。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-59cf2cddabbee902",
+      "ref-055c56f1faec4a5c"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 303,
+    "original": "夫唯無知，是以不我知。",
+    "translation": "正因为人们不知这个根本，所以不了解我。",
+    "notes": "“知”〔义项2〕：知道、理解、认识。既可指获得知识，也可指辨明人物、事理，与通“智”的智慧义应分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-107c15f0f3c53a9b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 304,
+    "original": "知我者希，則我者貴。",
+    "translation": "理解我的人少，效法我的人便显得可贵。",
+    "notes": "“希”〔义项1〕：通“稀”，少、不多；与希望、希求的动词义不同。\n“则”〔义项3〕：以某人或某事为法则、效法，古代准则名词转作动词；与连词于是、就不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4f26828c4f426972",
+      "ref-071cb9449aa0fdf7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 305,
+    "original": "是以聖人被褐懷玉。",
+    "translation": "所以，圣人外穿粗衣，怀中有美玉。",
+    "notes": "“褐”〔义项1〕：粗布或粗毛织成的衣服，古代常作为平民、贫者衣着的代表，具体材质随文献而异。\n“怀玉”〔义项1〕：怀藏美玉，古代以玉比喻德行、才华，可用来说明外表朴素而内有可贵之质。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-af944dcf49b61157",
+      "ref-c71da1c817a64c20"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 306,
+    "original": "知不知上，不知知病。",
+    "translation": "知道自己有所不知，是高明；不知却自以为知，是缺失。",
+    "notes": "“病”〔义项1〕：毛病、缺点，指事理、言行中不完善或失当的地方，由疾病义引申而来，不等同于医学诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b09f1a840f089773"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 307,
+    "original": "夫唯病病，是以不病。",
+    "translation": "正因为把这种毛病看作毛病，才能不受它困扰。",
+    "notes": "“病”〔义项2〕：认为某种状态有弊病、以此为患，病用作意动或动词；与直接指缺点、疾病的名词义分开。\n“病”〔义项1〕：毛病、缺点，指事理、言行中不完善或失当的地方，由疾病义引申而来，不等同于医学诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-a49050e028cc51d5",
+      "ref-1da7aaebd7d2cac1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 308,
+    "original": "聖人不病，以其病病，",
+    "translation": "圣人没有这种毛病，是因为正视它，",
+    "notes": "“病”〔义项2〕：认为某种状态有弊病、以此为患，病用作意动或动词；与直接指缺点、疾病的名词义分开。\n“病”〔义项1〕：毛病、缺点，指事理、言行中不完善或失当的地方，由疾病义引申而来，不等同于医学诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-346f7ea154293d43",
+      "ref-95df4d3891a70c02"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 309,
+    "original": "是以不病。",
+    "translation": "因此，才能免于这种毛病。",
+    "notes": "“病”〔义项1〕：毛病、缺点，指事理、言行中不完善或失当的地方，由疾病义引申而来，不等同于医学诊断。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-3a937f1173d640c6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 310,
+    "original": "民不畏威，則大威至。",
+    "translation": "民众不再畏惧威压，真正重大的危险就会到来。",
+    "notes": "“威”〔义项1〕：令人敬畏的威势、权威，也可指以刑罚等形成的震慑力量；与武力强弱的具体衡量不完全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-485fd678e5395237"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 311,
+    "original": "無狎其所居，無厭其所生。",
+    "translation": "不要逼窄他们的居处，不要压迫他们的生计。",
+    "notes": "“狎”〔义项1〕：逼迫、使狭窄，古书中有以狎读作狭、解释为侵迫的传统；与亲狎、轻慢的常见义须区别。\n“厌”〔义项4〕：压、压迫，使人生活受到挤压，古书与压有通用关系；与自身厌倦、满足的义项不同。\n【文献校记】狎、狭及厌、压等释读关系有传本、古注依据，未把相关字在所有场景下相互替换。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f81ceb51b5e977ce",
+      "ref-11cd3de089dbf35e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "狎、狭及厌、压等释读关系有传本、古注依据，未把相关字在所有场景下相互替换。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 312,
+    "original": "夫唯不厭，\n是以不厭。",
+    "translation": "正因为不压迫民众，才不会被民众厌弃。",
+    "notes": "“厌”〔义项4〕：压、压迫，使人生活受到挤压，古书与压有通用关系；与自身厌倦、满足的义项不同。\n“厌”〔义项2〕：厌倦、感到满足而不再愿意接近某事物；可用于论学习、交往等。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-acd021372b15244e",
+      "ref-7ebcabe7f01680d4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 313,
+    "original": "是以聖人自知不自見，\n自愛不自貴；",
+    "translation": "所以，圣人自知却不自炫，自爱却不自贵。",
+    "notes": "“见”〔义项1〕：通“现”，显现、显露出来。作动词时与看见、拜见等义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c6207e15a013d1b6"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 314,
+    "original": "故去彼取此。",
+    "translation": "因此，去掉自炫、自贵，取自知、自爱。",
+    "notes": "“去”〔义项1〕：除去、使不再存在。与离开某地的“去”义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ad22536e0bc0893a"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 315,
+    "original": "勇於敢則殺，\n勇於不敢則活。",
+    "translation": "勇于冒进，容易招杀祸；勇于不妄进，则能保生。",
+    "notes": "“敢”〔义项1〕：敢为、勇于采取行动，古代也可侧重不顾危险的决断；与谦辞敢问所表的敬意用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b4687a3a40bbced8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 316,
+    "original": "此兩者，或利或害。",
+    "translation": "这两种，都须辨明其中利害。",
+    "notes": "“或”〔义项2〕：无定代词，表示有的、有些人或事物，常用于列举不同情形；与或许的推测语气不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1d9eb721a46e6220"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 317,
+    "original": "天之所惡，孰知其故？",
+    "translation": "天所厌弃的，谁能尽知其缘故呢？",
+    "notes": "“恶”〔义项1〕：憎恶、厌弃，作动词；与表示坏、恶劣的形容词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d2320693fc669b74"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 318,
+    "original": "是以聖人猶難之。",
+    "translation": "所以，圣人也把这事看得慎重而难断。",
+    "notes": "“难”〔义项1〕：认为困难、把某事看作难事，形容词作意动；与客观说明艰难程度的用法不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ebbd86f5c80107c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 319,
+    "original": "天之道，不爭而善勝，\n不言而善應，\n不召而自來，\n繟然而善謀。",
+    "translation": "天道不争却善胜，不言却善应，不召却自来，从容却善谋。",
+    "notes": "“繟然”〔义项1〕：宽舒、不紧迫的样子，古代可用于形容动作或谋虑从容而有成效。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ec028047a5f0efcc"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 320,
+    "original": "天網恢恢，疏而不失。",
+    "translation": "天网广大，网眼虽疏，却不遗漏。",
+    "notes": "“恢恢”〔义项1〕：广大、疏阔的样子，古代可用于天地、法网等比喻，与恢复的动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-089637e08bd6d50b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 321,
+    "original": "民不畏死，奈何以死懼之？",
+    "translation": "民众已经不怕死，怎么还能只用死来恐吓他们？",
+    "notes": "“惧”〔义项1〕：使人害怕、威吓，古文可带人作对象；与自身恐惧的状态义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-bd8f1621860172b4"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 322,
+    "original": "若使民常畏死，而為奇者，吾得執而殺之，孰敢？",
+    "translation": "如果民众正常珍惜生命，而有人作乱，我把他拘捕处死，还有谁敢呢？",
+    "notes": "“奇”〔义项2〕：偏离通常准则、不正的事态，古代正奇对举可有此义；与军事出奇、奇数等用法不可混同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-26e3f80e6b17dbeb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 323,
+    "original": "常有司殺者殺，夫代司殺者殺，是謂代大匠斲。\n夫代大匠斲者，希有不傷其手矣。",
+    "translation": "常有负责杀罚的来行杀罚，代替他杀，像代替大木匠砍木；这样的人，很少不伤自己的手。",
+    "notes": "“斲”〔义项1〕：砍削、斫木，古代木工用语，亦写作斫等字；与一般雕饰的工序名称有所区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-fc78ef06817f00d0"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 324,
+    "original": "民之饑，以其上食稅之多，是以饑。",
+    "translation": "民众饥饿，因为居上者取税太多，所以挨饿。",
+    "notes": "“税”〔义项1〕：政权向居民征收的钱谷、物品等财用，具体税目、税率、征收对象随时代制度变化。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-ca3a8dc0ea5584b9"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 325,
+    "original": "民之難治，以其上之有為，是以難治。",
+    "translation": "民众难治，因为居上者妄为太多，所以难治。",
+    "notes": "“有为”〔义项1〕：以刻意造作、强力干预等方式行事，古代道家常与无为相对；这一讨论中的有为不等于日常褒称事业有成。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-26320e446defc375"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 326,
+    "original": "民之輕死，以其上求生之厚，是以輕死。",
+    "translation": "民众看轻死亡，因为居上者过度追求自己的厚养，所以不畏死。",
+    "notes": "“厚”〔义项2〕：程度过多、分量过重，古代可用于财用、自奉、求生等程度，与厚待他人的行为义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-7812aba11d0bfddb"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 327,
+    "original": "夫唯無以生為者，是賢於貴生。",
+    "translation": "只有不把求生变成强作的人，才胜过过分贵生的人。",
+    "notes": "“贵”〔义项1〕：看重、以为重要，形容词贵用作动词，古代论事常用来表示取舍先后。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e474ad83843a88f8"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 328,
+    "original": "人之生也柔弱，其死也堅強。",
+    "translation": "人活着时柔软，死后趋于僵硬。",
+    "notes": "“柔”〔义项2〕：柔弱、不强，与强、刚相对。用于人的资质、性格时不必带有道德贬义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e35eb9e79dd58c88"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 329,
+    "original": "萬物",
+    "translation": "万物，",
+    "notes": "“万物”〔义项1〕：一切事物、生物的总称，万表示极多而非精确的一万；古代哲学常借以称说世界中纷繁的存在。\n【文献校记】本段仅万物，承接后文草木之生死对举。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d9239a698222b574"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "本段仅万物，承接后文草木之生死对举。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 330,
+    "original": "草木之生也柔脆，其死也枯槁。",
+    "translation": "草木活着时柔嫩，死后便枯槁。",
+    "notes": "“枯槁”〔义项1〕：草木失去水分、干枯的状态，古代也可比喻人的形体衰瘦。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-c2c3fec3c702d6a1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 331,
+    "original": "故堅強者死之徒，柔弱者生之徒。",
+    "translation": "因此，僵硬强固偏向死的一边，柔和有韧性偏向生的一边。",
+    "notes": "“徒”〔义项2〕：同类、属于某一类的人或物，古代生之徒、死之徒等结构可用；与步兵、徒步等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8ca68004e7ec7069"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 332,
+    "original": "是以兵強則不勝，\n木強則兵。",
+    "translation": "所以，恃强的军队不能常胜，硬挺的树木容易遭砍伐。",
+    "notes": "“兵”〔义项1〕：战争、军事行动或用兵之事，古代论兵常以此统称有关军队、作战与国家动员的事务，不只指士兵个人。\n【文献校记】木强则兵的兵字有被伐、折损等不同解释，未据此给兵字建立无条件通用的折断义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1b2af1cb81f46cc7"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "木强则兵的兵字有被伐、折损等不同解释，未据此给兵字建立无条件通用的折断义。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 333,
+    "original": "強大處下，\n柔弱處上。",
+    "translation": "强大沉重者在下，柔弱新生者在上。",
+    "notes": "“处”〔义项1〕：居住、停留或安处于某地、某种情境，古代可作动词，与处置事务的动作义分辨。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-8ee1a4d66ce330ee"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 334,
+    "original": "天之道，其猶張弓與？",
+    "translation": "天道，不像拉弓时的调节吗？",
+    "notes": "“张”〔义项1〕：拉开、展开，原可用于弓弦、网具，古代亦可与收缩相对描述势力或事物的扩张。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-93344bad409cfa70"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 335,
+    "original": "高者抑之，下者舉之；有餘者損之，不足者補之。",
+    "translation": "高的压下，低的抬起；多余的减去，不足的补上。",
+    "notes": "“抑”〔义项2〕：向下压、压低，古代可用于器物、姿态或数量高下的调节，与或者的选择虚词义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-51f058c726554452"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 336,
+    "original": "天之道，損有餘而補不足。",
+    "translation": "天道，是减有余、补不足。",
+    "notes": "“损”〔义项1〕：减少、减去，使数量、欲求或人为活动降低，与增益相对；也可表示受到损害，具体对象决定侧重。\n“补”〔义项2〕：增添不足、填补缺失，古代既用于衣物修补，也用于力量、数量等的补益。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-829264c73c408d0c",
+      "ref-52cb07bcf149ca80"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 337,
+    "original": "人之道則不然，\n損不足以奉有餘。",
+    "translation": "人间做法却常相反，减损不足者，去供奉已有余者。",
+    "notes": "“损”〔义项1〕：减少、减去，使数量、欲求或人为活动降低，与增益相对；也可表示受到损害，具体对象决定侧重。\n“奉”〔义项1〕：供给、供养，古代可名词化指所需供应、用度；与奉承、尊奉等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-b554857f3a7322e5",
+      "ref-8feaab89b6522caa"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 338,
+    "original": "孰能有餘以奉天下？唯有道者。",
+    "translation": "谁能拿自己的余裕来奉献天下？只有有道的人。",
+    "notes": "“奉”〔义项1〕：供给、供养，古代可名词化指所需供应、用度；与奉承、尊奉等用法分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e01f05e921f3b8c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 339,
+    "original": "是以聖人為而不恃，功成而不處，其不欲見賢。",
+    "translation": "所以，圣人作为而不倚恃，功成而不据有，不愿炫示贤能。",
+    "notes": "“处”〔义项2〕：据有、居于某一成就或地位而自以为有功，古代否定表达常表示不据功自居，与单纯居住的用法不同。\n【文献校记】功成而不处按不自居理解，具体字词关系保留与居义的比对。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-92a82074e8e90543"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "功成而不处按不自居理解，具体字词关系保留与居义的比对。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 340,
+    "original": "天下莫柔弱於水，而攻堅強者，莫之能勝，其無以易之。",
+    "translation": "天下没有比水更柔弱的，而用来攻坚，少有能胜过它的，因为没有什么能替代它这种作用。",
+    "notes": "“易”〔义项8〕：改变、更换、替代，古代可用于事物或方法之间的交换，与容易的形容词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-1c5ebf3bc0f51bc5"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 341,
+    "original": "弱之勝強，柔之勝剛，天下莫不知莫能行。",
+    "translation": "弱可胜强、柔可胜刚，天下没有不知道的，却少有人真正实行。",
+    "notes": "“柔”〔义项2〕：柔弱、不强，与强、刚相对。用于人的资质、性格时不必带有道德贬义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-038ba654c3372231"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 342,
+    "original": "是以聖人云﹕「受國之垢，是謂社稷主；受國不祥，是為天下王。」正言若反。",
+    "translation": "所以圣人说：“能承担国家的污垢，才可为社稷之主；能承担国家的灾难，才可为天下王。”正当的话，听来像相反。",
+    "notes": "“垢”〔义项1〕：本指污垢，引申为受指责的耻辱、别人不愿承担的恶名，古代政治论述可用。\n“社稷”〔义项1〕：社是土地神，稷是谷神，合称国家重要祭祀对象，后借指国家、政权与公共秩序。\n“反”〔义项3〕：反面、与通常所见相反，古代可用于言语、事势等；与返归的动作义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-d8beecd5a92f5bbf",
+      "ref-ff94b6a736fffb6b",
+      "ref-68fbfcdd0352f465"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 343,
+    "original": "和大怨，必有餘怨，\n安可以為善？",
+    "translation": "调解大怨，仍可能留下余怨，怎么能算尽善呢？",
+    "notes": "“和”〔义项2〕：调解、使相争双方和解，古文可用作及物动词，与声音协调、情感合度的状态义分开。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f4baa944efcf7c55"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 344,
+    "original": "是以聖人執左契，\n而不責於人。有德司契，\n無德司徹。\n天道無親，常與善人。",
+    "translation": "所以，圣人持有债券的左半，却不苛责他人。有德者重守契约，无德者只求征取。天道无私亲，常与行善者相应。",
+    "notes": "“左契”〔义项1〕：古代分合契约中的左半契，传统多联系债权凭证，也有从守信合契解释的古注。具体执持方式与权利关系须按契券制度区别。\n“责”〔义项1〕：索取、责求归还或履行，古代可用于债务、约定等；与责骂的用法分开。\n“彻”〔义项1〕：征收、取得赋税等财用，古代可以主征敛之职比喻不断索取的行为；与撤除、贯通的普通动词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e12d3ad04a596474",
+      "ref-7c965654d0876394",
+      "ref-6d29d6beb2418b20"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 345,
+    "original": "小國寡民，",
+    "translation": "国家小，民众少。",
+    "notes": "“寡”〔义项1〕：数量少、缺少，古代可形容人口、兵力等，与众相对；与寡妇、寡人等固定称谓不全相同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-98a9b854e5425900"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 346,
+    "original": "使有什伯之器而不用，\n使民重死而不遠徙。\n雖有舟輿，無所乘之；雖有甲兵，無所陳之。",
+    "translation": "虽有能抵十人百人之力的器具，却不用；使民众珍惜生命，不远迁。虽有船车，无须乘坐；虽有兵甲，无须陈用。",
+    "notes": "“什伯”〔义项1〕：十、百，古文也可表示十倍、百倍或一定规模的编组；伯与百有通写关系，具体组合须按名物、数量条件辨别。\n【文献校记】什伯之器的器物所指有高效工具、十百人使用之器等不同解释，未指定为某一种现代机械。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-dac802e681403cdd"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": [
+      "什伯之器的器物所指有高效工具、十百人使用之器等不同解释，未指定为某一种现代机械。"
+    ]
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 347,
+    "original": "使人復結繩而用之，",
+    "translation": "使人回到结绳记事的生活。",
+    "notes": "“结绳”〔义项1〕：用绳结记录事务的古代记事方式传说，传统常与后来的书契相对，诗文亦用来想象较为朴简的生活秩序。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-f31ca5c69599cdca"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 348,
+    "original": "甘其食，美其服，安其居，樂其俗。鄰國相望，雞犬之聲相聞，民至老死，不相往來。",
+    "translation": "觉得食物甘美、衣服好看、居处安稳、习俗可乐。邻国互相望见，鸡犬相闻，人们直到老死也不相往来。",
+    "notes": "“甘”〔义项1〕：以所食为甘美，形容词甘用作意动，古代可用于饮食与生活满足的描述。\n“美”〔义项1〕：认为美好、以某物为美，形容词美作意动；与描述客观外貌的美及赞美的动作义须按句法区分。\n“安”〔义项2〕：以某种住所、生活状态等为安适、满足，形容词安作意动；与使别人安定的使动义不同。\n“乐”〔义项1〕：喜爱、以某事为快乐，可带人、事或动作作对象；与音乐的名词义不同。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-aa2902d26a39e2c0",
+      "ref-9f48e6df2247d31e",
+      "ref-8a949d1fce9b7695",
+      "ref-d498ffcb97acef0e"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 349,
+    "original": "信言不美，\n美言不信。",
+    "translation": "真实可信的话，不一定漂亮；漂亮动听的话，不一定可信。",
+    "notes": "“信”〔义项7〕：真实、可信，古文可以形容言辞、事实的可信程度；与以诚实守约为德目的名词性用法有别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-de4b396d50e030c1"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 350,
+    "original": "善者不辯，辯者不善。",
+    "translation": "善于行道的人不逞口辩，专逞口辩的人未必真善。",
+    "notes": "“辩”〔义项2〕：用言辞辨析、争论，古代有时偏指以言语求胜的行为；与辨别事理的认知活动须按论述区别。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-00b26ec6417f47ed"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 351,
+    "original": "知者不博，\n博者不知。",
+    "translation": "真正明白者不以杂多自夸，只求杂多者未必真正明白。",
+    "notes": "“博”〔义项1〕：广泛、知道或收集得多，古代可与精、真知等相对讨论，不专指赌博之博。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-4085bd14a483fa88"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 352,
+    "original": "聖人不積，\n既以為人己愈有，\n既以與人己愈多。",
+    "translation": "圣人不把财富功用只积给自己；越为他人做事，自己越充实；越给予他人，自己越有余。",
+    "notes": "“与”〔义项3〕：给予、付给别人，可用于财物、帮助或机会等；与参与、赞许及句末语气词分义。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-57e4991619b46d60"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  },
+  {
+    "bookId": "classic-laozi",
+    "passageIndex": 353,
+    "original": "天之道，利而不害；\n聖人之道，為而不爭。",
+    "translation": "天道使万物得益而不加害；圣人有所作为，却不争夺。",
+    "notes": "“道”〔义项1〕：事物或行为所遵循的原则、途径。在伦理论述中，常指修养、处事或治理的正当准则。",
+    "status": "AI独立撰写，待人工审校",
+    "commercialReferences": [],
+    "lexicalReferenceIds": [
+      "ref-e30ee0aba755682b"
+    ],
+    "annotationFormat": "neutral-lexical-senses-v1",
+    "textualNotes": []
+  }
+]

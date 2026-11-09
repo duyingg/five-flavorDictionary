@@ -1,0 +1,1866 @@
+[
+  {
+    "path": "analysis_options.yaml",
+    "sha256": "0e851fecf1b9c210c0e5be7dc29c5385db2566b3624b90595c8b00d31f1ddaf5"
+  },
+  {
+    "path": "android/app/build.gradle.kts",
+    "sha256": "f74ca81057abc39284686cd0aaf46829ee7b47587938aacedec38885d6937d08"
+  },
+  {
+    "path": "android/app/src/debug/AndroidManifest.xml",
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c"
+  },
+  {
+    "path": "android/app/src/main/AndroidManifest.xml",
+    "sha256": "3cf1b4c0cb421a304f04fb5231a813eb890cc982489321153ea19d5547caec4d"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/accessibility/AccessiblePageText.kt",
+    "sha256": "695129e546971c9e17788af8f6ee9216a7ab0ea1365d547f11b22c4756dd7f1d"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/accessibility/CrossAppTextOverlay.kt",
+    "sha256": "b0ffca52e7bc86f1bb40a4907afc0146f0bc5837d8ce2d7268f71e90bfb87f7a"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/accessibility/CrossAppTextService.kt",
+    "sha256": "d75536aa3be4e962790a8af5cec55eaeac0fd87fe31509b00136e892795a2a81"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/FloatingDictionaryPanel.kt",
+    "sha256": "0530117d5d1fb6dec83a8a62ae8a38b8e72bda40faf8f50274d09040a8760b81"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/FloatingSearchBridge.kt",
+    "sha256": "d3dac78dbe01ee6543bf82cddb48a79b4f5187f216d00151746640efe208b904"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/FloatingSearchService.kt",
+    "sha256": "f21fb01bddb66d5c85efcfaf262ac0a21fdc218a8a8339dea0afeeff039045a7"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/lookup/DeferredRelease.kt",
+    "sha256": "f9b4fd6e6150c952e9c5487ee2c9c7d8bf58f6df972c830d8d7ebd6e9fdc8a57"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/lookup/LookupOverlayRelease.kt",
+    "sha256": "455a3aca5fb826fa6b321cac120b36ea8cf89da9b254a7ae7e4eb682e5b3b728"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/lookup/LookupSessionCoordinator.kt",
+    "sha256": "7f41d70a3d9f8badcb8936be55aa1f904e55a36acdbb98404e1bfb454b6e4a9b"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/lookup/LookupSessions.kt",
+    "sha256": "925d4e7b16b1456fd44921e1e04eba859db21a3f298207dfa0556ecd9d7dcd5d"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/MainActivity.kt",
+    "sha256": "3ebe5c04bea2348caa2bc22535db376919ba1b675b57cf1b858525a357ca3832"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/AccurateScreenOcrEngine.kt",
+    "sha256": "17c3eb5fe79d5bc0914db1257b14b7bbdc664c3cc34971da9400bcfbd85eff76"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/OcrImagePreprocessor.kt",
+    "sha256": "cb9922537d658bb90881160663b0723466f03d4f08efa3fbdb47861b29ba0c36"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/OcrRecognitionResult.kt",
+    "sha256": "d28c73aae94b5669c30cbcdabfe568c23d13d31ebb50331d72b198faecba49e1"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/OcrSelectionGeometry.kt",
+    "sha256": "f5b96400f179553666b328d92d4b313bb90f708841396d920aaae8adfe27a3fe"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/OnnxGlyphRecognizer.kt",
+    "sha256": "0c74fb147a1dd08b2bdcfaa92862a0a6c1c2724b9aa348b9f75e19297d9de1ae"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/ScreenCaptureBlackFrame.kt",
+    "sha256": "45ec730e95548ce9fdac4edff6bb76cc872de787082c08f2356481d377091b59"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/ScreenCaptureResources.kt",
+    "sha256": "22bc83311a3d8fec92b0a353e4b06be920e1e17d0db8354bdb2d77a01d320897"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/ScreenOcrLaunchPolicy.kt",
+    "sha256": "bce6b7775ec14e9b1fbdfaab3cc77030d178b20e5caa035cc698149ab9378f42"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/ScreenOcrModelStore.kt",
+    "sha256": "c30ee31c31aa46868b2ab7c239294646a26442a4a7e615e14d535c8911a30da1"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/ScreenOcrRuntime.kt",
+    "sha256": "657081da7549b2c560499ad8550acd6ce80bb6b6527dc01489d930482c8a2346"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ocr/SingleGlyphCtcDecoder.kt",
+    "sha256": "96d74a50587bf0cbcd7de5d8a2d941648b94ad6d2589c5e824b86a4acace11f2"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/PreferenceTransactionsBridge.kt",
+    "sha256": "156ee35cd2f843ad2ed182490650a758a0d2c46443829e58b2ccd78b7bee1b66"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ScreenOcrPermissionActivity.kt",
+    "sha256": "2454e5a42b89e0e326ee69ee2448c495402a14522b9f21e648d1a8bd7edd15a7"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ScreenOcrSelectionView.kt",
+    "sha256": "af10962940415782f38b357973aef55d285813e924dc0ad3b976ba24befaddd5"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ScreenOcrService.kt",
+    "sha256": "84fa8f1c21526b6baec68c706380f2182891adb0596bd544d6b2fc0349a148c1"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/ScreenTextLookupUi.kt",
+    "sha256": "af9628fc983383dca1a36d96335edde9ee80fd359c1cc8d2d1f49ccb1183867b"
+  },
+  {
+    "path": "android/app/src/main/kotlin/com/duyingg/fiveflavordictionary/storage/PreferenceTransactionCoordinator.kt",
+    "sha256": "7218816c116f70c665be194f967c1b18714afb8cb94d33c275d9dd43078a26fc"
+  },
+  {
+    "path": "android/app/src/main/res/drawable-v21/launch_background.xml",
+    "sha256": "dca312ec77de83e43ef70a825c299b51451247286c29167d62f19165750b8793"
+  },
+  {
+    "path": "android/app/src/main/res/drawable/ic_floating_dictionary.xml",
+    "sha256": "811af403e26225868fc3f08833549cc30c8a2aa746bc91f0eb1dd40f28c53806"
+  },
+  {
+    "path": "android/app/src/main/res/drawable/launch_background.xml",
+    "sha256": "2df60e2cfbee873ce2858088cf003e6b93498f2f568476da437610467ea1a9d7"
+  },
+  {
+    "path": "android/app/src/main/res/values-night/styles.xml",
+    "sha256": "ea763597dc1a84c8034251caee98d7753e0fbf57340ffc94677427de4b537516"
+  },
+  {
+    "path": "android/app/src/main/res/values/cross_app_text_strings.xml",
+    "sha256": "88d4fbb1a306a145dbdd535762eea479061b4f8fd835c93ed49fd7e7330250ed"
+  },
+  {
+    "path": "android/app/src/main/res/values/styles.xml",
+    "sha256": "4e768c8bff52784bcdb890b8ba3686364ef8b966fc02e05cebb7786d1ae54f37"
+  },
+  {
+    "path": "android/app/src/main/res/xml/cross_app_text_accessibility.xml",
+    "sha256": "8f944dd0af85439347257811de5777a86d6613185fa6b694191a85959533759b"
+  },
+  {
+    "path": "android/app/src/profile/AndroidManifest.xml",
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c"
+  },
+  {
+    "path": "android/build.gradle.kts",
+    "sha256": "6f2a35f6881de475851ff7af89afbbb3e356e9ff4b291aa1cb9772ecb73a0763"
+  },
+  {
+    "path": "android/gradle.properties",
+    "sha256": "ccef758b9e57e96e7de1821f7e5f60d1996c4f37309a30af53d30e0fb7787974"
+  },
+  {
+    "path": "android/gradle/wrapper/gradle-wrapper.properties",
+    "sha256": "4ce4c0d4f94f14220429dab9607e22867fd0c123e333d680aa6e5e8b3d912cc3"
+  },
+  {
+    "path": "android/key.properties",
+    "sha256": "dc7dd4a45bfaa52e0ee3c9aa09968599da7c13db36fa7c0da91842318a1d3e76"
+  },
+  {
+    "path": "android/local.properties",
+    "sha256": "e69ba7953617bb377038646a86aa3ecaf9dbab70ca98475ffb83db2a4d218a04"
+  },
+  {
+    "path": "android/settings.gradle.kts",
+    "sha256": "28880fe73a108e1968cfc011bb798811cf3b6612f20ddbe4cb92ec3fd7d2c05e"
+  },
+  {
+    "path": "lib/app/app_routes.dart",
+    "sha256": "728b32e06cec0e16d5f5e579367f57ca2bbfefbe1d62807e010e46b37db68883"
+  },
+  {
+    "path": "lib/app/app_shell.dart",
+    "sha256": "2e0d182aff3edfa302275a5cc65395a4d99a7714db5971d85a6a9cf0054e6c2e"
+  },
+  {
+    "path": "lib/app/app.dart",
+    "sha256": "215ba669d8cf577e75ade71e0d7b4a7dc9e3e5fd7a662f602fdeb5149fce7161"
+  },
+  {
+    "path": "lib/app/clipboard_search_coordinator.dart",
+    "sha256": "9a6985bb2243457b578c117c41ec4c3ed4db31fb25279f5976a91727bca425fb"
+  },
+  {
+    "path": "lib/app/culture_providers.dart",
+    "sha256": "25f0b47e104494461a4a7c81201c84f6af66819889d96d18f681dd8ae0d0e2c9"
+  },
+  {
+    "path": "lib/app/culture_reading_providers.dart",
+    "sha256": "c3f10aa06c2efb22065ae34b54d169813923b5d9f553184bdc79a1f8dd47acf1"
+  },
+  {
+    "path": "lib/app/daily_content_providers.dart",
+    "sha256": "dd552c7b2d7c344f5c73c0d0c17d0408a4c151122294d3ad443400f56710bae6"
+  },
+  {
+    "path": "lib/app/favorite_content_providers.dart",
+    "sha256": "ff16fb5e9edc88c14b51f8669947f83f656601aa28a61086ec9d9fce10be2566"
+  },
+  {
+    "path": "lib/app/floating_preferences_provider.dart",
+    "sha256": "ccd053e7d1384ba5a51168d1146cad24878bb04e4b7800bff5372d2b3286f674"
+  },
+  {
+    "path": "lib/app/floating_search_coordinator.dart",
+    "sha256": "2205c0ea7306d06511ee2e9ea27bf9e7c656c9da0b0eb4e56bd2f8fde7d3828e"
+  },
+  {
+    "path": "lib/app/learning_providers.dart",
+    "sha256": "5034d4130bda1f6ff1d49f794f60d7c0b863ef4f66aeeb78bad99715753f9eec"
+  },
+  {
+    "path": "lib/app/poetry_reading_provider.dart",
+    "sha256": "fe54b6fc398874651e82e0891957777b0934a9384446e282e29ee59f3157befc"
+  },
+  {
+    "path": "lib/app/poetry_vocabulary_providers.dart",
+    "sha256": "7c3e18cfe5dee6ab9c9276ddcb5bc4c325deb6394d3def204bb899f0c1b8d178"
+  },
+  {
+    "path": "lib/app/polyphonic_providers.dart",
+    "sha256": "ce524434c47d2dc5ecc85fa5bf0f3b80702f0b344c9d73b061ef0d7bb0fcd11d"
+  },
+  {
+    "path": "lib/app/preference_sync_region.dart",
+    "sha256": "ceb8fcfdc29c34b8e8f127afc5013da74107aeae1dddd0fd89b751d53709897b"
+  },
+  {
+    "path": "lib/app/primary_school_providers.dart",
+    "sha256": "f93de9ddf2e6470d88ec4abe9e09108c448379bf87b7bf5047a9983c22661d3c"
+  },
+  {
+    "path": "lib/app/privacy_provider.dart",
+    "sha256": "96f00626ec19071fb692e39b22d9ac56abcf67aa825308f3a0c1a88174ede702"
+  },
+  {
+    "path": "lib/app/query_providers.dart",
+    "sha256": "fd4128cd2a64791cabe4622a005fb5096f5d61d1a25cdb674100b29eb2ae5fc4"
+  },
+  {
+    "path": "lib/app/repository_providers.dart",
+    "sha256": "6c033139a65a78ba8d6ca6bd7ec8b01ff807a90a1ff9396f431a520c465956d3"
+  },
+  {
+    "path": "lib/app/rhyme_book_providers.dart",
+    "sha256": "3a979669ebe196fd4f1b1ec09427e961dcb50770b36a78d51287ddc7e36e4ea4"
+  },
+  {
+    "path": "lib/app/router.dart",
+    "sha256": "84129e20258d4033f30a09a0ccb91a24e11cd77e352db3c56c2d5ebb43596825"
+  },
+  {
+    "path": "lib/app/settings_actions.dart",
+    "sha256": "95148e9b2babfe986f90748868282d9bd3ddea316a081da379e30601d9ede996"
+  },
+  {
+    "path": "lib/app/skin_import_providers.dart",
+    "sha256": "17f144049156eb004d385cfcc2cfd9b477f18c6f0bdbdd9b1933f46da30eb002"
+  },
+  {
+    "path": "lib/app/storage_providers.dart",
+    "sha256": "9e4cae280c95533fb4a0a3558538df82997c5e981214cf23a496d46d296a8813"
+  },
+  {
+    "path": "lib/app/storage_status_region.dart",
+    "sha256": "e6be600bb64afd2b21a76e69bfa3a48c78462c54db89046e755f7ae734e519e9"
+  },
+  {
+    "path": "lib/app/user_state_providers.dart",
+    "sha256": "60918b6ec140b2bfcf7459d6282a8c04fd15d76bf862c8049d92f5f189434c3f"
+  },
+  {
+    "path": "lib/core/app_version.dart",
+    "sha256": "88a219fa0fab5bcec0eb000229826e2d4dd0efaaec05c4ce6806079f056d5993"
+  },
+  {
+    "path": "lib/core/async/async_resource.dart",
+    "sha256": "d704f445c911bba37ae31d24f2848d91f12823533c944e35a246744c789dc844"
+  },
+  {
+    "path": "lib/core/async/query_cancellation.dart",
+    "sha256": "73641de7718b51b0fafe99f1096354c8dcbb9e8adc8d49cca4be52635a52f4ac"
+  },
+  {
+    "path": "lib/core/async/query_controller.dart",
+    "sha256": "afeebac841940179b3f4aafabe986650bfb7c43237f7aaf80ef68c6b8efd1ba8"
+  },
+  {
+    "path": "lib/core/async/serial_task_queue.dart",
+    "sha256": "da044316a5cd54778182a9dd0d153a08ea887c7693400ecfcca8f641950ee792"
+  },
+  {
+    "path": "lib/core/design/app_theme.dart",
+    "sha256": "3791dc2cf64e0de84afbe10946cade83e5098a45009ec02b03b85b08cbffd78f"
+  },
+  {
+    "path": "lib/core/language/pinyin_utils.dart",
+    "sha256": "6bede66119b85226770615b08b1ddae4146872c616eb0a280e80a64e9eeff4d0"
+  },
+  {
+    "path": "lib/core/language/zhuyin_utils.dart",
+    "sha256": "30a2f6719621ec94173cf397b6635b27bd914468f03135b39ade35c5027bf2f0"
+  },
+  {
+    "path": "lib/core/platform/platform_fonts_stub.dart",
+    "sha256": "6fe41e20c7a5d4b1e68cec5a483f073a1a18b2904e392eac8cc0314831fec9de"
+  },
+  {
+    "path": "lib/core/platform/platform_fonts_web.dart",
+    "sha256": "9cc9616e7d6699f8351f4b0ab5a6f56c281ff26083b7c16b770f936e21037764"
+  },
+  {
+    "path": "lib/core/platform/platform_fonts.dart",
+    "sha256": "35b8680a295ef74bf38de47f29abb0825131d898fe68bc0b0d868c972165e1c1"
+  },
+  {
+    "path": "lib/core/privacy/privacy_policy.dart",
+    "sha256": "be4dc9a6d0022873a91110c8d7bf785599d0458433f56ec876443f6afe90563c"
+  },
+  {
+    "path": "lib/core/storage/storage_diagnostics.dart",
+    "sha256": "0c755336588cbb39a733803f99de46113da0d14d28aec76fa384ade3d6bb5e8b"
+  },
+  {
+    "path": "lib/core/storage/versioned_record.dart",
+    "sha256": "0da295a3643e9cf6dab2569f4cbeac8783e1d95baf6d38b237063bc4eb1b6b04"
+  },
+  {
+    "path": "lib/core/widgets/action_feedback.dart",
+    "sha256": "7df5b18635bdc0c0e6218170556bf310962d0642159931eeeefad689d4139b40"
+  },
+  {
+    "path": "lib/core/widgets/committed_slider.dart",
+    "sha256": "0ceb92b211a92f31d04d09f68fc84f69f0c9e67f20e44ccb5c6a827513d83989"
+  },
+  {
+    "path": "lib/core/widgets/common_widgets.dart",
+    "sha256": "611fb0be928254923c16aa4d812d63f3b68b38b6e58a33444377c79edc5fce61"
+  },
+  {
+    "path": "lib/core/widgets/global_han_lookup.dart",
+    "sha256": "51cd2a32af5ab63fda6e465e8ff8deaf391a7172f668abed0f7bd43f2e8cfee8"
+  },
+  {
+    "path": "lib/core/widgets/skin_widgets.dart",
+    "sha256": "6985e233f702d1e967ac32ba73bfbc2d8e0f8bf3c7023d1de1c58033588a0b5e"
+  },
+  {
+    "path": "lib/features/culture/ancient_titles_data.dart",
+    "sha256": "abf81390385aaee410c3e6acccba64c89675c43a0cb75edab317184457d175d6"
+  },
+  {
+    "path": "lib/features/culture/ancient_titles_section.dart",
+    "sha256": "0df1d52f6ccce4b2cb21c378d1c874985fac739af11d09f4f019b0498fe167d9"
+  },
+  {
+    "path": "lib/features/culture/application/compile_poetry_reading.dart",
+    "sha256": "21727dd03d829df1049530e92dbd596ec326f7db47f86c49660c30899e5c2b2f"
+  },
+  {
+    "path": "lib/features/culture/application/passage_reading_session.dart",
+    "sha256": "e61dddf483e231313351613efa9fcd845f546764a6d0a6374945ca6e54dad2a9"
+  },
+  {
+    "path": "lib/features/culture/application/poetry_browse.dart",
+    "sha256": "656ac7fe762f033bc6a2cfa864822d8bc481e64871a810cfcb509b2d79080b76"
+  },
+  {
+    "path": "lib/features/culture/application/search_rhyme_book.dart",
+    "sha256": "fb44ba3718b9a91b7ca31932ee75ba9639636c7a914157b44820ecac0220770d"
+  },
+  {
+    "path": "lib/features/culture/culture_detail_page.dart",
+    "sha256": "5c267364dfcf9a3a3ed0247c6cdb90c377c03ddbd2cb52a8dac9b6d9e2626f20"
+  },
+  {
+    "path": "lib/features/culture/culture_page.dart",
+    "sha256": "649f3bb16d305ed70b1e078f302a385735eea6916bfcbfa5662ba9a17cbf8887"
+  },
+  {
+    "path": "lib/features/culture/culture_passage_reader.dart",
+    "sha256": "3376ca8157047f66f056fa048438fb55170e170b93ec3c70c57f586c04cf72d8"
+  },
+  {
+    "path": "lib/features/culture/culture_reading_controls.dart",
+    "sha256": "50a36adf0cc34b9b7edb3a83fd1cbfcccd0cfb5dd38df10dff2125a3a2d47068"
+  },
+  {
+    "path": "lib/features/culture/ethnic_festivals.dart",
+    "sha256": "b1486c8739d1ce913b16a993e0b07f57fdf7a4c1defb766be5bc8c70f1a049d2"
+  },
+  {
+    "path": "lib/features/culture/festival_entry.dart",
+    "sha256": "13a9f9aa0a72cea3d8cc051ae29307481930c30f170e279a5203545fc4437b34"
+  },
+  {
+    "path": "lib/features/culture/festival_section.dart",
+    "sha256": "d3f2bb25f3a4bcc42baaa00daee11ca3d9767ade0063f7c6303c061bfd5e6079"
+  },
+  {
+    "path": "lib/features/culture/poetry_author_page.dart",
+    "sha256": "58bf24adc2cf33cf0ec0c84cdf622eefefcb55030079f3a4dd8626aa2332da67"
+  },
+  {
+    "path": "lib/features/culture/poetry_author_profiles.dart",
+    "sha256": "88cc6554e5f225a423edb752f95f13283e92026fd444de0545f79d59b73c74d9"
+  },
+  {
+    "path": "lib/features/culture/poetry_browser.dart",
+    "sha256": "76ca3dbcedd4cd0c627867d8ac6f7432f7a7739a91e7b26d7f3f7357703cc61f"
+  },
+  {
+    "path": "lib/features/culture/poetry_detail_page.dart",
+    "sha256": "f6e3b71abf6248aa389b8ee25a00ee7167a1a43adade97c05b8aefb7c3fe91f2"
+  },
+  {
+    "path": "lib/features/culture/reading_note_layout.dart",
+    "sha256": "33c3f405bc675e004531d2a34d02def2ecb72a3e3786e2c1f3431a2f3e8e5a02"
+  },
+  {
+    "path": "lib/features/culture/reading/culture_original_text.dart",
+    "sha256": "e95d590014483ab5e3d1a8a0b2834e1dd2497c75b2c38c4a324a4636181f81ea"
+  },
+  {
+    "path": "lib/features/culture/reading/reading_document_compiler.dart",
+    "sha256": "0790b79e50b99dc6de2841d9004246b6a82280dac4acde39fcee74f72ce7947b"
+  },
+  {
+    "path": "lib/features/culture/rhyme_books.dart",
+    "sha256": "bde4cd7e9ad79cf6878310e42836a31c8ffbb7a2abc443c312bea0732be46f0c"
+  },
+  {
+    "path": "lib/features/culture/school_books_section.dart",
+    "sha256": "54c82d1f6c4016e4ed8716ead17c0d068ebd08c66c45f388047785b1196a47ae"
+  },
+  {
+    "path": "lib/features/culture/school_books.dart",
+    "sha256": "a588692923870863763eb11dd8b00496276ce4250426e85eef8e33de433a26ba"
+  },
+  {
+    "path": "lib/features/culture/solar_terms.dart",
+    "sha256": "7883da8e1561189459bc85a808ab0e97c8971d1053b96e80135fee89b06adbc7"
+  },
+  {
+    "path": "lib/features/culture/surname_reading.dart",
+    "sha256": "04520d19d66bb1055d24eaf79b3bfc4a1eadbc2bb20d5fa0011740087191742f"
+  },
+  {
+    "path": "lib/features/data/classical_lookup_repository.dart",
+    "sha256": "0154de35cc0eeb9bed7604c889fcf67abd5e89158a94abb984a23ab0375845b4"
+  },
+  {
+    "path": "lib/features/data/codecs/culture_json_codec.dart",
+    "sha256": "93b019c21a887d43b4c8d41ac3951da7e95394cd5b78712190eda1cba44f41c7"
+  },
+  {
+    "path": "lib/features/data/codecs/daily_content_codec.dart",
+    "sha256": "bb2c38b19dd4ef92443a1173db59961ad05dc2e9fa1d2d3c036de605cd53dc1c"
+  },
+  {
+    "path": "lib/features/data/codecs/dictionary_json_codec.dart",
+    "sha256": "f8c79f083812f4f983dc5839b65caecdb8e537700bb182a5375428b7f3273939"
+  },
+  {
+    "path": "lib/features/data/codecs/poetry_vocabulary_codec.dart",
+    "sha256": "0dacd6166c748e0e613571a46ee7f81e805bee02f9d210338b99ac29df45230b"
+  },
+  {
+    "path": "lib/features/data/codecs/polyphonic_lesson_codec.dart",
+    "sha256": "709ca572a5c1dd34124666d9aeb4c67639a4559cd38c8ea47b89faafcc075d49"
+  },
+  {
+    "path": "lib/features/data/codecs/primary_school_catalog_codec.dart",
+    "sha256": "0783483d4f2c474448846cbc7b037215647600cd2eed527e64c2099b73e438d3"
+  },
+  {
+    "path": "lib/features/data/codecs/rhyme_book_codec.dart",
+    "sha256": "d95cb1cbf06ea8adb7d2b021bc22542b764508aa7de1b11971607f5ccf85d78d"
+  },
+  {
+    "path": "lib/features/data/codecs/sentence_note_codec.dart",
+    "sha256": "f6433e7918086bcab8e5213ccc359d68ed250c61424f5d0661f8996ea5989d78"
+  },
+  {
+    "path": "lib/features/data/codecs/skin_codec.dart",
+    "sha256": "5991c9f806e4bb63e8dea33ad7459111044331641ee971ce065a0029f9e6b420"
+  },
+  {
+    "path": "lib/features/data/contextual_pinyin_repository.dart",
+    "sha256": "8dc734d7e6953b1b6cfd75e711f97fc288a29ad41fbb7172300c0c151d2c9e75"
+  },
+  {
+    "path": "lib/features/data/culture_repository.dart",
+    "sha256": "8fc7c587095eeb7e705d3c23256e258498512ac09f5c91929636c6c864bb1258"
+  },
+  {
+    "path": "lib/features/data/daily_content_repository.dart",
+    "sha256": "06a559539b953463c0cf2dcab6645125ef0b37a9000053ad80786ce19b64fcbd"
+  },
+  {
+    "path": "lib/features/data/dictionary_repository.dart",
+    "sha256": "2f725f7bef6fd950a015ee0bdac8d9c0d6b2c4460e00c407c3fc3eb831e4f1a1"
+  },
+  {
+    "path": "lib/features/data/floating_preferences_codec.dart",
+    "sha256": "5d9ff989516d42ac673f9b30a9852b0397dd8a284949187b2b050bfbbde57854"
+  },
+  {
+    "path": "lib/features/data/floating_preferences_storage.dart",
+    "sha256": "d6fb8ab68c7bf4b346c9fe4bcfbb8932258b51c578c8f030abf80ed78c28fec5"
+  },
+  {
+    "path": "lib/features/data/floating_settings_snapshot.dart",
+    "sha256": "f0c6a6b9b48b73bb2d2d5492fe843c7308e44b525ea49d8dbedfb2f54e120fb6"
+  },
+  {
+    "path": "lib/features/data/guess_progress_storage.dart",
+    "sha256": "f9ef7a23f2db99cf6b46a7b80f7230d3d13e5cdaa2ed0201b7c1763ebb8f0822"
+  },
+  {
+    "path": "lib/features/data/han_script_converter.dart",
+    "sha256": "26f8b50e3f0e860debdb78c57b25e168529f71069dcf0b7ccc7cfe34e23bd5fc"
+  },
+  {
+    "path": "lib/features/data/legacy_preferences.dart",
+    "sha256": "8184bd293d06e3ebf6f1bbb6dd63519f20509a1fd63bec10a61d462fbda095ff"
+  },
+  {
+    "path": "lib/features/data/poetry_binary_codec.dart",
+    "sha256": "2f49322fc4a1e16365d5715a51b2ac00e4db016d96348fbd8bdacce66fc8cb30"
+  },
+  {
+    "path": "lib/features/data/poetry_browse_repository.dart",
+    "sha256": "45fc6989421dc509c21b24d86dca72151a41a96457929d403d93cbccb109d5cd"
+  },
+  {
+    "path": "lib/features/data/poetry_repository.dart",
+    "sha256": "1d4f6e6baccccfd35b2763ba3c81b43d009663c586ae81b2e2bded798b9bf5d2"
+  },
+  {
+    "path": "lib/features/data/poetry_vocabulary_repository.dart",
+    "sha256": "8f3530275411592c82fa5df820c0e04e84222b7f27acf4f8e88b6460d83a6460"
+  },
+  {
+    "path": "lib/features/data/polyphonic_learning_repository.dart",
+    "sha256": "019703d81b13cf651fb667b858e49293b5317fefda2d2a25d4663d40e7df4239"
+  },
+  {
+    "path": "lib/features/data/preference_record.dart",
+    "sha256": "5c4ed04733c01cf32dde2dc4fbb7f0c4cb086404912073ec3f3ff19d06cda9f1"
+  },
+  {
+    "path": "lib/features/data/preference_transactions.dart",
+    "sha256": "dc179f07bf7216d250fa7ccafa8582cdb60860339af9b53b6a31dab4ddeb0cd7"
+  },
+  {
+    "path": "lib/features/data/preferences_record_storage.dart",
+    "sha256": "357cbc0c0baa6555977bc2f0bbc1c795312e26cf93d4cb559ce1d59f7d636759"
+  },
+  {
+    "path": "lib/features/data/preferences_store.dart",
+    "sha256": "e60781307045e4bcd36a6f3a8071d33dbe6e93846b60c987a317d80cfa432df8"
+  },
+  {
+    "path": "lib/features/data/primary_school_catalog_repository.dart",
+    "sha256": "aa8781611b1588c8d9d79e7ace95abc8780a5ce9d2a06378ff060627d576b69c"
+  },
+  {
+    "path": "lib/features/data/privacy_consent_storage.dart",
+    "sha256": "8722fff161c2b75d0e356b09ac9b20137d13dbe43a6e9745d24fd5bbb114741a"
+  },
+  {
+    "path": "lib/features/data/rhyme_book_repository.dart",
+    "sha256": "54bda675c42ee9d9e26aef6cbde93f3a87e1ff7a904223f7749636d756eb00a5"
+  },
+  {
+    "path": "lib/features/data/settings/bundled_skin_loader.dart",
+    "sha256": "acf36b694f366cf8d602a3c4d816099e4e7c284f36a5b15395f10fa45406c9c1"
+  },
+  {
+    "path": "lib/features/data/settings/settings_codec.dart",
+    "sha256": "5ccc8b324e3ee32ab18bf06a26177a19bdf13ec4351d8f134b197e5c7e19fe82"
+  },
+  {
+    "path": "lib/features/data/settings/settings_manifest.dart",
+    "sha256": "bcc656ddc9be14488be296c65e7af30324c1ee07187bfaffa7c2ec1fbeb63462"
+  },
+  {
+    "path": "lib/features/data/settings/settings_storage.dart",
+    "sha256": "5a1c1b7f96c6b0e8620103573ab9225c5d8cf72862872a8851cff45f0ab53873"
+  },
+  {
+    "path": "lib/features/data/settings/skin_archive.dart",
+    "sha256": "b14f1bd8e59014d7d7541e1bd3e541e580f88f3301ff1ca571c190dc58d08d4c"
+  },
+  {
+    "path": "lib/features/data/settings/skin_package_loader.dart",
+    "sha256": "aaf87bca03e889b392e03953aa99c02dba58ecd3bab451b5f23d03c5a9010469"
+  },
+  {
+    "path": "lib/features/data/user_collections_storage.dart",
+    "sha256": "6136f8e4833ec9141ed534881d2d69f4a69785465da9a0437469f4dd2267649c"
+  },
+  {
+    "path": "lib/features/data/word_binary_codec.dart",
+    "sha256": "64ef0fedc03277c1eb1153d22e0b67aa64ee8f4c686de5218218df6d5c68ebc4"
+  },
+  {
+    "path": "lib/features/data/word_repository.dart",
+    "sha256": "8cfcdf1df37e45f5ebcfd7c2a237f7a218e5c00ed99016db13d7f0ade5682197"
+  },
+  {
+    "path": "lib/features/dictionary/application/dictionary_lookup.dart",
+    "sha256": "e220af0faa12447b1916c3df75bff20b9b0800f8384794874137691e395ee08a"
+  },
+  {
+    "path": "lib/features/dictionary/dictionary_pages.dart",
+    "sha256": "65fc86355a8bcc0b3709a0549807dc6be63fe64a4fea148bcab6838335e530b8"
+  },
+  {
+    "path": "lib/features/dictionary/han_query.dart",
+    "sha256": "fa526fd93e4611860b16c7963900f0d1077b394f3d47178c1ed35c8bd01bb8ba"
+  },
+  {
+    "path": "lib/features/dictionary/lookup_history_notice.dart",
+    "sha256": "e96be26f85b67db3daa8abea8f9c004fd27d063ec02af6b90eb6adef603938a6"
+  },
+  {
+    "path": "lib/features/dictionary/single_han_validator.dart",
+    "sha256": "7a149ef3ee21020592cad22f74ba2c4232957d2f586b6b30948bcc8bcd50555f"
+  },
+  {
+    "path": "lib/features/dictionary/stroke_order_view.dart",
+    "sha256": "44e9613e1caeec0ad9497046ec7e560763db24a46b15218bf9d694cdfc8793da"
+  },
+  {
+    "path": "lib/features/dictionary/word_detail_page.dart",
+    "sha256": "1c0642407a61f26e36bd4d0a7e4dd876408d09de83c35ce5d4081b2014615058"
+  },
+  {
+    "path": "lib/features/domain/app_settings.dart",
+    "sha256": "c3b1dba4e08a78782e1daff35e8b3a2a477bdeb81bf6dffb12145772c6d2398d"
+  },
+  {
+    "path": "lib/features/domain/appearance.dart",
+    "sha256": "74e1d6c72513fe88cf4c112a5af6db9584fb7e6d5eddd5059a601a4d6832991c"
+  },
+  {
+    "path": "lib/features/domain/character_visibility.dart",
+    "sha256": "21d5ae2d74a6c4e52d57e14bced4c843ce147f26d480a2488b21392af244b523"
+  },
+  {
+    "path": "lib/features/domain/classical_lookup.dart",
+    "sha256": "8ca34ad28bfd27d38fd6fd2bf75ed077e361fecd17406cc2f009973b6f0a4d66"
+  },
+  {
+    "path": "lib/features/domain/culture_content.dart",
+    "sha256": "ddf0f321fa73be4a2fc8bceabcd9d92a111b7bbae4a491c06181397bea13f855"
+  },
+  {
+    "path": "lib/features/domain/culture_repository.dart",
+    "sha256": "a0311af1f6c8cfbc2865135422c362dc922465203e85667f91dc4e32af07a1ff"
+  },
+  {
+    "path": "lib/features/domain/daily_content_repository.dart",
+    "sha256": "680ddc982def7624186058e4aee8428772070edf73e4be599555cace26e98ee9"
+  },
+  {
+    "path": "lib/features/domain/daily_content_service.dart",
+    "sha256": "84af42a9821e8de0e1b3b997273d147fca253a22022fe4e0382681205ed41579"
+  },
+  {
+    "path": "lib/features/domain/daily_content.dart",
+    "sha256": "b705e538ff5a2455f79df885b1feb2b78170efbd25527c83fea7af4c074dbac9"
+  },
+  {
+    "path": "lib/features/domain/daily_word_repository.dart",
+    "sha256": "48544427abf34cc159b7ef3cc1176e7392f82ee334c47c0e7bbad4d208792030"
+  },
+  {
+    "path": "lib/features/domain/dictionary_entry.dart",
+    "sha256": "fcf8645705ff5d850049bcc751d5caa9966677b45d58c2a9070bb11b976e4725"
+  },
+  {
+    "path": "lib/features/domain/dictionary_repository.dart",
+    "sha256": "ffd718bbab07b54a043952d25241cefd1281791429d2e379b94c13c61db4c767"
+  },
+  {
+    "path": "lib/features/domain/floating_preferences.dart",
+    "sha256": "aef8c01e2db2a94963e412e387d94621d9ab776be76a1587749c6863b95876d4"
+  },
+  {
+    "path": "lib/features/domain/guess_progress_repository.dart",
+    "sha256": "95d33243c4d02d21f146d3afc97402849321c066c36431708308b7283b89c5e0"
+  },
+  {
+    "path": "lib/features/domain/poetry_browse_repository.dart",
+    "sha256": "0a0ffee13fd6fbc6a20f83e1b599885404547d75f9eb9e3a45a584957a5d0623"
+  },
+  {
+    "path": "lib/features/domain/poetry_item.dart",
+    "sha256": "d7da49fbdaa01acab2581c4f7396b55bb4100c9a148b41ef0a8ae8105ad28b64"
+  },
+  {
+    "path": "lib/features/domain/poetry_query.dart",
+    "sha256": "9a49798f9f79f1a7c2ad68c692446b51ff21d7bb517a5c7e7699f79848e47b93"
+  },
+  {
+    "path": "lib/features/domain/poetry_repository.dart",
+    "sha256": "c79da959e711860b5ae5599bbd8d1835b2224c2c7b3a59fa6c697d1f6b1e58cd"
+  },
+  {
+    "path": "lib/features/domain/poetry_text.dart",
+    "sha256": "8d9746500f5492a4f8211cc9b85d1c78c4a642105f5e9e3dbf55ac241defbaaf"
+  },
+  {
+    "path": "lib/features/domain/poetry_vocabulary_repository.dart",
+    "sha256": "63096876e0cafb3eac9f0a93734f7a1ffa2e4e656f7e33c977cacc0804052b59"
+  },
+  {
+    "path": "lib/features/domain/poetry_vocabulary.dart",
+    "sha256": "b4ccba4de2087f4ff61241911a05d3dc874e551fd20c0c3adc509e6160edcc18"
+  },
+  {
+    "path": "lib/features/domain/polyphonic_lesson_repository.dart",
+    "sha256": "2dc7fc1782d5dfa7b14fd4b975447458f27d99997c0339f1484c388b63eafcce"
+  },
+  {
+    "path": "lib/features/domain/polyphonic_lesson.dart",
+    "sha256": "a3d05c61e6d73d6f17680befad7ac166b6ed82afc8b06476f534166524e53056"
+  },
+  {
+    "path": "lib/features/domain/polyphonic_practice.dart",
+    "sha256": "2fa0b3a7ccb4f889ba05dca418aad55147a295c578c439742d1ed2631bb0b16a"
+  },
+  {
+    "path": "lib/features/domain/primary_school_catalog.dart",
+    "sha256": "aa17bf6ebe25daeb4260481b7f87b01a2234217a4eaf19df0fee069c3faa298a"
+  },
+  {
+    "path": "lib/features/domain/privacy_consent.dart",
+    "sha256": "64bc722adf825be029dd0bd35cffe73a98942a6e77f64098b39eeb3b2dd682d1"
+  },
+  {
+    "path": "lib/features/domain/rhyme_book.dart",
+    "sha256": "da23880bf375b25aa9f5f47616464b198a01b689d3eeb2f85aa769d7a1e11b75"
+  },
+  {
+    "path": "lib/features/domain/script_converter.dart",
+    "sha256": "da5a59aee8a57bca308aef36cd66b8da2f35ac9a114b8ec9efdf602f21d73b17"
+  },
+  {
+    "path": "lib/features/domain/script.dart",
+    "sha256": "b8a53d8377a415d9a8c10597e4acfa1197a75b0f7f5b96cd6179ab1c051701fd"
+  },
+  {
+    "path": "lib/features/domain/sentence_note.dart",
+    "sha256": "82e1f864bdeba48a10946c6d891940abf0fa2515ee73cbef413164f1a8d1f3b0"
+  },
+  {
+    "path": "lib/features/domain/user_preferences_repository.dart",
+    "sha256": "aa70dc08595e36c176d06e442d3a2431f6c2afd7764e6e52e86262ee215e18d9"
+  },
+  {
+    "path": "lib/features/domain/word_entry.dart",
+    "sha256": "2590633e7cb1499a452d09adc8410d2a5919db311d2f814b7069a5ea19c35d80"
+  },
+  {
+    "path": "lib/features/domain/word_repository.dart",
+    "sha256": "a7e0c6ede00e98d99bcfd2f67446410a7297ef0ea05a76bf01095f1781433a33"
+  },
+  {
+    "path": "lib/features/floating_search/cross_app_text_setting.dart",
+    "sha256": "323ccdebc4bd269e91714e391234142d7f60969e66cf1b13ff214046245b6712"
+  },
+  {
+    "path": "lib/features/floating_search/floating_detail_page.dart",
+    "sha256": "6c540bc1e51b3dee8f8943b7416f4e85b9ba9d2e20b9d5bddff7922255b467bf"
+  },
+  {
+    "path": "lib/features/floating_search/floating_dictionary_app.dart",
+    "sha256": "89bfbb7c44a35f15e8feb590f25a331ad7e1369c16dd745d5d6e2b5c2c42ca15"
+  },
+  {
+    "path": "lib/features/floating_search/floating_search_platform.dart",
+    "sha256": "cb86e225c90cb5844808e3bce752bc8966346f07df9d8cd6a0c41ac1f5142eee"
+  },
+  {
+    "path": "lib/features/floating_search/floating_search_setting.dart",
+    "sha256": "5a61ad29412dc94b8a05086218a0a187da044bcff351a741daad0ec4795a1e01"
+  },
+  {
+    "path": "lib/features/floating_search/floating_settings_page.dart",
+    "sha256": "955a939275506606dadb9b252e454ccccb6d5898c490c1a2a38484334cc4e60c"
+  },
+  {
+    "path": "lib/features/floating_search/floating_theme.dart",
+    "sha256": "21ace04d28a4101193c8df7e4cd9102e8d1a30066c3faf46cef227106b202453"
+  },
+  {
+    "path": "lib/features/home/home_page.dart",
+    "sha256": "22b91f41de954e918aef4fdcfca6d71b2a4e1b4bd82eb0e51919d8591898e9af"
+  },
+  {
+    "path": "lib/features/index_search/index_catalog.dart",
+    "sha256": "680f2fb0b239ceb855462d6c921751cb6ceadf026627bb0c55c003d26619c3d3"
+  },
+  {
+    "path": "lib/features/index_search/index_search_page.dart",
+    "sha256": "cfc278fab6c2ad02758aa97a4cedeb0dad95a359c673ff354b36b33373a77389"
+  },
+  {
+    "path": "lib/features/learning/application/classical_search.dart",
+    "sha256": "e2d788187c13536f04288176e18672105dc51d7dea18c183a1a4ab9c54c9a4ca"
+  },
+  {
+    "path": "lib/features/learning/application/guess_game.dart",
+    "sha256": "13a26c2eb4a884c22f5e86b3b3b52b431e8c643fe06d0e5ac126902755d5844b"
+  },
+  {
+    "path": "lib/features/learning/application/polyphonic_challenge.dart",
+    "sha256": "49600a490a2694752bab9ebec112ca486769177e979c287fb2c0260dcce1aa3b"
+  },
+  {
+    "path": "lib/features/learning/application/polyphonic_endless.dart",
+    "sha256": "274408dbf36b94662c34c4d727ce51853044bdab0b3cc90bc5530179b8c20b17"
+  },
+  {
+    "path": "lib/features/learning/application/word_search.dart",
+    "sha256": "af0b43fdc8d5ad97ed37a3a45c352dd9eaa0650b2513e25c47fc68c265519e20"
+  },
+  {
+    "path": "lib/features/learning/classical_dictionary_page.dart",
+    "sha256": "7566584dfbf5bcfde822264a485de0f4e52f3712ee281e6668e3f2911fd9110f"
+  },
+  {
+    "path": "lib/features/learning/favorite_feedback.dart",
+    "sha256": "74104f97af80f39f80b3d5b0ada94c01e304d6010e9d02ee85c8030a2b36c7e0"
+  },
+  {
+    "path": "lib/features/learning/favorite_item.dart",
+    "sha256": "d34a9a9f9be3ba804a1605e579c3d156c388aa2e29f32344a9ea971de55871f6"
+  },
+  {
+    "path": "lib/features/learning/favorites_page.dart",
+    "sha256": "894685c8e2d98bd3ff2fc0c810858d22cbe3681f8134bf2e414160b3a7e38261"
+  },
+  {
+    "path": "lib/features/learning/guess_character_page.dart",
+    "sha256": "330f82921d7fc091a14da96ae76ce3c6bc3d4753fcd1550fbad7571512258134"
+  },
+  {
+    "path": "lib/features/learning/learning_overview_page.dart",
+    "sha256": "9a204ac4543a318c0a9eda5055b18268c5a7a95040eb710b59bc8aad91f4ded3"
+  },
+  {
+    "path": "lib/features/learning/learning_pages.dart",
+    "sha256": "31fe5d8bdcbd8dbe1a5e11ea6550e9f03197b20e3909cb7528a8ee1414ae6b42"
+  },
+  {
+    "path": "lib/features/learning/pinyin_choice_pool.dart",
+    "sha256": "d220a909164fcacd674711153901b3dee3f338622ba5fb2e9e430d2e95ae0a7f"
+  },
+  {
+    "path": "lib/features/learning/poetry_vocabulary_page.dart",
+    "sha256": "1f42ba19b81516d101ffae0209c41c211dcbdb3ef4588a795eb042a255960430"
+  },
+  {
+    "path": "lib/features/learning/polyphonic_challenge_page.dart",
+    "sha256": "ccf59a947983190f652d867b5721502330b7d5d9b24bcf9171009fcac7c6bc73"
+  },
+  {
+    "path": "lib/features/learning/polyphonic_endless_page.dart",
+    "sha256": "c689be05f64cbe89319356971c8a1f791926e4cefe5da79bed9687e299ceef25"
+  },
+  {
+    "path": "lib/features/learning/polyphonic_learning_page.dart",
+    "sha256": "459062510f25b9e70769976a8064177091e0dc3e6f9277e956c412ea6c01dee1"
+  },
+  {
+    "path": "lib/features/learning/primary_school_characters_page.dart",
+    "sha256": "f07678282637e6fe511103c4dc9f3c976a642853dac6ffafe53fbcfba756038d"
+  },
+  {
+    "path": "lib/features/learning/sentence_page.dart",
+    "sha256": "05ff2fd01c4ec102ee7074e3deb63e5ff7c17d9d0a3cb3753b12f01a95b63180"
+  },
+  {
+    "path": "lib/features/learning/word_study_page.dart",
+    "sha256": "d642f503d2ea386ffe7799e122746a029362a2680058599f813aa7c9d152739e"
+  },
+  {
+    "path": "lib/features/privacy/privacy_notice_gate.dart",
+    "sha256": "156a6015e671e8597eb26935e3cff9c7ea164ab7da507ab02d64d35d59f7e64f"
+  },
+  {
+    "path": "lib/features/profile/application/import_skin.dart",
+    "sha256": "ca19e91ee1e150a51234fb9cc8b0b14de660a01d37b4858f7db456a3ecdc6803"
+  },
+  {
+    "path": "lib/features/profile/information_page.dart",
+    "sha256": "c420b9ad62b76a502911adc86fefbc8f04a1f5138ca7a83e44f5d538e810bc10"
+  },
+  {
+    "path": "lib/features/profile/profile_home_page.dart",
+    "sha256": "d2c1d1549ab7f304cef18ce5269eb9fa7680514f7597b8700a2aad213719edc4"
+  },
+  {
+    "path": "lib/features/profile/profile_pages.dart",
+    "sha256": "a16753d87c65d41ccfac0898953edfd9babcfcc97c741c1a79ef173fc89018e8"
+  },
+  {
+    "path": "lib/features/profile/search_history_page.dart",
+    "sha256": "b05d0e280d69371866facb0abcbc1bd3221c1d4c99cbc0792a57883063099d59"
+  },
+  {
+    "path": "lib/features/profile/settings_page.dart",
+    "sha256": "f673094cda636f4ce20edb2cc5fb04e96579af0d8effe0f64588443ceb2107ac"
+  },
+  {
+    "path": "lib/features/reading/domain/reading_document.dart",
+    "sha256": "f40a35031a807bf5d77c8ce8010b161bce082d7e5611e6cfc1f25b4595b99269"
+  },
+  {
+    "path": "lib/features/reading/domain/reading_navigation.dart",
+    "sha256": "dd71b2446f331b930eda7c69b928706e21fed8a5460df494c6f7d6c9b75cfe4b"
+  },
+  {
+    "path": "lib/features/reading/domain/reading_text_rules.dart",
+    "sha256": "59ce3cc4eeb1f8a6cf5f4134b65053a9a68c5217b58c37db202a7decad28e188"
+  },
+  {
+    "path": "lib/features/reading/presentation/reading_document_view.dart",
+    "sha256": "b18c8a8d18adb5a5e95dde2dfffbf1d8e52dc211e007c8204a8ddb714a7d1ed6"
+  },
+  {
+    "path": "lib/features/reading/presentation/reading_pane.dart",
+    "sha256": "43316a79e7cfe8c544dd06fd4059fdf8adc2e92e2b9659f4ce7007e6a8037f00"
+  },
+  {
+    "path": "lib/features/reading/presentation/reading_text.dart",
+    "sha256": "8900bc55312010d96b15369761bf54ab51e5e4df5565e3f93f8aa6aaf387979a"
+  },
+  {
+    "path": "lib/main.dart",
+    "sha256": "3e8367554fdd70670635caf7a1daae2764f275c0a86b7040735398412113c3ad"
+  },
+  {
+    "path": "pubspec.lock",
+    "sha256": "3627f942acf14509b218850d154bebc454ac4900e7f32b766d8a308b726bae8d"
+  },
+  {
+    "path": "pubspec.yaml",
+    "sha256": "be85feebd2d93a8b96a10fb8464dc3b2562e3784e867cc555d95851206432d1f"
+  },
+  {
+    "path": "test/flutter_test_config.dart",
+    "sha256": "faac08cff882164f8ba51fb2d7165015b1278ecce45b2ac19703377e191849f6"
+  },
+  {
+    "path": "test/native/LookupSessionCoordinatorTest.kt",
+    "sha256": "5f859e8ae4d78180f6671848b5a8ad0845316815a5730b739ae3c631a9cf16a0"
+  },
+  {
+    "path": "test/native/PreferenceTransactionCoordinatorTest.kt",
+    "sha256": "a72d4c370abaac826e0499fa07c4d1b2778a84f2a341ed27967cdf2e4c2a473e"
+  },
+  {
+    "path": "test/unit/app_routes_test.dart",
+    "sha256": "a0aa16c0e08df4fe81b87466fc256339e3f6b8c2e6bafbd447804fb19bb4b417"
+  },
+  {
+    "path": "test/unit/app_version_test.dart",
+    "sha256": "7f92bd7b092a95c5670567fb0dfc0f296dd55be437b76a54cfade5c00fe52f71"
+  },
+  {
+    "path": "test/unit/architecture_test.dart",
+    "sha256": "1a607b3ef8d5fd48418f9d6bf8d828b6b9f4571d0604cf7fdb8f56306fa46470"
+  },
+  {
+    "path": "test/unit/asset_repository_test.dart",
+    "sha256": "943270aea2f7e61b0bc2cab4d7d220adb39c227dcff0d786172590aafb87d79a"
+  },
+  {
+    "path": "test/unit/character_visibility_test.dart",
+    "sha256": "83bddcf86a25976f96f626423273e4cd8f94722ccbdf9d9d57d2b4f5e68074cd"
+  },
+  {
+    "path": "test/unit/classic_reading_expansion_test.dart",
+    "sha256": "c0b6723a4a0312abb9c65225a01ce4e929bd861c4bd7847b0011dacd28591e20"
+  },
+  {
+    "path": "test/unit/classic_reading_review_test.dart",
+    "sha256": "cbeeb1d40e8cbd4e7158ab50f876387a6f7c0d104095d1e936b3ed91a0319779"
+  },
+  {
+    "path": "test/unit/contextual_pinyin_test.dart",
+    "sha256": "6a1d4f3dd82403fe0d0e28f91d12fecd7ea291b6661bd2b9234d9b5b830b414d"
+  },
+  {
+    "path": "test/unit/culture_order_test.dart",
+    "sha256": "2502861836d9abe2f86faa428b55671c3c18ac099122d6a39f7c51ac0b6a4a61"
+  },
+  {
+    "path": "test/unit/culture_reading_providers_test.dart",
+    "sha256": "b028339bf53ec61dda88d4841fff42cd1f1345f53977b8df888d13ed4d765fbb"
+  },
+  {
+    "path": "test/unit/culture_structure_test.dart",
+    "sha256": "b8016356669275b10317877987e5acc5cd386cd4db67f294f50575160d454de2"
+  },
+  {
+    "path": "test/unit/daily_content_service_test.dart",
+    "sha256": "d4cfdcfd8689d234bf806a4df55479caa8e7c348929fde483c0f4a6bd763a6ef"
+  },
+  {
+    "path": "test/unit/favorite_item_test.dart",
+    "sha256": "fea3832780b95e19d139855392cb595c7c5b0eaf523511952d96091be9587978"
+  },
+  {
+    "path": "test/unit/guess_game_test.dart",
+    "sha256": "441521bc4880a02d0a932fe69a3ad2677b9a4c4cb6a85c107f891ffe053813bc"
+  },
+  {
+    "path": "test/unit/guess_progress_storage_test.dart",
+    "sha256": "be1f1f1d9bc84c6a980f95ed23e2f0d1b483b6665d9d4af1bfe9cc4b01af3d54"
+  },
+  {
+    "path": "test/unit/han_script_converter_test.dart",
+    "sha256": "2db34d31247dc487ba0e0d83dbf85dc16ade17885961ed4915a1670e0239a869"
+  },
+  {
+    "path": "test/unit/import_skin_test.dart",
+    "sha256": "784bbbde7b8524180ed5599ba5e5a909755fc397f89f7f0868ab9e2a448d69c9"
+  },
+  {
+    "path": "test/unit/legacy_collection_diagnostics_test.dart",
+    "sha256": "30db54b09ac8ed37cc82b7f2430843463ef490fd92860220f6f1cf389b5bc918"
+  },
+  {
+    "path": "test/unit/owned_preferences_test.dart",
+    "sha256": "65b7ec63c2fd7c76ba770d743c4ede74509091187ae399da3dc82c68ef15487c"
+  },
+  {
+    "path": "test/unit/passage_reading_session_test.dart",
+    "sha256": "e5d2aefe04985e8492beb05c57884259cd6782b0d8ae0b7ad6009c3ad780f7c0"
+  },
+  {
+    "path": "test/unit/pinyin_index_test.dart",
+    "sha256": "71164b2be2753ef569bf576d2e1060d18857ac7a5a3017b922ae0d1f4fa363bd"
+  },
+  {
+    "path": "test/unit/poetry_browse_repository_test.dart",
+    "sha256": "9fcece18857eaabafd8bab617604446a570a775b5abed6c08d086b6427b05ea5"
+  },
+  {
+    "path": "test/unit/poetry_browse_use_case_test.dart",
+    "sha256": "e58d3dfdfed0c651db4a26bb44ac4b8cd664d4c3bc6791c5c978e8778df132b1"
+  },
+  {
+    "path": "test/unit/poetry_display_test.dart",
+    "sha256": "3e0ef0c5c24577b74ff17a34f8c6bd1dd3d4188921b547627df75b0621d9b5e5"
+  },
+  {
+    "path": "test/unit/poetry_reading_test.dart",
+    "sha256": "bbdd6daec28e9ad54fe5ad440b006dbbd5d1f3b5892f4ba107551ebaf780d9a9"
+  },
+  {
+    "path": "test/unit/polyphonic_session_test.dart",
+    "sha256": "e5a855e0b2125c7d49bbdd7c903800f91609ab4e8996f50b1b6b1763f4ebcb98"
+  },
+  {
+    "path": "test/unit/preference_transactions_test.dart",
+    "sha256": "d6aa8348cc870a378108a5f0c821fc56e965df443108ed36c5eef38af5390213"
+  },
+  {
+    "path": "test/unit/preferences_test.dart",
+    "sha256": "8b3ff12ff72d39c72e111da243331ca352e122f122a6fdcbf6976ae9f76d6e47"
+  },
+  {
+    "path": "test/unit/query_controller_test.dart",
+    "sha256": "a50828c8944838522f2cdd4909da88affa74863e397fda60929d1fcfc4d75712"
+  },
+  {
+    "path": "test/unit/reading_document_test.dart",
+    "sha256": "e14e2142508bdb37760e90a69c2b9f58d4feeb211b9a6ec753f3e9912055ed9f"
+  },
+  {
+    "path": "test/unit/reading_note_layout_test.dart",
+    "sha256": "7e84cb73f3819604b8a1057eb295aa46ec202047a32aa034da3835b6e2d7f1cf"
+  },
+  {
+    "path": "test/unit/repository_lifecycle_test.dart",
+    "sha256": "1c9a81ca1b1d73d44b55daabaebedbb6cfbd14d481bb4756bbbe95e741260376"
+  },
+  {
+    "path": "test/unit/rhyme_book_boundary_test.dart",
+    "sha256": "9d2f195291eb065eda2b994d4547f58be5310b9105e90b72ee47a03e35383caa"
+  },
+  {
+    "path": "test/unit/single_han_validator_test.dart",
+    "sha256": "7d2cc07770c3ca6894379b1da8237a3d15c1d70fe9afc6e6d94e14ba17349859"
+  },
+  {
+    "path": "test/unit/skin_archive_gc_test.dart",
+    "sha256": "57f384553772603b1ef5aa40c07da69a2cffe8d19dfc35680f1dd23cde0900ed"
+  },
+  {
+    "path": "test/unit/skin_package_test.dart",
+    "sha256": "ffa27760e5872372e15e0f11400f34ca4950521b40cc97619c6de628c85d5ebd"
+  },
+  {
+    "path": "test/unit/stroke_order_test.dart",
+    "sha256": "0dad3d185c61ae71eff7a9a6d9baf04e9b359be4255e64f1e809bb79b9b583ca"
+  },
+  {
+    "path": "test/unit/user_state_recovery_test.dart",
+    "sha256": "d1466d76c68c5112b639450b7c6e4bb8a4fb9b9d4eccad9d2b708926f9919ebc"
+  },
+  {
+    "path": "test/unit/user_state_test.dart",
+    "sha256": "31d8f9327b0833728be664d8b07490c63e9f4fca72440c5e98337ac68fdc27da"
+  },
+  {
+    "path": "test/unit/user_storage_migration_test.dart",
+    "sha256": "bf1c7ab859cf44ebbbf5e7efbdb1d220b412a3002659cb4421f54e9eb0635346"
+  },
+  {
+    "path": "test/unit/versioned_record_test.dart",
+    "sha256": "e67cbb3c4da23083a0033f9eabe0719de34222de8ad06884deab01a4e4638562"
+  },
+  {
+    "path": "test/unit/word_search_use_case_test.dart",
+    "sha256": "e2e6cfa198bd5a333344218e2b7f7a8b686742ad43c8b929f59f0d6777c5f308"
+  },
+  {
+    "path": "test/unit/zhuyin_utils_test.dart",
+    "sha256": "3467c2ec66aaa0fc4c6a059409070325f318070b83c2b54bf1a81bf90c8c3ed0"
+  },
+  {
+    "path": "test/widget/ancient_titles_section_test.dart",
+    "sha256": "49675c12b8b26e809d3a509e88a1f3ec134d3f24071cf1da79816d1719d685dd"
+  },
+  {
+    "path": "test/widget/app_navigation_test.dart",
+    "sha256": "32e99d786340e8603a84d2ceda37344a20a7a238e2ba4268dfb4313a67ff5108"
+  },
+  {
+    "path": "test/widget/character_zoom_test.dart",
+    "sha256": "0fb98e82ca9bda1a12248e4ae4fb93ac367223f9e20f0f3821024b0775c70d2e"
+  },
+  {
+    "path": "test/widget/classic_annotation_positions_test.dart",
+    "sha256": "83822d6f2206c24aa5e61b23b0dfb2da4284efda02b6adc00c2adf839fa18d25"
+  },
+  {
+    "path": "test/widget/classical_dictionary_page_test.dart",
+    "sha256": "c2e95f87e493d9561ff82e6fd74a8e76e4dcf4dc3d065ffb27c3d08d6f47b010"
+  },
+  {
+    "path": "test/widget/closure_failure_test.dart",
+    "sha256": "5e8e450619f10cdc7905ec6e818ce3862f0a5773e67611784c97c404798f1103"
+  },
+  {
+    "path": "test/widget/daily_content_navigation_test.dart",
+    "sha256": "11c8206996124495a61e30b8dd104d756dbdab394a57059625d9470dc791a7d4"
+  },
+  {
+    "path": "test/widget/daily_controls_test.dart",
+    "sha256": "72f1c8340d92f35f56736db8f67d5c091b0d4825855aa2e6ba48edc5ca10fb80"
+  },
+  {
+    "path": "test/widget/daily_verse_layout_test.dart",
+    "sha256": "7d3b8113291da7f493eb2affd8fbe4be7ad107b481cd8a229e947a3d10fc8133"
+  },
+  {
+    "path": "test/widget/favorites_page_test.dart",
+    "sha256": "501b2ba96077eefed97cb04f5d3aea3f2cef9ee175dcdd76447faf4b3623f114"
+  },
+  {
+    "path": "test/widget/festival_section_test.dart",
+    "sha256": "ae939465ed017b342d87185367317de2574208496b4dddae4e37143bda0b4b6c"
+  },
+  {
+    "path": "test/widget/floating_application_test.dart",
+    "sha256": "2b517d6e40e305efb8747b0b36af2cba1fc29f4b9a57f31d688ed8e72509d723"
+  },
+  {
+    "path": "test/widget/global_font_scale_test.dart",
+    "sha256": "35b1859a211f689d0fab8ec37da3682bc21f9ed2dc035241673c99c12476db39"
+  },
+  {
+    "path": "test/widget/global_han_lookup_test.dart",
+    "sha256": "250da9db89d0c3bff5048287473427cde7b1258566aaa4ee9e076122e28db234"
+  },
+  {
+    "path": "test/widget/learning_page_density_test.dart",
+    "sha256": "0de883f2cfda36ea95475e715813761172ce278fe3c8f66a9d19fdf9d1ba7462"
+  },
+  {
+    "path": "test/widget/learning_resource_failure_test.dart",
+    "sha256": "d1bd3425cfaceb9389bac3a445baea7a4b1489bd3398c81aca4f2f244e02b001"
+  },
+  {
+    "path": "test/widget/learning_scope_test.dart",
+    "sha256": "b984acf31819cc2a46838abf75ef72953ab615332e854ddad50538a724baea3d"
+  },
+  {
+    "path": "test/widget/lookup_failure_test.dart",
+    "sha256": "f412eb9f407ed4e6ee818081a8629ae1972c9752f3ad85d16ee9dee94e7fa7f5"
+  },
+  {
+    "path": "test/widget/platform_resource_failure_test.dart",
+    "sha256": "bc6e88afe055928e004ba56ddeb6db290515633708cf1e37ec461282c264a676"
+  },
+  {
+    "path": "test/widget/poetry_author_page_test.dart",
+    "sha256": "dbccaa7378e097042b723527f2e01d6108b94d61b1e164cc7c6037bfa1095a75"
+  },
+  {
+    "path": "test/widget/poetry_browser_test.dart",
+    "sha256": "75c45130c54cd85a54c08bd87cbcf49cb2136574c828df109e5c8ac2b00454d1"
+  },
+  {
+    "path": "test/widget/poetry_reading_failure_test.dart",
+    "sha256": "026f4c0ffa7742bc30c603c4fb6183f803ee4e852c0e2be8e881c85e8426c461"
+  },
+  {
+    "path": "test/widget/poetry_scroll_pressure_test.dart",
+    "sha256": "5c1d4b1ed5e755200c0d8461717361d237f2ddca8c8299b9d24dfee2e16091a5"
+  },
+  {
+    "path": "test/widget/poetry_vocabulary_test.dart",
+    "sha256": "3dcd30112c9c9329028196176b316a837ca44fed0ed2300ed605ad72c716b3ca"
+  },
+  {
+    "path": "test/widget/polyphonic_session_test.dart",
+    "sha256": "63af59effaca0ac9099aad0bf83e09e85fc2b678f11d1ece26af82f309ebaada"
+  },
+  {
+    "path": "test/widget/primary_school_characters_page_test.dart",
+    "sha256": "ebb6a165e91cbb59f843d9481041ec7066cb1937ad88fd47b4786f0942bf0f19"
+  },
+  {
+    "path": "test/widget/privacy_storage_test.dart",
+    "sha256": "6f2febb2174993c18717c9152ceca1c905d3aa5c16f03eabfa8e42a18106e936"
+  },
+  {
+    "path": "test/widget/reading_document_view_test.dart",
+    "sha256": "2d8a123c94d6669e9b1dcf1cd849769b220f7885fa674f56190aa00def0fad8f"
+  },
+  {
+    "path": "test/widget/reading_pronunciation_failure_test.dart",
+    "sha256": "8a11110bfb475a932cb7dc43c2ed813a24f849d7f8103e6570767524a331bbc7"
+  },
+  {
+    "path": "test/widget/rhyme_books_layout_test.dart",
+    "sha256": "170664ac19eb313a2dfec41d02ecf06e39c3e947af1fd6a5e946141cde22fd29"
+  },
+  {
+    "path": "test/widget/rhyme_books_test.dart",
+    "sha256": "5289ab7e2cb5089fa62f3b91c407192255afb4dca33a9fdcce4bce3ecfbe8b8d"
+  },
+  {
+    "path": "test/widget/school_books_test.dart",
+    "sha256": "dc3b39a84bcb6e7f36632778ea13e0417f5a9c6c8f4db5f6bdca263c8a105089"
+  },
+  {
+    "path": "test/widget/sentence_page_test.dart",
+    "sha256": "af9149cab48efa4b868264f7dbb318f5ac77d45d4b1c908e61548040977ad43b"
+  },
+  {
+    "path": "test/widget/settings_failure_test.dart",
+    "sha256": "b174948e46e03fd073a3fcccc8041b63282f28682e32af22e24ce425afa73195"
+  },
+  {
+    "path": "test/widget/settings_updates_test.dart",
+    "sha256": "d3ee57b179e9a7b7d4888ac4149b3e12a4302de15e142a5861995044abc585e1"
+  },
+  {
+    "path": "test/widget/skin_backdrop_test.dart",
+    "sha256": "c7e6319487f5154d98786d810f50926542d6f6eac6d45bd352b2688605d431a7"
+  },
+  {
+    "path": "test/widget/storage_status_test.dart",
+    "sha256": "4c4db73be0b22f4738d8f2c4125c9a391ad32e60616a12372f7cb8b09f305d76"
+  },
+  {
+    "path": "test/widget/word_search_test.dart",
+    "sha256": "20b7ae1f825bd809369b4f571729d19ff1ecf826f8a5c8ec7e770ab372bd5aec"
+  },
+  {
+    "path": "test/widget/word_study_page_test.dart",
+    "sha256": "4e7147305c3d57efb868265831fb1d053659ab6b78dfc3ab7870c7264b242afe"
+  },
+  {
+    "path": "tool/apply_classic_text_corrections.py",
+    "sha256": "ea9591d5e97af83b52d78d664cffa5bbab1c3ced853dc997ef585ec4a777f6bf"
+  },
+  {
+    "path": "tool/apply_reading_review_20261026.py",
+    "sha256": "3cac842827a3411bf62710be8fca0f8587b5ee3745fb8ec7058c3cfbcfa535a0"
+  },
+  {
+    "path": "tool/audit_classic_pinyin.py",
+    "sha256": "0a1e9b9bea548af59a75e6d4e3d6a0d65fbc1833e5f3ce201d0f442ec639fc58"
+  },
+  {
+    "path": "tool/audit_classic_text_integrity.py",
+    "sha256": "6b42faa2b9d3902ca62a5432d3a84c7f58ec945eb6d6206f43f760ea8d685407"
+  },
+  {
+    "path": "tool/audit_culture_structure.py",
+    "sha256": "e7c5c4eddf1b3f6b1fd1b6b0a7fc60fcbee4bc6ec2bb7ce6cde7db2a6205853a"
+  },
+  {
+    "path": "tool/audit_poetry_pinyin_coverage.py",
+    "sha256": "c3f4f3c5045a0b9437bb1ae3b18663fd18cf5cb0ea7bada2cb08ec82ce2aa5ed"
+  },
+  {
+    "path": "tool/benchmark_poetry_filter.dart",
+    "sha256": "1906fa64834764c67ab739b40357ba03836179414f9ed2bd94e344c89cbcea09"
+  },
+  {
+    "path": "tool/benchmark_word_search.dart",
+    "sha256": "fff6ac132b3e5406f8407ebd42c63753c2433ef5f0cddd8209d35aa6a478316b"
+  },
+  {
+    "path": "tool/build_classical_lookup_index.py",
+    "sha256": "ca5cc9d830bc84ebec011a73905a941f36ffa12dcc86ae896c9ea3724f1d8409"
+  },
+  {
+    "path": "tool/build_daily_content.py",
+    "sha256": "94db9faaf365fed8a15d872e161041f9202d8b68311af6486aeaab633ceeddb7"
+  },
+  {
+    "path": "tool/build_poetry_vocabulary.py",
+    "sha256": "a3e5c1460c92c11efe1800a68b2fe9934b3fab1319218d538599c4eae1f6e2dc"
+  },
+  {
+    "path": "tool/build_rhyme_books_text.py",
+    "sha256": "b7d7d4bda072ad1a36d9f0e65b7d370febd27b994c66d5b36cdf51d472446226"
+  },
+  {
+    "path": "tool/build_soft_copyright_packet.py",
+    "sha256": "8ec5a870125a75bd76a73a582accf7319b212381870be260da38de47a1eee08b"
+  },
+  {
+    "path": "tool/build_word_pinyin_index.dart",
+    "sha256": "e543e2f30430509c145d981f430807e2490e6fcbb828abcb403396113a8df471"
+  },
+  {
+    "path": "tool/build-verified-apk.ps1",
+    "sha256": "0e26dd8554dc10b3e4db65924a917a08519495f9188b1b5fc22ad14da85d4176"
+  },
+  {
+    "path": "tool/catalog_classical_modern.dart",
+    "sha256": "cbda2ff5acdbf2a5c8fc97a35d2f9408e629df5bffae88bd43f1152eaef9536e"
+  },
+  {
+    "path": "tool/classic_annotation_books.py",
+    "sha256": "efeb150b45f26f4cae7768c66dc4450a1b13bde66defd4ffc66813c73353e25d"
+  },
+  {
+    "path": "tool/classic_annotation_guigu.py",
+    "sha256": "fd594758053cb57e293b55e6b97b3bf417f1a5928fadec01b0bb15321f2bad26"
+  },
+  {
+    "path": "tool/classic_annotation_laozi.py",
+    "sha256": "b1be4112bd03c6555726bec167622f49c3779c9d2c1b5ac8d3a4fd2f0d0a7c21"
+  },
+  {
+    "path": "tool/classic_annotation_lunyu.py",
+    "sha256": "da744ebc0f89c5a17b1f86f2447e1c36ba60cf96e7d1676a9ba764f6ad6b5874"
+  },
+  {
+    "path": "tool/classic_annotation_qijing.py",
+    "sha256": "99fb4bca7edddd7e3682761f38850e857b9b73d56cca5fb104067045046594a7"
+  },
+  {
+    "path": "tool/classic_annotation_sunzi.py",
+    "sha256": "0afc582ceb2a4471321fbdbd7b778e7f1e923d479aee814b0edd683c04022130"
+  },
+  {
+    "path": "tool/classic_annotation_vocabulary.py",
+    "sha256": "084689ab83a937ab322eb3c4c9ac147b3ee9f46cd800c748c3b4c0af6d0c3962"
+  },
+  {
+    "path": "tool/classic_annotation_yizhuan.py",
+    "sha256": "3f086ac7da85e696c2431a0942be413527b158797cd7492740826ebcfd15f3ca"
+  },
+  {
+    "path": "tool/classic_lexical_small.py",
+    "sha256": "fa1ead225284497bcf134209ba13adf6a863ddb24b1c0e3f562eb89e6c9c5f1e"
+  },
+  {
+    "path": "tool/collate_classic_readings_20261026.py",
+    "sha256": "c4d45ef7157fedabee82d2a598072a953d6b2743de14a482e9fbe308fd20f85c"
+  },
+  {
+    "path": "tool/collect_baidu_laozi.py",
+    "sha256": "f4b03564ebc44b359559595f5ba6ea3f3043400ba8c7c2186ad21b664250681b"
+  },
+  {
+    "path": "tool/collect_baidu_pinyin.py",
+    "sha256": "458a74a6d072299fd812d642e02f60391e592c3d0f6301f7b7aeff217b77ba00"
+  },
+  {
+    "path": "tool/collect_baidu_poetry.py",
+    "sha256": "6b575467a1ff19a2c12fd7328d9bf1b59c9cfd52077e0711ea36268a857def6f"
+  },
+  {
+    "path": "tool/collect_cngwzj_classic_candidates.py",
+    "sha256": "657d2426c8eb1bdc5c52ec4026a8ca8004dc80b4816d6bc638344584de5b9075"
+  },
+  {
+    "path": "tool/collect_cngwzj_shijing.py",
+    "sha256": "a1dc232e7ef107a0b2d54aafa9d2aacbbcbb7bdadf11f44499ec5acec26a2735"
+  },
+  {
+    "path": "tool/collect_cngwzj_tiangong.py",
+    "sha256": "6a6a48f3dd94f38191d3c7a646079e0628897097917b9be08c247bb76c1a374a"
+  },
+  {
+    "path": "tool/continue_classic_readings_20261026.py",
+    "sha256": "81d580b1cb0d1e38aae20aa2728081068ae0165f62048f5e1d52838883b687fa"
+  },
+  {
+    "path": "tool/discover_cngwzj_links.py",
+    "sha256": "4ea94bd40447f5e85ed0e2286f708693e813bf4465267115b2a64988a98e9057"
+  },
+  {
+    "path": "tool/expand_classic_readings_20261026.py",
+    "sha256": "fee99616aab3b85b5495b39cf8a4fd2df375a724f20a5ba44d72b0f081ad6fc6"
+  },
+  {
+    "path": "tool/export_classic_pinyin_gaps.py",
+    "sha256": "6fc2267d178859143e733db8ec6f3c7376f32d350a34379bf4c1b2a1176f810c"
+  },
+  {
+    "path": "tool/export_classic_reader_bindings.py",
+    "sha256": "fe2d8a219a03e6ff615df57f24f136750503a656ad6f38d6c43a17c43e888672"
+  },
+  {
+    "path": "tool/export_poetry_originals.py",
+    "sha256": "162a6ce83c2dc4232d9b60b4ed627b959a072c4d2e02a3de4ce9095b5fd35328"
+  },
+  {
+    "path": "tool/export_pypinyin.py",
+    "sha256": "46457991cd43235fa9258ca8525a3ff8b7a556de1a9924b85579c41f147ed9fb"
+  },
+  {
+    "path": "tool/export_translation_bundle.py",
+    "sha256": "a3f422eceb951e5a3c04bd18d935221ade5a354aad50084f879e88067e613a97"
+  },
+  {
+    "path": "tool/export_unresolved_poetry_pinyin.py",
+    "sha256": "53398d0a8024853a9041364b133f9d0285f9c80c448a26fc2d4abbaac77e6bc0"
+  },
+  {
+    "path": "tool/extend_pinyin_readings_from_dictionary.py",
+    "sha256": "c23ec29ce930dfccf2f5337432baf6f521b38785f95dd418c8a0fe616e2c0c91"
+  },
+  {
+    "path": "tool/fetch_public_domain_commentary_scan.py",
+    "sha256": "82daa29ee2f72b53a5ebda4442f9776a62b1e3927f75444c98ec63348897c23d"
+  },
+  {
+    "path": "tool/find_classic_missing_spans.py",
+    "sha256": "0aef6b2aea31fb4f4ae8110c009970fe68af3743aef3d22b6e834a3482e30462"
+  },
+  {
+    "path": "tool/finish_independent_qijing.py",
+    "sha256": "a6679ca1d3c5ef3c17c0a04e916c34559dcb81cdd0c099d722bc198d0d8b7b3b"
+  },
+  {
+    "path": "tool/import_chinese_dictionary.dart",
+    "sha256": "5c2b2289e804447c4eefc417a1836d1f4e32a310ad45890750414e18fd38aabe"
+  },
+  {
+    "path": "tool/import_culture.dart",
+    "sha256": "4804fec48887f29e78f0ec34b2fc9da8abf455e4fe0b864b7ca38bb3dd513a5c"
+  },
+  {
+    "path": "tool/import_makemeahanzi.dart",
+    "sha256": "42fa5a6322fe81632542920e9624bb2546d630f038b2ab5b9ebdcd1b80163220"
+  },
+  {
+    "path": "tool/import_poetry.dart",
+    "sha256": "1c4ffc6a7c63bfc084769b898ad7d50a29bc6fc50edcf7859eb0e7086158e8e4"
+  },
+  {
+    "path": "tool/import_rhyme_books.py",
+    "sha256": "99244ac0ae03d1835d3782f8de8351acff3f1c041e0a47ac0fb37d5636081f2a"
+  },
+  {
+    "path": "tool/import_words.dart",
+    "sha256": "d661dfdb6db678d9e60ee9ccb8f5dfe59d0d6153a2ed1fcdf09ae92847dc6fea"
+  },
+  {
+    "path": "tool/independent_annotation_install.py",
+    "sha256": "c71a3c6b1084c8ddf5ed3803d64b2c0d0ebd66f9e123eed4085575dccf915071"
+  },
+  {
+    "path": "tool/independent_guiguzi_part1.py",
+    "sha256": "b96fb05574469d6f05cc7af63ab2bb7189c9cd3802643266b9ff23ec5b73895b"
+  },
+  {
+    "path": "tool/independent_guiguzi_part2.py",
+    "sha256": "bfb12a6ecf691c2dd011463f1903fd517d9cafbfd1f78eaaaa06cc2a0e364422"
+  },
+  {
+    "path": "tool/independent_guiguzi_part3.py",
+    "sha256": "f0fe494094c443ed6e8ffd337dc960e85cbe87412f28029782b182e3980fc09c"
+  },
+  {
+    "path": "tool/independent_laozi_part1.py",
+    "sha256": "6e1592a8c537d1c05a97fe7949256adb32260e6d7f7d4cecf871c56cbb4f4cdc"
+  },
+  {
+    "path": "tool/independent_laozi_part2.py",
+    "sha256": "cfef74c4282560da9481db7a2b97ff3c0971a4d5a7e9dcf116a8c5bc3aa6b94c"
+  },
+  {
+    "path": "tool/inspect_cng_collection.py",
+    "sha256": "dfcdd1531b6762e4170b5072cdf9119bf97861ee4a9289678b3fe558b84a3507"
+  },
+  {
+    "path": "tool/inspect_poetry_catalog.py",
+    "sha256": "2695f93056a0ff5eb29c45a44360d41d02020d8f3b5ec4545c24f5e03a28c7cf"
+  },
+  {
+    "path": "tool/install_ancient_appreciation_20261026.py",
+    "sha256": "28b4227da1842083c9fce1edd685f38b9cb057e7ec2a9475a913cd162df63599"
+  },
+  {
+    "path": "tool/install_independent_daxue.py",
+    "sha256": "32cdb76dbdb1c32f53573f375b23aa268e2c311002cccc9df227bb191e847347"
+  },
+  {
+    "path": "tool/install_independent_dizigui.py",
+    "sha256": "06c337e413309861fc15a0ecce9e2a8c88ae0b798c713a98a49aa2fc8f018e57"
+  },
+  {
+    "path": "tool/install_independent_guiguzi.py",
+    "sha256": "b49991238b02a66032c5d98523e125e4512bd9840274ec8dace95a97bc7a93e9"
+  },
+  {
+    "path": "tool/install_independent_laozi.py",
+    "sha256": "7f8b94e2cb32969396e29f399b80664bc7ca5ad8145533deb40a2a0f3b3099f4"
+  },
+  {
+    "path": "tool/install_independent_lunyu_01.py",
+    "sha256": "dc304012afae0485b875689e89d4111d5143698bde704c7582ec1b83fb28bee3"
+  },
+  {
+    "path": "tool/install_independent_lunyu_02.py",
+    "sha256": "68bc36c9410b58b9feb649cbf29410b0f8a06efa829fcde1df014b1535c66e41"
+  },
+  {
+    "path": "tool/install_independent_lunyu_03.py",
+    "sha256": "7e9e24da89f09a9f692e050e3114ea3c8a00612dca64e3210bd58d1ebfd2a549"
+  },
+  {
+    "path": "tool/install_independent_lunyu_04.py",
+    "sha256": "2b3490eef9d8cf874e9399209d7e2fcfbd580ab3c8392852f2b86e3e2700dd9a"
+  },
+  {
+    "path": "tool/install_independent_lunyu_05.py",
+    "sha256": "844f46c73b168ebe9b64626bc0a53277c7decaa0de5990712b3579e682b9fa14"
+  },
+  {
+    "path": "tool/install_independent_lunyu_06.py",
+    "sha256": "fa7c152aad1413c8ad35e8000e8489fcc8ed3ff516499a6753bbf06fbeba5301"
+  },
+  {
+    "path": "tool/install_independent_lunyu_07.py",
+    "sha256": "326feb286bd075a230e3257041e8f14b36f7a2142a8fc45121bf4fb0467fbc87"
+  },
+  {
+    "path": "tool/install_independent_qianziwen.py",
+    "sha256": "5cbbed6edc449bbdd9481f55d45b6d1077d06383483f447d5adc4e7772519de1"
+  },
+  {
+    "path": "tool/install_independent_qijing_batch02.py",
+    "sha256": "f7061420b77631498f76bb6082dfeffff133a19297f4c5a2b8741c818dc86be2"
+  },
+  {
+    "path": "tool/install_independent_qijing_batch03.py",
+    "sha256": "1aec967203fab0cfc6c49216bcdaff273bf2c75080834ea95bda1f2dbbd5b97b"
+  },
+  {
+    "path": "tool/install_independent_sanzijing.py",
+    "sha256": "c731d3361b8a94f4fe9a7a02534f7f8fe068d2d2c8608951e78d6af8b69a79b0"
+  },
+  {
+    "path": "tool/install_independent_sunzi.py",
+    "sha256": "b3f82e2f0df3e9b0d9feb31d7bbe42ea54a94970eac85912e259cd06ef544341"
+  },
+  {
+    "path": "tool/install_independent_yizhuan_01.py",
+    "sha256": "2c542c4c9cc481fab0afacc3616ffaab56042b16cceaf59debbcec7460ea8d12"
+  },
+  {
+    "path": "tool/install_independent_yizhuan_02.py",
+    "sha256": "d455ccbfb75f39bc5d1f518ab69e0a20379944389f6416fcc90c99a57c5bff6f"
+  },
+  {
+    "path": "tool/install_independent_yizhuan_03.py",
+    "sha256": "6659a5f50ba92d3971f9b6bad2e5d89f78db96cd69e4025a7f70816ac713352c"
+  },
+  {
+    "path": "tool/install_independent_yizhuan_04.py",
+    "sha256": "ddb945be6fb2b24be11c7cadeaa7b085f7f8143b24cc85cd99010a942865b620"
+  },
+  {
+    "path": "tool/install_independent_yizhuan_05.py",
+    "sha256": "8b0021adc32e4f1d412073825b42deb6288668efb153d1f5c8498ab411bf69fa"
+  },
+  {
+    "path": "tool/install_independent_yizhuan_06.py",
+    "sha256": "407805dfaabdb7e67e42883ca7b8c3b5f56324705cfa02bd9c86edf627e9d24e"
+  },
+  {
+    "path": "tool/install_independent_zhongyong.py",
+    "sha256": "cb5e55756bb3a0035c15655c5cdeec43aa80a2c214db4686ad2b45e74758c1f2"
+  },
+  {
+    "path": "tool/install_yizhuan_commentary_20261026.py",
+    "sha256": "68cff121f858656426da5a06728abc5d8bd1efca8fc80a401c9e8d387036876e"
+  },
+  {
+    "path": "tool/list_cngwzj_collection.py",
+    "sha256": "7ed2a03f10634397623e63a7f75f56597a3cde3d05ef1e822c3ecc428a4b0343"
+  },
+  {
+    "path": "tool/merge_verified_cngwzj_candidates.py",
+    "sha256": "bbb7b40b4fca1f39815eb5ff80153ed9aa8acd7afdede66a2b59f7b49956acc1"
+  },
+  {
+    "path": "tool/ocr-benchmark/audit_coverage.py",
+    "sha256": "4862ba8cd9cdefec7cfba253f846a94e28a53acb93e5b2f5498aca8f4c284768"
+  },
+  {
+    "path": "tool/ocr-benchmark/build.gradle.kts",
+    "sha256": "61dc405cd926fc8faea9a3c4574bf1ab737cd9d15e35222eae00b7a07f6950ec"
+  },
+  {
+    "path": "tool/ocr-benchmark/check_runtime_alignment.py",
+    "sha256": "15de35dc825fd2687a7cfc722efa063bef7cc06073cc560ad344d6cf854f6528"
+  },
+  {
+    "path": "tool/ocr-benchmark/compare_accuracy.py",
+    "sha256": "27f0e8d387383f3882651d30460b847b45aed5b45b42a5a3ea37166c6c12b310"
+  },
+  {
+    "path": "tool/ocr-benchmark/compare_reuse.py",
+    "sha256": "274125cac40e387136420cef19da780356db959c2167cbc86ed381432bb37d65"
+  },
+  {
+    "path": "tool/ocr-benchmark/compare_round2.py",
+    "sha256": "e92e1677db4296fcc1403dfc0faf203a607985f8ff48ee13458297020f4d68cb"
+  },
+  {
+    "path": "tool/ocr-benchmark/corrupt_test_cache.py",
+    "sha256": "90cc27113184f61cd01afcf5f5daaa5ea837e088942c585816c26ec8d5c7b11d"
+  },
+  {
+    "path": "tool/ocr-benchmark/gradle.properties",
+    "sha256": "f010eca023c85cb20f24e133ec3a6555e228e0550b9ed72fad07076f5727ad7c"
+  },
+  {
+    "path": "tool/ocr-benchmark/package_results.py",
+    "sha256": "eed0956ba1c0cdced8e4417287fc7dd1f6b5af87cf799ea83ee2d78c50e045d5"
+  },
+  {
+    "path": "tool/ocr-benchmark/prepare_cases.py",
+    "sha256": "4de59cc423ff5117917a147b323e04612aead6cb85c3d775901b99a90c30792d"
+  },
+  {
+    "path": "tool/ocr-benchmark/prepare_maven.py",
+    "sha256": "b33554149878ed856e47e6cd5d5a2a94904e2def0db694f4656c1eeb9f6611a1"
+  },
+  {
+    "path": "tool/ocr-benchmark/prepare_model.py",
+    "sha256": "223288e1065ca33a1205df007b3c7b1afcc8e7d9b6f525961ef1a5b56bfd3cdb"
+  },
+  {
+    "path": "tool/ocr-benchmark/prepare_screenshot_cases.py",
+    "sha256": "5a3ec044c08190694a5cf8c53546060490c630ebcbe1a2208c8ee979f1622514"
+  },
+  {
+    "path": "tool/ocr-benchmark/pull_evidence.py",
+    "sha256": "01ac7e55e007792ed57e029e5006c525fc43fccadd5a7cc06770f4ff03370be3"
+  },
+  {
+    "path": "tool/ocr-benchmark/push_fonts.py",
+    "sha256": "d2568ab86b5163682b2e4f3406cea555ef09b7408c70dea80abdd1560886eb14"
+  },
+  {
+    "path": "tool/ocr-benchmark/push_model.py",
+    "sha256": "3dc0b544bd8a1438ea6225b0749c6537308dfca294272504e77d63ee25b58c02"
+  },
+  {
+    "path": "tool/ocr-benchmark/push_screenshots.py",
+    "sha256": "9b8b3b4fc0a631f6fc793784c8baa7fa05df00813060d024d29a4a50b55f3cf3"
+  },
+  {
+    "path": "tool/ocr-benchmark/run-benchmark.ps1",
+    "sha256": "69b3f6f3ce4b1983b0b15fa45e25ffe595415834b7a52e948c0ca19f1119d6e7"
+  },
+  {
+    "path": "tool/ocr-benchmark/settings.gradle.kts",
+    "sha256": "1c2cbcc9d480a0b995dac57005564590bda5821eadab25e3c511fc50febeeb83"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/check/kotlin/com/duyingg/fiveflavordictionary/SourceCheckHost.kt",
+    "sha256": "ffaf92af2e497f9a25c5966f9a73dfd63a2b446b0ca504e4bfbb1ac912af6b6f"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/AndroidManifest.xml",
+    "sha256": "4a5ed10bd97ad9b68a7e72ec7dfb53b90a5282c0ee87e5ec5e596f5b95ccd0a6"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/LookupFixtureActivity.kt",
+    "sha256": "e21a1a05755b6d9ba75443852a62c06c6050411e925584d84faf5f720b4519b9"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/OcrBenchmarkActivity.kt",
+    "sha256": "11cee4597aa50a44b988164c9741ccf25916b9bd353d36e89a024e4d5437c619"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/OcrIntegrationProbeActivity.kt",
+    "sha256": "a12ec773fafae83ae3434995284b6eae722e2c6608209c4c2baeac063a1111aa"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/OcrLifecycleProbe.kt",
+    "sha256": "1b66815066a935b38ed0e34591a3de98f00eabf774927d316610095fffe3c813"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/ScreenOcrEngine.kt",
+    "sha256": "f0520650da43a231cde3d06990073b48661ce07c33e453004b67019cee7b9618"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/ScreenOcrPipeline.kt",
+    "sha256": "e7be0e0301f56e88bee23362020524311f11687bab79c831d0c5c13bf3e34149"
+  },
+  {
+    "path": "tool/ocr-benchmark/src/main/kotlin/com/duyingg/fiveflavordictionary/SingleGlyphCtcOracle.kt",
+    "sha256": "0e0a32537f5ca4cf93ac5c19d62d411d8e1682f41d939a7de1f62291e0e8c5ce"
+  },
+  {
+    "path": "tool/ocr-benchmark/summarize.py",
+    "sha256": "e3b5a9c0fd993191767f3d728b3f72026e699f9dfe7bdf0386542460833e211c"
+  },
+  {
+    "path": "tool/ocr-benchmark/verify_integration_results.py",
+    "sha256": "7bf95c88af63703ae574813fccc8017fba0031b2a497b77bd8fa7e2612f5f839"
+  },
+  {
+    "path": "tool/prefetch_cngwzj.py",
+    "sha256": "11e647089475606f362ec29e98d471b9aaf3999f67484d4c5f72be4e2896c843"
+  },
+  {
+    "path": "tool/prepare_yizhuan_commentary_20261026.py",
+    "sha256": "ad40d1e11b35a3dfde055642da5353de07d07c6ec6ab3f2edb0887de02078084"
+  },
+  {
+    "path": "tool/probe_cngwzj_listing.py",
+    "sha256": "efc7d2c38ac590d02f1983ecb656d650f93dc53229a042f028cdd2a65e457d81"
+  },
+  {
+    "path": "tool/publish_classic_lexical_annotations.py",
+    "sha256": "7b4c1253d07b9ab14fb6d9bb726259e40d916536cabd57b52598cbf98e48b7d0"
+  },
+  {
+    "path": "tool/publish_independent_note_format.py",
+    "sha256": "01063b3220bbaccff8ebd5a41ef223a4ec54d62379118ea63baf7d10f9c5de8f"
+  },
+  {
+    "path": "tool/recover_cached_poetry_pinyin.py",
+    "sha256": "7d00baba33b73c4cb65ba4ead1792b3bc8b20b395e0ad6120bbd0acd504e6871"
+  },
+  {
+    "path": "tool/replace_classics_from_wikisource.py",
+    "sha256": "b9131d3bdb969e8b6e9e32a515204c9b8d0e123a26cceb8698ee8cfe3cf1ecca"
+  },
+  {
+    "path": "tool/revise_classic_lexical_notes.py",
+    "sha256": "51d853ad6a09c8b07a340a33eb3b6515dba8e2591a4145de7106013d47ead97d"
+  },
+  {
+    "path": "tool/supplement_classic_readings_round3_20261026.py",
+    "sha256": "7e82d87886cc4c4379f74d1fc6d48fa5d76786ad27bc87675bc0853931af9f98"
+  },
+  {
+    "path": "tool/supplement_classic_readings_round4_20261026.py",
+    "sha256": "e4c118cd34b81fefc1c1f7e9643dbb8b949de875b0027cfcf8c613c477cb6d63"
+  },
+  {
+    "path": "tool/supplement_heart_variant_readings_20261026.py",
+    "sha256": "56228d3d767df2c5b37a72d09091d7ed317661b33c4048199b5c1a0114274365"
+  },
+  {
+    "path": "tool/test_cngwzj_pinyin.py",
+    "sha256": "626f42c8ef26bcd8864901fb962e5f1a9341fae68ffcfaea9856195b00762290"
+  },
+  {
+    "path": "tool/test_verify_android_package.py",
+    "sha256": "55d0006268175d0234e26aad813a50693aa57c04b283c73f742e4ee0e03b6985"
+  },
+  {
+    "path": "tool/update_pronunciation_progress.py",
+    "sha256": "f7f0509f6056b4671b5c0a58bf241bfb5972d88dea821bb6f0baf2669cbc58b7"
+  },
+  {
+    "path": "tool/use-shared-dependencies.ps1",
+    "sha256": "22289853aac0b52ef89e1f5090f00b6331d7a2d27f944908c596cfb7d7e1a7b5"
+  },
+  {
+    "path": "tool/verify_android_package.py",
+    "sha256": "0963cb359a64708657ed9191beea044887f851d74ff00b78314174dcb24ca45d"
+  },
+  {
+    "path": "tool/verify_classic_lexical_annotations.py",
+    "sha256": "a61703c9a1e3974e803015e22797b705483ef109eb33a7ac21e9a2e3288fa607"
+  },
+  {
+    "path": "tool/verify_independent_annotations.py",
+    "sha256": "af181049fc24ab6b1ec3866e5d05fe441bfcfdfe8b8a42b575e74a09c4481863"
+  },
+  {
+    "path": "tool/verify_poetry_pressure.dart",
+    "sha256": "60e6a8fa105955f2826e5e84354b6d4e75a56bdf499dee21c23cb85b8276df93"
+  },
+  {
+    "path": "tool/verify-native-lookup.ps1",
+    "sha256": "c3b403cef56a86c9f827bd4148ca7023ed7af9a44f0e768b04c6b2698d2750f5"
+  },
+  {
+    "path": "tool/verify-project.ps1",
+    "sha256": "6d34e23e4866dcd03f13b814035f0691ddb7b77e386d8ceb3c2d482cd1f22adb"
+  },
+  {
+    "path": "tool/wikisource_classics.py",
+    "sha256": "537b5c5e64fde8e5ca74e3c02c3183c8279bebf95ad680d7a59a6d22ec1b30c1"
+  }
+]

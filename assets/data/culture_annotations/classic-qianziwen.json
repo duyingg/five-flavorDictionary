@@ -1,0 +1,3003 @@
+[
+  {
+    "original": "天地玄黃，宇宙洪荒。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "玄黃",
+        "referenceId": "ref-5ddd34be274c98b0",
+        "senseId": "sense-24ab47aeec0ece50",
+        "senseNumber": 1,
+        "text": "“玄黄”〔义项1〕：玄是深黑色，黄是黄色。古代宇宙观以天玄、地黄相配，因此合用可象征天地；不是对天地所有可见颜色的枚举。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "宇宙",
+        "referenceId": "ref-ca9b524669dd9388",
+        "senseId": "sense-07706c2978cdc1e5",
+        "senseNumber": 1,
+        "text": "“宇宙”〔义项1〕：上下四方的空间与古往今来的时间。古代“宇”“宙”分别偏重空间和时间，合用也可泛称天地、世界。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "洪荒",
+        "referenceId": "ref-b588ca8c7136dadf",
+        "senseId": "sense-d452fa894ada9fae",
+        "senseNumber": 1,
+        "text": "“洪荒”〔义项1〕：广大、荒远而未开化的状态，也可指传说中天地初开的远古时期。"
+      }
+    ]
+  },
+  {
+    "original": "日月盈昃，辰宿列張。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "盈",
+        "referenceId": "ref-5658d67e0095183c",
+        "senseId": "sense-8fcb8e6c1d013cbc",
+        "senseNumber": 2,
+        "text": "“盈”〔义项2〕：月亮圆满、月相充盈。与容器装满或数量盈余的用法相联系而指涉不同。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "昃",
+        "referenceId": "ref-6f4690225aac15c9",
+        "senseId": "sense-0146b3c083abefb8",
+        "senseNumber": 1,
+        "text": "“昃”〔义项1〕：太阳过午而向西倾斜，用来表示日已偏西的时分。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "辰宿",
+        "referenceId": "ref-4b98942d5633bdde",
+        "senseId": "sense-48dee3834b8a5f59",
+        "senseNumber": 1,
+        "text": "“辰宿”〔义项1〕：星辰与星宿。古人把天空划分为若干星群、区域以观测天象，“宿”是这种分区、星群的名称之一，不是现代天文学恒星分类。"
+      }
+    ]
+  },
+  {
+    "original": "寒來暑往，秋收冬藏。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "暑",
+        "referenceId": "ref-d2b52bc38ab88a95",
+        "senseId": "sense-a2baf699487f1aeb",
+        "senseNumber": 1,
+        "text": "“暑”〔义项1〕：炎热、暑热，也可借指夏季，与寒相对。"
+      }
+    ]
+  },
+  {
+    "original": "閏餘成歲，律召調陽。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "閏餘",
+        "referenceId": "ref-17a217e5b2ac6ed9",
+        "senseId": "sense-fb4aea657708c0ff",
+        "senseNumber": 1,
+        "text": "“闰余”〔义项1〕：传统阴阳合历中，朔望月组成的月序与太阳年之间有时长差，累积后通过置闰月协调。“闰余”指这种需要调节的余分或余日。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "律",
+        "referenceId": "ref-2f6f8b7ecaa8e816",
+        "senseId": "sense-4d3907c144727a8b",
+        "senseNumber": 2,
+        "text": "“律”〔义项2〕：古代以一定音高为标准的音律，也指用以定音的律管。“律吕”合称十二律，传统以六律、六吕分别配阴阳，并联系时令秩序。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】现用底本作“律召”，通行本多作“律吕”。律吕是有据的音律术语；“召”字是否讹写须另校，不据此建立“召＝吕”的通用词条。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "雲騰致雨，露結爲霜。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "騰",
+        "referenceId": "ref-f3338d6911c76e2a",
+        "senseId": "sense-61d98510e5eb5144",
+        "senseNumber": 1,
+        "text": "“腾”〔义项1〕：升起、向上涌起，可用于云气、水势等；与奔跃的动作义有联系。"
+      }
+    ]
+  },
+  {
+    "original": "金生麗水，玉出崐崗。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "麗水",
+        "referenceId": "ref-ac4728019923b960",
+        "senseId": "sense-0812edfa441bf335",
+        "senseNumber": 1,
+        "text": "“丽水”〔义项1〕：古籍所说出产金的水域、地名，常见以丽水、丽江等相联系的解释。历代名称与地望存在差异，不宜仅凭同名对应现代某一条河。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "崐崗",
+        "referenceId": "ref-d3431cfc6be07fa8",
+        "senseId": "sense-e4a8b8fb2b5e0fcc",
+        "senseNumber": 1,
+        "text": "“崐岗”〔义项1〕：“崐”与“昆”有异体、通写关系，“崐岗”通常联系传说中的昆仑山及其山冈。古代玉产地叙事常与昆仑相连，不等同于现代矿区划界。"
+      }
+    ]
+  },
+  {
+    "original": "劍號巨闕，珠稱夜光。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "巨闕",
+        "referenceId": "ref-cbb3d0fb38e4ad25",
+        "senseId": "sense-0e878b777f46d993",
+        "senseNumber": 1,
+        "text": "“巨阙”〔义项1〕：古代著名宝剑的名称，见于吴越宝剑传说等文献。“阙”在此为剑名组成部分，不按宫门或缺少义拆解。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "夜光",
+        "referenceId": "ref-70a5d866b73f27fd",
+        "senseId": "sense-b627e20878dd9050",
+        "senseNumber": 1,
+        "text": "“夜光”〔义项1〕：古代对明亮珍珠、宝珠的美称，取其光泽耀目的意象；不能据名称认定其具有某种已验证的发光机制。"
+      }
+    ]
+  },
+  {
+    "original": "菓珎李柰，菜重芥薑。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "柰",
+        "referenceId": "ref-2e6f1e04d07b96f3",
+        "senseId": "sense-cb32d8f523da9825",
+        "senseNumber": 1,
+        "text": "“柰”〔义项1〕：古代果木、果实名，通常联系苹果类果树。古籍不同名称与现代植物分类未必逐一对应。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "芥",
+        "referenceId": "ref-2fc9f76c8b6ab780",
+        "senseId": "sense-aff646cca5e058ae",
+        "senseNumber": 1,
+        "text": "“芥”〔义项1〕：芥类蔬菜，古代亦取其籽、叶等用作食材或调味品；与表示细小的比喻用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "海鹹河淡，鱗潛羽翔。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 6,
+        "term": "鱗",
+        "referenceId": "ref-fc145c99199b04cd",
+        "senseId": "sense-588de27515b65d53",
+        "senseNumber": 1,
+        "text": "“鳞”〔义项1〕：本指鱼鳞，可借指有鳞的鱼类，以身体特征代称动物。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "羽",
+        "referenceId": "ref-e34b4c38f6feb999",
+        "senseId": "sense-47d662b28ce72b65",
+        "senseNumber": 1,
+        "text": "“羽”〔义项1〕：本指羽毛，可借指鸟类，以身体特征代称动物。"
+      }
+    ]
+  },
+  {
+    "original": "龍師火帝，鳥官人皇。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "龍師",
+        "referenceId": "ref-897296fbc0ad210e",
+        "senseId": "sense-b7e3443ad366afe9",
+        "senseNumber": 1,
+        "text": "“龙师”〔义项1〕：用龙名纪官的古代制度传说，传统联系伏羲等上古帝王。《左传·昭公十七年》有太皞氏以龙纪官的叙述；“师”在此不是现代教师称呼。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "火帝",
+        "referenceId": "ref-3bf28d1d0128019d",
+        "senseId": "sense-76e5c850ee17f85a",
+        "senseNumber": 1,
+        "text": "“火帝”〔义项1〕：传统对炎帝的称呼，与火德、以火纪官等古史叙事相联系，属于上古帝王传说的名称。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "鳥官",
+        "referenceId": "ref-8926ce47f18f0c6a",
+        "senseId": "sense-05c65908bcf7fdc8",
+        "senseNumber": 1,
+        "text": "“鸟官”〔义项1〕：用鸟名为官职命名的古代传说，传统联系少皞氏。《左传·昭公十七年》有少皞以鸟纪官的叙述。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "人皇",
+        "referenceId": "ref-fec59b1812e34f05",
+        "senseId": "sense-28dc27d9f5bfb237",
+        "senseNumber": 1,
+        "text": "“人皇”〔义项1〕：上古帝王传说中的称号，具体所指在不同古史体系中有差异，不宜与某一可考人物简单等同。"
+      }
+    ]
+  },
+  {
+    "original": "始制文字，乃服衣裳。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "衣裳",
+        "referenceId": "ref-8d6366a51cc4f300",
+        "senseId": "sense-e61fffe06f51ec60",
+        "senseNumber": 1,
+        "text": "“衣裳”〔义项1〕：古代上衣与下裳的合称。“衣”偏指上身服装，“裳”偏指下身围裳，后来也可泛指服装。"
+      }
+    ]
+  },
+  {
+    "original": "推位讓國，有虞陶唐。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "有虞",
+        "referenceId": "ref-ffb651ae9571e06a",
+        "senseId": "sense-ddb55167f2c56deb",
+        "senseNumber": 1,
+        "text": "“有虞”〔义项1〕：舜的氏号或时代称号，古代常以“有虞氏”称舜。“有”是古代氏族、邦国称号中的词头。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "陶唐",
+        "referenceId": "ref-c5ba6a4ca591b3cd",
+        "senseId": "sense-5cb58e971275317b",
+        "senseNumber": 1,
+        "text": "“陶唐”〔义项1〕：尧的氏号，亦称陶唐氏。古代史书、诗文可用作尧或其时代的代称。"
+      }
+    ]
+  },
+  {
+    "original": "弔民伐罪，周發殷湯。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "弔",
+        "referenceId": "ref-dfa5d4e3a2d41f63",
+        "senseId": "sense-8a921a1007772832",
+        "senseNumber": 1,
+        "text": "“吊”〔义项1〕：慰问、抚恤，表示关怀遭受困苦或丧祸的人；与悬挂及凭吊古迹等义分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "發",
+        "referenceId": "ref-a6017d2feadc64c1",
+        "senseId": "sense-f8b8af64222cd106",
+        "senseNumber": 1,
+        "text": "“发”〔义项1〕：姬发，即周武王。古代诗文有以个人单名与朝代、国号连用的称人方式。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "湯",
+        "referenceId": "ref-519272c0b0fbe1ec",
+        "senseId": "sense-e956a042aca5007c",
+        "senseNumber": 1,
+        "text": "“汤”〔义项1〕：商王朝的开创者，传统称成汤、商汤。古代儒家文献常把他与夏禹、周文武并称为贤明君主。"
+      }
+    ]
+  },
+  {
+    "original": "坐朝問道，垂拱平章。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "垂拱",
+        "referenceId": "ref-8f3a8fd815ff93ef",
+        "senseId": "sense-0743a7a1742d1cec",
+        "senseNumber": 1,
+        "text": "“垂拱”〔义项1〕：垂衣拱手，描写居上位者从容而治的姿态。古代政治理想常借此表示任贤、制度有序而不必亲自操办一切。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "平章",
+        "referenceId": "ref-5deb54e8317ed991",
+        "senseId": "sense-d18bc8d6706438b7",
+        "senseNumber": 1,
+        "text": "“平章”〔义项1〕：辨明、安排、治理，使各种事务各有条理。古代也由此形成相关官名，须与一般动词用法区别。"
+      }
+    ]
+  },
+  {
+    "original": "愛育黎首，臣伏戎羌。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "黎首",
+        "referenceId": "ref-b7cecdfb6550601f",
+        "senseId": "sense-8619c335da094b30",
+        "senseNumber": 1,
+        "text": "“黎首”〔义项1〕：百姓、一般民众，与“黎民”相近。传统解释常从众人头发之黑色说明“黎首”的名称。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "戎羌",
+        "referenceId": "ref-804433216ccf17ee",
+        "senseId": "sense-6826ba9806b27af2",
+        "senseNumber": 1,
+        "text": "“戎羌”〔义项1〕：戎与羌，古代对西方、北方部分族群的称谓。具体涵盖范围和政治关系随时代而变，不是单一、固定族群的名称。"
+      }
+    ]
+  },
+  {
+    "original": "遐迩壹體，率賓歸王。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "遐迩",
+        "referenceId": "ref-d8b499aba31f99d8",
+        "senseId": "sense-c4a66af0792a8045",
+        "senseNumber": 1,
+        "text": "“遐迩”〔义项1〕：远与近，合用概括各地或范围的广泛。“遐”是远，“迩”是近。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "賓",
+        "referenceId": "ref-2daff34f768646fc",
+        "senseId": "sense-21352aa0ce523067",
+        "senseNumber": 1,
+        "text": "“宾”〔义项1〕：归附、服从，古代政治文献有把远方来者以宾客相待的表述，与宾客的名词义相联系。"
+      }
+    ]
+  },
+  {
+    "original": "鳴鳳在樹，白駒食場。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "白駒",
+        "referenceId": "ref-e3cce14baa5550fb",
+        "senseId": "sense-145266478c1326b8",
+        "senseNumber": 1,
+        "text": "“白驹”〔义项1〕：白色的小马，古代诗歌中常用来写贤者或宾客所乘之马；另有白驹过隙的时间比喻，须分义辨别。"
+      }
+    ]
+  },
+  {
+    "original": "化被草木，賴及萬方。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "被",
+        "referenceId": "ref-96305bc3ac8e559e",
+        "senseId": "sense-68087ca2f4e63ca0",
+        "senseNumber": 1,
+        "text": "“被”〔义项1〕：覆盖、施及，使恩泽、教化等广泛到达；与被动句的虚词用法不同。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "萬方",
+        "referenceId": "ref-42069eaf2527bb78",
+        "senseId": "sense-76b4c86313193e43",
+        "senseNumber": 1,
+        "text": "“万方”〔义项1〕：四面八方、各个地方。“万”表示众多、范围广大，并非精确计数。"
+      }
+    ]
+  },
+  {
+    "original": "盖此身髮，四大五常。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "四大",
+        "referenceId": "ref-86acfdc6dbd67b7f",
+        "senseId": "sense-82b1b72364f61d46",
+        "senseNumber": 1,
+        "text": "“四大”〔义项1〕：地、水、火、风四种基本要素，佛教等传统用以解释身体和世界的构成。它是古代思想分类，不与现代物质分类直接对应。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "五常",
+        "referenceId": "ref-582afbebff1975d0",
+        "senseId": "sense-37d8391b41ec6865",
+        "senseNumber": 1,
+        "text": "“五常”〔义项1〕：仁、义、礼、智、信五项被视为常行准则的德目。古代儒家以其说明人际关系与自我修养的基本要求。"
+      }
+    ]
+  },
+  {
+    "original": "恭惟鞠養，豈敢毀傷。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "鞠養",
+        "referenceId": "ref-ec2dfe24a080bff1",
+        "senseId": "sense-c1013286a2699045",
+        "senseNumber": 1,
+        "text": "“鞠养”〔义项1〕：养育、抚育。“鞠”有养育之义，常见于追念父母养育之恩的诗文。"
+      }
+    ]
+  },
+  {
+    "original": "女慕貞絜，男效才良。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "貞絜",
+        "referenceId": "ref-f9f1b8b07cdc4c0b",
+        "senseId": "sense-458ab00f64ec2bcb",
+        "senseNumber": 1,
+        "text": "“贞絜”〔义项1〕：操守坚贞、行为洁净。“絜”与“洁”相通，古代伦理文献可用于男女品行的称述，具体评价标准有时代背景。"
+      }
+    ]
+  },
+  {
+    "original": "知過必改，得能莫忘。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "過",
+        "referenceId": "ref-3e5047a2ec6af37d",
+        "senseId": "sense-f396290d06a83fa0",
+        "senseNumber": 2,
+        "text": "“过”〔义项2〕：错误、过失，作名词；与超过限度、经过等动词用法不同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "能",
+        "referenceId": "ref-87a79415b4e75078",
+        "senseId": "sense-219bd9c68ea4aabe",
+        "senseNumber": 1,
+        "text": "“能”〔义项1〕：能力、才干，作名词时可指个人所擅长的本领。"
+      }
+    ]
+  },
+  {
+    "original": "罔談彼短，靡恃己長。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "罔",
+        "referenceId": "ref-758568dd93a1b84f",
+        "senseId": "sense-a9eccea988eb5e53",
+        "senseNumber": 1,
+        "text": "“罔”〔义项1〕：不要、不可，表示禁止；古书亦有无、没有的用法，须按句法区分。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "短",
+        "referenceId": "ref-ce884a05e44b4353",
+        "senseId": "sense-4bd92d6ad3865266",
+        "senseNumber": 1,
+        "text": "“短”〔义项1〕：缺点、不足之处，由长短之短引申，古代可名词化指人的缺陷。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "靡",
+        "referenceId": "ref-fca437d96b49d160",
+        "senseId": "sense-963877ccf1e47d38",
+        "senseNumber": 1,
+        "text": "“靡”〔义项1〕：无、没有，古代否定词，可置于动词前；与奢靡、倾倒等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "信使可覆，器欲難量。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "覆",
+        "referenceId": "ref-a53b7f61ce9b6c15",
+        "senseId": "sense-a57a7580f366a80d",
+        "senseNumber": 3,
+        "text": "“覆”〔义项3〕：复核、验证，使先前的言语、承诺能够得到检验或兑现。古书中有与“复”相通的用法。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "器",
+        "referenceId": "ref-10ca5643f657b839",
+        "senseId": "sense-f72793feeac08240",
+        "senseNumber": 1,
+        "text": "“器”〔义项1〕：本指器具，引申为人的器量、才识和承担事务的能力。与具体容器的本义分开。"
+      }
+    ]
+  },
+  {
+    "original": "墨悲絲淬，詩讚羔羊。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 3,
+        "term": "墨悲絲",
+        "referenceId": "ref-9cd22352a105c647",
+        "senseId": "sense-d9e90e2fdb769a57",
+        "senseNumber": 1,
+        "text": "“墨悲丝染”〔义项1〕：《墨子·所染》记墨子见染丝而感叹，丝入不同染料便随之变色，借此说明环境、交往对人的影响。后来诗文常以墨子悲丝比喻慎所习染。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "羔羊",
+        "referenceId": "ref-463483305f8bdf1d",
+        "senseId": "sense-c57eafc66f3bc205",
+        "senseNumber": 1,
+        "text": "“羔羊”〔义项1〕：《诗经·召南》篇名，写羔裘、素丝等服饰。传统诗学常由其引申出节俭、正直或在位者仪容的解释，具体诗旨有不同说法。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】现用底本作“丝淬”，通行文本常见“丝染”。典故可对应《墨子·所染》的染丝故事，具体字形暂保留校记。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "景行維賢，剋念作聖。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "景行",
+        "referenceId": "ref-dacba3af72b4291e",
+        "senseId": "sense-5e5a837d5a03945d",
+        "senseNumber": 1,
+        "text": "“景行”〔义项1〕：宏大、高明的德行，或可供仰慕效法的行止。“景”在这一用法中取大、高明之义，与道路景象的通常理解不同。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "剋念",
+        "referenceId": "ref-fb9f85f040afff4b",
+        "senseId": "sense-2f4f7da095b499f4",
+        "senseNumber": 1,
+        "text": "“克念”〔义项1〕：能够守持、约束自己的心念，古代修养文献常与成就圣德相联系；“克”有能、克制等相近解释。"
+      }
+    ]
+  },
+  {
+    "original": "德建名立，形端表正。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 8,
+        "term": "表",
+        "referenceId": "ref-6f208d3917d9e182",
+        "senseId": "sense-ed842924beef96a1",
+        "senseNumber": 1,
+        "text": "“表”〔义项1〕：外表、外在可见的仪容或表现，与形体、内在品行等相对；与表章、表率的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "空谷傳聲，虛堂習聽。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "習聽",
+        "referenceId": "ref-c4f133bc4770786b",
+        "senseId": "sense-61adf34b1a7eb139",
+        "senseNumber": 1,
+        "text": "“习听”〔义项1〕：反复听闻、回应而闻，是“习”与“听”相连的古代用语之一。具体搭配存在不同解释，宜保留词义范围而不强定为某种声学现象。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】“习听”的具体搭配有异说，词条只列可辨的词义范围，未据此认定某一声学解释。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "禍因惡積，福緣善慶。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "緣",
+        "referenceId": "ref-ad47445a038be029",
+        "senseId": "sense-64ef63efd37d150c",
+        "senseNumber": 1,
+        "text": "“缘”〔义项1〕：由、由于，表示事情发生所依的原因或条件；与边缘、攀缘等义不同。"
+      }
+    ]
+  },
+  {
+    "original": "尺璧非寶，寸陰是竸。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "璧",
+        "referenceId": "ref-c38dd0afd28c1261",
+        "senseId": "sense-e750eb7e37ae204d",
+        "senseNumber": 1,
+        "text": "“璧”〔义项1〕：中间有圆孔的扁平圆形玉器，古代用于礼仪、赠答等。与圭、璋等其他玉器的形制不同。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "寸陰",
+        "referenceId": "ref-790efd54073c5e3b",
+        "senseId": "sense-25c7d5615007ff75",
+        "senseNumber": 1,
+        "text": "“寸阴”〔义项1〕：很短的时间。“阴”可联系日影，“寸”以微小长度比喻光阴短促，后成为惜时的常用语。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "竸",
+        "referenceId": "ref-9876deee09f1ddd4",
+        "senseId": "sense-8ea0c251f2374e57",
+        "senseNumber": 1,
+        "text": "“竸”〔义项1〕：同“竞”，争取、争逐；古籍字形中“竸”“競”有异写关系。"
+      }
+    ]
+  },
+  {
+    "original": "資父事君，曰嚴與敬。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "資",
+        "referenceId": "ref-4b4c6c983cdf38be",
+        "senseId": "sense-fa92ca9fc6b93830",
+        "senseNumber": 1,
+        "text": "“资”〔义项1〕：取用、凭借，可用于把既有的经验、关系作为施行另一行为的依据；与资财的名词义分开。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "嚴",
+        "referenceId": "ref-e6da0a6cd83d32fa",
+        "senseId": "sense-d764db1f45b3518e",
+        "senseNumber": 2,
+        "text": "“严”〔义项2〕：尊敬、敬畏，古代伦理文献中可用于对父辈、尊长的态度；与严厉惩罚的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "孝當竭力，忠則盡命。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "盡命",
+        "referenceId": "ref-ac229844120a3db1",
+        "senseId": "sense-f091b1d3180e2c33",
+        "senseNumber": 1,
+        "text": "“尽命”〔义项1〕：尽其职分而效命，可涉及把生命奉献于所事之人。古代君臣伦理常用此语说明忠诚，不是现代劳动关系的通常用语。"
+      }
+    ]
+  },
+  {
+    "original": "臨深履薄，夙興溫清。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "臨深履薄",
+        "referenceId": "ref-9adb50605163e1d5",
+        "senseId": "sense-531aaf61b282d670",
+        "senseNumber": 1,
+        "text": "“临深履薄”〔义项1〕：面对深渊、踏在薄冰上，《诗经·小雅·小旻》以此形容谨慎戒惧。后常借喻处事小心、警惕风险；“履”是踩踏。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "夙興",
+        "referenceId": "ref-05bf4ea1919aae6a",
+        "senseId": "sense-09a899206b954b4a",
+        "senseNumber": 1,
+        "text": "“夙兴”〔义项1〕：早起。“夙”是早，“兴”是起、起来，与事业兴起的用法分开。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "溫清",
+        "referenceId": "ref-34d10b47a4ea0ccd",
+        "senseId": "sense-a7c0245c50ef2b68",
+        "senseNumber": 1,
+        "text": "“温凊”〔义项1〕：冬日使温暖、夏日使凉爽，传统侍亲礼语以此说明按时令照料父母居处。“凊”是凉，与清洁之“清”应辨别。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】现用底本作“温清”，侍亲礼语常作“温凊”。“凊”指凉爽，原文中的“清”是否为通写、讹写，作为文本问题保留。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "似蘭斯馨，如松之盛。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "馨",
+        "referenceId": "ref-28bcde83f0f49f6f",
+        "senseId": "sense-4f5b4dcc77320ea9",
+        "senseNumber": 1,
+        "text": "“馨”〔义项1〕：散布较远的芳香，也可借喻德行、声誉的美好。"
+      }
+    ]
+  },
+  {
+    "original": "川流不息，淵澄取暎。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "澄",
+        "referenceId": "ref-a6a7e62337622734",
+        "senseId": "sense-dba8e229448b7205",
+        "senseNumber": 1,
+        "text": "“澄”〔义项1〕：水清而静，也可表示使浊物沉淀而清澈；古代可借澄水写心境或照物。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "暎",
+        "referenceId": "ref-5aabb2a41b947f07",
+        "senseId": "sense-a5bf0c089e973d14",
+        "senseNumber": 1,
+        "text": "“暎”〔义项1〕：同“映”，照映、映现，可用于水面、光影等景象。"
+      }
+    ]
+  },
+  {
+    "original": "容止若思，言辭安定。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "容止",
+        "referenceId": "ref-bcad415f127fb227",
+        "senseId": "sense-2e90c18572437fa8",
+        "senseNumber": 1,
+        "text": "“容止”〔义项1〕：容貌神态与举止动作的合称。“止”与作相对，合用泛指一个人的外在行为表现。"
+      }
+    ]
+  },
+  {
+    "original": "篤初誠美，慎終宜令。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "篤",
+        "referenceId": "ref-c6029e248f3dcf55",
+        "senseId": "sense-429583bca0df0763",
+        "senseNumber": 2,
+        "text": "“笃”〔义项2〕：笃实、切实而坚定，可形容行为、学问或心志；与增厚、加重的动词义分开。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "令",
+        "referenceId": "ref-9373159ed81871dd",
+        "senseId": "sense-e9b20878a2deccba",
+        "senseNumber": 2,
+        "text": "“令”〔义项2〕：善、美好，可修饰德行、名声或行为结果；与命令的名词、动词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "榮業所基，籍甚無竟。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "籍甚",
+        "referenceId": "ref-b7f1f26528740257",
+        "senseId": "sense-728750a965f89020",
+        "senseNumber": 1,
+        "text": "“籍甚”〔义项1〕：声名盛大、广为人知的样子，古代常用于人物名望的描述。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "竟",
+        "referenceId": "ref-ab78fb0f574fe090",
+        "senseId": "sense-bb2be16a03554637",
+        "senseNumber": 1,
+        "text": "“竟”〔义项1〕：终、尽，表示时间或范围达到尽头；与竞争的“竞”及表示出乎意料的副词义分开。"
+      }
+    ]
+  },
+  {
+    "original": "學優登仕，攝職從政。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "優",
+        "referenceId": "ref-db25ef0fa1c064c3",
+        "senseId": "sense-a713b354fcb53265",
+        "senseNumber": 1,
+        "text": "“优”〔义项1〕：充足、有余力，古代劝学、论仕语句中可用来表示做好一事后仍有余裕；不必解释为考试成绩优秀。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "攝職",
+        "referenceId": "ref-d8c25f5011a52f62",
+        "senseId": "sense-091527dd25421877",
+        "senseNumber": 1,
+        "text": "“摄职”〔义项1〕：担任、掌理职务，“摄”有执持、统领之义；有些语境亦指代理职务，具体需按任职关系区分。"
+      }
+    ]
+  },
+  {
+    "original": "存以甘棠，去而益詠。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "甘棠",
+        "referenceId": "ref-863d73e4a90cb5cf",
+        "senseId": "sense-c19ce7e99905d87d",
+        "senseNumber": 1,
+        "text": "“甘棠”〔义项1〕：甘棠本为棠梨一类树木。《诗经·召南·甘棠》写人们珍爱召伯曾驻止的树木，传统用来表达对其政绩、恩德的怀念。后以甘棠借指官员去后仍为人所思的遗爱。"
+      }
+    ]
+  },
+  {
+    "original": "樂殊貴賤，禮別尊卑。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "殊",
+        "referenceId": "ref-9b4eec107233d88d",
+        "senseId": "sense-528b8e9bcefb2174",
+        "senseNumber": 1,
+        "text": "“殊”〔义项1〕：区别、使不同；用于礼乐、等级安排时表示分别对待或有所差别。"
+      }
+    ]
+  },
+  {
+    "original": "上和下睦，夫唱婦随。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 9,
+        "term": "夫唱婦随",
+        "referenceId": "ref-7f338dffdc834e92",
+        "senseId": "sense-37030e058fb9595d",
+        "senseNumber": 1,
+        "text": "“夫唱妇随”〔义项1〕：丈夫倡导、妻子随从，是传统家庭分工与夫妻关系的表述，反映当时的主从秩序。“唱”有倡导义，与歌唱的通常用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "外受傅訓，入奉母儀。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "傅",
+        "referenceId": "ref-4de48dd1c28569ed",
+        "senseId": "sense-3c105136a6fe3800",
+        "senseNumber": 1,
+        "text": "“傅”〔义项1〕：负责教导、辅导的人，古代可指师傅，也可成为专门官职的名称。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "母儀",
+        "referenceId": "ref-06ca61d73ee83e38",
+        "senseId": "sense-358efd38570a1535",
+        "senseNumber": 1,
+        "text": "“母仪”〔义项1〕：母亲的行为规范与示范，也可用于称述被认为足为母道表率的品行。"
+      }
+    ]
+  },
+  {
+    "original": "諸姑伯叔，猶子比兒。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "猶子",
+        "referenceId": "ref-2a9b913fd4ac736a",
+        "senseId": "sense-18b614494a0eee06",
+        "senseNumber": 1,
+        "text": "“犹子”〔义项1〕：兄弟的孩子，即侄子、侄女一类亲属称谓。“犹”有如同之义，取像自己的孩子一样看待的说法。"
+      }
+    ]
+  },
+  {
+    "original": "孔懷兄弟，同氣連枝。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "孔懷",
+        "referenceId": "ref-c5e93fb3bcb92213",
+        "senseId": "sense-1608a8478ad03bc2",
+        "senseNumber": 1,
+        "text": "“孔怀”〔义项1〕：深深思念、关怀。“孔”是很、甚，“怀”是思念，古代诗语常用于兄弟亲情。"
+      },
+      {
+        "start": 5,
+        "end": 9,
+        "term": "同氣連枝",
+        "referenceId": "ref-ef0187a17735adf5",
+        "senseId": "sense-5fa9aaf98fe0f557",
+        "senseNumber": 1,
+        "text": "“同气连枝”〔义项1〕：同受父母之气，如一树分出的相连枝条，借以比喻同胞兄弟姐妹的亲密关系。"
+      }
+    ]
+  },
+  {
+    "original": "交友投分，切磨箴規。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "投分",
+        "referenceId": "ref-3f9c545e755b7fbd",
+        "senseId": "sense-cf005773e9829f99",
+        "senseNumber": 1,
+        "text": "“投分”〔义项1〕：情谊、志趣相合。“投”是契合，“分”指情分、关系，与分配数量的用法不同。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "箴規",
+        "referenceId": "ref-2d795255574794aa",
+        "senseId": "sense-58d4bbc1520c89a4",
+        "senseNumber": 1,
+        "text": "“箴规”〔义项1〕：指出过失、劝人改正。“箴”本指针，后借喻针对缺点的规劝，与“规”合用强调相互劝勉。"
+      }
+    ]
+  },
+  {
+    "original": "仁慈隱惻，造次弗離。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "隱惻",
+        "referenceId": "ref-56e40c1623cebeeb",
+        "senseId": "sense-905b42d131c48a73",
+        "senseNumber": 1,
+        "text": "“隐恻”〔义项1〕：因他人遭遇困苦而生的悲悯、同情，与“恻隐”相近。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "造次",
+        "referenceId": "ref-631c66e99c0eac23",
+        "senseId": "sense-8afa5c776f0bbb8b",
+        "senseNumber": 1,
+        "text": "“造次”〔义项1〕：急遽、仓促的时刻，古文可用来说明在来不及从容安排时的行为。"
+      }
+    ]
+  },
+  {
+    "original": "節義廉退，顛沛匪虧。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "廉退",
+        "referenceId": "ref-c23cc16345516d1b",
+        "senseId": "sense-f00a842c2a2448bf",
+        "senseNumber": 1,
+        "text": "“廉退”〔义项1〕：廉洁而谦让、不争进，古代常用于形容人的操守和进退态度。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "顛沛",
+        "referenceId": "ref-f18c8d4b4f1821ba",
+        "senseId": "sense-b3c3f6e874283322",
+        "senseNumber": 1,
+        "text": "“颠沛”〔义项1〕：跌倒、遭受挫折，引申为生活困顿、流离或处境艰难。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "匪",
+        "referenceId": "ref-1a1f995af396f898",
+        "senseId": "sense-491e42157c6817ce",
+        "senseNumber": 1,
+        "text": "“匪”〔义项1〕：同“非”，不、不是，是古代诗文常见的否定词，不按盗匪的名词义解释。"
+      }
+    ]
+  },
+  {
+    "original": "性靜情逸，心動神疲。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "逸",
+        "referenceId": "ref-0982cb9fd3ae9a09",
+        "senseId": "sense-b6d034a4da031c58",
+        "senseNumber": 1,
+        "text": "“逸”〔义项1〕：安闲、舒适，形容心情、状态时可取不受劳扰之义，与逃逸、放纵等义分开。"
+      }
+    ]
+  },
+  {
+    "original": "守眞志滿，逐物意移。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "逐物",
+        "referenceId": "ref-66c9ee6b43d5ba2d",
+        "senseId": "sense-f6d19b4249cfa931",
+        "senseNumber": 1,
+        "text": "“逐物”〔义项1〕：追逐外在的名利、欲求对象。“物”在修养论中可泛指引动欲望的外部事物。"
+      }
+    ]
+  },
+  {
+    "original": "堅持雅撡，好爵自縻。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "撡",
+        "referenceId": "ref-51a117a202ea1539",
+        "senseId": "sense-537846e5c17d2d97",
+        "senseNumber": 1,
+        "text": "“操”〔义项1〕：操守、所坚持的品行，作名词；与操作、掌握的动词义分开。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "縻",
+        "referenceId": "ref-a6c6e351317586c0",
+        "senseId": "sense-696cb861c981dc66",
+        "senseNumber": 1,
+        "text": "“縻”〔义项1〕：系住、牵系，引申为联结、维系；与耗费的“糜”不应混淆。"
+      }
+    ]
+  },
+  {
+    "original": "都邑華夏，東西二京。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "都邑",
+        "referenceId": "ref-f94014d51de8d445",
+        "senseId": "sense-97cca26ece04eb6d",
+        "senseNumber": 1,
+        "text": "“都邑”〔义项1〕：国都、城邑，古文中可连称王都或主要城市。“邑”的范围随时代制度而异。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "二京",
+        "referenceId": "ref-63ddda0ff9fa62f8",
+        "senseId": "sense-bc8e13bb3b4be6b3",
+        "senseNumber": 1,
+        "text": "“二京”〔义项1〕：古代所称的西京长安与东京洛阳，汉代以来的诗文常作此并称；其他朝代也可能另有所指，应保留时代条件。"
+      }
+    ]
+  },
+  {
+    "original": "背芒面洛，浮渭據涇。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "芒",
+        "referenceId": "ref-48f903d9a556c597",
+        "senseId": "sense-3d5cb2827d2d3900",
+        "senseNumber": 1,
+        "text": "“芒”〔义项1〕：古籍字形中可用作邙山之“邙”，通常指洛阳北面的北邙山，与洛水构成古都地理意象。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "渭",
+        "referenceId": "ref-9a214b7acbfad58b",
+        "senseId": "sense-6a139d71a77d8fc2",
+        "senseNumber": 1,
+        "text": "“渭”〔义项1〕：渭河，黄河重要支流，流经关中地区。古代长安地理叙述常以渭水及其支流泾水标示方位。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "涇",
+        "referenceId": "ref-5bfcf45e27a9da55",
+        "senseId": "sense-7f14e6304f2dc356",
+        "senseNumber": 1,
+        "text": "“泾”〔义项1〕：泾河，渭河支流，古代关中地理、灌溉文献中的重要水名。"
+      }
+    ]
+  },
+  {
+    "original": "宮殿盤鬱，樓觀飛驚。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "盤鬱",
+        "referenceId": "ref-a69d2f9cf47550d0",
+        "senseId": "sense-ca2fba6a53b9d4b4",
+        "senseNumber": 1,
+        "text": "“盘郁”〔义项1〕：盘曲、聚集而繁盛的样子，可形容宫殿、山林等规模密集、气势深广。"
+      }
+    ]
+  },
+  {
+    "original": "圖寫禽獸，畫綵仙靈。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "仙靈",
+        "referenceId": "ref-6f9ae062b82b9c63",
+        "senseId": "sense-6db5b3ca79c4ab30",
+        "senseNumber": 1,
+        "text": "“仙灵”〔义项1〕：神仙、灵异之属，古代绘画和文学常用其构成超凡、长生等题材，属于传统宗教与想象世界的名称。"
+      }
+    ]
+  },
+  {
+    "original": "丙舍傍啟，甲帳對楹。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "丙舍",
+        "referenceId": "ref-fe22987199ec6ff2",
+        "senseId": "sense-265e84ce650fb4e7",
+        "senseNumber": 1,
+        "text": "“丙舍”〔义项1〕：宫廷、陵寝等建筑的旁舍、附属房舍，古注对其方位与名称来由有不同说明，宜以旁舍这一基本范围理解。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "甲帳",
+        "referenceId": "ref-25ed58c3ac93f168",
+        "senseId": "sense-43983d96516f6645",
+        "senseNumber": 1,
+        "text": "“甲帐”〔义项1〕：古代帝王用珠玉珍宝装饰的华美帐幕，传统叙述与汉武帝宫中帐具相联系。“甲”有居首、第一等之意。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "楹",
+        "referenceId": "ref-5efdbe8bbbb376fa",
+        "senseId": "sense-6e6d9847967c5498",
+        "senseNumber": 1,
+        "text": "“楹”〔义项1〕：堂屋前部的柱子，也可泛指建筑的柱；与门窗构件不同。"
+      }
+    ]
+  },
+  {
+    "original": "肆筵設席，鼓瑟吹笙。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "筵",
+        "referenceId": "ref-841b9fcb099ef659",
+        "senseId": "sense-f11d73c06697d59c",
+        "senseNumber": 1,
+        "text": "“筵”〔义项1〕：古代铺在地上或座上供坐卧的席具，古注有区分筵铺在下、席加在上的说法，形制和用法须按时代礼制辨别。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "瑟",
+        "referenceId": "ref-9245a6bb71081083",
+        "senseId": "sense-6621d5810a5a189b",
+        "senseNumber": 2,
+        "text": "“瑟”〔义项2〕：古代拨弦乐器，形似长箱，有弦、柱等构造，常与琴、笙合见于礼乐文献；与形容庄严的“瑟”分义。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "笙",
+        "referenceId": "ref-b934cdcb7b82519b",
+        "senseId": "sense-32546b29dfc1bc36",
+        "senseNumber": 1,
+        "text": "“笙”〔义项1〕：古代簧管吹奏乐器，以多根带簧的管组合发声，早期常用匏作笙斗，是礼乐中的重要乐器。"
+      }
+    ]
+  },
+  {
+    "original": "升階納陛，弁轉疑星。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "陛",
+        "referenceId": "ref-bbe69ceeaa7468e4",
+        "senseId": "sense-4071e7d230a4d7e7",
+        "senseNumber": 1,
+        "text": "“陛”〔义项1〕：堂殿的台阶，古代尤其用于宫殿阶级及其礼仪，后又形成“陛下”等称谓。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "弁",
+        "referenceId": "ref-d06d7d6570f00428",
+        "senseId": "sense-b7d5562cad959fa8",
+        "senseNumber": 1,
+        "text": "“弁”〔义项1〕：古代冠帽的一类名称，如皮弁、爵弁等，具体材料、用途随礼制而不同。"
+      }
+    ]
+  },
+  {
+    "original": "右通廣內，左達承明。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "廣內",
+        "referenceId": "ref-55a0a0774c4f6cb1",
+        "senseId": "sense-b87f567f64aa32a0",
+        "senseNumber": 1,
+        "text": "“广内”〔义项1〕：古代宫殿名，传统宫室记载与汉代宫苑相联系。古注常与承明并列，用于描述宫殿相通的布局，不宜把殿名直接等同于统一的官署职能。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "承明",
+        "referenceId": "ref-87f36409fef0764d",
+        "senseId": "sense-a941c414c347dd43",
+        "senseNumber": 1,
+        "text": "“承明”〔义项1〕：汉代宫殿、宫门一类名称，古籍中与侍从、文学之士的活动相联系；具体建筑与职事的关系在不同时期有别。"
+      }
+    ]
+  },
+  {
+    "original": "既集墳典，亦聚羣英。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "墳典",
+        "referenceId": "ref-577c3e4d424e989f",
+        "senseId": "sense-9ae03cb5ab7b3e18",
+        "senseNumber": 1,
+        "text": "“坟典”〔义项1〕：古代典籍的合称，传统联系“三坟”“五典”等上古书名，后来可泛指典册、古书。"
+      }
+    ]
+  },
+  {
+    "original": "杜稾鍾隸，漆書壁經。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "杜稾",
+        "referenceId": "ref-a636660c5198bcde",
+        "senseId": "sense-cfa19005a5f79549",
+        "senseNumber": 1,
+        "text": "“杜稿”〔义项1〕：以东汉书家杜度的草书著称之事为典。“稿”与“草”书的写法、名义相涉，古籍可用“杜稿”称其草书成就。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "鍾隸",
+        "referenceId": "ref-fd87cf3670408c25",
+        "senseId": "sense-65f32f8a3da28d10",
+        "senseNumber": 1,
+        "text": "“钟隶”〔义项1〕：以曹魏书家钟繇擅长书法为典。古代书体分类与现代不同，“隶”在相关古称中可能涵盖后来所谓楷书，不能直接限定为今日单一书体名称。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "漆書",
+        "referenceId": "ref-86ce30d6642291c9",
+        "senseId": "sense-9d159d8fe5a1809a",
+        "senseNumber": 1,
+        "text": "“漆书”〔义项1〕：以漆写成的古书，古代文献中也可涉及形似漆写的古文字。具体指书写材料、字形或古书传承，须依记述区别。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "壁經",
+        "referenceId": "ref-0f9128fd4632993e",
+        "senseId": "sense-5676fe816d90fba5",
+        "senseNumber": 1,
+        "text": "“壁经”〔义项1〕：藏在墙壁中而后发现的经书，传统常联系汉代发现孔子旧宅壁中书的叙述。后可借指古文经典及其发现、传承。"
+      }
+    ]
+  },
+  {
+    "original": "府羅將相，路俠槐卿。",
+    "annotations": [
+      {
+        "start": 6,
+        "end": 7,
+        "term": "俠",
+        "referenceId": "ref-686b7ca4ddddaca9",
+        "senseId": "sense-cdd91712aeed65e3",
+        "senseNumber": 1,
+        "text": "“侠”〔义项1〕：通“夹”，处于两旁、从两侧相伴，古籍描述道路、行列时可用；与游侠的“侠”分义。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "槐卿",
+        "referenceId": "ref-953ab6fd3188b883",
+        "senseId": "sense-c585ddbbe75ff6e3",
+        "senseNumber": 1,
+        "text": "“槐卿”〔义项1〕：古代以槐树位置对应三公之位的礼制意象，与九卿并称可泛指高位官员。“槐”借指公位，不是官员姓名。"
+      }
+    ]
+  },
+  {
+    "original": "戶封八縣，家給千兵。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "封",
+        "referenceId": "ref-7b4c3902a3a7f8ee",
+        "senseId": "sense-8d3d3a3f1adc6dfe",
+        "senseNumber": 1,
+        "text": "“封”〔义项1〕：授予爵位、土地或食邑等政治待遇，古代封赐的具体权利与义务随制度而异。"
+      }
+    ]
+  },
+  {
+    "original": "高冠陪輦，驅轂振纓。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "輦",
+        "referenceId": "ref-8b717ac4069b7c76",
+        "senseId": "sense-340afa7dcc86c08d",
+        "senseNumber": 1,
+        "text": "“辇”〔义项1〕：以人挽行的车，古代常用于帝王出行或宫廷仪仗；与一般畜力车辆有所区别。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "轂",
+        "referenceId": "ref-0eefec64c80ef5bc",
+        "senseId": "sense-2a2b029815b74e24",
+        "senseNumber": 1,
+        "text": "“毂”〔义项1〕：车轮中央承接车轴的部分，辐条汇聚于此，古代可借代车辆。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "纓",
+        "referenceId": "ref-d512901bc5959aa3",
+        "senseId": "sense-a618bdc04ac1b4f7",
+        "senseNumber": 1,
+        "text": "“缨”〔义项1〕：系在冠帽上的带子，也可指带状缨饰。用于冠服时与佩戴、身份和仪容相联系。"
+      }
+    ]
+  },
+  {
+    "original": "世祿侈富，車駕肥輕。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "世祿",
+        "referenceId": "ref-e31268180e9017d1",
+        "senseId": "sense-0066032da8b516d0",
+        "senseNumber": 1,
+        "text": "“世禄”〔义项1〕：世代享受的爵禄、俸禄待遇，反映古代贵族与封赐制度中的世袭安排。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "肥輕",
+        "referenceId": "ref-be8be8b7d4abc6ba",
+        "senseId": "sense-baaee6d824598658",
+        "senseNumber": 1,
+        "text": "“肥轻”〔义项1〕：肥壮的马与轻暖的皮衣，借指富贵的衣服车马生活。古代短语以形容词代称相应物品，是省略式表达。"
+      }
+    ]
+  },
+  {
+    "original": "策功茂實，勒碑刻銘。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "策",
+        "referenceId": "ref-cd14138c49086864",
+        "senseId": "sense-dc16efdb9348572f",
+        "senseNumber": 1,
+        "text": "“策”〔义项1〕：用简策记录，也可指把功绩记载下来；与策略、策马等用法分开。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "勒",
+        "referenceId": "ref-f5d350d8dc379df0",
+        "senseId": "sense-6a3bd5f7a8f1e84b",
+        "senseNumber": 1,
+        "text": "“勒”〔义项1〕：刻、镌刻，多用于把文字刻在石碑、器物上以保存；与约束、勒令的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "磻溪伊尹，佐時阿衡。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "磻溪",
+        "referenceId": "ref-2a1c53dff9829de8",
+        "senseId": "sense-581edbacebce6ea3",
+        "senseNumber": 1,
+        "text": "“磻溪”〔义项1〕：磻溪为古代水名，传说姜太公曾在此垂钓而遇周文王，后常借指贤者待时、遇主获用。具体会见地点属古史传说，地望有不同叙述。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "伊尹",
+        "referenceId": "ref-d457b7e944c0c398",
+        "senseId": "sense-d17e37931c58ca99",
+        "senseNumber": 1,
+        "text": "“伊尹”〔义项1〕：商初辅佐成汤等君主的重要臣子，传统史传以其为贤相典型，许多事迹兼具政治伦理叙述性质。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "阿衡",
+        "referenceId": "ref-2dfb0f4a71076c1e",
+        "senseId": "sense-976bb01a4b888184",
+        "senseNumber": 1,
+        "text": "“阿衡”〔义项1〕：传统对商代伊尹的称号，古注也有联系官职解释的说法，后可借指辅弼之臣。"
+      }
+    ]
+  },
+  {
+    "original": "奄宅曲阜，微旦孰營。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "奄宅",
+        "referenceId": "ref-2152855a7fbf1b05",
+        "senseId": "sense-77b72dbd23863a56",
+        "senseNumber": 1,
+        "text": "“奄宅”〔义项1〕：拥有、居处于某地。“奄”有覆盖、拥有之义，“宅”作居处解，古代封国叙述可用。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "曲阜",
+        "referenceId": "ref-ff5a6b7f89c3fe23",
+        "senseId": "sense-f7b7b98219797d2a",
+        "senseNumber": 1,
+        "text": "“曲阜”〔义项1〕：古代鲁国都邑，位于今山东曲阜一带。古文常与周公、鲁国封建及礼乐传统相联系。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "微",
+        "referenceId": "ref-f0ea2fc0310b6ffb",
+        "senseId": "sense-8a7d216a61361b72",
+        "senseNumber": 2,
+        "text": "“微”〔义项2〕：如果没有、假如不是，用来提出与事实相反或相对的假设；与细微、隐微的形容词义不同。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "旦",
+        "referenceId": "ref-bda807696b0b8b4b",
+        "senseId": "sense-f1fad9da6cd1e2eb",
+        "senseNumber": 1,
+        "text": "“旦”〔义项1〕：姬旦，即周公，周文王之子、周武王之弟。古籍常以“旦”单名称述。"
+      }
+    ]
+  },
+  {
+    "original": "桓公匡合，濟弱扶傾。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "桓公",
+        "referenceId": "ref-842e8e4101614f0d",
+        "senseId": "sense-33207ed3f926c573",
+        "senseNumber": 1,
+        "text": "“桓公”〔义项1〕：春秋时期齐国君主小白，在管仲等辅佐下成为霸主。古文并非所有“桓公”都指此人，应保留齐国这一身份限定。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "匡合",
+        "referenceId": "ref-45d764de9734c899",
+        "senseId": "sense-f7b267102e0a8a95",
+        "senseNumber": 1,
+        "text": "“匡合”〔义项1〕：匡正、会合，古代霸政叙事可用来指救正时局、会合诸侯。"
+      }
+    ]
+  },
+  {
+    "original": "綺廻漢惠，說感武丁。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "綺",
+        "referenceId": "ref-45302cb786f33274",
+        "senseId": "sense-1a6713c1ef169a6b",
+        "senseNumber": 1,
+        "text": "“绮”〔义项1〕：绮里季，传统商山四皓之一。汉代故事称四皓出而辅佐太子刘盈，影响汉高祖的易储决定；相关叙事见古代史传。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "漢惠",
+        "referenceId": "ref-5fcbcea95a55eeb4",
+        "senseId": "sense-71781fbf34ab5143",
+        "senseNumber": 1,
+        "text": "“汉惠”〔义项1〕：刘盈，汉高祖刘邦之子，西汉皇帝，后谥惠。古文以“汉惠”省称其帝号。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "說",
+        "referenceId": "ref-d85f974960953f15",
+        "senseId": "sense-f791e08133ebb755",
+        "senseNumber": 2,
+        "text": "“说”〔义项2〕：傅说，传统记述中的商代贤臣，辅佐商王武丁；“说”在姓名中不取言说或喜悦义。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "武丁",
+        "referenceId": "ref-2c9e4801622545b9",
+        "senseId": "sense-18b2f4f98a7de7d1",
+        "senseNumber": 1,
+        "text": "“武丁”〔义项1〕：商王朝君主，古代史书与经书多记其任用傅说等事迹，亦称高宗。"
+      }
+    ]
+  },
+  {
+    "original": "俊乂密勿，多士寔寧。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "乂",
+        "referenceId": "ref-15bb2bd29e0ae3dd",
+        "senseId": "sense-81f00d2805be243e",
+        "senseNumber": 1,
+        "text": "“乂”〔义项1〕：有才德、善于治理，也可作动词指治理安定。与割草、芟除的古义分开。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "密勿",
+        "referenceId": "ref-5ac4cbe60acd12e9",
+        "senseId": "sense-428864ed78a7a047",
+        "senseNumber": 1,
+        "text": "“密勿”〔义项1〕：勤勉、努力不懈，古代常用于臣子尽职的叙述；并非“不要秘密”的字面组合。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "寔",
+        "referenceId": "ref-bc47f83433b312b9",
+        "senseId": "sense-1a7477bb6fb7c6d4",
+        "senseNumber": 1,
+        "text": "“寔”〔义项1〕：同“实”，确实、实在；古籍中常作副词。"
+      }
+    ]
+  },
+  {
+    "original": "晉楚更霸，趙魏困橫。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "更",
+        "referenceId": "ref-9a06c4db201a0866",
+        "senseId": "sense-f9a62ddfe60bacbd",
+        "senseNumber": 2,
+        "text": "“更”〔义项2〕：更替、交替，表示几方先后相继；与改正、更加等用法分开。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "橫",
+        "referenceId": "ref-f78d3da3dfa9842e",
+        "senseId": "sense-923b263828bfdba4",
+        "senseNumber": 1,
+        "text": "“横”〔义项1〕：战国时代诸侯联合中的连横策略，通常指各国分别与秦建立关系，与联合抗秦的合纵相对；“横”不能只按空间横向理解。"
+      }
+    ]
+  },
+  {
+    "original": "假途滅虢，踐土會盟。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "假途滅虢",
+        "referenceId": "ref-b772236cf4528afb",
+        "senseId": "sense-12be351847e7971a",
+        "senseNumber": 1,
+        "text": "“假途灭虢”〔义项1〕：春秋时晋国向虞国借路攻打虢国，灭虢后又灭虞，古代史传用以说明借道、邻国相依等政治利害。“假”是借，“虢”是国名。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "踐土",
+        "referenceId": "ref-9f28609566985271",
+        "senseId": "sense-a38d5d46eb594d18",
+        "senseNumber": 1,
+        "text": "“践土”〔义项1〕：春秋时期地名，晋文公曾在此会盟诸侯，传统叙述与城濮之战后的霸业相联系；诗文可借称该次盟会。"
+      }
+    ]
+  },
+  {
+    "original": "何遵約法，韓弊煩刑。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "何",
+        "referenceId": "ref-c9cb274523a555e4",
+        "senseId": "sense-4d04fb1f7a4552cb",
+        "senseNumber": 1,
+        "text": "“何”〔义项1〕：萧何，汉初重臣，参与治理、律令与后勤等事务。古文中与汉代制度事迹相连的单名“何”可指此人。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "韓",
+        "referenceId": "ref-9da82278d7d65106",
+        "senseId": "sense-b2091687a8aed30b",
+        "senseNumber": 1,
+        "text": "“韩”〔义项1〕：韩非，战国末年韩国公子、法家著述的重要人物。古文以单姓称人须依据时代、事迹辨别，并非所有“韩”都指韩非。"
+      }
+    ]
+  },
+  {
+    "original": "起翦頗牧，用軍最精。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "起翦頗牧",
+        "referenceId": "ref-1cdb04f666daeb08",
+        "senseId": "sense-e48def04ab66e7a6",
+        "senseNumber": 1,
+        "text": "“起翦颇牧”〔义项1〕：白起、王翦、廉颇、李牧四位战国将领的省称。“起”“翦”联系秦将白起、王翦，“颇”“牧”联系赵将廉颇、李牧。"
+      }
+    ]
+  },
+  {
+    "original": "宣威沙漠，馳譽丹青。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "丹青",
+        "referenceId": "ref-65a12067d89618bb",
+        "senseId": "sense-49151e6e0c00b835",
+        "senseNumber": 1,
+        "text": "“丹青”〔义项1〕：丹砂、青雘等绘画颜料的合称，由此借指绘画，也可借指记录功业、人物的图像或史册。"
+      }
+    ]
+  },
+  {
+    "original": "九州禹跡，百郡秦并。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "九州",
+        "referenceId": "ref-90a084483673211e",
+        "senseId": "sense-f14be6fc297a62e9",
+        "senseNumber": 1,
+        "text": "“九州”〔义项1〕：古代对天下地域的分区、总称，不同文献所列九州并不完全相同。诗文可借九州泛指广大的国土。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "禹跡",
+        "referenceId": "ref-cb0553276a92fbe6",
+        "senseId": "sense-4f095519314ec57f",
+        "senseNumber": 1,
+        "text": "“禹迹”〔义项1〕：传说大禹治水、巡行所及的地域，古代诗文亦用以概称天下疆域；不能直接视为可逐一实测的行程记录。"
+      }
+    ]
+  },
+  {
+    "original": "嶽宗恆岱，禪主云亭。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "恆岱",
+        "referenceId": "ref-4575af19778ee570",
+        "senseId": "sense-956d41c9bd8db01f",
+        "senseNumber": 1,
+        "text": "“恒岱”〔义项1〕：恒山与岱山即泰山的合称，均属传统五岳体系。恒山的古代祭祀地望与后来的北岳位置有变迁。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "禪",
+        "referenceId": "ref-efa4faa85b1611af",
+        "senseId": "sense-b3cc1cf66207c069",
+        "senseNumber": 1,
+        "text": "“禅”〔义项1〕：古代帝王祭地的一类礼仪，与祭天的“封”合称封禅。与禅让王位、佛教禅定的用法分义。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "云亭",
+        "referenceId": "ref-e2d12cca4408f365",
+        "senseId": "sense-4a576172662300a1",
+        "senseNumber": 1,
+        "text": "“云亭”〔义项1〕：云云山、亭亭山的省称，见于古代封禅传说，通常与泰山周边祭地的叙述相联系；具体地望有不同考释。"
+      }
+    ]
+  },
+  {
+    "original": "雁門紫塞，雞田赤城。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "雁門",
+        "referenceId": "ref-91a4a4595fe02158",
+        "senseId": "sense-1d61dc23482e1c29",
+        "senseNumber": 1,
+        "text": "“雁门”〔义项1〕：古代北方关塞与郡名，传统地理常联系今山西北部一带。具体关址、郡域随时代而变化。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "紫塞",
+        "referenceId": "ref-719a66de6fdbc493",
+        "senseId": "sense-d0576e8f319caca0",
+        "senseNumber": 1,
+        "text": "“紫塞”〔义项1〕：北方边塞、长城的文学称呼，“紫”常联系塞土、山色等传统解释，并不标示统一的行政区。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "雞田",
+        "referenceId": "ref-e892c9b75e0f8041",
+        "senseId": "sense-8e645764f55e18f9",
+        "senseNumber": 1,
+        "text": "“鸡田”〔义项1〕：古籍中的地名，与北方地理叙述相联系，具体地望与所指存在不同考释，不据同名直接对应现代某地。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "赤城",
+        "referenceId": "ref-d0c58361a8094fdc",
+        "senseId": "sense-b2818ce1a3464275",
+        "senseNumber": 1,
+        "text": "“赤城”〔义项1〕：古代山名，通常联系今浙江天台一带的赤城山，因山石色赤而形成相关诗文意象；其他同名地须另辨。"
+      }
+    ]
+  },
+  {
+    "original": "昆池碣石，鉅野洞庭。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "昆池",
+        "referenceId": "ref-9f8c0acb5f729d41",
+        "senseId": "sense-6390429284c84593",
+        "senseNumber": 1,
+        "text": "“昆池”〔义项1〕：昆明池的省称，常指汉代长安附近营建的池苑，与水军训练、宫苑景观相联系；与今云南昆明的城市名称不同。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "碣石",
+        "referenceId": "ref-2416e366cc8c757f",
+        "senseId": "sense-4aa3eb1fb4fca836",
+        "senseNumber": 1,
+        "text": "“碣石”〔义项1〕：古代近海山名，见于巡行、望海等文献。古今海岸与地名有变，具体山址有不同考证，不强定为唯一现代地点。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "鉅野",
+        "referenceId": "ref-3881d8ee4c81cc6b",
+        "senseId": "sense-f67fb08bb20b60db",
+        "senseNumber": 1,
+        "text": "“钜野”〔义项1〕：古代大泽、地名，通常联系今山东巨野一带；“钜”与“巨”在相关名称中有通写关系。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "洞庭",
+        "referenceId": "ref-5c4c4748e1dca3aa",
+        "senseId": "sense-0edab6cef09e9b94",
+        "senseNumber": 1,
+        "text": "“洞庭”〔义项1〕：洞庭湖，长江中游的重要湖泊，古代诗文常与广阔水域、舟行等景象相联系，湖域范围历代有所变化。"
+      }
+    ]
+  },
+  {
+    "original": "曠遠緜邈，巖岫杳冥。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "緜邈",
+        "referenceId": "ref-42749b57b1b4323b",
+        "senseId": "sense-3f9ed8a4036d249d",
+        "senseNumber": 1,
+        "text": "“绵邈”〔义项1〕：绵延遥远，形容地域、时间等延伸不尽。“邈”是远。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "巖岫",
+        "referenceId": "ref-9fd7add20a7a46db",
+        "senseId": "sense-ab771617a4c8f6ac",
+        "senseNumber": 1,
+        "text": "“岩岫”〔义项1〕：山岩与山岫，合用泛指山岭、峰峦或山中幽深处。“岫”古义可指山穴，也可指峰峦。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "杳冥",
+        "referenceId": "ref-76bb98d8f301e084",
+        "senseId": "sense-673ec211a5ce8203",
+        "senseNumber": 1,
+        "text": "“杳冥”〔义项1〕：深远、昏暗而难以看清的样子，可形容山林、天际或幽深之境。"
+      }
+    ]
+  },
+  {
+    "original": "治本於農，務茲稼穡。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "稼穡",
+        "referenceId": "ref-c68e041966df20c6",
+        "senseId": "sense-fd6ca8af4812529f",
+        "senseNumber": 1,
+        "text": "“稼穑”〔义项1〕：种植与收获，合称农事。“稼”偏重播种、种植，“穑”偏重收割谷物。"
+      }
+    ]
+  },
+  {
+    "original": "俶載南畝，我藝黍稷。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "俶載",
+        "referenceId": "ref-ccb5dddf691c89c2",
+        "senseId": "sense-a00f6247a8ee11de",
+        "senseNumber": 1,
+        "text": "“俶载”〔义项1〕：开始从事某项事务，古代农事诗语可用于起始耕作。“俶”是始，“载”亦有开始、从事的解释。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "藝",
+        "referenceId": "ref-962009e1bb0f77bd",
+        "senseId": "sense-deb2bca523db3352",
+        "senseNumber": 1,
+        "text": "“艺”〔义项1〕：种植、栽培，作动词；与技艺、艺术的名词义不同。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "黍稷",
+        "referenceId": "ref-4835a9d0779ebfff",
+        "senseId": "sense-ea60544d4c18ea9c",
+        "senseNumber": 1,
+        "text": "“黍稷”〔义项1〕：古代重要粮食作物的合称。黍通常指黏性的黍类，稷有粟、黍等不同古今解释，也可泛称谷物，不宜逐一等同现代单一品种。"
+      }
+    ]
+  },
+  {
+    "original": "稅熟貢新，勸賞黜陟。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "黜陟",
+        "referenceId": "ref-ab3bb52052bd5757",
+        "senseId": "sense-12490dc8beda84ec",
+        "senseNumber": 1,
+        "text": "“黜陟”〔义项1〕：罢黜与提升，古代考核官员后作出的降免、升进安排。“黜”是贬退，“陟”是升进。"
+      }
+    ]
+  },
+  {
+    "original": "孟軻敦素，史魚秉直。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "孟軻",
+        "referenceId": "ref-d5f28d4705108e8b",
+        "senseId": "sense-305931b0c79990f0",
+        "senseNumber": 1,
+        "text": "“孟轲”〔义项1〕：孟轲，即孟子，战国时期儒家思想家，强调性善、仁政及修养等，其言论见于《孟子》。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "史魚",
+        "referenceId": "ref-e44af77321eacc75",
+        "senseId": "sense-b382017cffb020e2",
+        "senseNumber": 1,
+        "text": "“史鱼”〔义项1〕：春秋时期卫国大夫史鰌，字子鱼，亦称史鱼。古代文献以其正直、劝谏见称，后成为忠直的典型。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "秉",
+        "referenceId": "ref-afd48afc34254b08",
+        "senseId": "sense-5c4e4034dd4147d9",
+        "senseNumber": 1,
+        "text": "“秉”〔义项1〕：执持、掌握，伦理论述中可指坚持某种操守或原则。"
+      }
+    ]
+  },
+  {
+    "original": "庶幾中庸，勞謙謹勑。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "中庸",
+        "referenceId": "ref-2133937dfeceaad4",
+        "senseId": "sense-ba371be16a46bf65",
+        "senseNumber": 1,
+        "text": "“中庸”〔义项1〕：儒家关于适中、合宜且可常行的伦理准则。“中”重不偏与合于时宜，“庸”有常、用等解释；并不等于任何事情都取折中数值。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "勞謙",
+        "referenceId": "ref-a1d067a993dd9552",
+        "senseId": "sense-b088f5fb95d78b89",
+        "senseNumber": 1,
+        "text": "“劳谦”〔义项1〕：有劳绩而谦逊，不因功劳自满。《周易》谦卦有相关表述，后成为称述处事态度的用语。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "勑",
+        "referenceId": "ref-100086ad747b8939",
+        "senseId": "sense-7d57be10b666c206",
+        "senseNumber": 1,
+        "text": "“勑”〔义项1〕：告诫、戒慎，古书有与“敕”等字通用的情形，修养语句中可表示自我警戒。"
+      }
+    ]
+  },
+  {
+    "original": "聆音察理，鑑貌辯色。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "聆",
+        "referenceId": "ref-9ffb4848a0532fae",
+        "senseId": "sense-65399b1bfbc71275",
+        "senseNumber": 1,
+        "text": "“聆”〔义项1〕：听、仔细听取，古代书面语中常用于听闻言语、声音。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "辯",
+        "referenceId": "ref-cc4e3e371dcbae7f",
+        "senseId": "sense-7650ccd2621b5059",
+        "senseNumber": 1,
+        "text": "“辩”〔义项1〕：通“辨”，辨别、分清；与争辩、辩说的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "貽厥嘉猷，勉其祗植。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "貽",
+        "referenceId": "ref-3d5b02c8e2915a17",
+        "senseId": "sense-56345881940cc3f9",
+        "senseNumber": 1,
+        "text": "“贻”〔义项1〕：留给、造成，使某种结果落在别人身上；可用于忧、羞、祸等，也可用于赠与、留传。"
+      },
+      {
+        "start": 1,
+        "end": 2,
+        "term": "厥",
+        "referenceId": "ref-47d63e14f7ab19ef",
+        "senseId": "sense-204a39397336c8f5",
+        "senseNumber": 1,
+        "text": "“厥”〔义项1〕：其、他的、那个，古代第三人称或指示性代词，常见于《尚书》及仿古文辞。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "嘉猷",
+        "referenceId": "ref-7309525614961c07",
+        "senseId": "sense-284c61eaba849bcb",
+        "senseNumber": 1,
+        "text": "“嘉猷”〔义项1〕：美好的谋划、可取的主张。“嘉”是美善，“猷”是谋、道。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "祗植",
+        "referenceId": "ref-091bb01377cc6700",
+        "senseId": "sense-b75a35e02b2bd65b",
+        "senseNumber": 1,
+        "text": "“祗植”〔义项1〕：恭敬地树立、持守。“祗”是敬，“植”是立，古代劝诫文字可用以说明敬慎立身。"
+      }
+    ]
+  },
+  {
+    "original": "省躬譏誡，寵增抗極。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "省躬",
+        "referenceId": "ref-c2363219bb06b3a3",
+        "senseId": "sense-5cdc91f1f69f69fc",
+        "senseNumber": 1,
+        "text": "“省躬”〔义项1〕：审察自己的言行。“省”是反省、审察，“躬”是自身。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】“抗极”的具体训释未定，暂不把尚未校实的整词释义收入通用词库。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "殆辱近恥，林睾幸即。",
+    "annotations": [
+      {
+        "start": 5,
+        "end": 7,
+        "term": "林睾",
+        "referenceId": "ref-1d5ff1b163692503",
+        "senseId": "sense-9b472ffe7a51c5c2",
+        "senseNumber": 1,
+        "text": "“林皋”〔义项1〕：树林与水边高地，合用可泛指山林田野、远离仕途的隐居之处。“皋”是水边高地。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】现用底本作“林睾”，通行本常作“林皋”。本记录以“林皋”义列为人工核校候选，字形不自动纳入通用检索异体表。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "兩䟽見機，解組誰逼。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "兩䟽",
+        "referenceId": "ref-73508beb842c016a",
+        "senseId": "sense-5b9f51b258b9c008",
+        "senseNumber": 1,
+        "text": "“两疏”〔义项1〕：西汉疏广与疏受的合称，两人分别任太子太傅、少傅，后来同时辞官归乡。古代诗文常借两疏写知足、见机退身。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "解組",
+        "referenceId": "ref-571ae5ee25e646a9",
+        "senseId": "sense-d9e62ead9bb41ec8",
+        "senseNumber": 1,
+        "text": "“解组”〔义项1〕：解下系印的丝带，借指交还印信、辞去官职。“组”是丝编的带子，与官印相联系。"
+      }
+    ]
+  },
+  {
+    "original": "索居閑處，沈默寂寥。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "索居",
+        "referenceId": "ref-6a97de26af2d72d6",
+        "senseId": "sense-2bdbbf52ee59a173",
+        "senseNumber": 1,
+        "text": "“索居”〔义项1〕：离开同伴、独自居住，古代可用于隐居或久不交游的生活状态。"
+      }
+    ]
+  },
+  {
+    "original": "求古尋論，散慮逍遙。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "逍遙",
+        "referenceId": "ref-e3d2bc7d06431e09",
+        "senseId": "sense-129b037a555ea6be",
+        "senseNumber": 1,
+        "text": "“逍遥”〔义项1〕：自由自在、无所拘束地游处，也可形容心神舒适；道家文献另赋予其哲学意义，须按层次区别。"
+      }
+    ]
+  },
+  {
+    "original": "欣奏累遣，慼謝歡招。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "累",
+        "referenceId": "ref-d17b3c5e5f31048d",
+        "senseId": "sense-4a3a7280023cc52d",
+        "senseNumber": 1,
+        "text": "“累”〔义项1〕：牵累、负担，使心身受到拘束的事务或忧虑，名词义可与遣、解等动词搭配。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "慼",
+        "referenceId": "ref-4505e16c44a25c35",
+        "senseId": "sense-e61201bdcd70431d",
+        "senseNumber": 1,
+        "text": "“戚”〔义项1〕：忧愁、悲伤，常见于人的情绪描述；与亲戚、亲近等用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "渠荷的歷，園莽抽條。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "的歷",
+        "referenceId": "ref-ec45953c46251b4f",
+        "senseId": "sense-ab6502923ad5eb6a",
+        "senseNumber": 1,
+        "text": "“的历”〔义项1〕：鲜明、光彩清楚的样子，古代可用来形容花叶、水光等景象。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "莽",
+        "referenceId": "ref-84e1199a213d52f1",
+        "senseId": "sense-155a9a018bbc11ba",
+        "senseNumber": 1,
+        "text": "“莽”〔义项1〕：草木丛生之处，也可形容草木繁密；与莽撞的性格用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "枇杷晚翠，梧桐早雕。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "雕",
+        "referenceId": "ref-984b20cc40ea50cb",
+        "senseId": "sense-0c304ae9028ae880",
+        "senseNumber": 1,
+        "text": "“雕”〔义项1〕：同“凋”，草木衰落、凋零。与雕刻、雕饰的动词义不同。"
+      }
+    ]
+  },
+  {
+    "original": "陳根委翳，落葉飄颻。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "委翳",
+        "referenceId": "ref-6c0836f5bbf8b299",
+        "senseId": "sense-641c6a0b572551e4",
+        "senseNumber": 1,
+        "text": "“委翳”〔义项1〕：委积、遮蔽，古代草木景物描写可用于陈根、繁枝等堆叠遮掩的状态。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "飄颻",
+        "referenceId": "ref-5577ecb147b4119c",
+        "senseId": "sense-4d628ed420eacb6e",
+        "senseNumber": 1,
+        "text": "“飘颻”〔义项1〕：随风飘扬、摇动，“颻”与风吹摇动有关，亦见“飘摇”等写法。"
+      }
+    ]
+  },
+  {
+    "original": "游鵾獨運，凌摩絳霄。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "鵾",
+        "referenceId": "ref-c8a5973079f635b0",
+        "senseId": "sense-5884a9162d274bb7",
+        "senseNumber": 1,
+        "text": "“鵾”〔义项1〕：古代鸟名，常见于高飞、远游的文学描写。相关名称的具体鸟类对应有不同解释，不强定为现代单一物种。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "絳霄",
+        "referenceId": "ref-c530748bd8cacb0d",
+        "senseId": "sense-cdf626673a070056",
+        "senseNumber": 1,
+        "text": "“绛霄”〔义项1〕：绛红的云天、高远的天空，古代诗文可作仙境、云霄的华美称呼。"
+      }
+    ]
+  },
+  {
+    "original": "耽讀翫市，寓目囊箱。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "耽",
+        "referenceId": "ref-b428b5b585716b3e",
+        "senseId": "sense-f750903dd52ac319",
+        "senseNumber": 2,
+        "text": "“耽”〔义项2〕：喜爱、沉浸于某种活动，常用于读书、音乐等；与诗语中持久欢乐的用法相关而有区别。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "寓目",
+        "referenceId": "ref-858db2feb1ed9c15",
+        "senseId": "sense-85c42bf32feaec66",
+        "senseNumber": 1,
+        "text": "“寓目”〔义项1〕：把目光停留于某处，观看、留意；“寓”有寄、暂居之义，合用表示眼有所寄。"
+      }
+    ]
+  },
+  {
+    "original": "易輶攸畏，屬耳垣𡓜。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "易輶",
+        "referenceId": "ref-a359e31e3f68b9ac",
+        "senseId": "sense-7e695eedbe3c3f1d",
+        "senseNumber": 1,
+        "text": "“易輶”〔义项1〕：轻易、细小。“易”是容易，“輶”是轻，合用可用于看似轻微而不应忽视的事情。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "攸",
+        "referenceId": "ref-bf319aaad92b8001",
+        "senseId": "sense-53ea892f279d4e7e",
+        "senseNumber": 1,
+        "text": "“攸”〔义项1〕：所，古代常与动词连用，构成所……的结构，亦可用于处所等关系。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "屬耳",
+        "referenceId": "ref-059faa9c5a3567d5",
+        "senseId": "sense-0ec45e647d8fc5fb",
+        "senseNumber": 1,
+        "text": "“属耳”〔义项1〕：把耳朵凑近、专心听取。“属”有附着、专注之义，不取归属的名词关系义。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "垣",
+        "referenceId": "ref-588f10b5db349ad4",
+        "senseId": "sense-acf14ef215f958f6",
+        "senseNumber": 1,
+        "text": "“垣”〔义项1〕：墙、墙垣，古代建筑围隔空间的构造；可与墙、墉等字连用。"
+      },
+      {
+        "start": 11,
+        "end": 11,
+        "text": "【文献校记】现用底本墙字为扩展区字形“𡓜”。保留原字，未以简繁转换代替字形校定。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "具膳飡飯，適口充腸。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "膳",
+        "referenceId": "ref-de36fc0618a0ec1b",
+        "senseId": "sense-e199ed54d14cf5c6",
+        "senseNumber": 1,
+        "text": "“膳”〔义项1〕：饭食、进食的食品，也可特指备办的膳食，古代有专门膳夫等职官名称。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "飡",
+        "referenceId": "ref-5163bb1a5bd3ebb1",
+        "senseId": "sense-3629228d3fc95038",
+        "senseNumber": 1,
+        "text": "“飡”〔义项1〕：同“餐”，吃、进食，也可指一餐饭食。"
+      }
+    ]
+  },
+  {
+    "original": "飽飫享宰，飢厭糟糠。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 2,
+        "term": "飫",
+        "referenceId": "ref-778a275e1d524134",
+        "senseId": "sense-0a30be89560141b9",
+        "senseNumber": 1,
+        "text": "“饫”〔义项1〕：吃饱、饱足，古代可用于丰盛饮食，也可引申为充分领受。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "厭",
+        "referenceId": "ref-8a4c06a0db0c51d6",
+        "senseId": "sense-06ec19be8340b494",
+        "senseNumber": 3,
+        "text": "“厌”〔义项3〕：满足、饱足，古代谈饮食、欲求时可用；与厌恶、厌倦的用法分义。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "糟糠",
+        "referenceId": "ref-66f2bac5a5c90a07",
+        "senseId": "sense-718880c8c309d3a3",
+        "senseNumber": 1,
+        "text": "“糟糠”〔义项1〕：酒糟与谷糠，古代常借指粗劣的食物或贫困生活；与糟糠之妻的固定典故需分层说明。"
+      }
+    ]
+  },
+  {
+    "original": "親戚故舊，老少異粮。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "親戚",
+        "referenceId": "ref-6ac1dd86cd41912d",
+        "senseId": "sense-10b7fb023626d85b",
+        "senseNumber": 1,
+        "text": "“亲戚”〔义项1〕：有血缘、婚姻关系的亲属，古代范围常包括父母、兄弟等近亲；与现代日常语中常把核心家庭排除在外的习惯用法不同。"
+      }
+    ]
+  },
+  {
+    "original": "妾御績紡，侍巾帷房。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "績紡",
+        "referenceId": "ref-ba620e4e511c74d2",
+        "senseId": "sense-88e628da035ebc27",
+        "senseNumber": 1,
+        "text": "“绩纺”〔义项1〕：把麻等纤维续成线并加以纺制，合指传统纺织劳作。“绩”偏重缉麻成线，“纺”是纺纱。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "帷房",
+        "referenceId": "ref-385cb555f61ee54a",
+        "senseId": "sense-f70b99eb69738583",
+        "senseNumber": 1,
+        "text": "“帷房”〔义项1〕：有帷幕遮隔的内室，古代家居描写常用来指较私密的房间。"
+      }
+    ]
+  },
+  {
+    "original": "紈扇員潔，銀燭瑋煌。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "紈扇",
+        "referenceId": "ref-5874bbfc6fddc97a",
+        "senseId": "sense-44111ad3d91a707f",
+        "senseNumber": 1,
+        "text": "“纨扇”〔义项1〕：用细白绢制成的扇，古代常为圆形团扇。材料、形制也成为诗文中宫怨、秋扇等意象的基础。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "員",
+        "referenceId": "ref-9e73e663c63b4b3c",
+        "senseId": "sense-12d7f56170de0d17",
+        "senseNumber": 1,
+        "text": "“员”〔义项1〕：同“圆”，形状圆整；与人员、员额的用法分开。"
+      }
+    ]
+  },
+  {
+    "original": "晝眠夕寐，籃笋象床。",
+    "annotations": [
+      {
+        "start": 7,
+        "end": 9,
+        "term": "象床",
+        "referenceId": "ref-a6ba7de489b63046",
+        "senseId": "sense-e9e0a06c8a1de421",
+        "senseNumber": 1,
+        "text": "“象床”〔义项1〕：用象牙等装饰的床榻，古代诗文常作为精美、富贵居具的意象，不一定指整床用象牙制成。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】现用底本作“籃笋”，传本相关字形与名物解释仍需核校，不以未经确认的现代物名代替。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "絃歌酒讌，接杯舉觴。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "觴",
+        "referenceId": "ref-b536c912630c96ed",
+        "senseId": "sense-ddcf18cd5089bae1",
+        "senseNumber": 1,
+        "text": "“觞”〔义项1〕：古代饮酒的器具，也可借指酒、饮酒之事；与伤害的“伤”无关。"
+      }
+    ]
+  },
+  {
+    "original": "矯手頓足，悅豫且康。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "矯",
+        "referenceId": "ref-dd0d01b3c74699c8",
+        "senseId": "sense-807e1d3b6a2626bb",
+        "senseNumber": 2,
+        "text": "“矫”〔义项2〕：举起、抬起，古代可用于手臂等动作；与强健、矫正等用法分开。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "悅豫",
+        "referenceId": "ref-e81ffae5f49b0372",
+        "senseId": "sense-db1173f0e2508fef",
+        "senseNumber": 1,
+        "text": "“悅豫”〔义项1〕：喜悦、安乐，合用形容舒畅愉快的心情；“豫”在这里取安乐义。"
+      }
+    ]
+  },
+  {
+    "original": "嫡後嗣續，祭祀烝嘗。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "嫡後",
+        "referenceId": "ref-f0324df5ab1413b2",
+        "senseId": "sense-9742ee91789c7af5",
+        "senseNumber": 1,
+        "text": "“嫡后”〔义项1〕：传统宗法中正妻所出的继承者或嫡系后嗣，与庶出的身份安排相对，反映特定时代的继承制度。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "烝",
+        "referenceId": "ref-b66c6a42174385b4",
+        "senseId": "sense-63defbd3c8360b4d",
+        "senseNumber": 1,
+        "text": "“烝”〔义项1〕：古代冬季宗庙祭祀的名称，常与秋祭“尝”等四时祭名并称。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "嘗",
+        "referenceId": "ref-61478867cb05aca4",
+        "senseId": "sense-eb99cdfb5fb647ab",
+        "senseNumber": 1,
+        "text": "“尝”〔义项1〕：古代秋季宗庙祭礼的名称，与四时祭祀的安排相联系。不同礼书的四时祭名、时月记载并不完全一致。"
+      }
+    ]
+  },
+  {
+    "original": "稽顙再拜，悚懼恐惶。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "稽顙",
+        "referenceId": "ref-af8f4caed3ccfaee",
+        "senseId": "sense-c1bf0bf1b6067f40",
+        "senseNumber": 1,
+        "text": "“稽颡”〔义项1〕：额头触地的礼节，古代丧礼等哀敬仪式中常见。“颡”是额，与一般拱手、俯身行礼不同。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "再拜",
+        "referenceId": "ref-0bed24fc7b4b0f1f",
+        "senseId": "sense-06520cf98790dd9b",
+        "senseNumber": 1,
+        "text": "“再拜”〔义项1〕：行两次拜礼，是古代礼仪中的规定动作。“再”在这里是两次，不是泛指再来一次。"
+      }
+    ]
+  },
+  {
+    "original": "牋牒簡要，顧答審詳。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "牋牒",
+        "referenceId": "ref-3049471fa05c01f6",
+        "senseId": "sense-4f39100e76c76f02",
+        "senseNumber": 1,
+        "text": "“牋牒”〔义项1〕：书信与文书的合称。“牋”同“笺”，可指短札；“牒”是书写用的札、文书。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "顧答",
+        "referenceId": "ref-fa7188d57fa214db",
+        "senseId": "sense-7572e8b6e362da1f",
+        "senseNumber": 1,
+        "text": "“顾答”〔义项1〕：顾视而应答、回答对方，古代可用于往来询问、书札的回复等。"
+      }
+    ]
+  },
+  {
+    "original": "骸垢想浴，執熱願涼。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "骸",
+        "referenceId": "ref-3afe4656c8d1ee3f",
+        "senseId": "sense-c86745dc6eb9e6b0",
+        "senseNumber": 1,
+        "text": "“骸”〔义项1〕：身体、骨骸，古文中可以概指形体，而不一定指死后的骸骨。"
+      }
+    ]
+  },
+  {
+    "original": "驢騾犢特，駭躍超驤。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 3,
+        "term": "犢",
+        "referenceId": "ref-f9e0d3d05e8008d8",
+        "senseId": "sense-5ba1ca6fdde11234",
+        "senseNumber": 1,
+        "text": "“犊”〔义项1〕：小牛、幼牛，是古代畜牧、礼制文献常见的年龄类称谓。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "特",
+        "referenceId": "ref-beffd34a8d24da4f",
+        "senseId": "sense-1807e36d124dbdc3",
+        "senseNumber": 1,
+        "text": "“特”〔义项1〕：公牛，古代祭牲、畜牧名称中有此用法；与特别、单独的常见词义分开。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "驤",
+        "referenceId": "ref-d15ef254c6ae1497",
+        "senseId": "sense-dae2853173d204cd",
+        "senseNumber": 1,
+        "text": "“骧”〔义项1〕：马腾跃、昂首奔驰，也可引申形容气势高举。“驤”是其繁体字形。"
+      }
+    ]
+  },
+  {
+    "original": "誅斬賊盜，捕獲叛亡。",
+    "annotations": [
+      {
+        "start": 8,
+        "end": 9,
+        "term": "亡",
+        "referenceId": "ref-11c58dc78ed0a670",
+        "senseId": "sense-d3c2504391cf9cdc",
+        "senseNumber": 2,
+        "text": "“亡”〔义项2〕：逃走、流亡，古代可用于逃离原居地、脱离控制等行为；与死亡、没有等义分开。"
+      }
+    ]
+  },
+  {
+    "original": "布射遼丸，嵇琴阮嘯。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "布",
+        "referenceId": "ref-b196435a16663a73",
+        "senseId": "sense-2964d71e923100ee",
+        "senseNumber": 1,
+        "text": "“布”〔义项1〕：吕布，东汉末年武将，古代史传有其擅长骑射的记载；单名省称须依人物事迹辨认。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "遼",
+        "referenceId": "ref-faacd64e3bfca21d",
+        "senseId": "sense-a6d0b85a79c44ac9",
+        "senseNumber": 1,
+        "text": "“辽”〔义项1〕：熊宜僚，春秋时楚国人物，古代有其善弄丸的故事。诗文以“辽丸”等省称借指高妙的操丸技艺。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "嵇",
+        "referenceId": "ref-e79dfb9df53ceb34",
+        "senseId": "sense-21cd4d8ecfd331fa",
+        "senseNumber": 1,
+        "text": "“嵇”〔义项1〕：嵇康，魏晋之际思想家、文学家，亦以音乐活动著称。古代诗文常以其琴艺、人格事迹为典。"
+      },
+      {
+        "start": 7,
+        "end": 8,
+        "term": "阮",
+        "referenceId": "ref-9590d8efc7d6f0bc",
+        "senseId": "sense-5ceb3e78f2df9055",
+        "senseNumber": 1,
+        "text": "“阮”〔义项1〕：阮籍，魏晋之际文学家，传统记述多称其善长啸；以姓省称时须与阮咸等其他人物区别。"
+      }
+    ]
+  },
+  {
+    "original": "恬筆倫紙，鈞巧任釣。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 1,
+        "term": "恬",
+        "referenceId": "ref-0f4e37f534bdf2cd",
+        "senseId": "sense-98ceec2f4fdd88c3",
+        "senseNumber": 1,
+        "text": "“恬”〔义项1〕：蒙恬，秦代将领，后世有其制笔、改进笔的传说；这类传说不等于断定毛笔在秦代才首次出现。"
+      },
+      {
+        "start": 2,
+        "end": 3,
+        "term": "倫",
+        "referenceId": "ref-04219f4a2acf6c97",
+        "senseId": "sense-92c18c1641b157c3",
+        "senseNumber": 3,
+        "text": "“伦”〔义项3〕：蔡伦，东汉人物，传统史书称其改进造纸方法并奏报朝廷；与纸在更早时期已有实物的事实层次可分别说明。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "鈞",
+        "referenceId": "ref-a462c1abca5472ce",
+        "senseId": "sense-d2b4df2daef7d3d0",
+        "senseNumber": 1,
+        "text": "“钧”〔义项1〕：马钧，三国时期魏国机械工匠，古代记述与多种机械、织造装置的改进相联系，后用以称巧技。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "任釣",
+        "referenceId": "ref-1da3099364b49e15",
+        "senseId": "sense-2f48df9a46db6a83",
+        "senseNumber": 1,
+        "text": "“任钓”〔义项1〕：《庄子·外物》叙任公子用巨钩、大量饵料在海中钓得巨鱼的寓言，借夸张形象讨论大的志业与所求。它是文学寓言，不是实际钓具教程。"
+      }
+    ]
+  },
+  {
+    "original": "釋紛利俗，並皆佳妙。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "釋紛",
+        "referenceId": "ref-9fc449c6814a6d6f",
+        "senseId": "sense-45aa42f35e32ac70",
+        "senseNumber": 1,
+        "text": "“释纷”〔义项1〕：解开纠纷、消除纷扰。“释”是解开，“纷”是杂乱、纷争。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "利俗",
+        "referenceId": "ref-80d5bb817e7d3728",
+        "senseId": "sense-e2ae62eb8838cde2",
+        "senseNumber": 1,
+        "text": "“利俗”〔义项1〕：便利日用、有益于社会生活。“利”作动词，“俗”可概指世间人事与日常习用。"
+      }
+    ]
+  },
+  {
+    "original": "毛施淑姿，工嚬研笑。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "毛施",
+        "referenceId": "ref-1d15d5898b6c4f29",
+        "senseId": "sense-bda5f7d002148e2e",
+        "senseNumber": 1,
+        "text": "“毛施”〔义项1〕：古代美女毛嫱与西施的合称，诗文常用来比喻姿容美好。二人的传说与文学意象不宜当作可逐项核实的生平记录。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "嚬",
+        "referenceId": "ref-a45a65aa95ba9a0a",
+        "senseId": "sense-ca2e52f975867b43",
+        "senseNumber": 1,
+        "text": "“嚬”〔义项1〕：同“颦”，皱眉，古代常与笑相对写人的容貌神态。"
+      }
+    ]
+  },
+  {
+    "original": "年矢每催，羲暉朗曜。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "年矢",
+        "referenceId": "ref-8db99b2b043ba868",
+        "senseId": "sense-073f4dae6cf4bb82",
+        "senseNumber": 1,
+        "text": "“年矢”〔义项1〕：以箭运行之疾比喻岁月迅速流逝，属于时间的文学意象，不是具体历法单位。"
+      },
+      {
+        "start": 5,
+        "end": 6,
+        "term": "羲",
+        "referenceId": "ref-0cb95faafd2735b4",
+        "senseId": "sense-93a5ee33c80d5b94",
+        "senseNumber": 1,
+        "text": "“羲”〔义项1〕：联系羲和等古代太阳神话，诗文中可借称太阳、日光；与上古帝王伏羲的省称须分开。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "朗曜",
+        "referenceId": "ref-475c9d341e896b43",
+        "senseId": "sense-7ef51daf737fd167",
+        "senseNumber": 1,
+        "text": "“朗曜”〔义项1〕：明亮、照耀。“曜”与光明照临有关，亦可指发光的日月星辰。"
+      }
+    ]
+  },
+  {
+    "original": "璇璣懸斡，晦魄環照。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "璇璣",
+        "referenceId": "ref-e192e884b6cb6e73",
+        "senseId": "sense-dc6af19742f62369",
+        "senseNumber": 1,
+        "text": "“璇玑”〔义项1〕：传统可用来称北斗等星象，也可指测天仪器及其枢转构件。文学描写星象转动时与具体仪器名不能不加区别地混同。"
+      },
+      {
+        "start": 3,
+        "end": 4,
+        "term": "斡",
+        "referenceId": "ref-990de0d44d45ee12",
+        "senseId": "sense-84720fa20b9170bb",
+        "senseNumber": 1,
+        "text": "“斡”〔义项1〕：转动、运转，也可指使之转动；古代天象描写常取其旋转之义。"
+      },
+      {
+        "start": 5,
+        "end": 7,
+        "term": "晦魄",
+        "referenceId": "ref-f78738a36048c10d",
+        "senseId": "sense-d0ce0f493e46d0bf",
+        "senseNumber": 1,
+        "text": "“晦魄”〔义项1〕：月亮的暗面、光魄及月相变化的传统称述。“晦”与月尽无光相联系，“魄”在古代月相说中有多种解释，不能简单套为现代固定术语。"
+      }
+    ]
+  },
+  {
+    "original": "指薪脩祜，永綏吉劭。",
+    "annotations": [
+      {
+        "start": 3,
+        "end": 4,
+        "term": "祜",
+        "referenceId": "ref-88f11523d96fed6e",
+        "senseId": "sense-5b16a8621853fb27",
+        "senseNumber": 1,
+        "text": "“祜”〔义项1〕：福、福佑，古代祝颂、祭祀文辞常用。"
+      },
+      {
+        "start": 6,
+        "end": 7,
+        "term": "綏",
+        "referenceId": "ref-bfa854a5b9846ad8",
+        "senseId": "sense-3562740f91e3ec1c",
+        "senseNumber": 1,
+        "text": "“绥”〔义项1〕：安抚、使安定，也可形容安宁；与古代车上挽手索的名物义不同。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "劭",
+        "referenceId": "ref-5a1086da2ba7b811",
+        "senseId": "sense-9d9a9fa1355c120e",
+        "senseNumber": 1,
+        "text": "“劭”〔义项1〕：美好、劝勉，祝颂语中可取美盛之意；具体动词、形容词用法须区分。"
+      },
+      {
+        "start": 10,
+        "end": 10,
+        "text": "【文献校记】“指薪脩祜”的字形与连属尚待核校。这里分别解释可确认的“祜、绥、劭”，未把“指薪”强定为某一已证实的典故。",
+        "referenceId": "textual-0"
+      }
+    ]
+  },
+  {
+    "original": "矩步引領，俯仰廊廟。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 2,
+        "term": "矩步",
+        "referenceId": "ref-51bb31af8db1553d",
+        "senseId": "sense-ce0a6fefc6a036a0",
+        "senseNumber": 1,
+        "text": "“矩步”〔义项1〕：步行合乎规矩、举止有法度，古代礼仪描述用以表示行止整肃。"
+      },
+      {
+        "start": 2,
+        "end": 4,
+        "term": "引領",
+        "referenceId": "ref-0b0fc67a51be3870",
+        "senseId": "sense-12ed7ce33e943399",
+        "senseNumber": 1,
+        "text": "“引领”〔义项1〕：伸长脖颈、抬头仰望，也可引申为殷切盼望；与现代带领、指导的用法不同。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "廊廟",
+        "referenceId": "ref-64fd20eb7e0499ac",
+        "senseId": "sense-6b31edc8227db0cf",
+        "senseNumber": 1,
+        "text": "“廊庙”〔义项1〕：宫廷廊宇与宗庙，合用常借指朝廷、国家政务，是建筑名称的政治借代。"
+      }
+    ]
+  },
+  {
+    "original": "束帶矜莊，徘徊瞻眺。",
+    "annotations": [
+      {
+        "start": 2,
+        "end": 4,
+        "term": "矜莊",
+        "referenceId": "ref-c67a7500b1795ad6",
+        "senseId": "sense-91996e8e02580dc5",
+        "senseNumber": 1,
+        "text": "“矜庄”〔义项1〕：庄重而自持，形容仪容、态度不轻佻；与矜怜、夸耀的其他用法分开。"
+      },
+      {
+        "start": 7,
+        "end": 9,
+        "term": "瞻眺",
+        "referenceId": "ref-3585c354f5abe0d1",
+        "senseId": "sense-205e97640cd510aa",
+        "senseNumber": 1,
+        "text": "“瞻眺”〔义项1〕：观看、向远处眺望，合用强调目光向前、向外观察。"
+      }
+    ]
+  },
+  {
+    "original": "孤陋寡聞，愚蒙等誚。",
+    "annotations": [
+      {
+        "start": 0,
+        "end": 4,
+        "term": "孤陋寡聞",
+        "referenceId": "ref-c1804993d784e753",
+        "senseId": "sense-2ecc03a2bc8e54c4",
+        "senseNumber": 1,
+        "text": "“孤陋寡闻”〔义项1〕：学识浅薄、见闻不广，古人也常用作自谦。“陋”指浅陋，“寡”是少。"
+      },
+      {
+        "start": 8,
+        "end": 9,
+        "term": "誚",
+        "referenceId": "ref-790ef48be8617a6e",
+        "senseId": "sense-f915b23242108259",
+        "senseNumber": 1,
+        "text": "“诮”〔义项1〕：讥讽、责备，古文可用于对人言行的批评，与单纯玩笑不同。"
+      }
+    ]
+  },
+  {
+    "original": "謂語助者，焉哉乎也。",
+    "annotations": [
+      {
+        "start": 1,
+        "end": 3,
+        "term": "語助",
+        "referenceId": "ref-bc3dd69a5ff895f4",
+        "senseId": "sense-b7afa9c2c83aef79",
+        "senseNumber": 1,
+        "text": "“语助”〔义项1〕：辅助句法、表达语气的虚词，不能脱离具体句法统一译成一个现代语气词。古文常举“焉”“哉”“乎”“也”等说明这一类别。"
+      }
+    ]
+  }
+]

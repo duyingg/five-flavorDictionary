@@ -1,0 +1,1964 @@
+[
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 23,
+    "characterOffset": 7,
+    "character": "美",
+    "context": "先王之道斯爲【美】",
+    "currentExactOrContext": null,
+    "sources": {
+      "měi": [
+        "https://www.zdic.net/hans/%E7%BE%8E"
+      ]
+    },
+    "reading": "měi",
+    "ruleText": "先王之道斯爲美",
+    "ruleOffset": 6,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 148,
+    "characterOffset": 2,
+    "character": "仁",
+    "context": "好【仁】者無以尙之惡不仁者其",
+    "currentExactOrContext": null,
+    "sources": {
+      "rén": [
+        "https://www.zdic.net/hans/%E4%BB%81"
+      ]
+    },
+    "reading": "rén",
+    "ruleText": "好仁者無以尙之惡不仁者其爲仁矣不使不仁者加乎其身有能一日用其力於仁矣乎",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 218,
+    "characterOffset": 31,
+    "character": "新",
+    "context": "慍色舊令尹之政必以吿【新】令尹何如",
+    "currentExactOrContext": null,
+    "sources": {
+      "xīn": [
+        "https://www.zdic.net/hans/%E6%96%B0"
+      ]
+    },
+    "reading": "xīn",
+    "ruleText": "子張問曰令尹子文三仕爲令尹無喜色三已之無慍色舊令尹之政必以吿新令尹何如",
+    "ruleOffset": 30,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 364,
+    "characterOffset": 7,
+    "character": "禱",
+    "context": "子疾病子路請【禱】",
+    "currentExactOrContext": null,
+    "sources": {
+      "dǎo": [
+        "https://www.zdic.net/hans/%E7%A6%B1"
+      ]
+    },
+    "reading": "dǎo",
+    "ruleText": "子疾病子路請禱",
+    "ruleOffset": 6,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 367,
+    "characterOffset": 3,
+    "character": "禱",
+    "context": "誄曰【禱】爾于上下神祇",
+    "currentExactOrContext": null,
+    "sources": {
+      "dǎo": [
+        "https://www.zdic.net/hans/%E7%A6%B1"
+      ]
+    },
+    "reading": "dǎo",
+    "ruleText": "誄曰禱爾于上下神祇",
+    "ruleOffset": 2,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 368,
+    "characterOffset": 5,
+    "character": "禱",
+    "context": "子曰丘之【禱】久矣",
+    "currentExactOrContext": null,
+    "sources": {
+      "dǎo": [
+        "https://www.zdic.net/hans/%E7%A6%B1"
+      ]
+    },
+    "reading": "dǎo",
+    "ruleText": "子曰丘之禱久矣",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 936,
+    "characterOffset": 4,
+    "character": "持",
+    "context": "危而不【持】顚而不扶則將焉用彼相",
+    "currentExactOrContext": null,
+    "sources": {
+      "chí": [
+        "https://www.zdic.net/hans/%E6%8C%81"
+      ]
+    },
+    "reading": "chí",
+    "ruleText": "危而不持顚而不扶則將焉用彼相矣",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "passage": 1159,
+    "characterOffset": 5,
+    "character": "美",
+    "context": "子曰尊五【美】屛四惡斯可以從政矣",
+    "currentExactOrContext": null,
+    "sources": {
+      "měi": [
+        "https://www.zdic.net/hans/%E7%BE%8E"
+      ]
+    },
+    "reading": "měi",
+    "ruleText": "子曰尊五美屛四惡斯可以從政矣",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-daxue",
+    "book": "大学",
+    "passage": 29,
+    "characterOffset": 10,
+    "character": "新",
+    "context": "詩曰周雖舊邦其命惟【新】",
+    "currentExactOrContext": null,
+    "sources": {
+      "xīn": [
+        "https://www.zdic.net/hans/%E6%96%B0"
+      ]
+    },
+    "reading": "xīn",
+    "ruleText": "詩曰周雖舊邦其命惟新",
+    "ruleOffset": 9,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-daxue",
+    "book": "大学",
+    "passage": 73,
+    "characterOffset": 24,
+    "character": "仁",
+    "context": "寳舅犯曰亡人無以爲寳【仁】親以爲寳",
+    "currentExactOrContext": null,
+    "sources": {
+      "rén": [
+        "https://www.zdic.net/hans/%E4%BB%81"
+      ]
+    },
+    "reading": "rén",
+    "ruleText": "楚書曰楚國無以爲寳惟善以爲寳舅犯曰亡人無以爲寳仁親以爲寳",
+    "ruleOffset": 23,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-zhongyong",
+    "book": "中庸",
+    "passage": 168,
+    "characterOffset": 5,
+    "character": "及",
+    "context": "如此者烖【及】其身者也",
+    "currentExactOrContext": null,
+    "sources": {
+      "jí": [
+        "https://www.zdic.net/hans/%E5%8F%8A"
+      ]
+    },
+    "reading": "jí",
+    "ruleText": "如此者烖及其身者也",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "passage": 51,
+    "characterOffset": 2,
+    "character": "持",
+    "context": "堅【持】雅撡好爵自縻",
+    "currentExactOrContext": null,
+    "sources": {
+      "chí": [
+        "https://www.zdic.net/hans/%E6%8C%81"
+      ]
+    },
+    "reading": "chí",
+    "ruleText": "堅持雅撡好爵自縻",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "book": "孙子兵法",
+    "passage": 25,
+    "characterOffset": 5,
+    "character": "貴",
+    "context": "其用戰也【貴】勝久則鈍兵挫銳攻城則",
+    "currentExactOrContext": null,
+    "sources": {
+      "guì": [
+        "https://www.zdic.net/hans/%E8%B2%B4"
+      ]
+    },
+    "reading": "guì",
+    "ruleText": "其用戰也貴勝久則鈍兵挫銳攻城則力屈久暴師則國用不足",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "book": "孙子兵法",
+    "passage": 145,
+    "characterOffset": 4,
+    "character": "貴",
+    "context": "故兵非【貴】益多也惟無武進足以併",
+    "currentExactOrContext": null,
+    "sources": {
+      "guì": [
+        "https://www.zdic.net/hans/%E8%B2%B4"
+      ]
+    },
+    "reading": "guì",
+    "ruleText": "故兵非貴益多也惟無武進足以併力料敵取人而已夫惟無慮而易敵者必擒於人",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "book": "孙子兵法",
+    "passage": 209,
+    "characterOffset": 9,
+    "character": "順",
+    "context": "故為兵之事在於佯【順】敵之意併敵一向千里殺",
+    "currentExactOrContext": null,
+    "sources": {
+      "shùn": [
+        "https://www.zdic.net/hans/%E9%A0%86"
+      ]
+    },
+    "reading": "shùn",
+    "ruleText": "故為兵之事在於佯順敵之意併敵一向千里殺將是謂巧能成事者也",
+    "ruleOffset": 8,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 6,
+    "characterOffset": 9,
+    "character": "日",
+    "context": "隅各九十路以象其【日】",
+    "currentExactOrContext": null,
+    "sources": {
+      "rì": [
+        "https://www.zdic.net/hans/%E6%97%A5"
+      ]
+    },
+    "reading": "rì",
+    "ruleText": "隅各九十路以象其日",
+    "ruleOffset": 8,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 11,
+    "characterOffset": 3,
+    "character": "及",
+    "context": "自古【及】今弈者無同局",
+    "currentExactOrContext": null,
+    "sources": {
+      "jí": [
+        "https://www.zdic.net/hans/%E5%8F%8A"
+      ]
+    },
+    "reading": "jí",
+    "ruleText": "自古及今弈者無同局",
+    "ruleOffset": 2,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 12,
+    "characterOffset": 3,
+    "character": "日",
+    "context": "傳曰【日】日新",
+    "currentExactOrContext": null,
+    "sources": {
+      "rì": [
+        "https://www.zdic.net/hans/%E6%97%A5"
+      ]
+    },
+    "reading": "rì",
+    "ruleText": "傳曰日日新",
+    "ruleOffset": 2,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 12,
+    "characterOffset": 4,
+    "character": "日",
+    "context": "傳曰日【日】新",
+    "currentExactOrContext": null,
+    "sources": {
+      "rì": [
+        "https://www.zdic.net/hans/%E6%97%A5"
+      ]
+    },
+    "reading": "rì",
+    "ruleText": "傳曰日日新",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 12,
+    "characterOffset": 5,
+    "character": "新",
+    "context": "傳曰日日【新】",
+    "currentExactOrContext": null,
+    "sources": {
+      "xīn": [
+        "https://www.zdic.net/hans/%E6%96%B0"
+      ]
+    },
+    "reading": "xīn",
+    "ruleText": "傳曰日日新",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 21,
+    "characterOffset": 5,
+    "character": "貴",
+    "context": "博弈之道【貴】乎謹嚴",
+    "currentExactOrContext": null,
+    "sources": {
+      "guì": [
+        "https://www.zdic.net/hans/%E8%B2%B4"
+      ]
+    },
+    "reading": "guì",
+    "ruleText": "博弈之道貴乎謹嚴",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 22,
+    "characterOffset": 17,
+    "character": "常",
+    "context": "在邊中者佔角此棋家之【常】然",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "高者在腹下者在邊中者佔角此棋家之常然",
+    "ruleOffset": 16,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 25,
+    "characterOffset": 5,
+    "character": "右",
+    "context": "擊左則視【右】攻後則瞻前",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E5%8F%B3"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "擊左則視右攻後則瞻前",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 29,
+    "characterOffset": 2,
+    "character": "眾",
+    "context": "彼【眾】我寡先謀其生",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhòng": [
+        "https://www.zdic.net/hans/%E7%9C%BE"
+      ]
+    },
+    "reading": "zhòng",
+    "ruleText": "彼眾我寡先謀其生",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 30,
+    "characterOffset": 2,
+    "character": "眾",
+    "context": "我【眾】彼寡務張其勢",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhòng": [
+        "https://www.zdic.net/hans/%E7%9C%BE"
+      ]
+    },
+    "reading": "zhòng",
+    "ruleText": "我眾彼寡務張其勢",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 34,
+    "characterOffset": 2,
+    "character": "手",
+    "context": "隨【手】而下者無謀之人也",
+    "currentExactOrContext": null,
+    "sources": {
+      "shǒu": [
+        "https://www.zdic.net/hans/%E6%89%8B"
+      ]
+    },
+    "reading": "shǒu",
+    "ruleText": "隨手而下者無謀之人也",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 38,
+    "characterOffset": 12,
+    "character": "虛",
+    "context": "棋勿逼逼則使彼實而我【虛】",
+    "currentExactOrContext": null,
+    "sources": {
+      "xū": [
+        "https://www.zdic.net/hans/%E8%99%9B"
+      ]
+    },
+    "reading": "xū",
+    "ruleText": "投棋勿逼逼則使彼實而我虛",
+    "ruleOffset": 11,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 39,
+    "characterOffset": 1,
+    "character": "虛",
+    "context": "【虛】則易攻實則難破",
+    "currentExactOrContext": null,
+    "sources": {
+      "xū": [
+        "https://www.zdic.net/hans/%E8%99%9B"
+      ]
+    },
+    "reading": "xū",
+    "ruleText": "虛則易攻實則難破",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 41,
+    "characterOffset": 6,
+    "character": "進",
+    "context": "傳曰見可而【進】知難而退",
+    "currentExactOrContext": null,
+    "sources": {
+      "jìn": [
+        "https://www.zdic.net/hans/%E9%80%B2"
+      ]
+    },
+    "reading": "jìn",
+    "ruleText": "傳曰見可而進知難而退",
+    "ruleOffset": 5,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 41,
+    "characterOffset": 10,
+    "character": "退",
+    "context": "傳曰見可而進知難而【退】",
+    "currentExactOrContext": null,
+    "sources": {
+      "tuì": [
+        "https://www.zdic.net/hans/%E9%80%80"
+      ]
+    },
+    "reading": "tuì",
+    "ruleText": "傳曰見可而進知難而退",
+    "ruleOffset": 9,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 43,
+    "characterOffset": 8,
+    "character": "愚",
+    "context": "夫智者見於未萌【愚】者暗於成事",
+    "currentExactOrContext": null,
+    "sources": {
+      "yú": [
+        "https://www.zdic.net/hans/%E6%84%9A"
+      ]
+    },
+    "reading": "yú",
+    "ruleText": "夫智者見於未萌愚者暗於成事",
+    "ruleOffset": 7,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 46,
+    "characterOffset": 2,
+    "character": "眾",
+    "context": "識【眾】寡之用者勝",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhòng": [
+        "https://www.zdic.net/hans/%E7%9C%BE"
+      ]
+    },
+    "reading": "zhòng",
+    "ruleText": "識眾寡之用者勝",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 58,
+    "characterOffset": 8,
+    "character": "機",
+    "context": "勢孤援寡則勿走【機】危陣潰則勿下",
+    "currentExactOrContext": null,
+    "sources": {
+      "jī": [
+        "https://www.zdic.net/hans/%E6%A9%9F"
+      ]
+    },
+    "reading": "jī",
+    "ruleText": "勢孤援寡則勿走機危陣潰則勿下",
+    "ruleOffset": 7,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 64,
+    "characterOffset": 1,
+    "character": "持",
+    "context": "【持】重而廉者多得輕易而貪",
+    "currentExactOrContext": null,
+    "sources": {
+      "chí": [
+        "https://www.zdic.net/hans/%E6%8C%81"
+      ]
+    },
+    "reading": "chí",
+    "ruleText": "持重而廉者多得輕易而貪者多喪",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 66,
+    "characterOffset": 8,
+    "character": "進",
+    "context": "因敗而思者其勢【進】戰勝而驕者其勢退",
+    "currentExactOrContext": null,
+    "sources": {
+      "jìn": [
+        "https://www.zdic.net/hans/%E9%80%B2"
+      ]
+    },
+    "reading": "jìn",
+    "ruleText": "因敗而思者其勢進戰勝而驕者其勢退",
+    "ruleOffset": 7,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 66,
+    "characterOffset": 16,
+    "character": "退",
+    "context": "其勢進戰勝而驕者其勢【退】",
+    "currentExactOrContext": null,
+    "sources": {
+      "tuì": [
+        "https://www.zdic.net/hans/%E9%80%80"
+      ]
+    },
+    "reading": "tuì",
+    "ruleText": "因敗而思者其勢進戰勝而驕者其勢退",
+    "ruleOffset": 15,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 69,
+    "characterOffset": 7,
+    "character": "機",
+    "context": "行遠而正者吉【機】淺而詐者凶",
+    "currentExactOrContext": null,
+    "sources": {
+      "jī": [
+        "https://www.zdic.net/hans/%E6%A9%9F"
+      ]
+    },
+    "reading": "jī",
+    "ruleText": "行遠而正者吉機淺而詐者凶",
+    "ruleOffset": 6,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 71,
+    "characterOffset": 14,
+    "character": "常",
+    "context": "者高心執一者卑語默有【常】使敵難量",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "意旁通者高心執一者卑語默有常使敵難量",
+    "ruleOffset": 13,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 42,
+    "character": "品",
+    "context": "雖小道實與兵合故棋之【品】甚繁而弈之者不一得品",
+    "currentExactOrContext": null,
+    "sources": {
+      "pǐn": [
+        "https://www.zdic.net/hans/%E5%93%81"
+      ]
+    },
+    "reading": "pǐn",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 41,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 52,
+    "character": "品",
+    "context": "品甚繁而弈之者不一得【品】之下者舉無思慮動則變",
+    "currentExactOrContext": null,
+    "sources": {
+      "pǐn": [
+        "https://www.zdic.net/hans/%E5%93%81"
+      ]
+    },
+    "reading": "pǐn",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 51,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 66,
+    "character": "手",
+    "context": "舉無思慮動則變詐或用【手】以影其勢或發言以泄其",
+    "currentExactOrContext": null,
+    "sources": {
+      "shǒu": [
+        "https://www.zdic.net/hans/%E6%89%8B"
+      ]
+    },
+    "reading": "shǒu",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 65,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 77,
+    "character": "機",
+    "context": "以影其勢或發言以泄其【機】得品之上者則異於是皆",
+    "currentExactOrContext": null,
+    "sources": {
+      "jī": [
+        "https://www.zdic.net/hans/%E6%A9%9F"
+      ]
+    },
+    "reading": "jī",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 76,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 79,
+    "character": "品",
+    "context": "其勢或發言以泄其機得【品】之上者則異於是皆沉思",
+    "currentExactOrContext": null,
+    "sources": {
+      "pǐn": [
+        "https://www.zdic.net/hans/%E5%93%81"
+      ]
+    },
+    "reading": "pǐn",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 78,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 119,
+    "character": "辭",
+    "context": "無朕滅行於未然豈假言【辭】喋喋手勢翩翩者哉傳曰",
+    "currentExactOrContext": null,
+    "sources": {
+      "cí": [
+        "https://www.zdic.net/hans/%E8%BE%AD"
+      ]
+    },
+    "reading": "cí",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 118,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 75,
+    "characterOffset": 122,
+    "character": "手",
+    "context": "行於未然豈假言辭喋喋【手】勢翩翩者哉傳曰正而不",
+    "currentExactOrContext": null,
+    "sources": {
+      "shǒu": [
+        "https://www.zdic.net/hans/%E6%89%8B"
+      ]
+    },
+    "reading": "shǒu",
+    "ruleText": "予曰不然易云師出以律否藏凶兵本不尚詐謀言詭行者乃戰國縱橫之說棋雖小道實與兵合故棋之品甚繁而弈之者不一得品之下者舉無思慮動則變詐或用手以影其勢或發言以泄其機得品之上者則異於是皆沉思而遠慮因形而用權神游局內意在子先圖勝於無朕滅行於未然豈假言辭喋喋手勢翩翩者哉傳曰正而不譎",
+    "ruleOffset": 121,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 77,
+    "characterOffset": 32,
+    "character": "右",
+    "context": "而害者有宜左投者有宜【右】投者有先著者有後著者",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E5%8F%B3"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "凡棋有益之而損者有損之而益者有侵而利者有侵而害者有宜左投者有宜右投者有先著者有後著者有緊避者有慢行者",
+    "ruleOffset": 31,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 81,
+    "characterOffset": 2,
+    "character": "虛",
+    "context": "路【虛】而無眼則先覷無害於他",
+    "currentExactOrContext": null,
+    "sources": {
+      "xū": [
+        "https://www.zdic.net/hans/%E8%99%9B"
+      ]
+    },
+    "reading": "xū",
+    "ruleText": "路虛而無眼則先覷無害於他棋則做劫",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 83,
+    "characterOffset": 8,
+    "character": "進",
+    "context": "擇地而侵無礙而【進】",
+    "currentExactOrContext": null,
+    "sources": {
+      "jìn": [
+        "https://www.zdic.net/hans/%E9%80%B2"
+      ]
+    },
+    "reading": "jìn",
+    "ruleText": "擇地而侵無礙而進",
+    "ruleOffset": 7,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 87,
+    "characterOffset": 5,
+    "character": "死",
+    "context": "棋之形勢【死】生存亡因名而可見",
+    "currentExactOrContext": null,
+    "sources": {
+      "sǐ": [
+        "https://www.zdic.net/hans/%E6%AD%BB"
+      ]
+    },
+    "reading": "sǐ",
+    "ruleText": "棋之形勢死生存亡因名而可見",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 88,
+    "characterOffset": 58,
+    "character": "持",
+    "context": "刺有勒有撲有徵有劫有【持】有殺有松有槃",
+    "currentExactOrContext": null,
+    "sources": {
+      "chí": [
+        "https://www.zdic.net/hans/%E6%8C%81"
+      ]
+    },
+    "reading": "chí",
+    "ruleText": "有沖有斡有綽有約有飛有關有劄有粘有頂有尖有覷有門有打有斷有行有捺有立有點有聚有蹺有夾有拶有避有刺有勒有撲有徵有劫有持有殺有松有槃",
+    "ruleOffset": 57,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 92,
+    "characterOffset": 5,
+    "character": "品",
+    "context": "夫圍棋之【品】有九一曰入神二曰坐照",
+    "currentExactOrContext": null,
+    "sources": {
+      "pǐn": [
+        "https://www.zdic.net/hans/%E5%93%81"
+      ]
+    },
+    "reading": "pǐn",
+    "ruleText": "夫圍棋之品有九一曰入神二曰坐照三曰具體四曰通幽五曰用智六曰小巧七曰斗力八曰若愚九曰守拙",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 92,
+    "characterOffset": 10,
+    "character": "入",
+    "context": "夫圍棋之品有九一曰【入】神二曰坐照三曰具體四",
+    "currentExactOrContext": null,
+    "sources": {
+      "rù": [
+        "https://www.zdic.net/hans/%E5%85%A5"
+      ]
+    },
+    "reading": "rù",
+    "ruleText": "夫圍棋之品有九一曰入神二曰坐照三曰具體四曰通幽五曰用智六曰小巧七曰斗力八曰若愚九曰守拙",
+    "ruleOffset": 9,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 92,
+    "characterOffset": 31,
+    "character": "巧",
+    "context": "曰通幽五曰用智六曰小【巧】七曰斗力八曰若愚九曰",
+    "currentExactOrContext": null,
+    "sources": {
+      "qiǎo": [
+        "https://www.zdic.net/hans/%E5%B7%A7"
+      ]
+    },
+    "reading": "qiǎo",
+    "ruleText": "夫圍棋之品有九一曰入神二曰坐照三曰具體四曰通幽五曰用智六曰小巧七曰斗力八曰若愚九曰守拙",
+    "ruleOffset": 30,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 92,
+    "characterOffset": 39,
+    "character": "愚",
+    "context": "曰小巧七曰斗力八曰若【愚】九曰守拙",
+    "currentExactOrContext": null,
+    "sources": {
+      "yú": [
+        "https://www.zdic.net/hans/%E6%84%9A"
+      ]
+    },
+    "reading": "yú",
+    "ruleText": "夫圍棋之品有九一曰入神二曰坐照三曰具體四曰通幽五曰用智六曰小巧七曰斗力八曰若愚九曰守拙",
+    "ruleOffset": 38,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 93,
+    "characterOffset": 2,
+    "character": "品",
+    "context": "九【品】之外不可勝計未能入格",
+    "currentExactOrContext": null,
+    "sources": {
+      "pǐn": [
+        "https://www.zdic.net/hans/%E5%93%81"
+      ]
+    },
+    "reading": "pǐn",
+    "ruleText": "九品之外不可勝計未能入格今不複云",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 93,
+    "characterOffset": 11,
+    "character": "入",
+    "context": "九品之外不可勝計未能【入】格今不複云",
+    "currentExactOrContext": null,
+    "sources": {
+      "rù": [
+        "https://www.zdic.net/hans/%E5%85%A5"
+      ]
+    },
+    "reading": "rù",
+    "ruleText": "九品之外不可勝計未能入格今不複云",
+    "ruleOffset": 10,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 97,
+    "characterOffset": 3,
+    "character": "虛",
+    "context": "夾有【虛】實打有情偽",
+    "currentExactOrContext": null,
+    "sources": {
+      "xū": [
+        "https://www.zdic.net/hans/%E8%99%9B"
+      ]
+    },
+    "reading": "xū",
+    "ruleText": "夾有虛實打有情偽",
+    "ruleOffset": 2,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 100,
+    "characterOffset": 4,
+    "character": "直",
+    "context": "兩關對【直】則先覷前途有礙則勿徵",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhí": [
+        "https://www.zdic.net/hans/%E7%9B%B4"
+      ]
+    },
+    "reading": "zhí",
+    "ruleText": "兩關對直則先覷前途有礙則勿徵",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 103,
+    "characterOffset": 1,
+    "character": "直",
+    "context": "【直】四扳六皆是活棋花聚透",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhí": [
+        "https://www.zdic.net/hans/%E7%9B%B4"
+      ]
+    },
+    "reading": "zhí",
+    "ruleText": "直四扳六皆是活棋花聚透點多無生路",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 110,
+    "characterOffset": 3,
+    "character": "直",
+    "context": "凡棋【直】行三則改方聚四則非",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhí": [
+        "https://www.zdic.net/hans/%E7%9B%B4"
+      ]
+    },
+    "reading": "zhí",
+    "ruleText": "凡棋直行三則改方聚四則非",
+    "ruleOffset": 2,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "passage": 115,
+    "characterOffset": 5,
+    "character": "手",
+    "context": "凡棋有敵【手】有半先有先兩有桃花五",
+    "currentExactOrContext": null,
+    "sources": {
+      "shǒu": [
+        "https://www.zdic.net/hans/%E6%89%8B"
+      ]
+    },
+    "reading": "shǒu",
+    "ruleText": "凡棋有敵手有半先有先兩有桃花五有北斗七",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 21,
+    "characterOffset": 5,
+    "character": "輔",
+    "context": "比吉也比【輔】也",
+    "currentExactOrContext": null,
+    "sources": {
+      "fǔ": [
+        "https://www.zdic.net/hans/%E8%BC%94"
+      ]
+    },
+    "reading": "fǔ",
+    "ruleText": "比吉也比輔也",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 53,
+    "characterOffset": 5,
+    "character": "順",
+    "context": "大觀在上【順】而巽中正以觀天下",
+    "currentExactOrContext": null,
+    "sources": {
+      "shùn": [
+        "https://www.zdic.net/hans/%E9%A0%86"
+      ]
+    },
+    "reading": "shùn",
+    "ruleText": "大觀在上順而巽中正以觀天下",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 62,
+    "characterOffset": 1,
+    "character": "順",
+    "context": "【順】而止之觀象也",
+    "currentExactOrContext": null,
+    "sources": {
+      "shùn": [
+        "https://www.zdic.net/hans/%E9%A0%86"
+      ]
+    },
+    "reading": "shùn",
+    "ruleText": "順而止之觀象也",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 69,
+    "characterOffset": 2,
+    "character": "命",
+    "context": "天【命】不佑行矣哉",
+    "currentExactOrContext": null,
+    "sources": {
+      "mìng": [
+        "https://www.zdic.net/hans/%E5%91%BD"
+      ]
+    },
+    "reading": "mìng",
+    "ruleText": "天命不佑行矣哉",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 69,
+    "characterOffset": 4,
+    "character": "佑",
+    "context": "天命不【佑】行矣哉",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E4%BD%91"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "天命不佑行矣哉",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 199,
+    "characterOffset": 13,
+    "character": "輔",
+    "context": "交泰后以財成天地之道【輔】相天地之宜以左右民",
+    "currentExactOrContext": null,
+    "sources": {
+      "fǔ": [
+        "https://www.zdic.net/hans/%E8%BC%94"
+      ]
+    },
+    "reading": "fǔ",
+    "ruleText": "天地交泰后以財成天地之道輔相天地之宜以左右民",
+    "ruleOffset": 12,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 205,
+    "characterOffset": 11,
+    "character": "入",
+    "context": "澤中有雷隨君子以嚮晦【入】宴息",
+    "currentExactOrContext": null,
+    "sources": {
+      "rù": [
+        "https://www.zdic.net/hans/%E5%85%A5"
+      ]
+    },
+    "reading": "rù",
+    "ruleText": "澤中有雷隨君子以嚮晦入宴息",
+    "ruleOffset": 10,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 271,
+    "characterOffset": 12,
+    "character": "命",
+    "context": "師中吉承天寵也王三錫【命】懷萬邦也師或輿尸大无",
+    "currentExactOrContext": null,
+    "sources": {
+      "mìng": [
+        "https://www.zdic.net/hans/%E5%91%BD"
+      ]
+    },
+    "reading": "mìng",
+    "ruleText": "在師中吉承天寵也王三錫命懷萬邦也師或輿尸大无功也",
+    "ruleOffset": 11,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 272,
+    "characterOffset": 28,
+    "character": "命",
+    "context": "子輿尸使不當也大君有【命】以正功也小人勿用必亂",
+    "currentExactOrContext": null,
+    "sources": {
+      "mìng": [
+        "https://www.zdic.net/hans/%E5%91%BD"
+      ]
+    },
+    "reading": "mìng",
+    "ruleText": "左次无咎未失常也長子帥師以中行也弟子輿尸使不當也大君有命以正功也小人勿用必亂邦也",
+    "ruleOffset": 27,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 285,
+    "characterOffset": 61,
+    "character": "佑",
+    "context": "而无備也大有上吉自天【佑】也",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E4%BD%91"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "大有初九无交害也大轝以載積中不敗也公用亨于天子小人害也匪其彭无咎明辨晰也厥孚交如信以發志也威如之吉易而无備也大有上吉自天佑也",
+    "ruleOffset": 60,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 294,
+    "characterOffset": 16,
+    "character": "順",
+    "context": "行正也咸臨吉无不利未【順】命也甘臨位不當也既憂",
+    "currentExactOrContext": null,
+    "sources": {
+      "shùn": [
+        "https://www.zdic.net/hans/%E9%A0%86"
+      ]
+    },
+    "reading": "shùn",
+    "ruleText": "咸臨貞吉志行正也咸臨吉无不利未順命也甘臨位不當也既憂之咎不長也至臨无咎位當也大君之宜行中之謂也敦臨之吉志在內也",
+    "ruleOffset": 15,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 296,
+    "characterOffset": 5,
+    "character": "退",
+    "context": "觀我生進【退】未失道也觀國之光尚賓",
+    "currentExactOrContext": null,
+    "sources": {
+      "tuì": [
+        "https://www.zdic.net/hans/%E9%80%80"
+      ]
+    },
+    "reading": "tuì",
+    "ruleText": "觀我生進退未失道也觀國之光尚賓也觀我生觀民也觀其生志未平也",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 315,
+    "characterOffset": 26,
+    "character": "輔",
+    "context": "與也棟橈之凶不可以有【輔】也棟隆之吉不橈乎下也",
+    "currentExactOrContext": null,
+    "sources": {
+      "fǔ": [
+        "https://www.zdic.net/hans/%E8%BC%94"
+      ]
+    },
+    "reading": "fǔ",
+    "ruleText": "藉用白茅柔在下也老夫女妻過以相與也棟橈之凶不可以有輔也棟隆之吉不橈乎下也枯楊生華何可久也老婦士夫亦可醜也過涉之凶不可咎也",
+    "ruleOffset": 25,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 321,
+    "characterOffset": 48,
+    "character": "輔",
+    "context": "大也咸其脢志末也咸其【輔】頰舌滕口說也",
+    "currentExactOrContext": null,
+    "sources": {
+      "fǔ": [
+        "https://www.zdic.net/hans/%E8%BC%94"
+      ]
+    },
+    "reading": "fǔ",
+    "ruleText": "雖凶居吉順不害也咸其股亦不處也志在隨人所執下也貞吉悔亡未感害也憧憧往來未光大也咸其脢志末也咸其輔頰舌滕口說也",
+    "ruleOffset": 47,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 348,
+    "characterOffset": 38,
+    "character": "佑",
+    "context": "亦可喜也六五元吉自上【佑】也弗損益之大得志也",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E4%BD%91"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "已事遄往尚合志也九二利貞中以為志也一人行三則疑也損其疾亦可喜也六五元吉自上佑也弗損益之大得志也",
+    "ruleOffset": 37,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "passage": 564,
+    "characterOffset": 2,
+    "character": "仁",
+    "context": "曰【仁】",
+    "currentExactOrContext": null,
+    "sources": {
+      "rén": [
+        "https://www.zdic.net/hans/%E4%BB%81"
+      ]
+    },
+    "reading": "rén",
+    "ruleText": "曰仁",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 63,
+    "characterOffset": 9,
+    "character": "新",
+    "context": "夫唯不盈故能蔽不【新】成",
+    "currentExactOrContext": null,
+    "sources": {
+      "xīn": [
+        "https://www.zdic.net/hans/%E6%96%B0"
+      ]
+    },
+    "reading": "xīn",
+    "ruleText": "夫唯不盈故能蔽不新成",
+    "ruleOffset": 8,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 86,
+    "characterOffset": 3,
+    "character": "及",
+    "context": "自今【及】古其名不去以閱眾甫",
+    "currentExactOrContext": null,
+    "sources": {
+      "jí": [
+        "https://www.zdic.net/hans/%E5%8F%8A"
+      ]
+    },
+    "reading": "jí",
+    "ruleText": "自今及古其名不去以閱眾甫",
+    "ruleOffset": 2,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 137,
+    "characterOffset": 4,
+    "character": "眾",
+    "context": "殺人之【眾】以哀悲泣之戰勝以喪禮",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhòng": [
+        "https://www.zdic.net/hans/%E7%9C%BE"
+      ]
+    },
+    "reading": "zhòng",
+    "ruleText": "殺人之眾以哀悲泣之戰勝以喪禮處之",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 198,
+    "characterOffset": 2,
+    "character": "直",
+    "context": "大【直】若屈其用不居大巧若拙",
+    "currentExactOrContext": null,
+    "sources": {
+      "zhí": [
+        "https://www.zdic.net/hans/%E7%9B%B4"
+      ]
+    },
+    "reading": "zhí",
+    "ruleText": "大直若屈其用不居大巧若拙其用不輟大辯若訥其用不差",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 198,
+    "characterOffset": 10,
+    "character": "巧",
+    "context": "大直若屈其用不居大【巧】若拙其用不輟大辯若訥",
+    "currentExactOrContext": null,
+    "sources": {
+      "qiǎo": [
+        "https://www.zdic.net/hans/%E5%B7%A7"
+      ]
+    },
+    "reading": "qiǎo",
+    "ruleText": "大直若屈其用不居大巧若拙其用不輟大辯若訥其用不差",
+    "ruleOffset": 9,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 210,
+    "characterOffset": 4,
+    "character": "常",
+    "context": "聖人無【常】心以百姓心為心",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "聖人無常心以百姓心為心",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 227,
+    "characterOffset": 15,
+    "character": "常",
+    "context": "歸其明無遺身殃是為習【常】",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "用其光復歸其明無遺身殃是為習常",
+    "ruleOffset": 14,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 242,
+    "characterOffset": 23,
+    "character": "巧",
+    "context": "多利器國家滋昬人多伎【巧】奇物滋起法令滋彰盜賊",
+    "currentExactOrContext": null,
+    "sources": {
+      "qiǎo": [
+        "https://www.zdic.net/hans/%E5%B7%A7"
+      ]
+    },
+    "reading": "qiǎo",
+    "ruleText": "以此天下多忌諱而民彌貧民多利器國家滋昬人多伎巧奇物滋起法令滋彰盜賊多有",
+    "ruleOffset": 22,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 259,
+    "characterOffset": 2,
+    "character": "常",
+    "context": "牝【常】以靜勝牡以靜為下",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "牝常以靜勝牡以靜為下",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 322,
+    "characterOffset": 8,
+    "character": "死",
+    "context": "民不畏死奈何以【死】懼之",
+    "currentExactOrContext": null,
+    "sources": {
+      "sǐ": [
+        "https://www.zdic.net/hans/%E6%AD%BB"
+      ]
+    },
+    "reading": "sǐ",
+    "ruleText": "民不畏死奈何以死懼之",
+    "ruleOffset": 7,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 323,
+    "characterOffset": 4,
+    "character": "常",
+    "context": "若使民【常】畏死而為奇者吾得執而",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "若使民常畏死而為奇者吾得執而殺之孰敢",
+    "ruleOffset": 3,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 323,
+    "characterOffset": 6,
+    "character": "死",
+    "context": "若使民常畏【死】而為奇者吾得執而殺之",
+    "currentExactOrContext": null,
+    "sources": {
+      "sǐ": [
+        "https://www.zdic.net/hans/%E6%AD%BB"
+      ]
+    },
+    "reading": "sǐ",
+    "ruleText": "若使民常畏死而為奇者吾得執而殺之孰敢",
+    "ruleOffset": 5,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "passage": 324,
+    "characterOffset": 1,
+    "character": "常",
+    "context": "【常】有司殺者殺夫代司殺者",
+    "currentExactOrContext": null,
+    "sources": {
+      "cháng": [
+        "https://www.zdic.net/hans/%E5%B8%B8"
+      ]
+    },
+    "reading": "cháng",
+    "ruleText": "常有司殺者殺夫代司殺者殺是謂代大匠斲夫代大匠斲者希有不傷其手矣",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 75,
+    "characterOffset": 35,
+    "character": "仁",
+    "context": "先知而揵萬物由夫道徳【仁】義禮樂計謀先取詩書混",
+    "currentExactOrContext": null,
+    "sources": {
+      "rén": [
+        "https://www.zdic.net/hans/%E4%BB%81"
+      ]
+    },
+    "reading": "rén",
+    "ruleText": "得其情乃制其術此用可出可入可揵可開故聖人立事以此先知而揵萬物由夫道徳仁義禮樂計謀先取詩書混說損益議論去就",
+    "ruleOffset": 34,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 79,
+    "characterOffset": 9,
+    "character": "退",
+    "context": "環轉因化莫知所爲【退】爲大儀",
+    "currentExactOrContext": null,
+    "sources": {
+      "tuì": [
+        "https://www.zdic.net/hans/%E9%80%80"
+      ]
+    },
+    "reading": "tuì",
+    "ruleText": "環轉因化莫知所爲退爲大儀",
+    "ruleOffset": 8,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 98,
+    "characterOffset": 5,
+    "character": "辭",
+    "context": "引鉤箝之【辭】飛而箝之鉤箝之語其說",
+    "currentExactOrContext": null,
+    "sources": {
+      "cí": [
+        "https://www.zdic.net/hans/%E8%BE%AD"
+      ]
+    },
+    "reading": "cí",
+    "ruleText": "引鉤箝之辭飛而箝之鉤箝之語其說辭也乍同乍異",
+    "ruleOffset": 4,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 114,
+    "characterOffset": 78,
+    "character": "美",
+    "context": "動無不有利害可以生事【美】",
+    "currentExactOrContext": null,
+    "sources": {
+      "měi": [
+        "https://www.zdic.net/hans/%E7%BE%8E"
+      ]
+    },
+    "reading": "měi",
+    "ruleText": "故雖有先王之道聖智之謀非揣情隱匿無所索之此謀之大本也而說之法也常有事於人人莫能先先事而生此最難爲故曰揣情最難守司言必時其謀慮故觀蜎飛蠕動無不有利害可以生事美",
+    "ruleOffset": 77,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 134,
+    "characterOffset": 46,
+    "character": "辭",
+    "context": "先意成欲者謟也繁稱文【辭】者博也縱舎不宜者決也",
+    "currentExactOrContext": null,
+    "sources": {
+      "cí": [
+        "https://www.zdic.net/hans/%E8%BE%AD"
+      ]
+    },
+    "reading": "cí",
+    "ruleText": "佞言者謟而干忠諛言者博而干智㔻言者決而干勇戚言者權而干信靜言者反而干勝先意成欲者謟也繁稱文辭者博也縱舎不宜者決也䇿選進謀者權也他分不足而窒非者反也故口者機關也所以闗閉情意也耳目者心之佐助也所以窺覸姦邪",
+    "ruleOffset": 45,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 150,
+    "characterOffset": 59,
+    "character": "愚",
+    "context": "於謙與勇者言依於敢與【愚】者言依於銳此其術也而",
+    "currentExactOrContext": null,
+    "sources": {
+      "yú": [
+        "https://www.zdic.net/hans/%E6%84%9A"
+      ]
+    },
+    "reading": "yú",
+    "ruleText": "故與智者言依於博與博者言依於辨與辨者言依於要與貴者言依於勢與富者言依於高與貧者言依於利與賤者言依於謙與勇者言依於敢與愚者言依於銳此其術也而人常反之",
+    "ruleOffset": 58,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 154,
+    "characterOffset": 2,
+    "character": "日",
+    "context": "終【日】不變而不失其主故智貴",
+    "currentExactOrContext": null,
+    "sources": {
+      "rì": [
+        "https://www.zdic.net/hans/%E6%97%A5"
+      ]
+    },
+    "reading": "rì",
+    "ruleText": "終日不變而不失其主故智貴不妄聽貴聰智貴明辭貴竒",
+    "ruleOffset": 1,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 160,
+    "characterOffset": 105,
+    "character": "進",
+    "context": "議議生說說生進進生退【進】生制因以制於事故百事",
+    "currentExactOrContext": null,
+    "sources": {
+      "jìn": [
+        "https://www.zdic.net/hans/%E9%80%B2"
+      ]
+    },
+    "reading": "jìn",
+    "ruleText": "故同情而相親者其俱成者也同欲而相疏者其偏害者也同惡而相親者其俱害者也同惡而相疏者偏害者也故相益則親相損則疏其數行也此所以察異同之分也故墻壊於其隙木毁於其節斯蓋其分也故變生事事生謀謀生計計生議議生說說生進進生退進生制因以制於事故百事一道而百度一數也夫仁人輕貨不可誘以利可使出費勇士輕難不可懼以患可使據危智者逹於數明於理不可欺以不誠可示以道理可使立功是三才也",
+    "ruleOffset": 104,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 162,
+    "characterOffset": 35,
+    "character": "疎",
+    "context": "其道術行也故外親而內【疎】者說內內親而外疎者說",
+    "currentExactOrContext": null,
+    "sources": {
+      "shū": [
+        "https://www.zdic.net/hans/%E7%96%8E"
+      ]
+    },
+    "reading": "shū",
+    "ruleText": "故爲强者積於弱也爲直者積於曲也有餘者積於不足也此其道術行也故外親而內疎者說內內親而外疎者說外",
+    "ruleOffset": 34,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 162,
+    "characterOffset": 43,
+    "character": "疎",
+    "context": "而內疎者說內內親而外【疎】者說外",
+    "currentExactOrContext": null,
+    "sources": {
+      "shū": [
+        "https://www.zdic.net/hans/%E7%96%8E"
+      ]
+    },
+    "reading": "shū",
+    "ruleText": "故爲强者積於弱也爲直者積於曲也有餘者積於不足也此其道術行也故外親而內疎者說內內親而外疎者說外",
+    "ruleOffset": 42,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 180,
+    "characterOffset": 16,
+    "character": "疎",
+    "context": "者隱託於惡則不受矣致【疎】逺",
+    "currentExactOrContext": null,
+    "sources": {
+      "shū": [
+        "https://www.zdic.net/hans/%E7%96%8E"
+      ]
+    },
+    "reading": "shū",
+    "ruleText": "若有利於善者隱託於惡則不受矣致疎逺",
+    "ruleOffset": 15,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 188,
+    "characterOffset": 1,
+    "character": "右",
+    "context": "【右】主位",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E5%8F%B3"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "右主位",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 196,
+    "characterOffset": 1,
+    "character": "右",
+    "context": "【右】主賞",
+    "currentExactOrContext": null,
+    "sources": {
+      "yòu": [
+        "https://www.zdic.net/hans/%E5%8F%B3"
+      ]
+    },
+    "reading": "yòu",
+    "ruleText": "右主賞",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 227,
+    "characterOffset": 21,
+    "character": "威",
+    "context": "則志意實堅志意實堅則【威】勢不分神明常固守乃能",
+    "currentExactOrContext": null,
+    "sources": {
+      "wēi": [
+        "https://www.zdic.net/hans/%E5%A8%81"
+      ]
+    },
+    "reading": "wēi",
+    "ruleText": "養志之始務在安己己安則志意實堅志意實堅則威勢不分神明常固守乃能分之",
+    "ruleOffset": 20,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 230,
+    "characterOffset": 104,
+    "character": "機",
+    "context": "聴之候也計謀者存亡樞【機】慮不㑹則聴不審矣候之",
+    "currentExactOrContext": null,
+    "sources": {
+      "jī": [
+        "https://www.zdic.net/hans/%E6%A9%9F"
+      ]
+    },
+    "reading": "jī",
+    "ruleText": "心欲安靜慮欲深逺心安靜則神䇿生慮深逺則計謀成神䇿生則志不可亂計謀成則功不可間意慮定則心遂安則其所行不錯神自得矣得則凝識氣寄姦邪而倚之詐謀而惑之言無由心矣故信心術守真一而不化待人意慮之交㑹聴之候也計謀者存亡樞機慮不㑹則聴不審矣候之不得計謀失矣",
+    "ruleOffset": 103,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 249,
+    "characterOffset": 1,
+    "character": "威",
+    "context": "【威】肅內盛推間而行之則勢",
+    "currentExactOrContext": null,
+    "sources": {
+      "wēi": [
+        "https://www.zdic.net/hans/%E5%A8%81"
+      ]
+    },
+    "reading": "wēi",
+    "ruleText": "威肅內盛推間而行之則勢散",
+    "ruleOffset": 0,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 250,
+    "characterOffset": 11,
+    "character": "威",
+    "context": "夫散勢者心虛志溢意衰【威】失精神不專其言外而多",
+    "currentExactOrContext": null,
+    "sources": {
+      "wēi": [
+        "https://www.zdic.net/hans/%E5%A8%81"
+      ]
+    },
+    "reading": "wēi",
+    "ruleText": "夫散勢者心虛志溢意衰威失精神不專其言外而多變",
+    "ruleOffset": 10,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 255,
+    "characterOffset": 10,
+    "character": "威",
+    "context": "勢者利害之決權變之【威】",
+    "currentExactOrContext": null,
+    "sources": {
+      "wēi": [
+        "https://www.zdic.net/hans/%E5%A8%81"
+      ]
+    },
+    "reading": "wēi",
+    "ruleText": "勢者利害之決權變之威",
+    "ruleOffset": 9,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "passage": 263,
+    "characterOffset": 22,
+    "character": "機",
+    "context": "說也損兊法靈蓍損兊者【機】危之決也",
+    "currentExactOrContext": null,
+    "sources": {
+      "jī": [
+        "https://www.zdic.net/hans/%E6%A9%9F"
+      ]
+    },
+    "reading": "jī",
+    "ruleText": "皆見其㑹乃爲要結以接其說也損兊法靈蓍損兊者機危之決也",
+    "ruleOffset": 21,
+    "evidenceType": "dictionary_verified_single_reading_not_full_sentence_annotation"
+  }
+]

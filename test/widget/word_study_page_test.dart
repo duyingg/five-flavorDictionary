@@ -1,10 +1,14 @@
+import 'package:wuwei_dictionary/features/domain/word_entry.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_entry.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_repository.dart';
+import 'package:wuwei_dictionary/features/data/preferences_store.dart';
+import 'package:wuwei_dictionary/features/domain/word_repository.dart';
 import 'package:wuwei_dictionary/features/learning/favorite_item.dart';
 import 'package:wuwei_dictionary/features/learning/word_study_page.dart';
 
@@ -63,6 +67,13 @@ class _Dictionary implements DictionaryRepository {
 }
 
 void main() {
+  const transactions =
+      MethodChannel('com.duyingg.fiveflavordictionary/preference_transactions');
+  setUp(() => TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, (_) async => null));
+  tearDown(() => TestDefaultBinaryMessengerBinding
+      .instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, null));
   testWidgets('词语成语学习可文字查询、自定义查询和逐字拼音查找收藏', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await tester.pumpWidget(ProviderScope(
@@ -98,8 +109,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byTooltip('取消收藏词语'), findsOneWidget);
     expect(find.text('收藏成功'), findsOneWidget);
-    final stored = (await SharedPreferences.getInstance())
-        .getStringList(PreferencesKeys.favorites);
+    final stored = await PreferencesStore().loadFavorites();
     expect(stored,
         contains(const FavoriteItem(FavoriteKind.word, '银行').storageKey));
   });

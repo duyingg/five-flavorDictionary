@@ -1,0 +1,17 @@
+{
+  "license": "Apache-2.0",
+  "sources": [
+    {
+      "file": "ch_PP-OCRv5_rec_mobile.onnx",
+      "sha256": "5825fc7ebf84ae7a412be049820b4d86d77620f204a041697b0494669b1742c5",
+      "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.9.2/onnx/PP-OCRv5/rec/ch_PP-OCRv5_rec_mobile.onnx"
+    },
+    {
+      "file": "PP-OCRv6_rec_small.onnx",
+      "sha256": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+      "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx"
+    }
+  ],
+  "upstream": ["https://github.com/RapidAI/RapidOCR", "https://github.com/PaddlePaddle/PaddleOCR"],
+  "modifications": "Canonical model weights are unmodified. Device-specific optimized graphs are generated privately at runtime."
+}

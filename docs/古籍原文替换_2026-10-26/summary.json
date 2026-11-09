@@ -1,0 +1,240 @@
+[
+  {
+    "id": "classic-lunyu",
+    "title": "论语",
+    "oldPassages": 1171,
+    "newPassages": 1170,
+    "sourceSections": 506,
+    "oldHan": 15919,
+    "newHan": 15929,
+    "translationsRetained": 1010,
+    "translationsPending": 161,
+    "sourcePages": [
+      "論語/全覽"
+    ]
+  },
+  {
+    "id": "classic-daxue",
+    "title": "大学",
+    "oldPassages": 97,
+    "newPassages": 88,
+    "sourceSections": 1,
+    "oldHan": 1897,
+    "newHan": 1753,
+    "translationsRetained": 74,
+    "translationsPending": 23,
+    "sourcePages": [
+      "禮記/大學"
+    ]
+  },
+  {
+    "id": "classic-zhongyong",
+    "title": "中庸",
+    "oldPassages": 218,
+    "newPassages": 215,
+    "sourceSections": 1,
+    "oldHan": 3569,
+    "newHan": 3567,
+    "translationsRetained": 191,
+    "translationsPending": 21,
+    "sourcePages": [
+      "禮記/中庸"
+    ]
+  },
+  {
+    "id": "classic-yizhuan",
+    "title": "易传",
+    "oldPassages": 758,
+    "newPassages": 745,
+    "sourceSections": 230,
+    "oldHan": 13654,
+    "newHan": 15294,
+    "translationsRetained": 592,
+    "translationsPending": 166,
+    "sourcePages": [
+      "周易/乾",
+      "周易/坤",
+      "周易/屯",
+      "周易/蒙",
+      "周易/需",
+      "周易/訟",
+      "周易/師",
+      "周易/比",
+      "周易/小畜",
+      "周易/履",
+      "周易/泰",
+      "周易/否",
+      "周易/同人",
+      "周易/大有",
+      "周易/謙",
+      "周易/豫",
+      "周易/隨",
+      "周易/蠱",
+      "周易/臨",
+      "周易/觀",
+      "周易/噬嗑",
+      "周易/賁",
+      "周易/剝",
+      "周易/復",
+      "周易/无妄",
+      "周易/大畜",
+      "周易/頤",
+      "周易/大過",
+      "周易/坎",
+      "周易/離",
+      "周易/咸",
+      "周易/恆",
+      "周易/遯",
+      "周易/大壯",
+      "周易/晉",
+      "周易/明夷",
+      "周易/家人",
+      "周易/睽",
+      "周易/蹇",
+      "周易/解",
+      "周易/損",
+      "周易/益",
+      "周易/夬",
+      "周易/姤",
+      "周易/萃",
+      "周易/升",
+      "周易/困",
+      "周易/井",
+      "周易/革",
+      "周易/鼎",
+      "周易/震",
+      "周易/艮",
+      "周易/漸",
+      "周易/歸妹",
+      "周易/豐",
+      "周易/旅",
+      "周易/巽",
+      "周易/兌",
+      "周易/渙",
+      "周易/節",
+      "周易/中孚",
+      "周易/小過",
+      "周易/既濟",
+      "周易/未濟",
+      "易傳/繫辭上",
+      "易傳/繫辭下",
+      "易傳/說卦",
+      "易傳/序卦",
+      "易傳/雜卦"
+    ]
+  },
+  {
+    "id": "classic-laozi",
+    "title": "老子",
+    "oldPassages": 369,
+    "newPassages": 354,
+    "sourceSections": 81,
+    "oldHan": 5249,
+    "newHan": 5297,
+    "translationsRetained": 267,
+    "translationsPending": 102,
+    "sourcePages": [
+      "道德經 (王弼本)"
+    ]
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "title": "孙子兵法",
+    "oldPassages": 264,
+    "newPassages": 257,
+    "sourceSections": 13,
+    "oldHan": 5969,
+    "newHan": 6083,
+    "translationsRetained": 208,
+    "translationsPending": 56,
+    "sourcePages": [
+      "孫子兵法"
+    ]
+  },
+  {
+    "id": "classic-guiguzi",
+    "title": "鬼谷子",
+    "oldPassages": 381,
+    "newPassages": 294,
+    "sourceSections": 15,
+    "oldHan": 7873,
+    "newHan": 7880,
+    "translationsRetained": 201,
+    "translationsPending": 180,
+    "sourcePages": [
+      "鬼谷子/卷01",
+      "鬼谷子/卷02",
+      "鬼谷子/卷03"
+    ]
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "title": "棋经十三篇",
+    "oldPassages": 116,
+    "newPassages": 119,
+    "sourceSections": 13,
+    "oldHan": 1679,
+    "newHan": 1841,
+    "translationsRetained": 111,
+    "translationsPending": 5,
+    "sourcePages": [
+      "棋經"
+    ]
+  },
+  {
+    "id": "classic-sanzijing",
+    "title": "三字经",
+    "oldPassages": 240,
+    "newPassages": 176,
+    "sourceSections": 1,
+    "oldHan": 1440,
+    "newHan": 1056,
+    "translationsRetained": 74,
+    "translationsPending": 57,
+    "sourcePages": [
+      "新刊三字經"
+    ]
+  },
+  {
+    "id": "classic-qianziwen",
+    "title": "千字文",
+    "oldPassages": 116,
+    "newPassages": 125,
+    "sourceSections": 1,
+    "oldHan": 928,
+    "newHan": 1000,
+    "translationsRetained": 73,
+    "translationsPending": 33,
+    "sourcePages": [
+      "千字文"
+    ]
+  },
+  {
+    "id": "classic-dizigui",
+    "title": "弟子规",
+    "oldPassages": 115,
+    "newPassages": 115,
+    "sourceSections": 8,
+    "oldHan": 1080,
+    "newHan": 1080,
+    "translationsRetained": 112,
+    "translationsPending": 3,
+    "sourcePages": [
+      "弟子規"
+    ]
+  },
+  {
+    "id": "classic-xinjing",
+    "title": "心经",
+    "oldPassages": 4,
+    "newPassages": 9,
+    "sourceSections": 7,
+    "oldHan": 195,
+    "newHan": 260,
+    "translationsRetained": 2,
+    "translationsPending": 2,
+    "sourcePages": [
+      "般若波羅蜜多心經 (玄奘)"
+    ]
+  }
+]

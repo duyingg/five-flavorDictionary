@@ -1,0 +1,13 @@
+PROGRESS	25/313	{'cached': 10, 'fetched': 15, 'error': 0}
+PROGRESS	50/313	{'cached': 10, 'fetched': 40, 'error': 0}
+PROGRESS	75/313	{'cached': 10, 'fetched': 65, 'error': 0}
+PROGRESS	100/313	{'cached': 10, 'fetched': 90, 'error': 0}
+PROGRESS	125/313	{'cached': 10, 'fetched': 115, 'error': 0}
+PROGRESS	150/313	{'cached': 10, 'fetched': 140, 'error': 0}
+PROGRESS	175/313	{'cached': 10, 'fetched': 165, 'error': 0}
+PROGRESS	200/313	{'cached': 10, 'fetched': 190, 'error': 0}
+PROGRESS	225/313	{'cached': 10, 'fetched': 215, 'error': 0}
+PROGRESS	250/313	{'cached': 10, 'fetched': 240, 'error': 0}
+PROGRESS	275/313	{'cached': 10, 'fetched': 265, 'error': 0}
+PROGRESS	300/313	{'cached': 10, 'fetched': 290, 'error': 0}
+PROGRESS	313/313	{'cached': 10, 'fetched': 303, 'error': 0}

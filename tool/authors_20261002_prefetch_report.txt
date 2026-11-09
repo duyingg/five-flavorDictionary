@@ -1,0 +1,5 @@
+PROGRESS	25/101	{'cached': 25, 'fetched': 0, 'error': 0}
+PROGRESS	50/101	{'cached': 46, 'fetched': 4, 'error': 0}
+PROGRESS	75/101	{'cached': 68, 'fetched': 7, 'error': 0}
+PROGRESS	100/101	{'cached': 83, 'fetched': 17, 'error': 0}
+PROGRESS	101/101	{'cached': 83, 'fetched': 18, 'error': 0}

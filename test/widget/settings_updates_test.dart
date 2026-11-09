@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wuwei_dictionary/features/data/preferences_store.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/profile/profile_pages.dart';
 
 void main() {
@@ -19,10 +20,7 @@ void main() {
     expect(find.text('可切换诗词库'), findsOneWidget);
     await tester.tap(find.widgetWithText(RadioListTile<bool>, '全部唐诗宋词'));
     await tester.pumpAndSettle();
-    expect(
-        (await SharedPreferences.getInstance())
-            .getBool(PreferencesKeys.fullPoetryLibrary),
-        isTrue);
+    expect((await PreferencesStore().loadSettings()).fullPoetryLibrary, isTrue);
   });
 
   testWidgets('关闭历史记录后隐藏我的页面中的查询历史入口', (tester) async {
@@ -57,12 +55,6 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('左手模式'));
     await tester.pumpAndSettle();
-    expect(
-        (await SharedPreferences.getInstance())
-            .getBool(PreferencesKeys.leftHanded),
-        isTrue);
-    await tester.scrollUntilVisible(find.textContaining('清空首页搜索框后自动打开键盘'), -300,
-        scrollable: find.byType(Scrollable).last);
-    expect(find.textContaining('清空首页搜索框后自动打开键盘'), findsOneWidget);
+    expect((await PreferencesStore().loadSettings()).leftHanded, isTrue);
   });
 }

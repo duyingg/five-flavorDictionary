@@ -1,0 +1,7 @@
+CONFLICT	不尚贤使民不争不贵难得之货使民不为盗不见可欲使民心不乱	bù shàng xián shǐ mín bù zhēng bù guì nán dé zhī huò shǐ mín bù wéi dào bú xiàn kě yù shǐ mín xīn bù luàn	bú shàng xián shǐ mín bù zhēng bú guì nán dé zhī huò shǐ mín bù wéi dào bú xiàn kě yù shǐ mín xīn bú luàn
+CONFLICT	为无为则无不治	wéi wú wéi zé wú bù zhì	wéi wú wéi zé wú bú zhì
+CONFLICT	夫唯不争故无尤	fū wéi bù zhēng gù wú yóu	fú wéi bù zhēng gù wú yóu
+CONFLICT	巧一也而有所矜则重外也	qiǎo yī yě ér yǒu suǒ jīn zé zhòng wài yě	qiǎo yì yě ér yǒu suǒ jīn zé zhòng wài yě
+CONFLICT	是以圣人处无为之事行不言之教万物作焉而不辞生而不有为而不恃功成而弗居	shì yǐ shèng rén chù wú wéi zhī shì xíng bù yán zhī jiào wàn wù zuò yān ér bù cí shēng ér bù yǒu wéi ér bù shì gōng chéng ér fú jū	shì yǐ shèng rén chǔ wú wéi zhī shì xíng bù yán zhī jiào wàn wù zuò yān ér bù cí shēng ér bù yǒu wéi ér bú shì gōng chéng ér fú jū
+CONFLICT	皆知善之为善斯不善已	jiē zhī shàn zhī wéi shàn sī bù shàn yǐ	jiē zhī shàn zhī wéi shàn sī bú shàn yǐ
+candidate_rows=26224 existing_rows=48837 added_rows=20461 added_chars=352189 conflicts=6

@@ -1,3 +1,6 @@
+import '../domain/script.dart';
+import '../domain/dictionary_entry.dart';
+import '../domain/app_settings.dart';
 import 'dart:async';
 
 import 'package:flutter/gestures.dart';
@@ -6,12 +9,13 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
+import '../../app/settings_actions.dart';
+import '../../app/query_providers.dart';
 import '../../app/app_routes.dart';
 import '../../core/language/pinyin_utils.dart';
 import '../../core/widgets/committed_slider.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../domain/models.dart';
 import '../dictionary/stroke_order_view.dart';
 import 'index_catalog.dart';
 
@@ -132,43 +136,14 @@ class IndexSearchPage extends ConsumerStatefulWidget {
 }
 
 class _IndexSearchPageState extends ConsumerState<IndexSearchPage> {
-  late final Future<List<ChineseEntry>> _entriesFuture;
-  List<ChineseEntry>? _catalogSource;
-  IndexCatalog? _catalog;
-  ScriptDisplay? _catalogDisplay;
-  int? _catalogMaxLevel;
+  final _session = Object();
   var _sidebarVisible = true;
-
-  @override
-  void initState() {
-    super.initState();
-    _entriesFuture = ref.read(dictionaryRepositoryProvider).all();
-  }
-
-  IndexCatalog _catalogFor(
-    List<ChineseEntry> source,
-    AppSettings settings,
-  ) {
-    if (identical(source, _catalogSource) &&
-        settings.scriptDisplay == _catalogDisplay &&
-        settings.maxCharacterLevel == _catalogMaxLevel) {
-      return _catalog!;
-    }
-    _catalogSource = source;
-    _catalogDisplay = settings.scriptDisplay;
-    _catalogMaxLevel = settings.maxCharacterLevel;
-    return _catalog = IndexCatalog(
-      source,
-      display: settings.scriptDisplay,
-      maxLevel: settings.maxCharacterLevel,
-    );
-  }
 
   @override
   Widget build(BuildContext context) {
     final settings = ref.watch(settingsControllerProvider).valueOrNull ??
         const AppSettings();
-    final controller = ref.read(settingsControllerProvider.notifier);
+    final controller = SettingsActions(context, ref);
     return Scaffold(
       appBar: AppBar(
         leadingWidth: 96,
@@ -184,21 +159,32 @@ class _IndexSearchPageState extends ConsumerState<IndexSearchPage> {
         ]),
         title: Text(widget.type.title),
       ),
-      body: FutureBuilder<List<ChineseEntry>>(
-        future: _entriesFuture,
-        builder: (context, snapshot) {
-          if (snapshot.connectionState != ConnectionState.done) {
-            return const Center(child: CircularProgressIndicator());
+      body: Builder(
+        builder: (context) {
+          final result = ref.watch(indexCatalogProvider(_session));
+          final catalog = result.data;
+          if (catalog == null) {
+            if (result.error == null) {
+              return const Center(child: CircularProgressIndicator());
+            }
+            return Center(
+                child: Column(mainAxisSize: MainAxisSize.min, children: [
+              const EmptyState(title: '索引加载失败', message: '无法读取本地汉字数据'),
+              TextButton(
+                  onPressed: () =>
+                      ref.read(indexCatalogProvider(_session).notifier).retry(),
+                  child: const Text('重试')),
+            ]));
           }
-          if (snapshot.hasError) {
-            return const EmptyState(
-              title: '索引加载失败',
-              message: '请检查本地汉字数据后重试',
-            );
-          }
-          final catalog = _catalogFor(snapshot.data ?? const [], settings);
           return Column(
             children: [
+              if (result.isLoading) const LinearProgressIndicator(),
+              if (result.error != null)
+                TextButton(
+                    onPressed: () => ref
+                        .read(indexCatalogProvider(_session).notifier)
+                        .retry(),
+                    child: const Text('索引更新失败，重试')),
               _IndexFilters(
                 script: settings.scriptDisplay,
                 maxLevel: settings.maxCharacterLevel,
@@ -210,6 +196,7 @@ class _IndexSearchPageState extends ConsumerState<IndexSearchPage> {
                 ),
               ),
               Expanded(
+                key: const ValueKey('index-results'),
                 child: ResponsiveContent(
                   maxWidth: 1100,
                   child: switch (widget.type) {
@@ -256,7 +243,7 @@ class _IndexFilters extends StatelessWidget {
   final ScriptDisplay script;
   final int maxLevel;
   final ValueChanged<ScriptDisplay> onScriptChanged;
-  final ValueChanged<int> onLevelChanged;
+  final Future<void> Function(int) onLevelChanged;
 
   @override
   Widget build(BuildContext context) => Padding(

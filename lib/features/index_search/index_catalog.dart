@@ -1,6 +1,7 @@
+import '../domain/script.dart';
+import '../domain/dictionary_entry.dart';
 import '../../core/language/pinyin_utils.dart';
 import '../domain/character_visibility.dart';
-import '../domain/models.dart';
 
 class IndexCatalog {
   IndexCatalog(List<ChineseEntry> source,

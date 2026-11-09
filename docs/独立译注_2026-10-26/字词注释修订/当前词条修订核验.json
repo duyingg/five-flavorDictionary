@@ -1,0 +1,118 @@
+{
+  "scope": "11部3658段古籍；逐段词条注释修订与实装",
+  "generatedAt": "2026-10-27T14:17:24+08:00",
+  "draftingAndInstallationComplete": true,
+  "revisedBooks": 11,
+  "totalBooks": 11,
+  "revisedPassages": 3658,
+  "totalPassages": 3658,
+  "activeHeadwords": 2980,
+  "activeSenses": 3692,
+  "references": 5872,
+  "humanReviewed": 0,
+  "programLogicChanged": true,
+  "readerBindingsVerified": true,
+  "sourceTranslationPinyinAndIndexPreserved": true,
+  "catalogSha256": "0e3917c7e3373ebea06f225b1aad518a1c7b6cde373c93aa96d2b5164f71fe2f",
+  "books": [
+    {
+      "bookId": "classic-lunyu",
+      "title": "论语",
+      "passages": 1170,
+      "revised": true,
+      "headwords": 1010,
+      "selectedSenses": 1157,
+      "references": 1592
+    },
+    {
+      "bookId": "classic-daxue",
+      "title": "大学",
+      "passages": 88,
+      "revised": true,
+      "headwords": 188,
+      "selectedSenses": 192,
+      "references": 216
+    },
+    {
+      "bookId": "classic-zhongyong",
+      "title": "中庸",
+      "passages": 215,
+      "revised": true,
+      "headwords": 332,
+      "selectedSenses": 347,
+      "references": 428
+    },
+    {
+      "bookId": "classic-sanzijing",
+      "title": "三字经",
+      "passages": 176,
+      "revised": true,
+      "headwords": 240,
+      "selectedSenses": 241,
+      "references": 267
+    },
+    {
+      "bookId": "classic-qianziwen",
+      "title": "千字文",
+      "passages": 125,
+      "revised": true,
+      "headwords": 258,
+      "selectedSenses": 258,
+      "references": 258
+    },
+    {
+      "bookId": "classic-sunzi-bingfa",
+      "title": "孙子兵法",
+      "passages": 257,
+      "revised": true,
+      "headwords": 309,
+      "selectedSenses": 330,
+      "references": 463
+    },
+    {
+      "bookId": "classic-dizigui",
+      "title": "弟子规",
+      "passages": 115,
+      "revised": true,
+      "headwords": 173,
+      "selectedSenses": 182,
+      "references": 199
+    },
+    {
+      "bookId": "classic-qijing-shisanpian",
+      "title": "棋经十三篇",
+      "passages": 119,
+      "revised": true,
+      "headwords": 171,
+      "selectedSenses": 173,
+      "references": 229
+    },
+    {
+      "bookId": "classic-yizhuan",
+      "title": "易传",
+      "passages": 745,
+      "revised": true,
+      "headwords": 647,
+      "selectedSenses": 695,
+      "references": 1215
+    },
+    {
+      "bookId": "classic-laozi",
+      "title": "老子",
+      "passages": 354,
+      "revised": true,
+      "headwords": 347,
+      "selectedSenses": 383,
+      "references": 526
+    },
+    {
+      "bookId": "classic-guiguzi",
+      "title": "鬼谷子",
+      "passages": 294,
+      "revised": true,
+      "headwords": 307,
+      "selectedSenses": 323,
+      "references": 479
+    }
+  ]
+}

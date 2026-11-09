@@ -1,0 +1,98 @@
+[
+  {
+    "id": "classic-lunyu",
+    "book": "论语",
+    "totalCharacters": 15929,
+    "beforeExactOrContextCharacters": 14093,
+    "newSourceConfirmedPositions": 1337,
+    "sourcePages": 20
+  },
+  {
+    "id": "classic-daxue",
+    "book": "大学",
+    "totalCharacters": 1753,
+    "beforeExactOrContextCharacters": 1623,
+    "newSourceConfirmedPositions": 96,
+    "sourcePages": 11
+  },
+  {
+    "id": "classic-zhongyong",
+    "book": "中庸",
+    "totalCharacters": 3567,
+    "beforeExactOrContextCharacters": 3394,
+    "newSourceConfirmedPositions": 123,
+    "sourcePages": 33
+  },
+  {
+    "id": "classic-sanzijing",
+    "book": "三字经",
+    "totalCharacters": 1056,
+    "beforeExactOrContextCharacters": 931,
+    "newSourceConfirmedPositions": 31,
+    "sourcePages": 6
+  },
+  {
+    "id": "classic-qianziwen",
+    "book": "千字文",
+    "totalCharacters": 1000,
+    "beforeExactOrContextCharacters": 712,
+    "newSourceConfirmedPositions": 121,
+    "sourcePages": 1
+  },
+  {
+    "id": "classic-sunzi-bingfa",
+    "book": "孙子兵法",
+    "totalCharacters": 6083,
+    "beforeExactOrContextCharacters": 4960,
+    "newSourceConfirmedPositions": 883,
+    "sourcePages": 13
+  },
+  {
+    "id": "classic-dizigui",
+    "book": "弟子规",
+    "totalCharacters": 1080,
+    "beforeExactOrContextCharacters": 1062,
+    "newSourceConfirmedPositions": 12,
+    "sourcePages": 1
+  },
+  {
+    "id": "classic-xinjing",
+    "book": "心经",
+    "totalCharacters": 260,
+    "beforeExactOrContextCharacters": 161,
+    "newSourceConfirmedPositions": 99,
+    "sourcePages": 1
+  },
+  {
+    "id": "classic-qijing-shisanpian",
+    "book": "棋经十三篇",
+    "totalCharacters": 1841,
+    "beforeExactOrContextCharacters": 38,
+    "newSourceConfirmedPositions": 19,
+    "sourcePages": 12
+  },
+  {
+    "id": "classic-yizhuan",
+    "book": "易传",
+    "totalCharacters": 15294,
+    "beforeExactOrContextCharacters": 11790,
+    "newSourceConfirmedPositions": 2739,
+    "sourcePages": 69
+  },
+  {
+    "id": "classic-laozi",
+    "book": "老子",
+    "totalCharacters": 5297,
+    "beforeExactOrContextCharacters": 4222,
+    "newSourceConfirmedPositions": 731,
+    "sourcePages": 4
+  },
+  {
+    "id": "classic-guiguzi",
+    "book": "鬼谷子",
+    "totalCharacters": 7880,
+    "beforeExactOrContextCharacters": 4169,
+    "newSourceConfirmedPositions": 2901,
+    "sourcePages": 21
+  }
+]

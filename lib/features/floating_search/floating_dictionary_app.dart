@@ -1,3 +1,5 @@
+import '../domain/appearance.dart';
+import '../domain/app_settings.dart';
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
@@ -9,35 +11,48 @@ import 'package:go_router/go_router.dart';
 import '../../app/app_routes.dart';
 import '../../app/clipboard_search_coordinator.dart';
 import '../../app/preference_sync_region.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/widgets/common_widgets.dart';
 import '../../core/widgets/global_han_lookup.dart';
 import 'floating_theme.dart';
 import 'floating_detail_page.dart';
 import '../dictionary/han_query.dart';
-import '../domain/models.dart';
-import 'floating_settings_snapshot.dart';
+import '../data/floating_settings_snapshot.dart';
 
 const _window = MethodChannel('com.duyingg.fiveflavordictionary/floating_view');
 
 void runFloatingDictionary() {
   WidgetsFlutterBinding.ensureInitialized();
   final snapshot = ValueNotifier<FloatingWindowSnapshot?>(null);
+  final ocrQuery = ValueNotifier<String?>(null);
   var newestVersion = -1;
+  var receivedLaunchQuery = false;
   Future<void> configure(Map<Object?, Object?> payload) async {
     final version = (payload['version'] as num?)?.toInt() ?? 0;
     if (version <= newestVersion) return;
     newestVersion = version;
-    final settings = await compute(
-      FloatingSettingsSnapshot.decodeWindow,
-      payload['configuration'] as String,
-    );
-    if (version == newestVersion) snapshot.value = settings;
+    final source = payload['configuration'] as String;
+    // Normal settings are small; avoid creating an isolate on every window open.
+    // Large imported skins still decode away from the UI thread.
+    final settings = source.length <= 16 * 1024
+        ? FloatingSettingsSnapshot.decodeWindow(source)
+        : await compute(FloatingSettingsSnapshot.decodeWindow, source);
+    if (version == newestVersion) {
+      final query = payload['query'];
+      if (!receivedLaunchQuery && query is String) {
+        receivedLaunchQuery = true;
+        ocrQuery.value = query;
+      }
+      snapshot.value = settings;
+    }
   }
 
   _window.setMethodCallHandler((call) async {
     if (call.method == 'configure') {
       await configure(Map<Object?, Object?>.from(call.arguments as Map));
+    } else if (call.method == 'ocrQuery') {
+      receivedLaunchQuery = true;
+      ocrQuery.value = call.arguments as String;
     }
   });
   runApp(ProviderScope(
@@ -45,7 +60,7 @@ void runFloatingDictionary() {
       settingsControllerProvider
           .overrideWith(() => _FloatingSettings(snapshot)),
     ],
-    child: _FloatingDictionaryApp(snapshot: snapshot),
+    child: FloatingDictionaryApp(snapshot: snapshot, ocrQuery: ocrQuery),
   ));
   unawaited(() async {
     try {
@@ -80,49 +95,77 @@ class _FloatingSettings extends SettingsController {
   }
 }
 
-class _FloatingDictionaryApp extends StatefulWidget {
-  const _FloatingDictionaryApp({required this.snapshot});
+class FloatingDictionaryApp extends StatefulWidget {
+  const FloatingDictionaryApp(
+      {required this.snapshot, required this.ocrQuery, super.key});
   final ValueNotifier<FloatingWindowSnapshot?> snapshot;
+  final ValueNotifier<String?> ocrQuery;
 
   @override
-  State<_FloatingDictionaryApp> createState() => _FloatingDictionaryAppState();
+  State<FloatingDictionaryApp> createState() => _FloatingDictionaryAppState();
 }
 
-class _FloatingDictionaryAppState extends State<_FloatingDictionaryApp> {
+class _FloatingDictionaryAppState extends State<FloatingDictionaryApp> {
   final _query = TextEditingController();
   final _focus = FocusNode();
   String? _error;
   bool _reportedFrame = false;
+  bool _ocrQueryScheduled = false;
+
+  @override
+  void initState() {
+    super.initState();
+    widget.ocrQuery.addListener(_scheduleOcrQuery);
+  }
+
+  void _scheduleOcrQuery() {
+    if (_ocrQueryScheduled || widget.ocrQuery.value == null) return;
+    _ocrQueryScheduled = true;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _ocrQueryScheduled = false;
+      if (!mounted || widget.snapshot.value == null) return;
+      final value = widget.ocrQuery.value;
+      if (value == null) return;
+      widget.ocrQuery.value = null;
+      _query.text = value;
+      _search();
+    });
+    WidgetsBinding.instance.ensureVisualUpdate();
+  }
+
   late final _router = GoRouter(
     initialLocation: AppRoutes.home,
     routes: [
-      GoRoute(
-          path: AppRoutes.home,
-          builder: (_, __) => ListView(
-                primary: true,
-                keyboardDismissBehavior:
-                    ScrollViewKeyboardDismissBehavior.onDrag,
-                children: const [
-                  SizedBox(
-                      height: 180,
-                      child: EmptyState(
-                          title: '查询汉字或词语', message: '可在悬浮球设置中开启搜索框或剪切板自动搜索。'))
-                ],
-              )),
-      GoRoute(
-          path: AppRoutes.characterPattern,
-          pageBuilder: (_, state) => MaterialPage<void>(
-                key: ValueKey('character:${state.pathParameters['value']}'),
-                child:
-                    FloatingDetailPage(value: state.pathParameters['value']!),
-              )),
-      GoRoute(
-          path: AppRoutes.wordPattern,
-          pageBuilder: (_, state) => MaterialPage<void>(
-                key: ValueKey('word:${state.pathParameters['value']}'),
-                child:
-                    FloatingDetailPage(value: state.pathParameters['value']!),
-              )),
+      ShellRoute(
+        builder: (context, state, child) => _buildWindow(child),
+        routes: [
+          GoRoute(
+              path: AppRoutes.home,
+              builder: (_, __) => ListView(
+                    primary: true,
+                    keyboardDismissBehavior:
+                        ScrollViewKeyboardDismissBehavior.onDrag,
+                    children: const [
+                      EmptyState(
+                          title: '查询汉字或词语', message: '可在悬浮球设置中开启搜索框或剪切板自动搜索。')
+                    ],
+                  )),
+          GoRoute(
+              path: AppRoutes.characterPattern,
+              pageBuilder: (_, state) => MaterialPage<void>(
+                    key: ValueKey('character:${state.pathParameters['value']}'),
+                    child: FloatingDetailPage(
+                        value: state.pathParameters['value']!),
+                  )),
+          GoRoute(
+              path: AppRoutes.wordPattern,
+              pageBuilder: (_, state) => MaterialPage<void>(
+                    key: ValueKey('word:${state.pathParameters['value']}'),
+                    child: FloatingDetailPage(
+                        value: state.pathParameters['value']!),
+                  )),
+        ],
+      ),
     ],
   );
 
@@ -187,12 +230,85 @@ class _FloatingDictionaryAppState extends State<_FloatingDictionaryApp> {
         ),
       ));
 
+  // Chrome must live inside the root route's Overlay. Putting it in
+  // MaterialApp.builder leaves tooltip, text selection and menus outside it.
+  Widget _buildWindow(Widget child) =>
+      ValueListenableBuilder<FloatingWindowSnapshot?>(
+        valueListenable: widget.snapshot,
+        builder: (context, configuration, _) {
+          if (configuration == null) return const SizedBox.shrink();
+          final settings = configuration.display;
+          return Scaffold(
+            backgroundColor: Colors.transparent,
+            body: Column(children: [
+              Material(
+                color: Theme.of(context).appBarTheme.backgroundColor,
+                child: Row(children: [
+                  Expanded(
+                      child: GestureDetector(
+                    behavior: HitTestBehavior.opaque,
+                    onPanStart: (_) => _command('startMoveWindow'),
+                    onPanEnd: (_) => _command('endMoveWindow'),
+                    onPanCancel: () => _command('endMoveWindow'),
+                    child: Padding(
+                      padding: const EdgeInsetsDirectional.only(
+                          start: 14, top: 14, bottom: 14),
+                      child: Row(children: [
+                        const Icon(Icons.drag_indicator, size: 20),
+                        const SizedBox(width: 4),
+                        Flexible(
+                            child: Text('悬浮查询',
+                                style:
+                                    Theme.of(context).textTheme.titleMedium)),
+                      ]),
+                    ),
+                  )),
+                  IconButton(
+                      tooltip: '在应用中查看',
+                      onPressed: _openInApp,
+                      icon: const Icon(Icons.open_in_new)),
+                  IconButton(
+                      tooltip: '收起',
+                      onPressed: () => _command('collapse'),
+                      icon: const Icon(Icons.expand_more)),
+                ]),
+              ),
+              Expanded(
+                  child: NestedScrollView(
+                headerSliverBuilder: (context, innerBoxIsScrolled) => [
+                  if (configuration.showSearchBox)
+                    SliverToBoxAdapter(child: _buildSearchField()),
+                ],
+                body: ClipRect(
+                    child: GlobalHanLookupRegion(
+                  enabled: settings.globalHanLookupEnabled,
+                  onCharacter: (value) =>
+                      _router.push(AppRoutes.character(value)),
+                  child: ClipboardSearchCoordinator(
+                    enabled: settings.clipboardSearchEnabled,
+                    router: _router,
+                    readAnyPageOnChange: true,
+                    onQuery: (text) {
+                      _command('clipboardQueried', text);
+                      _query.text = text;
+                      setState(() => _error = null);
+                    },
+                    child: child,
+                  ),
+                )),
+              )),
+            ]),
+          );
+        },
+      );
+
   @override
   Widget build(BuildContext context) =>
       ValueListenableBuilder<FloatingWindowSnapshot?>(
         valueListenable: widget.snapshot,
         builder: (_, configuration, __) {
           if (configuration == null) return const SizedBox.shrink();
+          _scheduleOcrQuery();
           final settings = configuration.display;
           if (!_reportedFrame) {
             _reportedFrame = true;
@@ -211,66 +327,7 @@ class _FloatingDictionaryAppState extends State<_FloatingDictionaryApp> {
                   textScaler: TextScaler.linear(settings.fontScale.factor),
                 ),
                 child: PreferenceSyncRegion(
-                  child: FloatingSkinBackdrop(
-                      child: Column(children: [
-                    Material(
-                      color: Theme.of(context).appBarTheme.backgroundColor,
-                      child: Row(children: [
-                        Expanded(
-                            child: GestureDetector(
-                          behavior: HitTestBehavior.opaque,
-                          onPanStart: (_) => _command('startMoveWindow'),
-                          onPanEnd: (_) => _command('endMoveWindow'),
-                          onPanCancel: () => _command('endMoveWindow'),
-                          child: Padding(
-                            padding: const EdgeInsetsDirectional.only(
-                                start: 14, top: 14, bottom: 14),
-                            child: Row(children: [
-                              const Icon(Icons.drag_indicator, size: 20),
-                              const SizedBox(width: 4),
-                              Flexible(
-                                  child: Text('悬浮查询',
-                                      style: Theme.of(context)
-                                          .textTheme
-                                          .titleMedium)),
-                            ]),
-                          ),
-                        )),
-                        IconButton(
-                            tooltip: '在应用中查看',
-                            onPressed: _openInApp,
-                            icon: const Icon(Icons.open_in_new)),
-                        IconButton(
-                            tooltip: '收起',
-                            onPressed: () => _command('collapse'),
-                            icon: const Icon(Icons.expand_more)),
-                      ]),
-                    ),
-                    Expanded(
-                        child: NestedScrollView(
-                      headerSliverBuilder: (context, innerBoxIsScrolled) => [
-                        if (configuration.showSearchBox)
-                          SliverToBoxAdapter(child: _buildSearchField()),
-                      ],
-                      body: ClipRect(
-                          child: GlobalHanLookupRegion(
-                        enabled: settings.globalHanLookupEnabled,
-                        onCharacter: (value) =>
-                            _router.push(AppRoutes.character(value)),
-                        child: ClipboardSearchCoordinator(
-                          enabled: settings.clipboardSearchEnabled,
-                          router: _router,
-                          readAnyPageOnChange: true,
-                          onQuery: (text) {
-                            _command('clipboardQueried', text);
-                            _query.text = text;
-                            setState(() => _error = null);
-                          },
-                          child: child!,
-                        ),
-                      )),
-                    )),
-                  ])),
+                  child: FloatingSkinBackdrop(child: child!),
                 ),
               ),
             ),
@@ -280,6 +337,7 @@ class _FloatingDictionaryAppState extends State<_FloatingDictionaryApp> {
 
   @override
   void dispose() {
+    widget.ocrQuery.removeListener(_scheduleOcrQuery);
     _router.dispose();
     _query.dispose();
     _focus.dispose();

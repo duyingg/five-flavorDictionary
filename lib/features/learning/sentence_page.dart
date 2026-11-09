@@ -1,9 +1,11 @@
+import '../domain/sentence_note.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
+import '../../app/daily_content_providers.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../domain/models.dart';
+import '../../core/widgets/action_feedback.dart';
 
 class SentencePage extends ConsumerStatefulWidget {
   const SentencePage({super.key});
@@ -16,6 +18,8 @@ class _SentencePageState extends ConsumerState<SentencePage> {
   final _selectedIds = <String>{};
   String? _character;
   bool _selecting = false;
+  bool _saving = false;
+  bool _deleting = false;
 
   @override
   void dispose() {
@@ -47,6 +51,9 @@ class _SentencePageState extends ConsumerState<SentencePage> {
                           .toList(growable: false) ??
                       const [],
                   loading: todayCharacters.isLoading,
+                  failed: todayCharacters.hasError,
+                  onRetry: () => ref.invalidate(todayCharactersProvider),
+                  saving: _saving,
                   selectedCharacter: _character,
                   controller: _controller,
                   onCharacterSelected: (value) =>
@@ -87,12 +94,15 @@ class _SentencePageState extends ConsumerState<SentencePage> {
                 loading: () => const SliverToBoxAdapter(
                   child: Center(child: CircularProgressIndicator()),
                 ),
-                error: (_, __) => const SliverToBoxAdapter(
-                  child: EmptyState(
-                    title: '造句加载失败',
-                    message: '请重新打开页面后再试。',
-                  ),
-                ),
+                error: (_, __) => SliverToBoxAdapter(
+                    child: TextButton(
+                        onPressed: () => runWithFeedback(
+                            context,
+                            () => ref
+                                .read(sentenceNotesControllerProvider.notifier)
+                                .refreshFromStorage(),
+                            failureMessage: '造句读取失败，请重试'),
+                        child: const Text('造句加载失败，点击重试'))),
               ),
             ),
           ],
@@ -147,17 +157,22 @@ class _SentencePageState extends ConsumerState<SentencePage> {
   }
 
   Future<void> _save(String fallbackCharacter) async {
+    if (_saving) return;
+    final draft = _controller.text;
     final content = _controller.text.trim();
     if (content.isEmpty) return;
     final character = _character ?? fallbackCharacter;
-    await ref
-        .read(sentenceNotesControllerProvider.notifier)
-        .add(character, content);
+    setState(() => _saving = true);
+    final saved = await runWithFeedback(
+        context,
+        () => ref
+            .read(sentenceNotesControllerProvider.notifier)
+            .add(character, content),
+        failureMessage: '造句保存失败，内容已保留，请重试',
+        successMessage: '造句已保存');
     if (!mounted) return;
-    _controller.clear();
-    ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('造句已保存')),
-    );
+    setState(() => _saving = false);
+    if (saved && _controller.text == draft) _controller.clear();
   }
 
   void _toggleSelection(String id) {
@@ -170,7 +185,10 @@ class _SentencePageState extends ConsumerState<SentencePage> {
   }
 
   Future<void> _deleteSelected() async {
-    final count = _selectedIds.length;
+    if (_deleting || _selectedIds.isEmpty) return;
+    final selected = Set<String>.of(_selectedIds);
+    final count = selected.length;
+    setState(() => _deleting = true);
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
@@ -188,14 +206,24 @@ class _SentencePageState extends ConsumerState<SentencePage> {
         ],
       ),
     );
-    if (confirmed != true) return;
-    await ref
-        .read(sentenceNotesControllerProvider.notifier)
-        .removeAll(Set.of(_selectedIds));
+    if (!mounted) return;
+    if (confirmed != true) {
+      setState(() => _deleting = false);
+      return;
+    }
+    final removed = await runWithFeedback(
+        context,
+        () => ref
+            .read(sentenceNotesControllerProvider.notifier)
+            .removeAll(selected),
+        failureMessage: '删除失败，原记录已保留，请重试');
     if (!mounted) return;
     setState(() {
-      _selectedIds.clear();
-      _selecting = false;
+      _deleting = false;
+      if (removed) {
+        _selectedIds.removeAll(selected);
+        _selecting = _selectedIds.isNotEmpty;
+      }
     });
   }
 }
@@ -204,6 +232,9 @@ class _SentenceComposer extends StatelessWidget {
   const _SentenceComposer({
     required this.characters,
     required this.loading,
+    required this.failed,
+    required this.onRetry,
+    required this.saving,
     required this.selectedCharacter,
     required this.controller,
     required this.onCharacterSelected,
@@ -212,6 +243,9 @@ class _SentenceComposer extends StatelessWidget {
 
   final List<String> characters;
   final bool loading;
+  final bool failed;
+  final VoidCallback onRetry;
+  final bool saving;
   final String? selectedCharacter;
   final TextEditingController controller;
   final ValueChanged<String> onCharacterSelected;
@@ -239,6 +273,8 @@ class _SentenceComposer extends StatelessWidget {
             const SizedBox(height: 14),
             if (loading)
               const LinearProgressIndicator()
+            else if (failed)
+              TextButton(onPressed: onRetry, child: const Text('今日汉字加载失败，点击重试'))
             else
               Wrap(
                 spacing: 10,
@@ -259,7 +295,9 @@ class _SentenceComposer extends StatelessWidget {
               minLines: 3,
               maxLines: 6,
               decoration: InputDecoration(
-                hintText: active == null ? '今日汉字加载中' : '用“$active”写一句话',
+                hintText: active == null
+                    ? (loading ? '今日汉字加载中' : '暂无可用汉字')
+                    : '用“$active”写一句话',
                 alignLabelWithHint: true,
               ),
             ),
@@ -267,9 +305,10 @@ class _SentenceComposer extends StatelessWidget {
             Align(
               alignment: AlignmentDirectional.centerEnd,
               child: FilledButton.icon(
-                onPressed: active == null ? null : () => onSave(active),
+                onPressed:
+                    active == null || saving ? null : () => onSave(active),
                 icon: const Icon(Icons.save_outlined),
-                label: const Text('保存造句'),
+                label: Text(saving ? '正在保存' : '保存造句'),
               ),
             ),
           ],

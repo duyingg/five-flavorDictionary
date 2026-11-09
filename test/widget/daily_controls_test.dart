@@ -1,11 +1,16 @@
+import 'package:wuwei_dictionary/features/domain/daily_word_repository.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content_repository.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
-import 'package:wuwei_dictionary/features/data/content_repositories.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/features/data/word_repository.dart';
+import 'package:wuwei_dictionary/features/data/han_script_converter.dart';
 import 'package:wuwei_dictionary/features/data/preferences_store.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/home/home_page.dart';
 import 'package:wuwei_dictionary/features/profile/profile_pages.dart';
 
@@ -22,7 +27,25 @@ class _DailyRepository implements DailyContentRepository {
       ];
 }
 
+class _DailyWords implements DailyWordRepository {
+  _DailyWords(this.catalog);
+  final DailyWordCatalog catalog;
+  @override
+  Future<DailyWordCatalog> dailyCatalog() async => catalog;
+}
+
 void main() {
+  late _DailyWords words;
+  setUpAll(() async {
+    words = _DailyWords(await AssetWordRepository().dailyCatalog());
+  });
+  const transactions =
+      MethodChannel('com.duyingg.fiveflavordictionary/preference_transactions');
+  setUp(() => TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, (_) async => null));
+  tearDown(() => TestDefaultBinaryMessengerBinding
+      .instance.defaultBinaryMessenger
+      .setMockMethodCallHandler(transactions, null));
   testWidgets('首页可直接切换每日内容类型并保存偏好', (tester) async {
     SharedPreferences.setMockInitialValues({
       PreferencesKeys.bundledSkinsSeeded: true,
@@ -32,6 +55,9 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          dailyWordRepositoryProvider.overrideWithValue(words),
+          hanScriptConverterProvider
+              .overrideWith((ref) async => const HanScriptConverter.empty()),
           dailyContentRepositoryProvider.overrideWithValue(_DailyRepository()),
         ],
         child: const MaterialApp(home: Scaffold(body: HomePage())),
@@ -47,8 +73,7 @@ void main() {
 
     expect(find.text('每日诗句'), findsOneWidget);
     expect(
-      (await SharedPreferences.getInstance())
-          .getString(PreferencesKeys.dailyType),
+      (await PreferencesStore().loadSettings()).dailyContentType.name,
       DailyContentType.verse.name,
     );
   });
@@ -76,8 +101,7 @@ void main() {
 
     expect(find.text('暂无查询历史'), findsOneWidget);
     expect(
-      (await SharedPreferences.getInstance())
-          .getStringList(PreferencesKeys.searchHistory),
+      await PreferencesStore().loadSearchHistory(),
       isEmpty,
     );
   });

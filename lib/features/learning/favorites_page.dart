@@ -3,9 +3,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/favorite_content_providers.dart';
+import '../../core/widgets/action_feedback.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../domain/models.dart';
 import 'favorite_feedback.dart';
 import 'favorite_item.dart';
 
@@ -41,7 +42,9 @@ class _FavoritesPageState extends ConsumerState<FavoritesPage> {
           if (state.valueOrNull?.isNotEmpty ?? false)
             IconButton(
                 tooltip: '清空收藏',
-                onPressed: () => _confirmClear(context, ref),
+                onPressed: () => runWithFeedback(
+                    context, () => _confirmClear(context, ref),
+                    failureMessage: '清空失败，请重试'),
                 icon: const Icon(Icons.delete_outline))
         ],
       ),
@@ -87,7 +90,15 @@ class _FavoritesPageState extends ConsumerState<FavoritesPage> {
                 );
               }),
         loading: () => const Center(child: CircularProgressIndicator()),
-        error: (_, __) => const EmptyState(title: '读取失败', message: '无法读取本地收藏'),
+        error: (_, __) => Center(
+            child: TextButton(
+                onPressed: () => runWithFeedback(
+                    context,
+                    () => ref
+                        .read(favoritesControllerProvider.notifier)
+                        .refreshFromStorage(),
+                    failureMessage: '收藏读取失败，请重试'),
+                child: const Text('收藏读取失败，点击重试'))),
       ),
     );
   }
@@ -107,11 +118,14 @@ class _FavoritesPageState extends ConsumerState<FavoritesPage> {
                 ? Icons.auto_stories_outlined
                 : Icons.menu_book_outlined),
         title: item.kind == FavoriteKind.poetry
-            ? FutureBuilder<PoetryItem?>(
-                future: _poem(ref, item.value),
-                builder: (_, snapshot) =>
-                    Text(snapshot.data?.title ?? '诗词（${item.value}）'),
-              )
+            ? ref.watch(favoritePoemProvider(item.value)).when(
+                  loading: () => Text('诗词（${item.value}）'),
+                  error: (_, __) => TextButton(
+                      onPressed: () =>
+                          ref.invalidate(favoritePoemProvider(item.value)),
+                      child: const Text('诗题读取失败，点击重试')),
+                  data: (poem) => Text(poem?.title ?? '作品未收录（${item.value}）'),
+                )
             : Text(item.value),
         subtitle: Text(switch (item.kind) {
           FavoriteKind.character => '汉字',
@@ -127,12 +141,6 @@ class _FavoritesPageState extends ConsumerState<FavoritesPage> {
         ),
       ),
     );
-  }
-
-  Future<PoetryItem?> _poem(WidgetRef ref, String id) async {
-    final repository = ref.read(poetryRepositoryProvider);
-    return await repository.getById(id) ??
-        await repository.getById(id, fullLibrary: true);
   }
 
   Future<void> _confirmClear(BuildContext context, WidgetRef ref) async {

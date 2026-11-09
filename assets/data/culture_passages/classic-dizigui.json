@@ -1,577 +1,807 @@
 [
   {
-    "heading": "总叙",
-    "original": "弟子规，圣人训。",
-    "translation": "《弟子规》这本是依据圣贤孔子的教诲编成的。"
+    "heading": "總序",
+    "original": "弟子規、聖人訓、",
+    "translation": "《弟子规》所讲的，是从圣贤教诲中归纳的行为规范。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "首孝悌，次谨信。",
-    "translation": "日常生活中，首先要孝顺父母，友爱兄弟姐妹。"
+    "original": "首孝弟、次謹信",
+    "translation": "首先讲孝敬父母、敬爱兄长，其次讲行事谨慎、说话守信。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "泛爱众，而亲仁。",
-    "translation": "其次，言语行为要小心谨慎，讲求信用。"
+    "original": "汎愛眾、而親仁、",
+    "translation": "广泛关爱众人，并亲近有仁德的人。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "有余力，则学文。",
-    "translation": "如有余下的时间精力，则应学习六艺及其他有益的学问。"
+    "original": "有餘力、則學文",
+    "translation": "这些做到了，还有余下的精力，就用来学习文献与学问。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "入则孝",
-    "original": "父母呼，应勿缓。",
-    "translation": "父母呼唤我们，我们应该及时答应，不要缓慢答应。"
-  },
-  {
-    "heading": "",
-    "original": "父母命，行勿懒。",
-    "translation": "父母交待的事情，要马上去做，不可拖延或推辞偷懒。"
-  },
-  {
-    "heading": "",
-    "original": "父母教，须敬听。",
-    "translation": "父母教导我们为人处事的道理，我们应该恭敬聆听。"
+    "heading": "入則孝",
+    "original": "父母呼、應勿緩、",
+    "translation": "父母呼唤，应当及时回应，不要拖延。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "父母责，须顺承。",
-    "translation": "父母责备教训时，应恭顺地虚心接受。"
+    "original": "父母命、行勿懶",
+    "translation": "父母交代的事情，应认真去做，不要懒散推拖。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "冬则温，夏则凊。晨则省，昏则定。",
-    "translation": "侍奉父母要用心体贴，冬天寒冷时为父母温暖被窝，夏天睡前为父母铺床扇凉。"
+    "original": "父母教、須敬聽、",
+    "translation": "父母教导时，要认真恭敬地听。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "出必告，反必面。",
-    "translation": "早晨起床，应先探望父母，向父母请安问好；晚上伺候父母安睡。"
+    "original": "父母責、須順承",
+    "translation": "父母责备时，应当平心接受，不一味顶撞。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "居有常，业无变。事虽小，勿擅为。",
-    "translation": "外出办事时，应该告诉父母去处；回家以后，也要当面禀报父母，让他们心安。"
+    "original": "冬則温、夏則凊、晨則省、昏則定",
+    "translation": "冬天关照父母是否温暖，夏天关照是否清凉；早晨问安，傍晚照看他们是否安顿。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "苟擅为，子道亏。物虽小，勿私藏。",
-    "translation": "平常起居作息，要保持规律，做事有规矩，不任意改变世代相沿的事业。纵然是小事，也不能擅自做主，不向父母禀告。"
+    "original": "出必告、反必面、",
+    "translation": "出门一定先告知，回来一定当面报个平安。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "苟私藏，亲心伤。亲所好，力为具。",
-    "translation": "如果任性而为，就有损于为人子女的本分，是不孝的行为。"
+    "original": "居有常、業無變\n事雖小、勿擅為、",
+    "translation": "起居应有常规，所从事的事务不要轻率改变；事情即使小，也不要擅自作主。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "亲所恶，谨为去。",
-    "translation": "公物虽小，也不可私自收起占为己有。"
+    "original": "苟擅為、子道虧\n物雖小、勿私藏、",
+    "translation": "如果任意擅为，就亏欠了子女应尽的本分；东西即使小，也不要私自藏取。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "身有伤，贻亲忧。",
-    "translation": "如果这样，品德就有缺失，父母知道了一定很伤心。"
+    "original": "苟私藏、親心傷\n親所好、力為具、",
+    "translation": "如果私自占藏，会使父母伤心；父母喜爱的正当所需，应尽力备办。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "德有伤，贻亲羞。亲爱我，孝何难。",
-    "translation": "父母亲所喜好的东西，做子女的应尽力准备齐全；父母厌恶的事情，要小心谨慎去除。"
+    "original": "親所惡、謹為去",
+    "translation": "父母厌恶的事情，应当留心避免或去除。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "亲憎我，孝方贤。亲有过，谏使更。",
-    "translation": "要爱护自己的身体，不要使之受到伤害，让父母忧虑。"
+    "original": "身有傷、貽親憂、",
+    "translation": "身体受到损伤，会让父母忧虑。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "怡吾色，柔吾声。谏不入，悦复谏。",
-    "translation": "要注重自己的品格修养，不可以做出有违道德的事情，让父母蒙羞。"
+    "original": "德有傷、貽親羞\n親愛我、孝何難、",
+    "translation": "品德行为有了损害，会令父母蒙羞；父母疼爱自己时，尽孝有什么难处呢？",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "号泣随，挞无怨。亲有疾，药先尝。昼夜侍，不离床。",
-    "translation": "父母生病时，子女应尽心照顾亲尝汤药，一旦病情沉重要昼夜服侍，不离病床。"
+    "original": "親憎我、孝方賢\n親有過、諫使更、",
+    "translation": "即使父母不喜欢自己，仍能尽心关怀，才显得难得；父母有过错，应劝他们改正。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "丧三年，常悲咽。",
-    "translation": "父母去世，要守孝三年，要常常追思感怀父母教养的恩德。"
+    "original": "怡吾色、柔吾聲\n諫不入、悅復諫、",
+    "translation": "劝说时，使自己的神色和悦，语气柔和；如果没有听进去，就等他们心情舒缓时再劝。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "居处变，酒肉绝。",
-    "translation": "守孝期间自己住的地方也改为简朴，并戒绝酒肉。"
+    "original": "號泣隨、撻無怨\n親有疾、藥先嘗、晝夜侍、不離床",
+    "translation": "原文说：即便哭着恳求、挨打，也不要怨恨；父母患病，先试其药，日夜照料，不离病床。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "丧尽礼，祭尽诚。",
-    "translation": "办理父母的丧事要依照礼仪，不可草率马虎，祭拜时要诚心诚意。"
+    "original": "喪三年、常悲咽、",
+    "translation": "父母去世后，依古礼守丧三年，常怀悲伤思念。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "事死者，如事生。",
-    "translation": "对待已经去逝的父母，要如同生前一样的恭敬。"
-  },
-  {
-    "heading": "出则悌",
-    "original": "兄道友，弟道恭。",
-    "translation": "做兄长的应该善待弟弟，当弟弟的应该恭敬兄长。"
+    "original": "居處變、酒肉絕",
+    "translation": "守丧期间，改变平常起居，不饮酒、不吃肉。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "兄弟睦，孝在中。",
-    "translation": "兄友弟恭，父母心中就快乐。"
+    "original": "喪盡禮、祭盡誠、",
+    "translation": "丧事尽到礼数，祭祀保持诚意。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "财物轻，怨何生。",
-    "translation": "孝道就在其中了。兄弟之间少计较财物，就不会有怨恨。"
+    "original": "事死者、如事生",
+    "translation": "对已去世的亲人，应像他们在世时那样保持敬爱。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "出則弟",
+    "original": "兄道友、弟道恭、",
+    "translation": "做兄长的应友爱，做弟弟的应恭敬。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "言语忍，忿自泯。",
-    "translation": "说话时能包容忍让，冲突、怨恨就会消失无踪。"
+    "original": "兄弟睦、孝在中",
+    "translation": "兄弟之间和睦，孝敬父母的心意也就在其中了。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "或饮食，或坐走。长者先，幼者后。",
-    "translation": "生活中饮食、坐卧、行走，应谦虚礼让，长幼有序。年长者优先，年幼者在后。"
+    "original": "財物輕、怨何生、",
+    "translation": "把财物看得轻些，因钱财而起的怨恨就会少些。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "长呼人，即代叫。人不在，己即到。",
-    "translation": "长辈有事呼唤他人，就应该立即替长辈传达，如果那人不在，自己应当主动帮忙。"
+    "original": "言語忍、忿自泯",
+    "translation": "言语上能够忍让，愤怒便容易消解。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "称尊长，勿呼名。对尊长，勿见能。",
-    "translation": "称呼长辈不可以直呼长辈的名字，在长辈面前，要谦恭有礼，不可炫耀自己的才能。"
+    "original": "或飲食、或坐走、長者先、幼者後",
+    "translation": "吃饭、坐下或行走，都让年长者在先，年幼者在后。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "路遇长，疾趋揖。长无言，退恭立。",
-    "translation": "路上遇见长辈，要赶紧走上前去行礼问好，如果长辈没和我们说话，就恭恭敬敬退后站立，等长辈离去。"
+    "original": "長呼人、即代叫、人不在、己即到",
+    "translation": "长辈要找人，便帮着去叫；那人不在，自己就到长辈面前，看看能否帮忙。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "骑下马，乘下车。过犹待，百步余。",
-    "translation": "不论骑马或乘车，遇到长辈就应该下马或下车问候，等待长辈大约离开百步的距离以后，自己才上马或上车离开。"
+    "original": "稱尊長、勿呼名、對尊長、勿見能",
+    "translation": "称呼尊长，不直呼其名；在尊长面前，不炫耀自己的本领。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "长者立，幼勿坐。",
-    "translation": "长辈站立时，晚辈应陪立，不可以先坐下来。"
+    "original": "路遇長、疾趨揖、長無言、退恭立",
+    "translation": "路上遇见长辈，快步上前行礼；长辈没有交谈之意，就恭敬地退立一旁。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "长者坐，命乃坐。",
-    "translation": "如果长辈坐定，允许我们坐下时才可以坐下。"
+    "original": "騎下馬、乘下車、過猶待、百步餘",
+    "translation": "骑马的下马，乘车的下车；长辈经过以后，还等待他走远一些再离开。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "尊长前，声要低。低不闻，却非宜。",
-    "translation": "与长辈交谈，声音要柔和适中，但是回答的音量太小听不清楚，也是不恰当的。"
+    "original": "長者立、幼勿坐、",
+    "translation": "长辈站着，年幼者不要先坐下。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "进必趋，退必迟。",
-    "translation": "有事到长辈面前，应快步向前，等到告退时，要慢慢退出。"
+    "original": "長者坐、命乃坐",
+    "translation": "长辈坐下以后，得到招呼再坐。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "问起对，视勿移。",
-    "translation": "长辈问话时，应专注聆听，眼睛不可以东张西望。"
+    "original": "尊長前、聲要低、低不聞、卻非宜",
+    "translation": "在尊长面前，说话要适度放低声音；低到听不清，也是不合适的。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "事诸父，如事父。事诸兄，如事兄。",
-    "translation": "对待叔叔伯伯等长辈，要像对待自己的父亲一样恭敬，对待同族兄长，要像对待自己的亲兄长一样友爱。"
-  },
-  {
-    "heading": "谨",
-    "original": "朝起早，夜眠迟。老易至，惜此时。",
-    "translation": "清晨要早起，晚上要晚睡，人的一生，倏忽间就从幼儿变成了老者，我们应珍惜此时此刻的时光。"
+    "original": "進必趨、退必遲、",
+    "translation": "上前时动作敏捷，退下时从容一些。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "晨必盥，兼漱口。",
-    "translation": "早上起床必须先洗脸，然后刷牙漱口。"
+    "original": "問起對、視勿移",
+    "translation": "受问时起身作答，目光专注，不东张西望。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "便溺回，辄净手。",
-    "translation": "每次大小便后，一定要洗手。"
+    "original": "事諸父、如事父、事諸兄、如事兄",
+    "translation": "对待父辈的长者，像对待自己的父亲；对待兄辈的年长者，像对待自己的兄长。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "謹",
+    "original": "朝起早、夜眠遲、老易至、惜此時",
+    "translation": "早些起床，晚些就寝；年华容易过去，要珍惜当下。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "冠必正，纽必结。袜与履，俱紧切。",
-    "translation": "帽子要戴端正，穿衣服要把纽扣纽好；袜子和鞋子都要穿得平整，鞋带要系紧，这样全身仪容才整齐。"
+    "original": "晨必盥、兼漱口、",
+    "translation": "早晨起床，洗脸洗手，并漱口。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "置冠服，有定位。勿乱顿，致污秽。",
-    "translation": "脱下来的帽子和衣服应当放置在固定的位置，不要随手乱丢乱放，以免弄皱弄脏。"
+    "original": "便溺回、輒淨手",
+    "translation": "如厕回来，随即把手洗净。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "衣贵洁，不贵华。",
-    "translation": "穿衣服注重的是整洁，不必讲究衣服的昂贵华丽。"
+    "original": "冠必正、紐必結、襪與履、俱緊切",
+    "translation": "帽子要戴正，衣扣要扣好，袜子和鞋要穿妥。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "上循分，下称家。",
-    "translation": "一方面应考虑自己的身份及场合，另一方面要衡量家庭的经济状况。"
+    "original": "置冠服、有定位、勿亂頓、致污穢",
+    "translation": "帽子衣服要放在固定地方，不要乱扔，以免弄脏。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "对饮食，勿拣择。食适可，勿过则。",
-    "translation": "对于吃的东西，不要挑挑拣拣；吃饭要适可而止，不要过量。"
+    "original": "衣貴潔、不貴華、",
+    "translation": "穿衣以干净为重，不以华丽为重。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "年方少，勿饮酒。饮酒醉，最为丑。",
-    "translation": "年少时不可饮酒，因为一旦喝醉了，就会丑态毕露，颜面尽失。"
+    "original": "上循分、下稱家",
+    "translation": "衣着既要符合自身处境，也要适合家庭的经济条件。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "步从容，立端正。",
-    "translation": "走路时步伐要从容不迫，站立时要端正直立。"
+    "original": "對飲食、勿揀擇、食適可、勿過則",
+    "translation": "对食物不要一味挑拣；吃到适当就好，不要过量。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "揖深圆，拜恭敬。",
-    "translation": "作揖行礼时应把身子躬下去，叩头跪拜要表现得恭恭敬敬。"
+    "original": "年方少、勿飲酒、飲酒醉、最為醜",
+    "translation": "年纪还小，不要饮酒；饮酒至醉，失态最为难看。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "勿践阈，勿跛倚。勿箕踞，勿摇髀。",
-    "translation": "进门时脚不要踩到门槛，站立时不要斜着身子靠在墙上，坐着时不可以伸长双腿，腿更不可以抖动。"
+    "original": "步從容、立端正、",
+    "translation": "走路要从容，站立要端正。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "缓揭帘，勿有声。",
-    "translation": "进门时揭帘子的动作要轻缓，尽量不发出声响。"
+    "original": "揖深圓、拜恭敬",
+    "translation": "作揖时动作完整、舒展，行拜礼时保持敬意。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "宽转弯，勿触棱。",
-    "translation": "走路转弯时与物品的边角保持较宽的距离，才不会碰伤了身体。"
+    "original": "勿踐閾、勿跛倚、勿箕踞、勿搖髀",
+    "translation": "不要踩门槛，不要歪斜倚靠，不要两腿伸开像簸箕一样坐着，不要抖动大腿。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "执虚器，如执盈。",
-    "translation": "拿空的器具要像拿盛满东西的一样小心谨慎。"
+    "original": "緩揭簾、勿有聲、",
+    "translation": "掀帘子要轻缓，尽量不发出扰人的声响。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "入虚室，如有人。",
-    "translation": "进到没人的房间里，要像有人在一样，不可随意闲逛。"
+    "original": "寬轉彎、勿觸棱",
+    "translation": "转弯留足空间，不要撞到棱角。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "事勿忙，忙多错。勿畏难，勿轻略。",
-    "translation": "做事不要急忙慌张，匆忙就容易出错，做事情不要怕困难，不要犹豫退缩，也不要轻率随便而应付了事。"
+    "original": "執虛器、如執盈、",
+    "translation": "拿空的器皿，也要像拿盛满的器皿一样谨慎。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "斗闹场，绝勿近。",
-    "translation": "凡是容易发生争吵打斗的不良场所，是非之地，绝对不可以接近。"
+    "original": "入虛室、如有人",
+    "translation": "进入暂时无人的房间，也要像有人在里面那样守分寸。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "邪僻事，绝勿问。",
-    "translation": "对于邪恶怪僻、荒诞不经的事情不要好奇，不要追问。"
+    "original": "事勿忙、忙多錯、勿畏難、勿輕略",
+    "translation": "办事不要慌忙，慌忙容易出错；也不要怕困难，更不要轻率敷衍。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将入门，问孰存。",
-    "translation": "将要入门之前先问屋内是否有人，不要冒失闯入。"
+    "original": "鬥鬧場、絕勿近、",
+    "translation": "争斗吵闹的场所，不要靠近。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将上堂，声必扬。",
-    "translation": "将要走进厅堂时，先提高声音，要让厅堂里的人知道。"
+    "original": "邪僻事、絕勿問",
+    "translation": "邪僻不正的事情，不要好奇打听、参与。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "人问谁，对以名。吾与我，不分明。",
-    "translation": "当有人询问你是谁的时候，应当大方地说出名字，不要只说 吾 或是 我 ，让人无法知道到底是谁。"
+    "original": "將入門、問孰存、",
+    "translation": "将要进门，先问清里面是谁、是否有人。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "用人物，须明求。",
-    "translation": "要借用别人的物品，必须事先向物主提出请求。"
+    "original": "將上堂、聲必揚",
+    "translation": "将要进入厅堂，先出声让里面的人知道。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "倘不问，即为偷。",
-    "translation": "如果没有征得人家的同意，那就相当于偷窃的行为。"
+    "original": "人問誰、對以名、吾與我、不分明",
+    "translation": "有人问是谁，应说出自己的名字；只说“是我”，对方不一定听得明白。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "借人物，及时还。人借物，有勿悭。",
-    "translation": "借用他人的物品用完了要立刻归还；别人借用你的东西，如果有，一定不要吝啬。"
+    "original": "用人物、須明求、",
+    "translation": "使用别人的东西，要明确提出请求。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "倘不問、即為偷",
+    "translation": "如果不经询问便拿来用，就成了擅取。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "借人物、及時還、後有急、借不難",
+    "translation": "借来的东西应按时归还；守信用，下次急需时才容易再借到。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "信",
-    "original": "凡出言，信为先。",
-    "translation": "开口说话，首先要讲究信用，遵守承诺。"
+    "original": "凡出言、信為先、",
+    "translation": "凡开口说话，首先要守信用。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "诈与妄，奚可焉？话说多，不如少。惟其是，勿佞巧。",
-    "translation": "欺骗或花言巧语之类的伎俩，绝不能去做。话说得多不如说的少，应实实在在，不要讲些不合实际的花言巧语。"
+    "original": "詐與妄、奚可焉\n話說多、不如少、惟其是、勿佞巧",
+    "translation": "欺骗和妄说，怎么可以呢？话说得多不如说得切实；只说合乎事实的话，不靠巧言讨好。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "奸巧语，秽污词。市井气，切戒之。",
-    "translation": "刻薄的言语，下流肮脏的话，以及街头无赖粗俗的口气，都要切实戒除掉。"
+    "original": "奸巧語、穢污詞、市井氣、切戒之",
+    "translation": "奸猾取巧的话、污秽辱人的话，以及轻浮粗俗的习气，都要戒除。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "见未真，勿轻言。知未的，勿轻传。",
-    "translation": "还未了解真相之前，不轻易发表意见；对于事情了解的不够清楚，不任意传播。"
+    "original": "見未真、勿輕言、知未的、勿輕傳",
+    "translation": "还没有亲自看清，不要轻易断言；还不知道是否确实，不要随便传开。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "事非宜，勿轻诺。苟轻诺，进退错。",
-    "translation": "不合义理的事，不要轻易答应；如果轻易答应，就会使自己进退两难。"
+    "original": "事非宜、勿輕諾、苟輕諾、進退錯",
+    "translation": "不合宜的事情，不要轻率答应；随便许诺，就容易陷入进退两难。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡道字，重且舒。勿急疾，勿模糊。",
-    "translation": "说话要口齿清晰，语速舒缓，不要说得太快，或者说得字句模糊不清。"
+    "original": "凡道字、重且舒、勿急疾、勿模糊",
+    "translation": "说字吐词，应稳重舒缓，不要急促，也不要含混。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "彼说长，此说短。不关己，莫闲管。",
-    "translation": "遇到别人搬弄是非，要用智慧判断，不要介入，与己无关就不必多管。"
+    "original": "彼說長、此說短、不關己、莫閒管",
+    "translation": "别人议论这家的长、那家的短，与自己无关的闲话，不要随意掺和。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "见人善，即思齐。纵去远，以渐跻。",
-    "translation": "看见他人的优点善行，就立刻向他看齐，虽然目前还差得很远，只要肯努力就能渐渐赶上。"
+    "original": "見人善、即思齊、縱去遠、以漸躋",
+    "translation": "看见别人的长处，就想向他看齐；即使相差很远，也可逐步进步。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "见人恶，即内省。",
-    "translation": "看见他人的缺点或不良行为，心里先反省自己。"
+    "original": "見人惡、即內省、",
+    "translation": "看到别人的过失，就反过来检查自己。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "有则改，无加警。",
-    "translation": "有则改之，如果没有就警醒不犯同样的过错。"
+    "original": "有則改、無加警",
+    "translation": "自己也有这样的过失，就改掉；没有，也用来提醒自己。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "唯德学，唯才艺。不如人，当自砺。",
-    "translation": "人应当重视自己的品德、学问和才能技艺的培养，如果感觉到有不如人的地方，应当自我惕励奋发图强。"
+    "original": "唯德學、唯才藝、不如人、當自礪",
+    "translation": "在品德、学问或才能技艺上不如别人，应努力锻炼自己。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "若衣服，若饮食。不如人，勿生戚。",
-    "translation": "至于外表穿著，或者饮食不如他人，则不必放在心上，更没有必要忧虑自卑。"
+    "original": "若衣服、若飲食、不如人、勿生戚",
+    "translation": "穿衣、饮食比不上别人，不要因此忧伤。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "闻过怒，闻誉乐。损友来，益友却。闻誉恐，闻过欣。",
-    "translation": "如果一个人听到别人说自己的过错就生气，听到别人称赞自己就欢喜，那么狐朋狗友就会来接近你，真正的良朋益友反而逐渐远离你。"
+    "original": "聞過怒、聞譽樂、損友來、益友卻\n聞譽恐、聞過欣、",
+    "translation": "听到批评就生气，听到赞美就高兴，损害自己的朋友便会靠近，有益的朋友反而退远；听到赞美知道警惕，听到指出过失愿意接受，",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "直谅士，渐相亲。",
-    "translation": "听见别人对自己的恭维话应该感到不安；听见别人对自己的指责，不但不生气，还能欢喜接受，那么正直诚信的人，就会高兴和你接近。"
+    "original": "直諒士、漸相親",
+    "translation": "正直而诚实的朋友，就会渐渐亲近自己。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "无心非，名为错。有心非，名为恶。",
-    "translation": "无心之过称为错，若是明知故犯，有意犯错便是罪恶。"
+    "original": "無心非、名為錯、有心非、名為惡",
+    "translation": "无意中做得不对，叫作过错；明知不对仍故意去做，叫作恶行。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "过能改，归于无。",
-    "translation": "知错能改，错误就弥补了。"
+    "original": "過能改、歸於無、",
+    "translation": "过失能够改正，就可以逐渐消除它的影响。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "倘掩饰，增一辜。",
-    "translation": "如果不但不认错，还要去掩饰，那就是错上加错了。"
+    "original": "倘揜飾、增一辜",
+    "translation": "如果掩盖、粉饰，反而又增加了一重过失。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
-    "heading": "泛爱众",
-    "original": "凡是人，皆须爱。天同覆，地同载。",
-    "translation": "凡是人，就应该给予关心和爱护，因为大家都是天地所生。"
-  },
-  {
-    "heading": "",
-    "original": "行高者，名自高。",
-    "translation": "德行高尚者，名望自然会高。"
-  },
-  {
-    "heading": "",
-    "original": "人所重，非貌高。",
-    "translation": "大家所敬重的是他的德行，不是外表容貌。"
+    "heading": "汎愛眾",
+    "original": "凡是人、皆須愛、天同覆、地同載",
+    "translation": "凡是人，都应当关爱；同在天空覆盖之下，同在大地承载之上。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "才大者，望自大。人所服，非言大。",
-    "translation": "有才能的人，声望自然不凡，人们内心真正信服的，是有真才德的，而不是自说大话的人。"
+    "original": "行高者、名自高、",
+    "translation": "品行高尚，声誉自然会提高。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "己有能，勿自私。",
-    "translation": "自己有能力，就可以服务大众，不要自私自利，舍不得付出。"
+    "original": "人所重、非貌高",
+    "translation": "人们所敬重的，不是外貌显得高大。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "人所能，勿轻訾。",
-    "translation": "别人有能力，应当学习欣赏赞叹，而不要嫉妒、毁谤。"
+    "original": "才大者、望自大、人所服、非言大",
+    "translation": "才干出众，声望会随之增长；人们佩服的，不是夸口说大话。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "勿谄富，勿骄贫。",
-    "translation": "不要去讨好巴结富有的人，也不要对穷人骄横无礼。"
+    "original": "己有能、勿自私、",
+    "translation": "自己有能力，不要只顾自己、舍不得分享。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "勿厌故，勿喜新。",
-    "translation": "不要光取悦新交的朋友，而厌弃过去的朋友。"
+    "original": "人所能、勿輕訾",
+    "translation": "别人有本领，不要轻率贬低。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "人不闲，勿事搅。人不安，勿话扰。",
-    "translation": "对于正在忙碌的人，不要用事情去打扰他；当别人心情不好或身心欠安的时候，不要用言语干扰他。"
+    "original": "勿諂富、勿驕貧、",
+    "translation": "不要谄媚富人，也不要轻慢穷人。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "人有短，切莫揭。人有私，切莫说。",
-    "translation": "别人有缺点，不要当面揭穿他；对于他人的隐私，切忌到处宣扬。"
+    "original": "勿厭故、勿喜新",
+    "translation": "不要厌弃旧交，只是一味追逐新交。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "道人善，即是善。",
-    "translation": "赞美他人的善行就是行善。"
+    "original": "人不閒、勿事攪、人不安、勿話擾",
+    "translation": "别人正忙，不要拿事情打搅；别人心神不安，不要用闲谈添乱。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "人知之，愈思勉。",
-    "translation": "当对方听到你的称赞之后，必定会更加勉励行善。"
+    "original": "人有短、切莫揭、人有私、切莫說",
+    "translation": "别人有短处，不要任意揭露；别人有隐私，不要随便说出去。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "扬人恶，即是恶。",
-    "translation": "张扬他人的过失或缺点，就是做坏事。"
+    "original": "道人善、即是善、",
+    "translation": "称说别人的善行，本身也是一种善行。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "疾之甚，祸且作。",
-    "translation": "如果指责批评太过分了，还会给自己招来灾祸。"
+    "original": "人知之、愈思勉",
+    "translation": "对方知道善行受到肯定，会更愿意自勉。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "善相劝，德皆建。过不规，道两亏。",
-    "translation": "朋友之间应该用仁义道德互相规过劝善，这样双方的修养都会有提高。如果对别人的过不规劝，自己和对方的品德都会有缺失。"
+    "original": "揚人惡、即是惡、",
+    "translation": "任意张扬别人的过恶，也可能成为自己的不善。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "凡取与，贵分晓。与宜多，取宜少。",
-    "translation": "财物的取得与给予，一定要分辨清楚明白，宁可多给别人，自己少拿一些。"
+    "original": "疾之甚、禍且作",
+    "translation": "如果攻击得太过，祸患也可能随之发生。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "将加人，先问己。己不欲，即速已。",
-    "translation": "与人和睦相处。事情要加到别人身上之前，先要反省问问自己：换作是我，愿不愿意，如果连自己都不喜欢，就不要勉强别人。"
+    "original": "善相勸、德皆建、過不規、道兩虧",
+    "translation": "互相劝勉向善，双方德行都能增长；有过失却不提醒，双方在道义上都会受损。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "恩欲报，怨欲忘。报怨短，报恩长。待婢仆，身贵端。",
-    "translation": "受人恩惠要时时想著报答，别人有对不起自己的事，应该宽大为怀把它忘掉，怨恨不平的事不要停留太久，过去就算了；至于别人对我们的恩德，要感恩在心，常记不忘，常思报答。"
+    "original": "凡取與、貴分曉、與宜多、取宜少",
+    "translation": "取和给，都应分清楚；给予时可以厚道些，取得时可以节制些。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "虽贵端，慈而宽。势服人，心不然。",
-    "translation": "如果仗势强逼别人服从，对方难免口服心不服。"
+    "original": "將加人、先問己、己不欲、即速已",
+    "translation": "想把某种做法加到别人身上，先问问自己；如果自己不愿接受，就赶快停止。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "理服人，方无言。",
-    "translation": "唯有以理服人，别人才会心悦诚服，没有怨言。"
-  },
-  {
-    "heading": "亲仁",
-    "original": "同是人，类不齐，流俗众，仁者希。",
-    "translation": "同样是人，善恶邪正，心智高低却是良莠不齐。普通的俗人最多，仁慈博爱的人少。"
+    "original": "恩欲報、怨欲忘、報怨短、報恩長\n待婢僕、身貴端、",
+    "translation": "受过恩惠，要想着报答；积下怨恨，应努力放下；记怨宜短，记恩宜长。对待婢女、仆役，自己的举止要端正，",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "果仁者，人多畏，言不讳，色不媚。",
-    "translation": "如果是有仁德的人，人们对他都心怀敬畏，因为他说话公正无私，又不讨好他人。"
+    "original": "雖貴端、慈而寬\n勢服人、心不然、",
+    "translation": "即使举止庄重，也要仁慈宽厚；倚靠权势逼人服从，别人心里未必认同，",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "能亲仁，无限好，德日进，过日少。",
-    "translation": "能够亲近有仁德的人，是再好不过了，这会使我们的德行一天比一天进步，过错也跟著减少。"
+    "original": "理服人、方無言",
+    "translation": "以道理使人信服，才会使人无可争辩。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "親仁",
+    "original": "同是人、類不齊、流俗眾、仁者希",
+    "translation": "虽然同是人，品行并不完全一样；随波逐流的人多，真正有仁德的人少。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "不亲仁，无限害，小人进，百事坏。",
-    "translation": "如果不亲近仁人君子，就会有无穷的祸害，因为不肖的小人会趁虚而入，带给我们不好的影响，往往坏很多事。"
-  },
-  {
-    "heading": "余力学文",
-    "original": "不力行，但学文。长浮华，成何人。但力行，不学文。",
-    "translation": "不能身体力行孝、悌、谨、信、泛爱众、亲仁这些道德准则，一味死读书，就会使自己陷入浮华不实的境地，这样我们怎能成为一个真正有用之人呢？"
+    "original": "果仁者、人多畏、言不諱、色不媚",
+    "translation": "真正有仁德的人，往往令人敬重；他说话不曲意隐讳，神色也不讨好逢迎。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "任己见，昧理真。读书法，有三到。",
-    "translation": "如果我们只是一味地做事，不肯读书学习，就容易任性而为，蒙蔽真理。"
+    "original": "能親仁、無限好、德日進、過日少",
+    "translation": "能够亲近有仁德的人，会得到许多益处：德行天天进步，过失渐渐减少。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "心眼口，信皆要。",
-    "translation": "读书的方法要注重三到，眼到、口到、心到，三者缺一不可。"
+    "original": "不親仁、無限害、小人進、百事壞",
+    "translation": "不肯亲近有仁德的人，会带来许多损害；品行不正的人趁机靠近，许多事情就会被败坏。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "餘力學文",
+    "original": "不力行、但學文、長浮華、成何人\n但力行、不學文、",
+    "translation": "不肯实际去做，只读文字，会增长空泛浮华，能成为什么样的人呢？反过来，只凭行动而不学习，",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "方读此，勿慕彼。此未终，彼勿起。",
-    "translation": "正在读一本书的时候，不要欣羡、想看其他的书，这本书没读完，就不要去看其他的书。"
+    "original": "任己見、昧理真\n讀書法、有三到、",
+    "translation": "就容易任凭自己的意见行事，看不清真正的道理。读书有三种专注需要做到，",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "宽为限，紧用功。工夫到，滞塞通。",
-    "translation": "在订定读书计划的时候，不妨把读书期限定得宽松一些，实际执行时，就要加紧用功，严格执行，不可以懈怠偷懒。"
+    "original": "心眼口、信皆要",
+    "translation": "心思、目光和口中的诵读，都应切实用到。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "心有疑，随札记。就人问，求确义。",
-    "translation": "日积月累功夫深了，原先窒碍不通，困顿疑惑之处自然而然都迎刃而解了。"
+    "original": "方讀此、勿慕彼、此未終、彼勿起",
+    "translation": "正在读这一本，不要又羡慕另一本；眼前的还没读完，不要轻易另起头绪。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "房室清，墙壁净。几案洁，笔砚正。",
-    "translation": "读书时心里有疑问，应随时笔记，一有机会，就向良师益友请教，务必确实明白它的真义。"
+    "original": "寬為限、緊用功、工夫到、滯塞通",
+    "translation": "安排期限可以留得宽些，实际用功要抓紧；投入到一定程度，原先阻塞不通的地方就会逐渐明白。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "墨磨偏，心不端。字不敬，心先病。列典籍，有定处。",
-    "translation": "书房要整理清洁，墙壁要保持干净，读书时，书桌上笔墨纸砚等文具要放置整齐，不得凌乱，触目所及皆是井井有条，才能静下心来读书。"
+    "original": "心有疑、隨札記、就人問、求確義",
+    "translation": "心里有疑问，随手记下来；再向人请教，寻求确切的含义。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "读看毕，还原处。虽有急，卷束齐。有缺坏，就补之。",
-    "translation": "古人写字使用毛笔，写字前先要磨墨，如果心不在焉，墨就会磨偏了，写出来的字如果歪歪斜斜，就表示你浮躁不安，心定不下来。"
+    "original": "房室清、牆壁淨、几案潔、筆硯正",
+    "translation": "房间要清爽，墙面要洁净，书桌要整洁，笔砚要摆放妥当。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "非圣书，屏勿视。蔽聪明，坏心志。",
-    "translation": "书籍课本应分类，排列整齐，放在固定的位置，读诵完毕须归还原处。"
+    "original": "墨磨偏、心不端、字不敬、心先病\n列典籍、有定處、",
+    "translation": "磨墨偏斜，原文认为是心思未端；字写得敷衍，原文认为是内心先有疏忽。典籍要分类放好，并有固定位置，",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   },
   {
     "heading": "",
-    "original": "勿自暴，勿自弃。圣与贤，可驯致。",
-    "translation": "虽有急事，也要把书本收好再离开，书本有缺损就要修补，保持完整。"
+    "original": "讀看畢、還原處\n雖有急、卷束齊、有缺壞、就補之",
+    "translation": "读完看完，放回原处；即使匆忙，也把书卷整理齐整；有破损，就及时修补。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "非聖書、屏勿視、蔽聰明、壞心志",
+    "translation": "不是圣贤认可的书，原文要求排开不看，认为它会遮蔽见识、损害心志。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
+  },
+  {
+    "heading": "",
+    "original": "勿自暴、勿自棄、聖與賢、可馴致",
+    "translation": "不要自甘堕落，也不要放弃自己；圣贤的境地，可以通过循序积累逐渐接近。",
+    "originalSource": "弟子規",
+    "translationSourceId": "project-ai-independent-20261026"
   }
 ]

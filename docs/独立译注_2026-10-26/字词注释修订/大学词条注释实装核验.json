@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-daxue",
+  "title": "大学",
+  "passages": 88,
+  "annotatedPassages": 88,
+  "headwords": 188,
+  "selectedSenses": 192,
+  "references": 216,
+  "originalTranslationAndPinyinAssetSha256": "42dd9fe9ec5786a6cac6c0760ae7b12b1b90bbec719f24042c4677fa2e02a37a",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

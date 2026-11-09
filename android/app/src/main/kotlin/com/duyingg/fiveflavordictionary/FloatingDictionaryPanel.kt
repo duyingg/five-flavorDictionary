@@ -28,6 +28,7 @@ class FloatingDictionaryPanel(
     private val beginMove: () -> Unit,
     private val move: (Float, Float) -> Unit,
     private val command: (String, String?) -> Unit,
+    private val observeClipboard: Boolean = true,
 ) : FrameLayout(context) {
     private val handler = Handler(Looper.getMainLooper())
     private var engine: FlutterEngine? = null
@@ -37,8 +38,21 @@ class FloatingDictionaryPanel(
     private var clipboardChannel: EventChannel? = null
     private var clipboardEvents: EventChannel.EventSink? = null
     private var clipboardManager: ClipboardManager? = null
+    private val launchConfiguration = configuration()
+    private val launchClipboard = if (launchConfiguration["clipboardChecked"] == true)
+        launchConfiguration["query"] as? String else null
+    private var clipboardBaselineSent = false
+    private var pendingOcrQuery: String? = null
+    private var suppressClipboardFocus = launchConfiguration.let {
+        it["query"] is String || it["clipboardChecked"] == true
+    }
+    private var releaseClipboardSuppressionOnBlur = suppressClipboardFocus
+    private var focusedSinceLaunch = false
     private val clipboardListener = ClipboardManager.OnPrimaryClipChangedListener {
-        if (!disposed && hasWindowFocus() && visibility == View.VISIBLE) clipboardEvents?.success("changed")
+        if (!disposed && hasWindowFocus() && visibility == View.VISIBLE) {
+            suppressClipboardFocus = false
+            clipboardEvents?.success("changed")
+        }
     }
     private var ready = false
     private var disposed = false
@@ -50,7 +64,20 @@ class FloatingDictionaryPanel(
     private var pointerDown = false
     private val timeout = Runnable { command("failed", null) }
 
+    fun queryOcr(value: String) {
+        if (disposed) return
+        // Preserve an explicit OCR query when the window regains clipboard focus.
+        suppressClipboardFocus = true
+        releaseClipboardSuppressionOnBlur = true
+        focusedSinceLaunch = hasWindowFocus()
+        // Invalidate an asynchronous clipboard read before dispatching the query.
+        clipboardEvents?.success("blur")
+        if (ready) channel?.invokeMethod("ocrQuery", value)
+        else pendingOcrQuery = value
+    }
+
     fun start() {
+        if (disposed || engine != null) return
         try {
             val flutterEngine = FlutterEngine(context.applicationContext, null, false)
             engine = flutterEngine
@@ -64,7 +91,13 @@ class FloatingDictionaryPanel(
                 "com.duyingg.fiveflavordictionary/floating_view").also { channel ->
                 channel.setMethodCallHandler { call, result ->
                     when (call.method) {
-                        "ready" -> { ready = true; result.success(configuration()) }
+                        "ready" -> {
+                            ready = true
+                            val pending = pendingOcrQuery
+                            pendingOcrQuery = null
+                            result.success(configuration() +
+                                (if (pending == null) emptyMap() else mapOf("query" to pending)))
+                        }
                         "rendered" -> { handler.removeCallbacks(timeout); result.success(null) }
                         "startMoveWindow" -> {
                             if (pointerDown) {
@@ -145,9 +178,16 @@ class FloatingDictionaryPanel(
 
     override fun onWindowFocusChanged(hasWindowFocus: Boolean) {
         super.onWindowFocusChanged(hasWindowFocus)
+        if (hasWindowFocus) focusedSinceLaunch = true
+        else if (focusedSinceLaunch && releaseClipboardSuppressionOnBlur) {
+            // Skip only the launch read. A later focus return must see clipboard changes
+            // made while another app owned the clipboard.
+            releaseClipboardSuppressionOnBlur = false
+            suppressClipboardFocus = false
+        }
         if (hasWindowFocus) engine?.lifecycleChannel?.aWindowIsFocused()
         else engine?.lifecycleChannel?.noWindowsAreFocused()
-        clipboardEvents?.success(if (hasWindowFocus) "focus" else "blur")
+        clipboardEvents?.success(if (hasWindowFocus && !suppressClipboardFocus) "focus" else "blur")
     }
 
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
@@ -164,6 +204,16 @@ class FloatingDictionaryPanel(
         else engine?.lifecycleChannel?.appIsPaused()
     }
 
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        engine?.lifecycleChannel?.appIsResumed()
+    }
+
+    override fun onDetachedFromWindow() {
+        engine?.lifecycleChannel?.appIsPaused()
+        super.onDetachedFromWindow()
+    }
+
     private fun stopClipboardListener() {
         clipboardManager?.removePrimaryClipChangedListener(clipboardListener)
         clipboardManager = null
@@ -176,10 +226,15 @@ class FloatingDictionaryPanel(
             channel.setStreamHandler(object : EventChannel.StreamHandler {
                 override fun onListen(arguments: Any?, events: EventChannel.EventSink) {
                     stopClipboardListener()
+                    if (!observeClipboard) { events.success("blur"); return }
                     clipboardEvents = events
                     clipboardManager = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
                     clipboardManager?.addPrimaryClipChangedListener(clipboardListener)
-                    events.success(if (hasWindowFocus()) "focus" else "blur")
+                    if (!clipboardBaselineSent && launchClipboard != null) {
+                        clipboardBaselineSent = true
+                        events.success(mapOf("handled" to launchClipboard))
+                    }
+                    events.success(if (hasWindowFocus() && !suppressClipboardFocus) "focus" else "blur")
                 }
                 override fun onCancel(arguments: Any?) { stopClipboardListener() }
             })
@@ -220,21 +275,31 @@ class FloatingDictionaryPanel(
     fun dispose() {
         if (disposed) return
         disposed = true
-        stopClipboardListener()
-        clipboardChannel?.setStreamHandler(null)
+        pendingOcrQuery = null
+        cleanup { stopClipboardListener() }
+        cleanup { clipboardChannel?.setStreamHandler(null) }
         clipboardChannel = null
         handler.removeCallbacksAndMessages(null)
-        (context.getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager)
-            .hideSoftInputFromWindow(windowToken, 0)
-        flutterView?.detachFromFlutterEngine()
+        cleanup {
+            (context.getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager)
+                .hideSoftInputFromWindow(windowToken, 0)
+        }
+        cleanup { flutterView?.detachFromFlutterEngine() }
         flutterView = null
         val oldEngine = engine
         engine = null
-        oldEngine?.lifecycleChannel?.appIsDetached()
-        channel?.setMethodCallHandler(null)
+        cleanup { oldEngine?.lifecycleChannel?.appIsDetached() }
+        cleanup { channel?.setMethodCallHandler(null) }
         channel = null
-        preferences?.closeWhenIdle { handler.post { oldEngine?.destroy() } }
-        if (preferences == null) oldEngine?.destroy()
+        // The transaction owner stays alive until any already admitted write
+        // finishes. Failure to hide an IME or detach a View must not skip this.
+        preferences?.closeWhenIdle { handler.post { cleanup { oldEngine?.destroy() } } }
+        if (preferences == null) cleanup { oldEngine?.destroy() }
         preferences = null
+    }
+
+    private fun cleanup(action: () -> Unit) {
+        try { action() }
+        catch (error: RuntimeException) { android.util.Log.e("DictionaryLookup", "Panel cleanup failed", error) }
     }
 }

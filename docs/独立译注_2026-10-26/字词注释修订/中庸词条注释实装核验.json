@@ -1,0 +1,13 @@
+{
+  "bookId": "classic-zhongyong",
+  "title": "中庸",
+  "passages": 215,
+  "annotatedPassages": 215,
+  "headwords": 332,
+  "selectedSenses": 347,
+  "references": 428,
+  "originalTranslationAndPinyinAssetSha256": "ce46ee3395b0521c1816182735dc4d7a4fc88455659bcff0cbba5a6992b0ead9",
+  "programLogicChanged": false,
+  "humanReviewed": 0,
+  "annotationFormat": "neutral-lexical-senses-v1"
+}

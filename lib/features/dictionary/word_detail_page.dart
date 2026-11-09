@@ -1,68 +1,26 @@
-import 'dart:async';
-
+import '../domain/app_settings.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/app_routes.dart';
-import '../../app/providers.dart';
+import '../../app/user_state_providers.dart';
 import '../../core/language/zhuyin_utils.dart';
 import '../../core/widgets/common_widgets.dart';
-import '../domain/models.dart';
 import '../learning/favorite_item.dart';
 import '../learning/favorite_feedback.dart';
 import 'dictionary_pages.dart';
-import 'single_han_validator.dart';
+import '../../app/query_providers.dart';
+import 'application/dictionary_lookup.dart';
+import 'lookup_history_notice.dart';
 
-class WordDetailPage extends ConsumerStatefulWidget {
+class WordDetailPage extends ConsumerWidget {
   const WordDetailPage({required this.value, super.key});
-
   final String value;
 
   @override
-  ConsumerState<WordDetailPage> createState() => _WordDetailPageState();
-}
-
-class _WordDetailPageState extends ConsumerState<WordDetailPage> {
-  late final Future<_WordDetailData?> _future;
-
-  @override
-  void initState() {
-    super.initState();
-    _future = _load();
-  }
-
-  Future<_WordDetailData?> _load() async {
-    final characters = widget.value.characters.toList(growable: false);
-    if (characters.length < 2 ||
-        characters.any(
-          (value) => const SingleHanValidator().validate(value) is! ValidHan,
-        )) {
-      return null;
-    }
-    final wordFuture = ref.read(wordRepositoryProvider).findExact(widget.value);
-    final entriesFuture = Future.wait(
-      characters.map(
-        ref.read(dictionaryRepositoryProvider).findExactCharacter,
-      ),
-    );
-    final data = _WordDetailData(
-      value: widget.value,
-      characters: characters,
-      word: await wordFuture,
-      entries: await entriesFuture,
-    );
-    if (mounted) {
-      unawaited(
-        ref.read(searchHistoryControllerProvider.notifier).add(widget.value),
-      );
-    }
-    return data;
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final key = FavoriteItem(FavoriteKind.word, widget.value).storageKey;
+  Widget build(BuildContext context, WidgetRef ref) {
+    final key = FavoriteItem(FavoriteKind.word, value).storageKey;
     final isFavorite =
         ref.watch(favoritesControllerProvider).valueOrNull?.contains(key) ??
             false;
@@ -87,66 +45,69 @@ class _WordDetailPageState extends ConsumerState<WordDetailPage> {
           ),
         ],
       ),
-      body: FutureBuilder<_WordDetailData?>(
-        future: _future,
-        builder: (context, snapshot) {
-          if (snapshot.connectionState != ConnectionState.done) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          final data = snapshot.data;
-          if (data == null) {
-            return const EmptyState(
-              title: '无法查询',
-              message: '请输入两个或更多连续汉字。',
-            );
-          }
-          return ResponsiveContent(
-            maxWidth: 900,
-            child: ListView(
-              padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
-              children: [
-                _WordHeading(data: data),
-                const SizedBox(height: 18),
-                _WordDefinitionCard(data: data),
-                const SizedBox(height: 28),
-                Text('逐字查询', style: Theme.of(context).textTheme.headlineSmall),
-                const SizedBox(height: 6),
-                Text(
-                  '以下内容与单独查询每个汉字时一致。',
-                  style: TextStyle(
-                    color: Theme.of(context).colorScheme.onSurfaceVariant,
-                  ),
-                ),
-                const SizedBox(height: 14),
-                for (var index = 0;
-                    index < data.characters.length;
-                    index++) ...[
-                  if (data.entries[index] case final entry?)
-                    Card(
-                      clipBehavior: Clip.antiAlias,
-                      child: CharacterDetailContent(
-                        entry: entry,
-                        embedded: true,
-                      ),
-                    )
-                  else
-                    Card(
-                      child: ListTile(
-                        leading: CircleAvatar(
-                          child: Text(data.characters[index]),
-                        ),
-                        title: Text('${data.characters[index]}（未收录）'),
-                        subtitle: const Text('当前单字词库暂无该字详情。'),
+      body: ref.watch(wordLookupProvider(value)).when(
+            skipLoadingOnRefresh: false,
+            loading: () => const Center(child: CircularProgressIndicator()),
+            error: (_, __) => Center(
+                child: TextButton(
+                    onPressed: () => ref.invalidate(wordLookupProvider(value)),
+                    child: const Text('词语加载失败，点击重试'))),
+            data: (data) {
+              if (data == null) {
+                return const EmptyState(
+                  title: '无法查询',
+                  message: '请输入两个或更多连续汉字。',
+                );
+              }
+              return ResponsiveContent(
+                maxWidth: 900,
+                child: ListView(
+                  padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
+                  children: [
+                    LookupHistoryNotice(value: data.value),
+                    _WordHeading(data: data),
+                    const SizedBox(height: 18),
+                    _WordDefinitionCard(data: data),
+                    const SizedBox(height: 28),
+                    Text('逐字查询',
+                        style: Theme.of(context).textTheme.headlineSmall),
+                    const SizedBox(height: 6),
+                    Text(
+                      '以下内容与单独查询每个汉字时一致。',
+                      style: TextStyle(
+                        color: Theme.of(context).colorScheme.onSurfaceVariant,
                       ),
                     ),
-                  if (index != data.characters.length - 1)
                     const SizedBox(height: 14),
-                ],
-              ],
-            ),
-          );
-        },
-      ),
+                    for (var index = 0;
+                        index < data.characters.length;
+                        index++) ...[
+                      if (data.entries[index] case final entry?)
+                        Card(
+                          clipBehavior: Clip.antiAlias,
+                          child: CharacterDetailContent(
+                            entry: entry,
+                            embedded: true,
+                          ),
+                        )
+                      else
+                        Card(
+                          child: ListTile(
+                            leading: CircleAvatar(
+                              child: Text(data.characters[index]),
+                            ),
+                            title: Text('${data.characters[index]}（未收录）'),
+                            subtitle: const Text('当前单字词库暂无该字详情。'),
+                          ),
+                        ),
+                      if (index != data.characters.length - 1)
+                        const SizedBox(height: 14),
+                    ],
+                  ],
+                ),
+              );
+            },
+          ),
     );
   }
 }
@@ -154,7 +115,7 @@ class _WordDetailPageState extends ConsumerState<WordDetailPage> {
 class _WordHeading extends ConsumerWidget {
   const _WordHeading({required this.data});
 
-  final _WordDetailData data;
+  final WordLookup data;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -222,7 +183,7 @@ class _WordHeading extends ConsumerWidget {
 class _WordDefinitionCard extends StatelessWidget {
   const _WordDefinitionCard({required this.data});
 
-  final _WordDetailData data;
+  final WordLookup data;
 
   @override
   Widget build(BuildContext context) => Card(
@@ -252,35 +213,4 @@ class _WordDefinitionCard extends StatelessWidget {
           ),
         ),
       );
-}
-
-class _WordDetailData {
-  const _WordDetailData({
-    required this.value,
-    required this.characters,
-    required this.word,
-    required this.entries,
-  });
-
-  final String value;
-  final List<String> characters;
-  final WordEntry? word;
-  final List<ChineseEntry?> entries;
-
-  List<String> get readings {
-    final wordReadings = word?.pinyin
-        .split(RegExp(r'\s+'))
-        .where((value) => value.isNotEmpty)
-        .toList(growable: false);
-    if (wordReadings != null && wordReadings.length == characters.length) {
-      return wordReadings;
-    }
-    return [
-      for (final entry in entries)
-        if (entry == null || entry.pinyin.isEmpty)
-          '—'
-        else
-          entry.pinyin.take(word == null ? 2 : 1).join(' / '),
-    ];
-  }
 }

@@ -1,10 +1,11 @@
+import '../domain/appearance.dart';
+import '../domain/app_settings.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
-import '../domain/models.dart';
-import 'floating_preferences.dart';
+import '../domain/floating_preferences.dart';
 import '../../core/design/app_theme.dart';
-import 'floating_settings_snapshot.dart';
+import '../data/floating_settings_snapshot.dart';
 import 'floating_theme.dart';
 
 abstract final class FloatingSearchPlatform {
@@ -20,16 +21,7 @@ abstract final class FloatingSearchPlatform {
   static Future<Map<Object?, Object?>> sync(FloatingPreferences preferences,
       {required AppSettings globalSettings}) async {
     final enabled = preferences.enabled;
-    final settings = preferences.display.copyWith(
-        scriptDisplay: globalSettings.scriptDisplay,
-        keepSearchHistory: globalSettings.keepSearchHistory,
-        leftHanded: globalSettings.experimentalFeaturesEnabled &&
-            globalSettings.leftHanded,
-        reduceDecoration: globalSettings.reduceDecoration,
-        skin: globalSettings.skin,
-        importedSkin: globalSettings.importedSkin,
-        clearImportedSkin: globalSettings.importedSkin == null,
-        importedSkins: const []);
+    final settings = preferences.display.resolve(globalSettings);
     final skin = AppSkinRegistry.of(settings.skin, settings.importedSkin);
     return await channel.invokeMapMethod<Object?, Object?>('sync', {
           'enabled': enabled,
@@ -40,6 +32,9 @@ abstract final class FloatingSearchPlatform {
           'appearance': {
             'opacity': preferences.opacity,
             'clipboardSearchEnabled': settings.clipboardSearchEnabled,
+            'ocrMagnifierEnabled': preferences.ocrMagnifierEnabled,
+            'ocrRecognitionEnabled': preferences.ocrRecognitionEnabled,
+            'textExtractionEnabled': preferences.textExtractionEnabled,
             'windowWidth': preferences.windowWidth,
             'windowHeight': preferences.windowHeight,
             'script': settings.scriptDisplay.name,

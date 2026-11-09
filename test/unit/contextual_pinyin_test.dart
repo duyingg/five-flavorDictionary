@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wuwei_dictionary/features/data/repositories.dart';
+import 'package:wuwei_dictionary/features/data/contextual_pinyin_repository.dart';
+import 'package:wuwei_dictionary/features/data/dictionary_repository.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

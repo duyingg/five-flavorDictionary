@@ -1,3 +1,7 @@
+import 'package:wuwei_dictionary/features/domain/culture_repository.dart';
+import 'package:wuwei_dictionary/features/domain/poetry_item.dart';
+import 'package:wuwei_dictionary/features/domain/daily_content.dart';
+import 'package:wuwei_dictionary/features/domain/culture_content.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -6,14 +10,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wuwei_dictionary/app/app_routes.dart';
-import 'package:wuwei_dictionary/app/providers.dart';
+import 'package:wuwei_dictionary/app/repository_providers.dart';
+import 'package:wuwei_dictionary/app/daily_content_providers.dart';
 import 'package:wuwei_dictionary/core/widgets/global_han_lookup.dart';
-import 'package:wuwei_dictionary/features/culture/culture_pages.dart';
-import 'package:wuwei_dictionary/features/data/content_repositories.dart';
+import 'package:wuwei_dictionary/features/culture/culture_detail_page.dart';
+import 'package:wuwei_dictionary/features/culture/solar_terms.dart';
 import 'package:wuwei_dictionary/features/data/contextual_pinyin_repository.dart';
-import 'package:wuwei_dictionary/features/data/dictionary_repository.dart';
-import 'package:wuwei_dictionary/features/data/preferences_store.dart';
-import 'package:wuwei_dictionary/features/domain/models.dart';
+import 'package:wuwei_dictionary/features/domain/dictionary_repository.dart';
+import 'package:wuwei_dictionary/features/data/han_script_converter.dart';
+import 'package:wuwei_dictionary/features/data/legacy_preferences.dart';
 import 'package:wuwei_dictionary/features/home/home_page.dart';
 
 class _CultureTestRepository implements CultureRepository {
@@ -90,7 +95,11 @@ void main() {
     addTearDown(router.dispose);
     await tester.pumpWidget(
       ProviderScope(
-        overrides: [dailyContentProvider.overrideWith((ref) async => item)],
+        overrides: [
+          hanScriptConverterProvider
+              .overrideWith((ref) async => const HanScriptConverter.empty()),
+          dailyContentProvider.overrideWith((ref) async => item)
+        ],
         child: MaterialApp.router(
           routerConfig: router,
           builder: (context, child) => GlobalHanLookupRegion(
@@ -153,6 +162,8 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          hanScriptConverterProvider
+              .overrideWith((ref) async => const HanScriptConverter.empty()),
           dailyContentProvider.overrideWith((ref) async => item),
           dailyPoetryTargetProvider(item).overrideWith((ref) async => poem),
         ],
@@ -195,6 +206,8 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          hanScriptConverterProvider
+              .overrideWith((ref) async => const HanScriptConverter.empty()),
           cultureRepositoryProvider.overrideWithValue(
             const _CultureTestRepository(solarTerms),
           ),
@@ -237,6 +250,8 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          hanScriptConverterProvider
+              .overrideWith((ref) async => const HanScriptConverter.empty()),
           cultureRepositoryProvider.overrideWithValue(
             const _CultureTestRepository(item),
           ),
@@ -245,14 +260,14 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.text('原文一'), findsOneWidget);
-    expect(find.text('原文二'), findsOneWidget);
-    expect(find.text('译文一'), findsNothing);
+    expect(find.textContaining('原文一'), findsOneWidget);
+    expect(find.textContaining('原文二'), findsOneWidget);
+    expect(find.textContaining('译文一'), findsNothing);
 
     await tester.tap(find.text('翻译'));
     await tester.pump();
-    expect(find.text('译文一'), findsOneWidget);
-    expect(find.text('译文二'), findsOneWidget);
+    expect(find.textContaining('译文一'), findsOneWidget);
+    expect(find.textContaining('译文二'), findsOneWidget);
   });
 
   testWidgets('文献读音按可见段落分批加载并随滚动预取', (tester) async {
@@ -277,6 +292,8 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
+          hanScriptConverterProvider
+              .overrideWith((ref) async => const HanScriptConverter.empty()),
           cultureRepositoryProvider
               .overrideWithValue(_CultureTestRepository(item)),
           contextualPinyinRepositoryProvider.overrideWithValue(pinyin),
@@ -294,7 +311,8 @@ void main() {
     expect(initiallyLoaded, greaterThan(0));
     expect(initiallyLoaded, lessThan(passages.length));
 
-    await tester.drag(find.byType(ListView), const Offset(0, -900));
+    await tester.drag(
+        find.byType(CustomScrollView).first, const Offset(0, -900));
     await tester.pumpAndSettle();
     expect(pinyin.resolvedTexts.length, greaterThan(initiallyLoaded));
     expect(pinyin.resolvedTexts.length, lessThan(passages.length));
@@ -314,6 +332,8 @@ void main() {
     final pinyin = _DeferredPinyinRepository();
     await tester.pumpWidget(ProviderScope(
       overrides: [
+        hanScriptConverterProvider
+            .overrideWith((ref) async => const HanScriptConverter.empty()),
         cultureRepositoryProvider.overrideWithValue(
           const _CultureTestRepository(item),
         ),
@@ -343,7 +363,7 @@ void main() {
     expect(tester.getSize(firstCell).width, tester.getSize(secondCell).width);
   });
 
-  testWidgets('多行原文共用一段翻译时合并展示', (tester) async {
+  testWidgets('多行原文保留独立段落并绑定同一段翻译', (tester) async {
     const item = CultureItem(
       id: 'classic-qianziwen',
       category: CultureCategory.classics,
@@ -359,6 +379,8 @@ void main() {
     );
     await tester.pumpWidget(ProviderScope(
       overrides: [
+        hanScriptConverterProvider
+            .overrideWith((ref) async => const HanScriptConverter.empty()),
         cultureRepositoryProvider
             .overrideWithValue(const _CultureTestRepository(item)),
       ],
@@ -367,10 +389,11 @@ void main() {
     ));
     await tester.pumpAndSettle();
     final source = tester.widget<Text>(find.textContaining('闰余成岁'));
-    expect(source.data, contains('云腾致雨'));
-    expect(source.data, contains('\n'));
+    expect(
+        source.data ?? source.textSpan?.toPlainText(), isNot(contains('云腾致雨')));
+    expect(find.textContaining('云腾致雨'), findsOneWidget);
     await tester.tap(find.text('翻译'));
     await tester.pump();
-    expect(find.text('合并译文'), findsOneWidget);
+    expect(find.textContaining('合并译文'), findsOneWidget);
   });
 }
