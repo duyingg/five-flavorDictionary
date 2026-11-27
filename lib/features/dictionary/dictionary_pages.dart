@@ -11,6 +11,7 @@ import '../../core/widgets/common_widgets.dart';
 import '../../core/widgets/global_han_lookup.dart';
 import '../learning/favorite_feedback.dart';
 import '../../app/query_providers.dart';
+import 'character_pronunciation.dart';
 import 'lookup_history_notice.dart';
 import 'stroke_order_view.dart';
 
@@ -77,8 +78,8 @@ class _CharacterDetailContentState
   @override
   Widget build(BuildContext context) {
     final favorites = ref.watch(favoritesControllerProvider).valueOrNull ?? {};
-    final settings = ref.watch(settingsControllerProvider).valueOrNull ??
-        const AppSettings();
+    final savedSettings = ref.watch(settingsControllerProvider).valueOrNull;
+    final settings = savedSettings ?? const AppSettings();
     final scriptRelations = _scriptRelationLabels(entry);
     final showGlyphAndStroke = settings.showStrokeOrder;
     final hasStrokeOrder = entry.strokeOrderAsset != null;
@@ -109,6 +110,13 @@ class _CharacterDetailContentState
                     style: Theme.of(context).textTheme.titleLarge?.copyWith(
                           color: Theme.of(context).colorScheme.primary,
                         ),
+                  ),
+                if (!embedded &&
+                    savedSettings?.characterPronunciationEnabled == true &&
+                    entry.pinyin.isNotEmpty)
+                  CharacterPronunciation(
+                    key: ValueKey(entry.character),
+                    readings: entry.pinyin,
                   ),
                 if (settings.showZhuyin && entry.pinyin.isNotEmpty) ...[
                   const SizedBox(height: 3),

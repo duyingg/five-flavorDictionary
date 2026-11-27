@@ -201,6 +201,16 @@ class SettingsPage extends ConsumerWidget {
                 (current) => current.copyWith(showStrokeOrder: value),
               ),
             ),
+            const Divider(height: 1),
+            SwitchListTile(
+              title: const Text('单字发音'),
+              subtitle: const Text('在汉字详情中点按播放普通话录音'),
+              value: settings.characterPronunciationEnabled,
+              onChanged: (value) => controller.setSettings(
+                (current) =>
+                    current.copyWith(characterPronunciationEnabled: value),
+              ),
+            ),
           ],
         ),
       ),

@@ -1,0 +1,53 @@
+workflows:
+  ios-ad-hoc:
+    name: Five Flavor Dictionary iOS Ad Hoc
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      flutter: 3.47.0
+      xcode: latest
+      ios_signing:
+        certificates:
+          - wuwei-distribution
+        provisioning_profiles:
+          - wuwei-adhoc
+    scripts:
+      - name: Prepare Flutter sources and application assets
+        script: |
+          set -euo pipefail
+          git lfs pull --include="assets/data/word_entries.wvd,assets/data/poetry_items_full.wvp"
+          test -s assets/audio/mandarin_syllables/xing2.mp3
+          flutter pub get --enforce-lockfile
+      - name: Apply signing identity and build IPA
+        script: |
+          set -euo pipefail
+          xcode-project use-profiles --project ios/Runner.xcodeproj
+          flutter build ipa --release --no-pub --export-options-plist="$HOME/export_options.plist"
+      - name: Verify the signed app and archive the checksum
+        script: |
+          set -euo pipefail
+          shopt -s nullglob
+          cd build/ios/ipa
+          packages=(./*.ipa)
+          test "${#packages[@]}" -eq 1
+          verify_dir=$(mktemp -d)
+          ditto -x -k "${packages[0]}" "$verify_dir"
+          app="$verify_dir/Payload/Runner.app"
+          codesign --verify --deep --strict "$app"
+          identifier=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")
+          test "$identifier" = com.duyingg.fiveflavordictionary
+          security cms -D -i "$app/embedded.mobileprovision" -o "$verify_dir/profile.plist"
+          python3 - "$verify_dir/profile.plist" <<'PY'
+          import plistlib
+          import sys
+          with open(sys.argv[1], 'rb') as profile_file:
+              profile = plistlib.load(profile_file)
+          entitlements = profile['Entitlements']
+          assert entitlements['application-identifier'].partition('.')[2] == 'com.duyingg.fiveflavordictionary'
+          assert entitlements['get-task-allow'] is False
+          assert profile.get('ProvisionedDevices') and not profile.get('ProvisionsAllDevices')
+          PY
+          shasum -a 256 -- "${packages[0]}" > SHA256SUMS.txt
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/ipa/SHA256SUMS.txt

@@ -15,6 +15,7 @@ dependencies:
   path_drawing: ^1.0.1
   file_picker: ^12.1.3
   archive: ^4.2.0
+  audioplayers: ^6.8.1
   hive_ce_flutter: ^2.3.4
   url_launcher: ^6.3.2
 
@@ -39,6 +40,7 @@ flutter_launcher_icons:
 flutter:
   uses-material-design: true
   assets:
+    - assets/audio/mandarin_syllables/
     - assets/images/feedback_qr.png
     - assets/data/chinese_entries_v3.json
     - assets/data/online_annotated_pinyin.tsv

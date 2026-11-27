@@ -1,0 +1,12 @@
+Mandarin syllable audio from audio-cmn
+Voice and recordings: Chen Wang
+Project, compression and file naming: Hugo Lopez (PLIDAM, INALCO)
+Recording software and technical support: Nicolas Vion
+License as stated by the source: Creative Commons Attribution-ShareAlike (CC BY-SA)
+Source license and attribution: https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/README.md#license
+Original files: https://github.com/hugolpz/audio-cmn/tree/f759a0f18f27690742957619e1248ed91e9b3f2c/24k-abr/syllabs
+
+Five-Flavor Dictionary bundles a subset of the 24k-abr syllable recordings.
+Audio bytes are unchanged. Filenames omit the cmn- prefix and initial
+underscore. The source file cmn-jv4.mp3 is named ju4.mp3 here. Tone-5 files
+are omitted because the source documents copies of first-tone recordings.

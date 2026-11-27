@@ -19,8 +19,8 @@ class PoetrySelection implements PoetryItems {
   PoetryItem itemAt(int position) {
     RangeError.checkValidIndex(position, this, 'position', length);
     final recordIndex =
-        _recordIndexes?[position] ?? _catalog.recordIndexAt(position, order);
-    return _catalog.itemAt(recordIndex);
+        _recordIndexes?[position] ?? _catalog._recordIndexAt(position, order);
+    return _catalog._itemAtRecord(recordIndex);
   }
 }
 
@@ -40,6 +40,9 @@ class PoetryCatalog implements PoetryLibrary {
     Uint32List? subsetIndexes,
     Uint32List? subsetAscendingIndexes,
     Map<int, PoetryItem>? cache,
+    Map<String, String> duplicateListings = const {},
+    Map<String, String> reviewedDuplicateListings = const {},
+    String Function(String)? normalizeDuplicateText,
   })  : _data = data,
         _sharedStrings = sharedStrings,
         _recordOffsets = recordOffsets,
@@ -47,6 +50,9 @@ class PoetryCatalog implements PoetryLibrary {
         _recordsStart = recordsStart,
         _subsetIndexes = subsetIndexes,
         _subsetAscendingIndexes = subsetAscendingIndexes,
+        _duplicateListings = duplicateListings,
+        _reviewedDuplicateListings = reviewedDuplicateListings,
+        _normalizeDuplicateText = normalizeDuplicateText,
         _cache = cache ?? <int, PoetryItem>{};
 
   static const _cacheLimit = 256;
@@ -59,9 +65,54 @@ class PoetryCatalog implements PoetryLibrary {
   final Uint32List? _subsetIndexes;
   final Uint32List? _subsetAscendingIndexes;
   final Map<int, PoetryItem> _cache;
+  final Map<String, String> _duplicateListings;
+  final Map<String, String> _reviewedDuplicateListings;
+  final String Function(String)? _normalizeDuplicateText;
+
+  static final _reviewedPunctuation =
+      RegExp(r'[\s，。！？、；：…·—（）《》〈〉“”‘’,.!?;:()\[\]<>]+');
+
+  late final Map<int, List<int>> _reviewedAliases = _resolveReviewedAliases();
+
+  // Keep the membership and ID indexes intact for existing links.
+  late final Set<int> _hiddenListings = {
+    for (final entry in _duplicateListings.entries)
+      if (_duplicateRecordIndex(entry.key, entry.value) case final index?)
+        index,
+    for (final aliases in _reviewedAliases.values) ...aliases,
+  };
+
+  Map<int, List<int>> _resolveReviewedAliases() {
+    final aliases = <int, List<int>>{};
+    for (final entry in _reviewedDuplicateListings.entries) {
+      if (_duplicateListings.containsKey(entry.key)) continue;
+      final index = _duplicateRecordIndex(entry.key, entry.value, reviewed: true);
+      final preferred = _findRecordIndex(entry.value);
+      if (index != null && preferred != null) {
+        (aliases[preferred] ??= []).add(index);
+      }
+    }
+    return aliases;
+  }
+  late final Uint32List? _listedRandom = _hiddenListings.isEmpty
+      ? _subsetIndexes
+      : Uint32List.fromList([
+          for (var i = 0;
+              i < (_subsetIndexes?.length ?? _recordOffsets.length - 1);
+              i++)
+            if (!_hiddenListings.contains(_subsetIndexes?[i] ?? i))
+              _subsetIndexes?[i] ?? i,
+        ]);
+  late final Uint32List _listedAscending = _hiddenListings.isEmpty
+      ? _subsetAscendingIndexes ?? _ascendingRecordIndexes
+      : Uint32List.fromList([
+          for (final index
+              in _subsetAscendingIndexes ?? _ascendingRecordIndexes)
+            if (!_hiddenListings.contains(index)) index,
+        ]);
 
   @override
-  int get length => _subsetIndexes?.length ?? _recordOffsets.length - 1;
+  int get length => _listedRandom?.length ?? _recordOffsets.length - 1;
 
   /// Shares the binary records with a compact membership index for the default library.
   PoetryCatalog subset(ByteData index) {
@@ -106,6 +157,9 @@ class PoetryCatalog implements PoetryLibrary {
       subsetIndexes: random,
       subsetAscendingIndexes: ascending,
       cache: _cache,
+      duplicateListings: _duplicateListings,
+      reviewedDuplicateListings: _reviewedDuplicateListings,
+      normalizeDuplicateText: _normalizeDuplicateText,
     );
   }
 
@@ -118,8 +172,8 @@ class PoetryCatalog implements PoetryLibrary {
     final textBytes = query.text.isEmpty ? null : utf8.encode(query.text);
     var matchCount = 0;
     for (var position = 0; position < length; position++) {
-      final recordIndex = recordIndexAt(position, query.order);
-      if (_matches(recordIndex, query, textBytes)) {
+      final recordIndex = _recordIndexAt(position, query.order);
+      if (_matchesListing(recordIndex, query, textBytes)) {
         matches[matchCount++] = recordIndex;
       }
     }
@@ -144,8 +198,8 @@ class PoetryCatalog implements PoetryLibrary {
     final textBytes = query.text.isEmpty ? null : utf8.encode(query.text);
     var matchCount = 0;
     for (var position = 0; position < length; position++) {
-      final recordIndex = recordIndexAt(position, query.order);
-      if (_matches(recordIndex, query, textBytes)) {
+      final recordIndex = _recordIndexAt(position, query.order);
+      if (_matchesListing(recordIndex, query, textBytes)) {
         matches[matchCount++] = recordIndex;
       }
       if (position > 0 && position % chunkSize == 0) {
@@ -160,18 +214,19 @@ class PoetryCatalog implements PoetryLibrary {
     );
   }
 
-  int recordIndexAt(int position, PoetryOrder order) {
+  int _recordIndexAt(int position, PoetryOrder order) {
     RangeError.checkValidIndex(position, this, 'position', length);
     return switch (order) {
-      PoetryOrder.random => _subsetIndexes?[position] ?? position,
-      PoetryOrder.ascending =>
-        _subsetAscendingIndexes?[position] ?? _ascendingRecordIndexes[position],
-      PoetryOrder.descending => (_subsetAscendingIndexes ??
-          _ascendingRecordIndexes)[length - position - 1],
+      PoetryOrder.random => _listedRandom?[position] ?? position,
+      PoetryOrder.ascending => _listedAscending[position],
+      PoetryOrder.descending => _listedAscending[length - position - 1],
     };
   }
 
-  PoetryItem itemAt(int recordIndex) {
+  PoetryItem itemAt(int position) =>
+      _itemAtRecord(_recordIndexAt(position, PoetryOrder.random));
+
+  PoetryItem _itemAtRecord(int recordIndex) {
     RangeError.checkValidIndex(
         recordIndex, this, 'recordIndex', _recordOffsets.length - 1);
     final cached = _cache.remove(recordIndex);
@@ -216,6 +271,51 @@ class PoetryCatalog implements PoetryLibrary {
 
   @override
   PoetryItem? findById(String id) {
+    final index = _findRecordIndex(id);
+    return index == null ? null : _itemAtRecord(index);
+  }
+
+  int? _duplicateRecordIndex(String duplicateId, String preferredId,
+      {bool reviewed = false}) {
+    if (duplicateId == preferredId ||
+        _duplicateListings.containsKey(preferredId) ||
+        _reviewedDuplicateListings.containsKey(preferredId)) {
+      return null;
+    }
+    final duplicateIndex = _findRecordIndex(duplicateId);
+    final preferred = findById(preferredId);
+    if (duplicateIndex == null || preferred == null) return null;
+    final duplicate = _itemAtRecord(duplicateIndex);
+    final normalize = _normalizeDuplicateText;
+    bool sameText(String a, String b) {
+      if (a == b) return true;
+      final left = normalize?.call(a) ?? a;
+      final right = normalize?.call(b) ?? b;
+      if (reviewed) {
+        return left.replaceAll(_reviewedPunctuation, '') ==
+            right.replaceAll(_reviewedPunctuation, '');
+      }
+      return left == right;
+    }
+    return sameText(duplicate.title, preferred.title) &&
+            sameText(duplicate.author, preferred.author) &&
+            duplicate.dynasty == preferred.dynasty &&
+            sameText(duplicate.content, preferred.content) &&
+            (reviewed ||
+                (duplicate.form == preferred.form &&
+                    duplicate.style == preferred.style &&
+                    duplicate.theme == preferred.theme &&
+                    duplicate.emotion == preferred.emotion)) &&
+            (duplicate.notes.isEmpty || duplicate.notes == preferred.notes) &&
+            (duplicate.translation.isEmpty ||
+                duplicate.translation == preferred.translation) &&
+            (duplicate.appreciation.isEmpty ||
+                duplicate.appreciation == preferred.appreciation)
+        ? duplicateIndex
+        : null;
+  }
+
+  int? _findRecordIndex(String id) {
     final separator = id.lastIndexOf('-');
     final sequence =
         separator < 0 ? null : int.tryParse(id.substring(separator + 1));
@@ -228,8 +328,8 @@ class PoetryCatalog implements PoetryLibrary {
       final recordIndex = ascending[middle];
       final candidate = _sequenceAt(recordIndex);
       if (candidate == sequence) {
-        final item = itemAt(recordIndex);
-        return item.id == id ? item : null;
+        final item = _itemAtRecord(recordIndex);
+        return item.id == id ? recordIndex : null;
       }
       if (candidate < sequence) {
         low = middle + 1;
@@ -240,7 +340,16 @@ class PoetryCatalog implements PoetryLibrary {
     return null;
   }
 
-  bool _matches(int recordIndex, PoetryQuery query, List<int>? textBytes) {
+  bool _matchesListing(int recordIndex, PoetryQuery query, List<int>? textBytes) {
+    if (_matches(recordIndex, query, textBytes)) return true;
+    final aliases = _reviewedAliases[recordIndex];
+    if (aliases == null) return false;
+    return aliases.any((alias) =>
+        _matches(alias, query, textBytes, translationRecord: recordIndex));
+  }
+
+  bool _matches(int recordIndex, PoetryQuery query, List<int>? textBytes,
+      {int? translationRecord}) {
     final reader = _recordReader(recordIndex)..skipUint32(2);
     reader.readUint32(); // display author
     final author = _shared(reader.readUint32());
@@ -265,6 +374,9 @@ class PoetryCatalog implements PoetryLibrary {
       return false;
     }
     if (!query.translatedOnly) return true;
+    if (translationRecord != null) {
+      return _itemAtRecord(translationRecord).translation.isNotEmpty;
+    }
     if (textBytes == null) reader.skipString(); // search text
     reader.skipString(); // content
     reader.skipString(); // notes
@@ -321,7 +433,10 @@ abstract final class PoetryBinaryCodec {
     0x32
   ];
 
-  static PoetryCatalog open(ByteData data) {
+  static PoetryCatalog open(ByteData data,
+      {Map<String, String> duplicateListings = const {},
+      Map<String, String> reviewedDuplicateListings = const {},
+      String Function(String)? normalizeDuplicateText}) {
     final reader = _BinaryReader(data);
     reader.expectBytes(signature);
     final itemCount = reader.readUint32();
@@ -360,6 +475,9 @@ abstract final class PoetryBinaryCodec {
       recordOffsets: offsets,
       ascendingRecordIndexes: ascending,
       recordsStart: reader.offset,
+      duplicateListings: duplicateListings,
+      reviewedDuplicateListings: reviewedDuplicateListings,
+      normalizeDuplicateText: normalizeDuplicateText,
     );
   }
 }

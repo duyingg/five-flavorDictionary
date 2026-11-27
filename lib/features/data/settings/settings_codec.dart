@@ -6,10 +6,17 @@ import '../legacy_preferences.dart';
 
 /// Small settings only; large skin resources are stored in a separate archive.
 abstract final class SettingsCodec {
+  static const _characterPronunciation = 'characterPronunciationEnabled';
+
   /// New snapshots have an explicit schema. Tolerant per-field defaults below
   /// are reserved for legacy import, not for hiding damage to a committed record.
   static void validateSnapshot(Map<String, Object?> values) {
     for (final entry in encode(const AppSettings()).entries) {
+      // Earlier committed snapshots predate this setting.
+      if (entry.key == _characterPronunciation &&
+          !values.containsKey(entry.key)) {
+        continue;
+      }
       final value = values[entry.key];
       final expected = entry.value;
       final valid = values.containsKey(entry.key) &&
@@ -57,6 +64,7 @@ abstract final class SettingsCodec {
         PreferencesKeys.activeImportedSkin: value.importedSkin?.name,
         PreferencesKeys.sidebarWidth: value.sidebarWidth,
         PreferencesKeys.showPinyin: value.showPinyin,
+        _characterPronunciation: value.characterPronunciationEnabled,
         PreferencesKeys.showZhuyin: value.showZhuyin,
         PreferencesKeys.showWubi: value.showWubi,
         PreferencesKeys.showRadical: value.showRadical,
@@ -115,6 +123,8 @@ abstract final class SettingsCodec {
           .clamp(48, 120)
           .toDouble(),
       showPinyin: read<bool>(PreferencesKeys.showPinyin) ?? true,
+      characterPronunciationEnabled:
+          read<bool>(_characterPronunciation) ?? true,
       showZhuyin: read<bool>(PreferencesKeys.showZhuyin) ?? true,
       showWubi: read<bool>(PreferencesKeys.showWubi) ?? true,
       showRadical: read<bool>(PreferencesKeys.showRadical) ?? true,

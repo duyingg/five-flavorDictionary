@@ -38,3 +38,7 @@ Flutter/Dart 依赖及其版本记录在 `pubspec.yaml` 与 `pubspec.lock` 中�
 当前11部独立古籍的3658段中文译文已全部替换为AI独立撰写稿，逐段注释同由AI撰写，均待人工审校。旧NiuTrans译文及历史现代出版物来源记录仅留在本地备份、审计，不再作为这11部的现用译文。原文、公版古注赏析的来源与署名保持。此说明不覆盖诗词或其他独立资源。
 
 《棋经十三篇》计筹术语“溢、芇”及“胜不言、败不语”释义核对宋刘仲甫《棋诀》附《论棋诀要杂说》公版古注；转录参考维基文库固定版本：https://zh.wikisource.org/w/index.php?title=棋訣&oldid=519784 。基础古文为公版，维基文库的编辑贡献遵循其署名相同方式共享条款；本项目未将商业现代译文用作本轮写作底稿。独立译注、限度与核验记录见 docs/独立译注_2026-10-26/全覆盖实装记录.md。
+
+## 普通话单字发音
+
+单字使用 [audio-cmn 的普通话音节录音](https://github.com/hugolpz/audio-cmn/tree/f759a0f18f27690742957619e1248ed91e9b3f2c/24k-abr/syllabs)。录音者为 Chen Wang，Hugo Lopez 负责整理与压缩，Nicolas Vion 提供录音技术支持。上游标注 [CC BY-SA](https://github.com/hugolpz/audio-cmn/blob/f759a0f18f27690742957619e1248ed91e9b3f2c/README.md#license)。随应用分发的子集仅筛选和调整文件名，音频未重编码，署名随资源保存在 `assets/audio/mandarin_syllables/CREDITS.txt`。

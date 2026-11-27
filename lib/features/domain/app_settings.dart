@@ -21,6 +21,7 @@ class AppSettings {
     this.importedSkins = const [],
     this.sidebarWidth = 68,
     this.showPinyin = true,
+    this.characterPronunciationEnabled = true,
     this.showZhuyin = true,
     this.showWubi = true,
     this.showRadical = true,
@@ -53,6 +54,7 @@ class AppSettings {
   final List<ImportedSkin> importedSkins;
   final double sidebarWidth;
   final bool showPinyin;
+  final bool characterPronunciationEnabled;
   final bool showZhuyin;
   final bool showWubi;
   final bool showRadical;
@@ -85,6 +87,7 @@ class AppSettings {
     bool clearImportedSkin = false,
     double? sidebarWidth,
     bool? showPinyin,
+    bool? characterPronunciationEnabled,
     bool? showZhuyin,
     bool? showWubi,
     bool? showRadical,
@@ -121,6 +124,8 @@ class AppSettings {
         importedSkins: importedSkins ?? this.importedSkins,
         sidebarWidth: sidebarWidth ?? this.sidebarWidth,
         showPinyin: showPinyin ?? this.showPinyin,
+        characterPronunciationEnabled:
+            characterPronunciationEnabled ?? this.characterPronunciationEnabled,
         showZhuyin: showZhuyin ?? this.showZhuyin,
         showWubi: showWubi ?? this.showWubi,
         showRadical: showRadical ?? this.showRadical,
